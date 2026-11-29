@@ -1,53 +1,54 @@
 {
-  "version": "2026-12.1",
+  "version": "2026-12.2",
   "as_of": "2026-11-28",
   "headline": {
     "companies": {
-      "published": 921,
-      "active_total": 1646,
+      "published": 903,
+      "active_total": 1643,
       "database_total": 2152,
       "countries": 68,
-      "suppliers": 667,
-      "enabling": 254,
-      "europe": 401,
+      "suppliers": 644,
+      "enabling": 259,
+      "europe": 387,
       "by_region": {
-        "United States": 273,
-        "EU27": 252,
-        "Europe (non-EU)": 149,
+        "United States": 270,
+        "EU27": 246,
+        "Europe (non-EU)": 141,
         "Rest of world": 111,
         "Canada": 54,
         "India": 35,
         "Australia & New Zealand": 29,
         "Japan": 8,
         "China": 7,
-        "Unknown": 3
+        "Unknown": 2
       },
       "by_pathway": {
         "Biochar": 421,
-        "CDR in general": 148,
-        "DAC": 114,
-        "BECCS": 91,
+        "CDR in general": 139,
+        "DAC": 112,
+        "BECCS": 87,
         "Enhanced Weathering": 43,
-        "Mineralization": 37,
         "Ocean CDR": 35,
+        "Mineralization": 34,
         "Biomass Burial": 32
       },
-      "closed": 21
+      "closed": 34
     },
     "researchers": {
-      "total": 23192,
-      "with_country": 20969,
+      "total": 22866,
+      "with_country": 20710,
       "countries": 125,
-      "institutions": 5044,
-      "papers_total": 7379,
-      "europe": 5489
+      "institutions": 5016,
+      "papers_total": 7198,
+      "europe": 5390
     },
     "shops": {
       "count": 14
     },
     "papers": {
-      "since_2021": 7379,
-      "listed": 2637
+      "since_2021": 7198,
+      "listed": 2600,
+      "works_since_2010": 9634
     }
   }
 }

@@ -23,7 +23,6 @@ aliases: ["/directory/draxelimini/"]
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Project developer</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/drax/">Drax</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>

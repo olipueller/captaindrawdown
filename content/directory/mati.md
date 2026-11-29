@@ -24,7 +24,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
-  <tr><th>Listed on registries</th><td>Isometric</td></tr>
+  <tr><th>Listed on registries</th><td>Isometric · Puro.earth <small>(Puro.earth crediting period runs until 2028-11-30)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>
 
@@ -39,7 +39,10 @@ Projects that carbon-credit registries list under this company's name:
 **Isometric**
 - 1 project · Rock Weathering &nbsp;[↗](https://to.isometric.com/prj_1JKR5RQG81S0Y2CZ)
 
-<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
+**Puro.earth**
+- 1 project · Enhanced Rock Weathering, 2022 · crediting period 2023-12-01 → 2028-11-30 (active)
+
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

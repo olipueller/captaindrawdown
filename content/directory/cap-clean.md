@@ -24,7 +24,6 @@ company_country: "Canada"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass to hydrogen or fuels with CCS.</strong> Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</p></details>

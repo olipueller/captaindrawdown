@@ -58,6 +58,8 @@
     var p = new URLSearchParams(location.search);
     KEYS.forEach(function (k) { if (p.has(k)) state[k] = p.get(k); });
     if (["cited", "new", "old", "title"].indexOf(state.sort) < 0) state.sort = "cited";
+    // earlier names of "CDR in general" in an address
+    if (state.pathway === "cross-cutting-cdr" || state.pathway === "general-cdr") state.pathway = "cdr-in-general";
     if (meta.order.indexOf(state.pathway) < 0) state.pathway = "";
   }
   function writeAddress() {

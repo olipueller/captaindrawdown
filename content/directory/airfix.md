@@ -22,7 +22,6 @@ company_country: "Switzerland"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Project developer</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Project developer.</strong> Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</p></details>

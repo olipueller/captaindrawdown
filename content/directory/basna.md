@@ -24,6 +24,7 @@ company_country: "Serbia"
   <tr><th>Country</th><td>Serbia</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -38,10 +39,14 @@ Basna d.o.o. is a small Swiss-owned, family-run company founded in 2010 and head
 <figure class="cd-cshot"><img src="/screenshots/basna.png" alt="Homepage of Basna" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
 </div>
 
+## Registry Activity
 
-## Registry Memberships
+Projects that carbon-credit registries list under this company's name:
 
-- Puro.earth
+**Puro.earth**
+- 1 project · Biochar, 2022 · crediting period 2020-01-01 → 2021-08-31 (expired)
+
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

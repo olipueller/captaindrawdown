@@ -25,7 +25,7 @@ company_country: "Israel"
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
-  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2026-05-01)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric <small>(newest project first issued 2026-05-01)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass burial on land.</strong> Buries or vaults wood or other biomass so that it does not decay.</p></details>
 
@@ -47,7 +47,7 @@ Projects that carbon-credit registries list under this company's name:
 **Isometric**
 - 1 project · Biomass Burial · 108 tCO₂ issued · first issued 2026-05-01 &nbsp;[↗](https://to.isometric.com/prj_1KFDNVSDZ1S0QA39)
 
-<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

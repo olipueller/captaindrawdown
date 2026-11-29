@@ -27,12 +27,12 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,001</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 1,983</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a></span><span class="v"><b>36.3</b> activity</span><span class="m">Yale University, US · 45 works since 2021</span></li>
-<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/sara-vicca-a5006929/">Sara Vicca</a></span><span class="v"><b>32.5</b> activity</span><span class="m">University of Antwerp, BE · 42 works since 2021</span></li>
-<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a></span><span class="v"><b>23.4</b> activity</span><span class="m">Georgia Institute of Technology, US · 31 works since 2021</span></li>
+<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a></span><span class="v"><b>35.8</b> activity</span><span class="m">Yale University, US · 44 works since 2021</span></li>
+<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/sara-vicca-a5006929/">Sara Vicca</a></span><span class="v"><b>33.5</b> activity</span><span class="m">University of Antwerp, BE · 43 works since 2021</span></li>
+<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a></span><span class="v"><b>22.9</b> activity</span><span class="m">Georgia Institute of Technology, US · 30 works since 2021</span></li>
 <li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a></span><span class="v"><b>22.6</b> activity</span><span class="m">University of Sheffield, GB · 33 works since 2021</span></li>
 <li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a></span><span class="v"><b>21.9</b> activity</span><span class="m">Universität Hamburg, DE · 29 works since 2021</span></li>
 </ol>

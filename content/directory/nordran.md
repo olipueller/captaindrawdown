@@ -29,9 +29,16 @@ aliases: ["/directory/everest-carbon/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Measurement and verification.</strong> Measures, monitors, models or verifies removals (MRV), with instruments, software or lab services.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Nordran, until August 2026 Everest Carbon, builds Pulsar, a patent-pending sensor that sits in farm fields treated with crushed rock and measures the carbonate alkalinity that drains from them, for the measurement and verification of enhanced rock weathering. The sensor measures cumulative alkalinity export in place and uploads the data, which lets project developers trace each credit to the place and time it was generated and replaces manual porewater sampling. The founders are former ERW project developers. In August 2026 the company announced that it now operates as Nordran, with a broader focus on chemical sensing.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/nordran.png" alt="Homepage of Nordran" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

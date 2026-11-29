@@ -27,9 +27,16 @@ company_country: "Sweden"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Macroalgae cultivation and sinking.</strong> Grows seaweed or other algae and sinks the biomass in deep water.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Arbon Earth is a marine-based Carbon Dioxide Removal (CDR) company that removes CO₂ from the atmosphere by cultivating and sequestering macroalgae in the deep ocean. OceanPods are built from bamboo and macroalgae and deployed offshore where the algae absorb CO₂ as they grow, and once fully grown, the biomass is lowered to the deep seabed. The sequestered CO₂ is verified and certified by a third party (ONCRA).
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/arbon-earth.png" alt="Homepage of Arbon Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

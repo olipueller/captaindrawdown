@@ -4,7 +4,7 @@ description: "How the research on bioenergy with CO2 capture and storage grows: 
 url: "/cdr-researcher-census/pathways/beccs/"
 ---
 
-<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=beccs"><b>1,254</b> works since 2010</a></li><li><span><b>3,247</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/beccs/"><b>2,468</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=beccs"><b>1,254</b> works since 2010</a></li><li><span><b>3,247</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/beccs/"><b>2,433</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 150 works in 2025, 103 in 2020 {#works-per-year}
 

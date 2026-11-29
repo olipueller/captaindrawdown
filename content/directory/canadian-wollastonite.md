@@ -24,7 +24,6 @@ company_country: "Canada"
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Method</th><td>Rock and input supply</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on the enhanced weathering pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Rock and input supply.</strong> Quarries, mills, treats or supplies the rock, or products that speed its weathering, and spreads none itself.</p></details>

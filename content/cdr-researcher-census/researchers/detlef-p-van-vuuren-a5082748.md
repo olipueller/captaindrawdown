@@ -1,12 +1,11 @@
 ---
 title: "Detlef P. van Vuuren"
-description: "Detlef P. van Vuuren, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 152 by activity, 56 by citations; Europe rank 99 by activity, 31 by citations). 998 publications, h-index 150, 137,361 citations (OpenAlex, all fields)."
-date: 2026-11-29T05:23:40+00:00
+description: "Detlef P. van Vuuren, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 149 by activity, 56 by citations; Europe rank 98 by activity, 31 by citations), CDR in general (worldwide rank 99 by activity, 211 by citations). 998 publications, h-index 150, 137,361 citations (OpenAlex, all fields)."
+date: 2026-11-29T06:46:46+00:00
 url: "/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/"
 layout: "researcher"
 lead: "Netherlands Environmental Assessment Agency, Netherlands"
 pathway: "CDR in general"
-pathway_row: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -31,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>10</b> counted works since 2021</a></li><li><span><b>137,361</b> citations</span></li><li><span><b>150</b> h-index</span></li><li><span><b>998</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-0398-2831">ORCID</a> · <a href="https://openalex.org/A5082748474">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a></th><td class="num off" title="beyond the end of the list">152</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">56</a></td><td class="num off" title="beyond the end of the list">99</td><td class="num"><a href="/data/researchers/beccs/#most-cited-europe-top-50">31</a></td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a></th><td class="num off" title="beyond the end of the list">149</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">56</a></td><td class="num off" title="beyond the end of the list">98</td><td class="num"><a href="/data/researchers/beccs/#most-cited-europe-top-50">31</a></td></tr><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">99</a></td><td class="num off" title="beyond the end of the list">211</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -41,7 +40,7 @@ robots: "index, follow"
 10 CDR-relevant works since 2021, by pathway: CDR in general 5, BECCS 4, Biochar 1, Enhanced Weathering 1.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

@@ -27,7 +27,7 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 329</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 327</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a></span><span class="v"><b>4.2</b> activity</span><span class="m">University of Maryland, College Park, US · 6 works since 2021</span></li>

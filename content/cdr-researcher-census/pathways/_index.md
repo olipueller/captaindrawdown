@@ -13,7 +13,7 @@ url: "/cdr-researcher-census/pathways/"
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced weathering</span>](/cdr-researcher-census/pathways/enhanced-weathering/) | 682 | 151 | ×8.9 | 643 |
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span>](/cdr-researcher-census/pathways/beccs/) | 1,254 | 150 | ×1.5 | 612 |
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralization</span>](/cdr-researcher-census/pathways/mineralization/) | 639 | 100 | ×5.9 | 430 |
-| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/cdr-researcher-census/pathways/biomass-burial/) | 93 | 22 | n/a | 88 |
+| [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/cdr-researcher-census/pathways/biomass-burial/) | 93 | 22 | 0 → 22 | 88 |
 
 <p class="cd-tablenote">From the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: a work counts for a pathway when that pathway is its subject. The series start in 2010; 2026 runs up to 28 Nov. How the columns are counted: <a href="/cdr-researcher-census/method/#work">works</a>, <a href="/cdr-researcher-census/method/#growth-factor">growth factor</a>, <a href="/cdr-researcher-census/method/#active-researcher">researchers of a year</a>.</p>
 

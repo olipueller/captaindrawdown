@@ -26,7 +26,6 @@ aliases: ["/directory/travertine-technologies/"]
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Carbonation of waste and tailings</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>

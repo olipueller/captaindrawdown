@@ -1,36 +1,36 @@
 {
- "version": "2026-12.1",
+ "version": "2026-12.2",
  "as_of": "2026-11-28",
  "next_update": "2026-12-15",
  "asof_line": "Data to 28 Nov 2026 · next update 15 Dec 2026",
  "delta": {
-  "against": "2026-12",
+  "against": "2026-12.1",
   "against_as_of": "2026-11-28",
   "against_date": "28 Nov 2026",
   "items": {
    "companies": {
     "label": "companies",
-    "now": 921,
-    "before": 1062,
-    "delta": -141,
-    "text": "−141",
-    "method": "duplicate entries merged, closed companies listed separately, and entries that are not carbon removal companies taken out after a review of every row"
+    "now": 903,
+    "before": 921,
+    "delta": -18,
+    "text": "−18",
+    "method": ""
    },
    "researchers": {
     "label": "researchers",
-    "now": 23192,
-    "before": 25050,
-    "delta": -1858,
-    "text": "−1,858",
-    "method": "each work counts once, meeting abstracts and other non-papers no longer count, and namesakes are separated"
+    "now": 22866,
+    "before": 23192,
+    "delta": -326,
+    "text": "−326",
+    "method": ""
    },
    "papers": {
     "label": "papers since 2021",
-    "now": 7379,
-    "before": 8755,
-    "delta": -1376,
-    "text": "−1,376",
-    "method": "each work counts once, meeting abstracts and other non-papers no longer count, and namesakes are separated"
+    "now": 7198,
+    "before": 7379,
+    "delta": -181,
+    "text": "−181",
+    "method": ""
    },
    "shops": {
     "label": "shops",
@@ -41,10 +41,7 @@
     "method": ""
    }
   },
-  "method_change": [
-   "duplicate entries merged, closed companies listed separately, and entries that are not carbon removal companies taken out after a review of every row",
-   "each work counts once, meeting abstracts and other non-papers no longer count, and namesakes are separated"
-  ],
+  "method_change": [],
   "changelog": "/data/changelog/"
  },
  "method_url": "/cdr-researcher-census/method/",
@@ -61,14 +58,14 @@
   "companies": {
    "title": "CDR Company Directory",
    "short": "Captain Drawdown and Paessler (2026)",
-   "full": "Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)",
+   "full": "Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)",
    "doi": "10.5281/zenodo.23957358",
    "doi_is_version": false,
    "version_doi": "10.5281/zenodo.23957359",
    "archived_version": "2026-11.4",
    "concept_doi": "10.5281/zenodo.23957358",
-   "doi_note": "Release 2026-12.1 is not archived on Zenodo yet. The archive holds version 2026-11.4 as 10.5281/zenodo.23957359; the DOI of all versions is 10.5281/zenodo.23957358.",
-   "bibtex": "@dataset{captaindrawdown_companies_2026_12_1,\n  author    = {{Captain Drawdown} and Paessler, Dirk},\n  title     = {{CDR Company Directory}},\n  version   = {2026-12.1},\n  year      = {2026},\n  publisher = {Carbon Drawdown Initiative},\n  doi       = {10.5281/zenodo.23957358},\n  url       = {https://captaindrawdown.com/data/companies/},\n  note      = {Data as of 2026-11-28. Licence: CC BY-NC-SA 4.0. DOI of all versions.}\n}",
+   "doi_note": "Release 2026-12.2 is not archived on Zenodo yet. The archive holds version 2026-11.4 as 10.5281/zenodo.23957359; the DOI of all versions is 10.5281/zenodo.23957358.",
+   "bibtex": "@dataset{captaindrawdown_companies_2026_12_2,\n  author    = {{Captain Drawdown} and Paessler, Dirk},\n  title     = {{CDR Company Directory}},\n  version   = {2026-12.2},\n  year      = {2026},\n  publisher = {Carbon Drawdown Initiative},\n  doi       = {10.5281/zenodo.23957358},\n  url       = {https://captaindrawdown.com/data/companies/},\n  note      = {Data as of 2026-11-28. Licence: CC BY-NC-SA 4.0. DOI of all versions.}\n}",
    "license": "CC BY-NC-SA 4.0",
    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
    "page": "https://captaindrawdown.com/data/companies/"
@@ -76,14 +73,14 @@
   "researchers": {
    "title": "CDR Researcher Census",
    "short": "Captain Drawdown and Paessler (2026)",
-   "full": "Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)",
+   "full": "Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)",
    "doi": "10.5281/zenodo.23957366",
    "doi_is_version": false,
    "version_doi": "10.5281/zenodo.23957367",
    "archived_version": "2026-11.4",
    "concept_doi": "10.5281/zenodo.23957366",
-   "doi_note": "Release 2026-12.1 is not archived on Zenodo yet. The archive holds version 2026-11.4 as 10.5281/zenodo.23957367; the DOI of all versions is 10.5281/zenodo.23957366.",
-   "bibtex": "@dataset{captaindrawdown_researchers_2026_12_1,\n  author    = {{Captain Drawdown} and Paessler, Dirk},\n  title     = {{CDR Researcher Census}},\n  version   = {2026-12.1},\n  year      = {2026},\n  publisher = {Carbon Drawdown Initiative},\n  doi       = {10.5281/zenodo.23957366},\n  url       = {https://captaindrawdown.com/data/researchers/},\n  note      = {Data as of 2026-11-28. Licence: CC BY 4.0. DOI of all versions.}\n}",
+   "doi_note": "Release 2026-12.2 is not archived on Zenodo yet. The archive holds version 2026-11.4 as 10.5281/zenodo.23957367; the DOI of all versions is 10.5281/zenodo.23957366.",
+   "bibtex": "@dataset{captaindrawdown_researchers_2026_12_2,\n  author    = {{Captain Drawdown} and Paessler, Dirk},\n  title     = {{CDR Researcher Census}},\n  version   = {2026-12.2},\n  year      = {2026},\n  publisher = {Carbon Drawdown Initiative},\n  doi       = {10.5281/zenodo.23957366},\n  url       = {https://captaindrawdown.com/data/researchers/},\n  note      = {Data as of 2026-11-28. Licence: CC BY 4.0. DOI of all versions.}\n}",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "page": "https://captaindrawdown.com/data/researchers/"
@@ -91,14 +88,14 @@
   "shops": {
    "title": "CDR Shops",
    "short": "Captain Drawdown and Paessler (2026)",
-   "full": "Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957404 (all versions)",
+   "full": "Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957404 (all versions)",
    "doi": "10.5281/zenodo.23957404",
    "doi_is_version": false,
    "version_doi": "10.5281/zenodo.23957405",
    "archived_version": "2026-11.4",
    "concept_doi": "10.5281/zenodo.23957404",
-   "doi_note": "Release 2026-12.1 is not archived on Zenodo yet. The archive holds version 2026-11.4 as 10.5281/zenodo.23957405; the DOI of all versions is 10.5281/zenodo.23957404.",
-   "bibtex": "@dataset{captaindrawdown_shops_2026_12_1,\n  author    = {{Captain Drawdown} and Paessler, Dirk},\n  title     = {{CDR Shops}},\n  version   = {2026-12.1},\n  year      = {2026},\n  publisher = {Carbon Drawdown Initiative},\n  doi       = {10.5281/zenodo.23957404},\n  url       = {https://captaindrawdown.com/data/shops/},\n  note      = {Data as of 2026-11-28. Licence: CC BY 4.0. DOI of all versions.}\n}",
+   "doi_note": "Release 2026-12.2 is not archived on Zenodo yet. The archive holds version 2026-11.4 as 10.5281/zenodo.23957405; the DOI of all versions is 10.5281/zenodo.23957404.",
+   "bibtex": "@dataset{captaindrawdown_shops_2026_12_2,\n  author    = {{Captain Drawdown} and Paessler, Dirk},\n  title     = {{CDR Shops}},\n  version   = {2026-12.2},\n  year      = {2026},\n  publisher = {Carbon Drawdown Initiative},\n  doi       = {10.5281/zenodo.23957404},\n  url       = {https://captaindrawdown.com/data/shops/},\n  note      = {Data as of 2026-11-28. Licence: CC BY 4.0. DOI of all versions.}\n}",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
    "page": "https://captaindrawdown.com/data/shops/"

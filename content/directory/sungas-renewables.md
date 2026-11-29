@@ -25,7 +25,6 @@ aliases: ["/directory/c2xsungas-renewables/"]
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Method</th><td>Capture technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/c2x/">C2X</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>

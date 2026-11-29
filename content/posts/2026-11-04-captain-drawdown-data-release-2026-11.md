@@ -6,7 +6,7 @@ author: "CaptainDrawdown"
 description: "From today the three CDR databases are open data: 913 carbon removal companies, 55,865 researchers and 14 shops, as versioned files on GitHub, a JSON API, an MCP server and Hugging Face datasets."
 tags: ["Data", "Announcement"]
 cover:
-  image: "/images/og-default.png"
+  image: "/images/posts/2026-11-05-data-release-2026-11-cover.png"
   alt: "Captain Drawdown's CDR Databases: 913 companies, 55,865 researchers, 14 shops"
   relative: false
 ---

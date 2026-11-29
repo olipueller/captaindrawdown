@@ -1,7 +1,7 @@
 ---
 title: "Christopher R. Pearce"
-description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 144 by activity, 38 by citations; Europe rank 70 by activity, 29 by citations), Biomass Burial (Europe rank 29 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
-date: 2026-11-29T05:23:41+00:00
+description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 143 by activity, 38 by citations; Europe rank 71 by activity, 29 by citations), Biomass Burial (Europe rank 29 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
+date: 2026-11-29T06:46:47+00:00
 url: "/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/"
 layout: "researcher"
 lead: "National Oceanography Centre, United Kingdom"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>9</b> counted works since 2021</a></li><li><span><b>4,619</b> citations</span></li><li><span><b>35</b> h-index</span></li><li><span><b>117</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-4382-2341">ORCID</a> · <a href="https://openalex.org/A5070628684">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">144</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">38</a></td><td class="num off" title="beyond the end of the list">70</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">29</a></td></tr><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a></th><td class="num none">–</td><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">29</a></td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">143</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">38</a></td><td class="num off" title="beyond the end of the list">71</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">29</a></td></tr><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a></th><td class="num none">–</td><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">29</a></td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 9 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4, Ocean CDR 3, Biomass Burial 1, CDR in general 1.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

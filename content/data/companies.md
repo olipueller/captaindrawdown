@@ -1,6 +1,6 @@
 ---
 title: "Data: Companies"
-description: "921 published carbon removal companies as CSV and JSON, versioned monthly, CC BY-NC-SA 4.0."
+description: "903 published carbon removal companies as CSV and JSON, versioned monthly, CC BY-NC-SA 4.0."
 url: "/data/companies/"
 hideMeta: true
 ---
@@ -30,7 +30,7 @@ hideMeta: true
       }
     }
   ],
-  "version": "2026-12.1",
+  "version": "2026-12.2",
   "dateModified": "2026-11-28",
   "keywords": [
     "carbon dioxide removal",
@@ -46,21 +46,21 @@ hideMeta: true
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.1/companies.csv"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.2/companies.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/json",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.1/companies.json"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.2/companies.json"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/zip",
-      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip"
+      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip"
     }
   ],
   "sameAs": [
-    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1"
+    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2"
   ]
 }
 </script>
@@ -68,48 +68,48 @@ hideMeta: true
 <div class="cd-split">
 <div class="cd-main">
 
-**921 published companies** in release 2026-12.1 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,646 companies monitored in the database. Published means: active, and either a supplier of carbon removal (also as a division or side business of a larger company) or an enabling company (equipment, inputs, services). Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 401 of the published companies are based in Europe (geographic Europe: the EU27, the UK, Switzerland, Norway, Iceland and the other European countries).
+**903 published companies** in release 2026-12.2 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,643 companies monitored in the database. Published means: active, and either a supplier of carbon removal (also as a division or side business of a larger company) or an enabling company (equipment, inputs, services). Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 387 of the published companies are based in Europe (geographic Europe: the EU27, the UK, Switzerland, Norway, Iceland and the other European countries).
 
 <div class="cd-tables">
 
 | Region | Companies |
 |---|---|
-| United States | 273 |
-| EU27 | 252 |
-| Europe (non-EU) | 149 |
+| United States | 270 |
+| EU27 | 246 |
+| Europe (non-EU) | 141 |
 | Rest of world | 111 |
 | Canada | 54 |
 | India | 35 |
 | Australia & New Zealand | 29 |
 | Japan | 8 |
 | China | 7 |
-| Unknown | 3 |
+| Unknown | 2 |
 
 | Primary pathway | Companies |
 |---|---|
 | Biochar | 421 |
-| CDR in general | 148 |
-| DAC | 114 |
-| BECCS | 91 |
+| CDR in general | 139 |
+| DAC | 112 |
+| BECCS | 87 |
 | Enhanced Weathering | 43 |
-| Mineralization | 37 |
 | Ocean CDR | 35 |
+| Mineralization | 34 |
 | Biomass Burial | 32 |
 
 </div>
 
 </div>
-<aside class="cd-aside"><div class="cd-panel"><h4>Release</h4><p>2026-12.1 · data as of 2026-11-28</p><span class="num">921</span><span class="lbl">published companies</span><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip">zip</a></li><li>companies: <a href="/data/v1/2026-12.1/companies.csv">CSV</a> · <a href="/data/v1/2026-12.1/companies.json">JSON</a></li><li>companies_closed: <a href="/data/v1/2026-12.1/companies_closed.csv">CSV</a> · <a href="/data/v1/2026-12.1/companies_closed.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><span class="lic">CC BY-NC-SA 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957358">10.5281/zenodo.23957358</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957359">10.5281/zenodo.23957359</a>); release 2026-12.1 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/companies.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-company-directory">Hugging Face</a></li><li><a href="/data/v1/2026-12.1/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
+<aside class="cd-aside"><div class="cd-panel"><h4>Release</h4><p>2026-12.2 · data as of 2026-11-28</p><span class="num">903</span><span class="lbl">published companies</span><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip">zip</a></li><li>companies: <a href="/data/v1/2026-12.2/companies.csv">CSV</a> · <a href="/data/v1/2026-12.2/companies.json">JSON</a></li><li>companies_closed: <a href="/data/v1/2026-12.2/companies_closed.csv">CSV</a> · <a href="/data/v1/2026-12.2/companies_closed.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><span class="lic">CC BY-NC-SA 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957358">10.5281/zenodo.23957358</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957359">10.5281/zenodo.23957359</a>); release 2026-12.2 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/companies.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-company-directory">Hugging Face</a></li><li><a href="/data/v1/2026-12.2/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
 </div>
 
 ## Download
 
-All files of release 2026-12.1 on GitHub: [folder `v1/2026-12.1/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip) · [manifest](/data/v1/2026-12.1/manifest.json). The links below are the same files served by this site.
+All files of release 2026-12.2 on GitHub: [folder `v1/2026-12.2/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip) · [manifest](/data/v1/2026-12.2/manifest.json). The links below are the same files served by this site.
 
 | File | Rows | Size | Format |
 |---|---|---|---|
-| companies | 921 | 706 KB | [CSV](/data/v1/2026-12.1/companies.csv) · [JSON](/data/v1/2026-12.1/companies.json) |
-| companies_closed | 21 | 8 KB | [CSV](/data/v1/2026-12.1/companies_closed.csv) · [JSON](/data/v1/2026-12.1/companies_closed.json) |
+| companies | 903 | 708 KB | [CSV](/data/v1/2026-12.2/companies.csv) · [JSON](/data/v1/2026-12.2/companies.json) |
+| companies_closed | 34 | 11 KB | [CSV](/data/v1/2026-12.2/companies_closed.csv) · [JSON](/data/v1/2026-12.2/companies_closed.json) |
 
 ## Fields
 
@@ -119,7 +119,7 @@ All files of release 2026-12.1 on GitHub: [folder `v1/2026-12.1/`](https://githu
 | <span id="field-country"></span><span id="field-country_code"></span><span id="field-region"></span>`country`, `country_code`, `region` | head office; ISO 3166-1 alpha-2; region as used in my EU-versus-world tables. |
 | <span id="field-pathway_primary"></span><span id="field-pathway_secondary"></span>`pathway_primary`, `pathway_secondary` | the pathway the company works on, and further removal pathways it works on; "CDR in general" stands for enabling companies that serve several pathways. |
 | <span id="field-role"></span><span id="field-role_type"></span>`role`, `role_type` | what the company does. A supplier operates carbon removal and sells, or plans to sell, the certificates; an enabling company supplies equipment and inputs, or services, and removes no carbon itself (role_type says which). An enabling company stands with the pathway it works for. |
-| <span id="field-cdr_focus"></span>`cdr_focus` | how central carbon removal is for the company: supplier or ecosystem (its core business), division or side_business. |
+| <span id="field-cdr_focus"></span>`cdr_focus` | how central carbon removal is for the company: core (its core business), division or side_business. What the company does is in `role`. |
 | <span id="field-method"></span>`method` | how the company works on its primary pathway, one value from a fixed list per pathway (the lists with their definitions stand on the [pathway lists of the directory](/directory/)). |
 | <span id="field-liveliness_tier"></span><span id="field-last_evidence_date"></span>`liveliness_tier`, `last_evidence_date` | the status and the newest dated evidence it rests on (a day, or a month where the evidence gives no day); see [how the status is set](#status). |
 | <span id="field-size_class"></span>`size_class` | EU SME staff class (micro under 10, small 10 to 49, medium 50 to 249, large 250 and more), the size of the whole company, estimated from public company information; for a division or side business it describes the larger company, and it is empty when the company itself could not be matched. |
@@ -148,13 +148,13 @@ A company whose end is documented by a source (insolvency, shutdown, takeover) c
 
 ## Versions
 
-This page describes release **2026-12.1** (data as of 2026-11-28). Every release is a folder in the public GitHub repository [dirkpaessler/cdr-databases](https://github.com/dirkpaessler/cdr-databases) ([`v1/2026-12.1/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1), the newest also under `v1/latest/`) and a [GitHub release](https://github.com/dirkpaessler/cdr-databases/releases/tag/release-2026-12.1) with everything as one zip; this site serves the same files under `/data/v1/2026-12.1/` and [`/data/v1/latest/`](/data/v1/latest/manifest.json). The [manifest](/data/v1/2026-12.1/manifest.json) lists every file with row counts and SHA-256 checksums. Releases appear monthly, around the 15th; corrections between releases are listed in the [changelog](/data/changelog/), and issues can be opened on GitHub.
+This page describes release **2026-12.2** (data as of 2026-11-28). Every release is a folder in the public GitHub repository [dirkpaessler/cdr-databases](https://github.com/dirkpaessler/cdr-databases) ([`v1/2026-12.2/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2), the newest also under `v1/latest/`) and a [GitHub release](https://github.com/dirkpaessler/cdr-databases/releases/tag/release-2026-12.2) with everything as one zip; this site serves the same files under `/data/v1/2026-12.2/` and [`/data/v1/latest/`](/data/v1/latest/manifest.json). The [manifest](/data/v1/2026-12.2/manifest.json) lists every file with row counts and SHA-256 checksums. Releases appear monthly, around the 15th; corrections between releases are listed in the [changelog](/data/changelog/), and issues can be opened on GitHub.
 
 ## Licence and citation
 
-Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). DOI of all versions: [10.5281/zenodo.23957358](https://doi.org/10.5281/zenodo.23957358) (Zenodo; the archive holds version 2026-11.4, release 2026-12.1 follows). Cite as:
+Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). DOI of all versions: [10.5281/zenodo.23957358](https://doi.org/10.5281/zenodo.23957358) (Zenodo; the archive holds version 2026-11.4, release 2026-12.2 follows). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)
+> Captain Drawdown and Dirk Paessler (2026). CDR Company Directory, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/companies/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957358 (all versions)
 
 ## Corrections and removal
 

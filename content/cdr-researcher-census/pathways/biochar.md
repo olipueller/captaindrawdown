@@ -4,7 +4,7 @@ description: "How the research on biochar as a store of carbon grows: works and 
 url: "/cdr-researcher-census/pathways/biochar/"
 ---
 
-<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=biochar"><b>3,087</b> works since 2010</a></li><li><span><b>10,760</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biochar/"><b>8,485</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=biochar"><b>3,087</b> works since 2010</a></li><li><span><b>10,760</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/biochar/"><b>8,398</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 475 works in 2025, 129 in 2020 {#works-per-year}
 

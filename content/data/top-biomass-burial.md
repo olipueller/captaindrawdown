@@ -8,15 +8,15 @@ ShowToc: false
 
 <details class="cd-more cd-more--bar">
 <summary>Download and cite</summary>
-<aside class="cd-aside"><div class="cd-panel"><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip">zip</a></li><li>most active, world (25): <a href="/data/v1/2026-12.1/top100_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_biomass-burial.json">JSON</a></li><li>most active, Europe (10): <a href="/data/v1/2026-12.1/top50_europe_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.1/top50_europe_biomass-burial.json">JSON</a></li><li>most cited, world (100): <a href="/data/v1/2026-12.1/top100_cited_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_cited_biomass-burial.json">JSON</a></li><li>most cited, Europe (48): <a href="/data/v1/2026-12.1/top50_europe_cited_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.1/top50_europe_cited_biomass-burial.json">JSON</a></li><li>counted papers: <a href="/data/v1/2026-12.1/top100_biomass-burial_papers.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_biomass-burial_papers.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957367">10.5281/zenodo.23957367</a>); release 2026-12.1 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12.1/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
+<aside class="cd-aside"><div class="cd-panel"><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip">zip</a></li><li>most active, world (25): <a href="/data/v1/2026-12.2/top100_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.2/top100_biomass-burial.json">JSON</a></li><li>most active, Europe (10): <a href="/data/v1/2026-12.2/top50_europe_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.2/top50_europe_biomass-burial.json">JSON</a></li><li>most cited, world (100): <a href="/data/v1/2026-12.2/top100_cited_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.2/top100_cited_biomass-burial.json">JSON</a></li><li>most cited, Europe (48): <a href="/data/v1/2026-12.2/top50_europe_cited_biomass-burial.csv">CSV</a> · <a href="/data/v1/2026-12.2/top50_europe_cited_biomass-burial.json">JSON</a></li><li>counted papers: <a href="/data/v1/2026-12.2/top100_biomass-burial_papers.csv">CSV</a> · <a href="/data/v1/2026-12.2/top100_biomass-burial_papers.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957367">10.5281/zenodo.23957367</a>); release 2026-12.2 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12.2/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
 </details>
 
 <div class="cd-rankbar" id="rankbar" hidden><div class="cd-viewsw" role="group" aria-label="Ranking"><a href="#most-active-worldwide-top-100" data-rank="active" aria-current="true">Most active</a><a href="#most-cited-worldwide-top-100" data-rank="cited">Most cited</a></div><div class="cd-viewsw" role="group" aria-label="Region"><a href="#most-active-worldwide-top-100" data-scope="world" aria-current="true">World</a><a href="#most-active-europe-top-50" data-scope="europe">Europe</a></div><input type="search" id="rank-q" placeholder="Filter by name, institution or country" aria-label="Filter the list by name, institution or country" autocomplete="off"><span class="cd-count" id="rank-count" aria-live="polite"></span></div>
-<noscript><p class="cd-links">Jump to: [most active, world](#most-active-worldwide-top-100) · [most active, Europe](#most-active-europe-top-50) · [most cited, world](#most-cited-worldwide-top-100) · [most cited, Europe](#most-cited-europe-top-50).</p></noscript>
+<noscript><p class="cd-links">Jump to: <a href="#most-active-worldwide-top-100">most active, world</a> · <a href="#most-active-europe-top-50">most active, Europe</a> · <a href="#most-cited-worldwide-top-100">most cited, world</a> · <a href="#most-cited-europe-top-50">most cited, Europe</a>.</p></noscript>
 
 <section class="cd-rank" id="most-active-worldwide-top-100" data-rank="active" data-scope="world">
 
-## Most active, worldwide top 25
+## Most active, worldwide top 25 {#most-active-worldwide-top-100-list}
 
 | World # | Cit. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---|---|---|---:|---:|---:|
@@ -42,15 +42,15 @@ ShowToc: false
 | =13 | 136 | [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/) | Graz University of Technology | AT | 1.8 | [2](/cdr-researcher-census/researchers/alexander-passer-a5070763/#papers) | 3 |
 | =13 | 136 | [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/) | KU Leuven | BE | 1.8 | [2](/cdr-researcher-census/researchers/karen-allacker-a5076772/#papers) | 3 |
 | 22 | 25 | [Henry Hausmann](/cdr-researcher-census/researchers/henry-hausmann-a5020125/) | University of Maryland, College Park † | US | 1.5 | [3](/cdr-researcher-census/researchers/henry-hausmann-a5020125/#papers) | 65 |
-| 23 | 82 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.5 | [3](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 9 |
-| 24 | 3 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
+| 23 | 3 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
+| 24 | 85 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.1 | [2](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 7 |
 | 25 | 17 | [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/) | Georgetown University | US | 0.7 | [2](/cdr-researcher-census/researchers/colin-mccormick-a5064487/#papers) | 82 |
 
 </section>
 
 <section class="cd-rank" id="most-active-europe-top-50" data-rank="active" data-scope="europe">
 
-## Most active, Europe top 10
+## Most active, Europe top 10 {#most-active-europe-top-50-list}
 
 Researchers based in Europe (EU27, the UK, Switzerland, Norway and the other non-EU countries), with their world rank in the second column.
 
@@ -64,14 +64,14 @@ Researchers based in Europe (EU27, the UK, Switzerland, Norway and the other non
 | =6 | 13 | 29 | [Peter Krost](/cdr-researcher-census/researchers/peter-krost-a5070793/) | University Centre of the Westfjords † | IS | 1.8 | [2](/cdr-researcher-census/researchers/peter-krost-a5070793/#papers) | 4 |
 | =6 | 13 | 49 | [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/) | Graz University of Technology | AT | 1.8 | [2](/cdr-researcher-census/researchers/alexander-passer-a5070763/#papers) | 3 |
 | =6 | 13 | 49 | [Karen Allacker](/cdr-researcher-census/researchers/karen-allacker-a5076772/) | KU Leuven | BE | 1.8 | [2](/cdr-researcher-census/researchers/karen-allacker-a5076772/#papers) | 3 |
-| 9 | 23 | 15 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.5 | [3](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 9 |
-| 10 | 24 | 1 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
+| 9 | 23 | 1 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
+| 10 | 24 | 15 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.1 | [2](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 7 |
 
 </section>
 
 <section class="cd-rank" id="most-cited-worldwide-top-100" data-rank="cited" data-scope="world">
 
-## Most cited, worldwide top 100
+## Most cited, worldwide top 100 {#most-cited-worldwide-top-100-list}
 
 The same researchers ranked by citations to their CDR papers since 2021. Citations lag by years, so this list favours established names and papers from 2021 and 2022.
 
@@ -79,7 +79,7 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 |---:|---:|---|---|---|---:|---:|---:|
 | 1 | 4 | [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/) | University of California, Berkeley | US | 3.3 | [5](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/#papers) | 149 |
 | 2 | 1 | [Ning Zeng](/cdr-researcher-census/researchers/ning-zeng-a5081386/) | University of Maryland, College Park | US | 4.2 | [6](/cdr-researcher-census/researchers/ning-zeng-a5081386/#papers) | 110 |
-| 3 | 24 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
+| 3 | 23 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
 | =4 | – | [Francesco Pittau](/cdr-researcher-census/researchers/francesco-pittau-a5067742/) | Politecnico di Milano | IT | 0.4 | [1](/cdr-researcher-census/researchers/francesco-pittau-a5067742/#papers) | 96 |
 | =4 | – | [Ingrid Paoletti](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/) | Politecnico di Milano | IT | 0.4 | [1](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/#papers) | 96 |
 | =4 | – | [Olga Beatrice Carcassi](/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/) | Columbia University | US | 0.4 | [1](/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/#papers) | 96 |
@@ -158,19 +158,19 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 | =77 | – | [Samirah Gnangbe](/cdr-researcher-census/researchers/samirah-gnangbe-a5105065/) | Iowa State University † | US | 0.8 | [1](/cdr-researcher-census/researchers/samirah-gnangbe-a5105065/#papers) | 12 |
 | =77 | – | [Caleb M. Woodall](/cdr-researcher-census/researchers/caleb-m-woodall-a5088329/) | – |  | 0.4 | [1](/cdr-researcher-census/researchers/caleb-m-woodall-a5088329/#papers) | 12 |
 | 81 | 13 | [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/) | University of California, Santa Barbara | US | 1.8 | [2](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/#papers) | 10 |
-| 82 | 23 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.5 | [3](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 9 |
-| =83 | – | [Chunxue Yu](/cdr-researcher-census/researchers/chunxue-yu-a5112423/) | Dongguan University of Technology † | CN | 0.6 | [1](/cdr-researcher-census/researchers/chunxue-yu-a5112423/#papers) | 8 |
-| =83 | – | [Xia Huang](/cdr-researcher-census/researchers/xia-huang-a5080634/) | Zhejiang Normal University † | CN | 0.6 | [1](/cdr-researcher-census/researchers/xia-huang-a5080634/#papers) | 8 |
-| =83 | – | [Yali Zhang](/cdr-researcher-census/researchers/yali-zhang-a5100666/) | Chinese Academy of Sciences † | CN | 0.6 | [1](/cdr-researcher-census/researchers/yali-zhang-a5100666/#papers) | 8 |
-| =86 | – | [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/#papers) | 7 |
-| =86 | – | [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/#papers) | 7 |
-| =86 | – | [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/#papers) | 7 |
-| =86 | – | [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/#papers) | 7 |
-| =86 | – | [Felipe Victorero](/cdr-researcher-census/researchers/felipe-victorero-a5064041/) | Pontificia Universidad Católica de Chile † | CL | 0.8 | [1](/cdr-researcher-census/researchers/felipe-victorero-a5064041/#papers) | 7 |
-| =86 | – | [Waldo Bustamante](/cdr-researcher-census/researchers/waldo-bustamante-a5004129/) | Pontificia Universidad Católica de Chile † | CL | 0.8 | [1](/cdr-researcher-census/researchers/waldo-bustamante-a5004129/#papers) | 7 |
-| =86 | – | [Hans Joachim Schellnhuber](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/) | International Institute for Applied Systems Analysis | AT | 0.6 | [1](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/#papers) | 7 |
-| =86 | – | [Leonard A. Miller](/cdr-researcher-census/researchers/leonard-a-miller-a5059837/) | – |  | 0.3 | [1](/cdr-researcher-census/researchers/leonard-a-miller-a5059837/#papers) | 7 |
-| =86 | – | [Philip Orton](/cdr-researcher-census/researchers/philip-orton-a5024674/) | Stevens Institute of Technology | US | 0.3 | [1](/cdr-researcher-census/researchers/philip-orton-a5024674/#papers) | 7 |
+| =82 | – | [Chunxue Yu](/cdr-researcher-census/researchers/chunxue-yu-a5112423/) | Dongguan University of Technology † | CN | 0.6 | [1](/cdr-researcher-census/researchers/chunxue-yu-a5112423/#papers) | 8 |
+| =82 | – | [Xia Huang](/cdr-researcher-census/researchers/xia-huang-a5080634/) | Zhejiang Normal University † | CN | 0.6 | [1](/cdr-researcher-census/researchers/xia-huang-a5080634/#papers) | 8 |
+| =82 | – | [Yali Zhang](/cdr-researcher-census/researchers/yali-zhang-a5100666/) | Chinese Academy of Sciences † | CN | 0.6 | [1](/cdr-researcher-census/researchers/yali-zhang-a5100666/#papers) | 8 |
+| =85 | 24 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.1 | [2](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 7 |
+| =85 | – | [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/#papers) | 7 |
+| =85 | – | [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/#papers) | 7 |
+| =85 | – | [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/#papers) | 7 |
+| =85 | – | [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/#papers) | 7 |
+| =85 | – | [Felipe Victorero](/cdr-researcher-census/researchers/felipe-victorero-a5064041/) | Pontificia Universidad Católica de Chile † | CL | 0.8 | [1](/cdr-researcher-census/researchers/felipe-victorero-a5064041/#papers) | 7 |
+| =85 | – | [Waldo Bustamante](/cdr-researcher-census/researchers/waldo-bustamante-a5004129/) | Pontificia Universidad Católica de Chile † | CL | 0.8 | [1](/cdr-researcher-census/researchers/waldo-bustamante-a5004129/#papers) | 7 |
+| =85 | – | [Hans Joachim Schellnhuber](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/) | International Institute for Applied Systems Analysis | AT | 0.6 | [1](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/#papers) | 7 |
+| =85 | – | [Leonard A. Miller](/cdr-researcher-census/researchers/leonard-a-miller-a5059837/) | – |  | 0.3 | [1](/cdr-researcher-census/researchers/leonard-a-miller-a5059837/#papers) | 7 |
+| =85 | – | [Philip Orton](/cdr-researcher-census/researchers/philip-orton-a5024674/) | Stevens Institute of Technology | US | 0.3 | [1](/cdr-researcher-census/researchers/philip-orton-a5024674/#papers) | 7 |
 | =95 | – | [Alexandra A. Phillips](/cdr-researcher-census/researchers/alexandra-a-phillips-a5079772/) | University of California, Santa Barbara | US | 0.8 | [1](/cdr-researcher-census/researchers/alexandra-a-phillips-a5079772/#papers) | 6 |
 | =95 | – | [A.L. Villanueva Perales](/cdr-researcher-census/researchers/al-villanueva-perales-a5047884/) | Universidad de Sevilla | ES | 0.5 | [1](/cdr-researcher-census/researchers/al-villanueva-perales-a5047884/#papers) | 6 |
 | =95 | – | [Cristina Aracil](/cdr-researcher-census/researchers/cristina-aracil-a5058250/) | Universidad de Sevilla † | ES | 0.5 | [1](/cdr-researcher-census/researchers/cristina-aracil-a5058250/#papers) | 6 |
@@ -182,11 +182,11 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 
 <section class="cd-rank" id="most-cited-europe-top-50" data-rank="cited" data-scope="europe">
 
-## Most cited, Europe top 48
+## Most cited, Europe top 48 {#most-cited-europe-top-50-list}
 
 | Europe # | World # | Act. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---:|---|---|---|---:|---:|---:|
-| 1 | 3 | 10 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
+| 1 | 3 | 9 | [Guillaume Habert](/cdr-researcher-census/researchers/guillaume-habert-a5027931/) | ETH Zurich | CH | 1.4 | [2](/cdr-researcher-census/researchers/guillaume-habert-a5027931/#papers) | 103 |
 | =2 | 4 | – | [Francesco Pittau](/cdr-researcher-census/researchers/francesco-pittau-a5067742/) | Politecnico di Milano | IT | 0.4 | [1](/cdr-researcher-census/researchers/francesco-pittau-a5067742/#papers) | 96 |
 | =2 | 4 | – | [Ingrid Paoletti](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/) | Politecnico di Milano | IT | 0.4 | [1](/cdr-researcher-census/researchers/ingrid-paoletti-a5008826/#papers) | 96 |
 | =2 | 4 | – | [Pietro Minotti](/cdr-researcher-census/researchers/pietro-minotti-a5004390/) | ETH Zurich † | CH | 0.4 | [1](/cdr-researcher-census/researchers/pietro-minotti-a5004390/#papers) | 96 |
@@ -200,12 +200,12 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 | =12 | 26 | – | [Ligia Tiruta-Barna](/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/) | INSA Toulouse | FR | 0.4 | [1](/cdr-researcher-census/researchers/ligia-tiruta-barna-a5065775/#papers) | 48 |
 | =12 | 26 | – | [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/) | INSA Toulouse | FR | 0.4 | [1](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/#papers) | 48 |
 | 14 | 32 | – | [Laura Picard](/cdr-researcher-census/researchers/laura-picard-a5032389/) | INRAE | FR | 0.6 | [1](/cdr-researcher-census/researchers/laura-picard-a5032389/#papers) | 43 |
-| 15 | 82 | 9 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.5 | [3](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 9 |
-| =16 | 86 | – | [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/#papers) | 7 |
-| =16 | 86 | – | [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/#papers) | 7 |
-| =16 | 86 | – | [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/#papers) | 7 |
-| =16 | 86 | – | [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/#papers) | 7 |
-| =16 | 86 | – | [Hans Joachim Schellnhuber](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/) | International Institute for Applied Systems Analysis | AT | 0.6 | [1](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/#papers) | 7 |
+| =15 | 85 | 10 | [Jeffrey Amelse](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/) | University of Aveiro | PT | 1.1 | [2](/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/#papers) | 7 |
+| =15 | 85 | – | [Lionel Rinquet](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/lionel-rinquet-a5040008/#papers) | 7 |
+| =15 | 85 | – | [Sarah Delmenico](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/) | HES-SO Genève | CH | 1.0 | [1](/cdr-researcher-census/researchers/sarah-delmenico-a5114437/#papers) | 7 |
+| =15 | 85 | – | [Thomas Jusselme](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/thomas-jusselme-a5065368/#papers) | 7 |
+| =15 | 85 | – | [Yasmine Dominique Priore](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/) | HES-SO University of Applied Sciences and Arts Western Switzerland † | CH | 1.0 | [1](/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/#papers) | 7 |
+| =15 | 85 | – | [Hans Joachim Schellnhuber](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/) | International Institute for Applied Systems Analysis | AT | 0.6 | [1](/cdr-researcher-census/researchers/hans-joachim-schellnhuber-a5010661/#papers) | 7 |
 | =21 | 95 | – | [A.L. Villanueva Perales](/cdr-researcher-census/researchers/al-villanueva-perales-a5047884/) | Universidad de Sevilla | ES | 0.5 | [1](/cdr-researcher-census/researchers/al-villanueva-perales-a5047884/#papers) | 6 |
 | =21 | 95 | – | [Cristina Aracil](/cdr-researcher-census/researchers/cristina-aracil-a5058250/) | Universidad de Sevilla † | ES | 0.5 | [1](/cdr-researcher-census/researchers/cristina-aracil-a5058250/#papers) | 6 |
 | =21 | 95 | – | [Jacopo Giuntoli](/cdr-researcher-census/researchers/jacopo-giuntoli-a5024962/) | Joint Research Centre † | IT | 0.5 | [1](/cdr-researcher-census/researchers/jacopo-giuntoli-a5024962/#papers) | 6 |
@@ -242,7 +242,7 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 <details class="cd-more">
 <summary>How this is counted</summary>
 
-329 researchers have at least one CDR paper in this pathway since 2021 ([how a researcher counts](/cdr-researcher-census/method/#researcher)); 10 of the most active 25 are based in Europe.
+327 researchers have at least one CDR paper in this pathway since 2021 ([how a researcher counts](/cdr-researcher-census/method/#researcher)); 10 of the most active 25 are based in Europe.
 
 **Activity** sums the researcher's CDR-relevant papers and preprints 2021–2026 in this pathway, each weighted by age with a half-life of 3 years: a paper from the as-of year counts 1.0, one from three years earlier 0.5, one from six years earlier 0.25. **Citations** count citations to those papers. Every row carries its rank in the other ordering. Researchers with the same score share a rank (shown as =12), the most-active lists hold researchers with at least 2 counted works, and a list ends where the tie at its cut-off begins, so it can be shorter than 100 or 50. The chapters of one book count as one work of their author ([what counts as a work](/cdr-researcher-census/method/#work)). A preprint and its journal version count once. Institution comes from the researcher's own papers 2024–2026, else from the ORCID record, else from the OpenAlex author profile (marked †, the least reliable source). Corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction), done within five working days ([privacy notice](/privacy/)).
 

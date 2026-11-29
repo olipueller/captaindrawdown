@@ -1,7 +1,7 @@
 ---
 title: "Axel Michaelowa"
-description: "Axel Michaelowa, University of Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 43 by activity, 45 by citations; Europe rank 28 by activity, 36 by citations). 599 publications, h-index 42, 6,843 citations (OpenAlex, all fields)."
-date: 2026-11-29T05:23:41+00:00
+description: "Axel Michaelowa, University of Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 45 by activity, 46 by citations; Europe rank 29 by activity, 37 by citations). 599 publications, h-index 42, 6,843 citations (OpenAlex, all fields)."
+date: 2026-11-29T06:46:47+00:00
 url: "/cdr-researcher-census/researchers/axel-michaelowa-a5033882/"
 layout: "researcher"
 lead: "University of Zurich, Switzerland"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>9</b> counted works since 2021</a></li><li><span><b>6,843</b> citations</span></li><li><span><b>42</b> h-index</span></li><li><span><b>599</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-5053-3700">ORCID</a> · <a href="https://openalex.org/A5033882982">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">43</a></td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">45</a></td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">28</a></td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">36</a></td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">45</a></td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">46</a></td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">29</a></td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">37</a></td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 9 CDR-relevant works since 2021, by pathway: CDR in general 8, BECCS 1, DAC 1.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

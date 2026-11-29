@@ -3,6 +3,7 @@ title: "CDR in general"
 description: "Work on carbon removal as a whole: comparisons of the methods, policy, markets and verification, and the companies that serve several pathways."
 url: "/pathways/cdr-in-general/"
 hub: "cdr-in-general"
+aliases: ["/pathways/cross-cutting-cdr/"]
 pathway_name: "General CDR"
 hideMeta: true
 ---
@@ -26,14 +27,14 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,278</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,256</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/">Benjamin K. Sovacool</a></span><span class="v"><b>21.5</b> activity</span><span class="m">Boston University, US · 34 works since 2021</span></li>
-<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/chad-m-baum-a5057828/">Chad M. Baum</a></span><span class="v"><b>18.7</b> activity</span><span class="m">Aarhus University, DK · 30 works since 2021</span></li>
-<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/matthew-gidden-a5012881/">Matthew Gidden</a></span><span class="v"><b>13.5</b> activity</span><span class="m">Climate Analytics, DE · 17 works since 2021</span></li>
-<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/sean-low-a5005320/">Sean Low</a></span><span class="v"><b>11.6</b> activity</span><span class="m">Aarhus University, DK · 22 works since 2021</span></li>
-<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/oliver-geden-a5016996/">Oliver Geden</a></span><span class="v"><b>11.3</b> activity</span><span class="m">Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, DE · 18 works since 2021</span></li>
+<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/chad-m-baum-a5057828/">Chad M. Baum</a></span><span class="v"><b>18.5</b> activity</span><span class="m">Aarhus University, DK · 30 works since 2021</span></li>
+<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/matthew-gidden-a5012881/">Matthew Gidden</a></span><span class="v"><b>14.5</b> activity</span><span class="m">Climate Analytics, DE · 18 works since 2021</span></li>
+<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/sean-low-a5005320/">Sean Low</a></span><span class="v"><b>12.4</b> activity</span><span class="m">Aarhus University, DK · 23 works since 2021</span></li>
+<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a></span><span class="v"><b>11.5</b> activity</span><span class="m">Potsdam Institute for Climate Impact Research, DE · 15 works since 2021</span></li>
 </ol>
 
 <p class="cd-more"><a href="/data/researchers/cross-cutting-cdr/">All top lists: most active, most cited, Europe →</a></p>

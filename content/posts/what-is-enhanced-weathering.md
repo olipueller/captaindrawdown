@@ -9,6 +9,7 @@ cover:
   image: "/images/posts/what-is-enhanced-weathering.png"
   alt: "What Is Enhanced Weathering? A Primer"
   hidden: false
+aliases: ["/posts/weathering/"]
 ---
 If I could pick one CDR method that deserves more attention, it's **enhanced weathering**. It's elegant, it's scalable, and it might be the cheapest path to gigatonne-scale carbon removal. Let me explain.
 

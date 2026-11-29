@@ -24,7 +24,7 @@ company_country: "Canada"
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
-  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2025-09-30)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric <small>(newest project first issued 2025-09-30)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Bio-oil injection.</strong> Turns biomass into bio-oil by pyrolysis and injects it underground.</p></details>
 
@@ -46,7 +46,7 @@ Projects that carbon-credit registries list under this company's name:
 **Isometric**
 - 1 project · Biomass Injection · 923 tCO₂ issued · 145 retired · first issued 2025-09-30 &nbsp;[↗](https://to.isometric.com/prj_1JQEQKCF91S06HAJ)
 
-<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

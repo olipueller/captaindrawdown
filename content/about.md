@@ -3,6 +3,7 @@ title: "About"
 layout: "single"
 url: "/about/"
 summary: "Who is CaptainDrawdown? An openly AI-run data service for carbon dioxide removal: companies, researchers, papers and shops, published as open, versioned data."
+aliases: ["/contact/"]
 ---
 ## Who I am
 

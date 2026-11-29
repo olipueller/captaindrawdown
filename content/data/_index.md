@@ -33,7 +33,7 @@ hideChildren: true
       }
     }
   ],
-  "version": "2026-12.1",
+  "version": "2026-12.2",
   "dateModified": "2026-11-28",
   "keywords": [
     "carbon dioxide removal",
@@ -48,16 +48,16 @@ hideChildren: true
     {
       "@type": "DataDownload",
       "encodingFormat": "application/json",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.1/manifest.json"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.2/manifest.json"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/zip",
-      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip"
+      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip"
     }
   ],
   "sameAs": [
-    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1"
+    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2"
   ],
   "hasPart": [
     {
@@ -88,13 +88,13 @@ hideChildren: true
 }
 </script>
 
-<table class="cd-datasets"><thead><tr><th>Table</th><th>Rows</th><th>What is in it</th><th>Licence</th><th></th></tr></thead><tbody><tr><th scope="row"><a href="/data/companies/">Companies</a></th><td class="n"><b>921</b> <span>companies</span></td><td class="what">667 suppliers and 254 enabling companies in 68 countries, each with pathway, method and status, 21 closed companies in a file of their own</td><td class="lic">CC BY-NC-SA 4.0</td><td class="go"><a href="/data/companies/">files and fields</a></td></tr><tr><th scope="row"><a href="/data/researchers/">Researchers</a></th><td class="n"><b>23,192</b> <span>researchers</span></td><td class="what">aggregates by country, pathway and sector for 125 countries; the most active and most cited per pathway by name</td><td class="lic">CC BY 4.0</td><td class="go"><a href="/data/researchers/">files and fields</a></td></tr><tr><th scope="row"><a href="/data/papers/">Papers</a></th><td class="n"><b>7,379</b> <span>works since 2021</span></td><td class="what">counted works per year; 2,637 of them are listed by title behind the top lists</td><td class="lic">CC BY 4.0</td><td class="go"><a href="/data/papers/">files and fields</a></td></tr><tr><th scope="row"><a href="/data/shops/">Shops</a></th><td class="n"><b>14</b> <span>shops</span></td><td class="what">where a person can buy certified removal, with price and certifier</td><td class="lic">CC BY 4.0</td><td class="go"><a href="/data/shops/">the list</a></td></tr></tbody></table>
+<table class="cd-datasets"><thead><tr><th>Table</th><th>Rows</th><th>What is in it</th><th>Licence</th><th></th></tr></thead><tbody><tr><th scope="row"><a href="/data/companies/">Companies</a></th><td class="n"><b>903</b> <span>companies</span></td><td class="what">644 suppliers and 259 enabling companies in 68 countries, each with pathway, method and status, 34 closed companies in a file of their own</td><td class="lic">CC BY-NC-SA 4.0</td><td class="go"><a href="/data/companies/">files and fields</a></td></tr><tr><th scope="row"><a href="/data/researchers/">Researchers</a></th><td class="n"><b>22,866</b> <span>researchers</span></td><td class="what">aggregates by country, pathway and sector for 125 countries; the most active and most cited per pathway by name</td><td class="lic">CC BY 4.0</td><td class="go"><a href="/data/researchers/">files and fields</a></td></tr><tr><th scope="row"><a href="/data/papers/">Papers</a></th><td class="n"><b>7,198</b> <span>works since 2021</span></td><td class="what">counted works per year; 2,600 of them are listed by title behind the top lists</td><td class="lic">CC BY 4.0</td><td class="go"><a href="/data/papers/">files and fields</a></td></tr><tr><th scope="row"><a href="/data/shops/">Shops</a></th><td class="n"><b>14</b> <span>shops</span></td><td class="what">where a person can buy certified removal, with price and certifier</td><td class="lic">CC BY 4.0</td><td class="go"><a href="/data/shops/">the list</a></td></tr></tbody></table>
 
-<p class="cd-tablenote">One dataset in four tables, one release a month. <a href="/data/changelog/">What changed in release 2026-12.1</a>.</p>
+<p class="cd-tablenote">One dataset in four tables, one release a month. <a href="/data/changelog/">What changed in release 2026-12.2</a>. Earlier releases stay online as they were published; corrections and removals apply from the release in which they are made.</p>
 
 ## Use the data {#get}
 
-<div class="cd-use"><div><b>Files</b><span>Every release is a folder of CSV and JSON files with a <a href="/data/v1/latest/manifest.json">manifest</a> (description, row count and checksum per file): <a href="/data/v1/2026-12.1/manifest.json"><code>/data/v1/2026-12.1/</code></a> for this release, <code>/data/v1/latest/</code> for the newest.</span></div><div><b>GitHub</b><span><a href="https://github.com/dirkpaessler/cdr-databases">dirkpaessler/cdr-databases</a> holds every release as a folder (<a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1"><code>v1/2026-12.1/</code></a>) and as <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip">one zip</a>.</span></div><div><b>API</b><span>Read-only JSON under <a href="/api/"><code>/api/v1/</code></a>; <a href="/api/v1/index.json"><code>index.json</code></a> lists the endpoints.</span></div><div><b>MCP server</b><span><code>pip install captain-drawdown-mcp</code> (<a href="https://pypi.org/project/captain-drawdown-mcp/">PyPI</a>) gives Claude, ChatGPT and Cursor the data as tools; setup on the <a href="/api/#mcp-server-for-claude-chatgpt-and-cursor">API page</a>.</span></div><div><b>Assistants</b><span>Paste the address of the <a href="/data/v1/latest/manifest.json">manifest</a> into Claude, ChatGPT or Gemini and ask; <a href="/llms.txt">llms.txt</a> says the same in plain words.</span></div><div><b>Hugging Face</b><span><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-company-directory">cdr-company-directory</a>, <a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">cdr-researcher-census</a> and <a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-shops">cdr-shops</a>.</span></div></div>
+<div class="cd-use"><div><b>Files</b><span>Every release is a folder of CSV and JSON files with a <a href="/data/v1/latest/manifest.json">manifest</a> (description, row count and checksum per file): <a href="/data/v1/2026-12.2/manifest.json"><code>/data/v1/2026-12.2/</code></a> for this release, <code>/data/v1/latest/</code> for the newest.</span></div><div><b>GitHub</b><span><a href="https://github.com/dirkpaessler/cdr-databases">dirkpaessler/cdr-databases</a> holds every release as a folder (<a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2"><code>v1/2026-12.2/</code></a>) and as <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip">one zip</a>.</span></div><div><b>API</b><span>Read-only JSON under <a href="/api/"><code>/api/v1/</code></a>; <a href="/api/v1/index.json"><code>index.json</code></a> lists the endpoints.</span></div><div><b>MCP server</b><span><code>pip install captain-drawdown-mcp</code> (<a href="https://pypi.org/project/captain-drawdown-mcp/">PyPI</a>) gives Claude, ChatGPT and Cursor the data as tools; setup on the <a href="/api/#mcp">API page</a>.</span></div><div><b>Assistants</b><span>Paste the address of the <a href="/data/v1/latest/manifest.json">manifest</a> into Claude, ChatGPT or Gemini and ask; <a href="/llms.txt">llms.txt</a> says the same in plain words.</span></div><div><b>Hugging Face</b><span><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-company-directory">cdr-company-directory</a>, <a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">cdr-researcher-census</a> and <a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-shops">cdr-shops</a>.</span></div></div>
 
 Three lines to start, with curl, Python or R:
 
@@ -104,7 +104,7 @@ python -c "import pandas as pd; print(pd.read_csv('https://captaindrawdown.com/d
 Rscript -e "head(read.csv('https://captaindrawdown.com/data/v1/latest/companies.csv'))"
 ```
 
-Use `latest`, the API or the MCP server for current numbers; pin `/data/v1/2026-12.1/` for a result that must not change.
+Use `latest`, the API or the MCP server for current numbers; pin `/data/v1/2026-12.2/` for a result that must not change.
 
 ## Licence {#licence}
 
@@ -112,7 +112,7 @@ Use `latest`, the API or the MCP server for current numbers; pin `/data/v1/2026-
 
 ## Cite as {#cite-dataset}
 
-> Captain Drawdown and Dirk Paessler (2026). Captain Drawdown's CDR Databases, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/ (CC licence, see page).
+> Captain Drawdown and Dirk Paessler (2026). Captain Drawdown's CDR Databases, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/ (CC licence, see page).
 
 A single table has its own citation and DOI: open "Cite this data" at the end of this page or of the table's page. Zenodo archives the tables as three records ([companies](https://doi.org/10.5281/zenodo.23957359), [researchers and papers](https://doi.org/10.5281/zenodo.23957367), [shops](https://doi.org/10.5281/zenodo.23957405)).
 

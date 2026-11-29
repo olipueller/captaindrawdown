@@ -25,7 +25,7 @@ company_country: "United States"
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
-  <tr><th>Listed on registries</th><td>Isometric <small>(last issuance: 2026-05-22)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Isometric · Puro.earth <small>(newest project first issued 2026-05-22; Puro.earth crediting period runs until 2029-06-12)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>
 
@@ -47,7 +47,10 @@ Projects that carbon-credit registries list under this company's name:
 **Isometric**
 - 1 project · Rock Weathering · 1,602 tCO₂ issued · first issued 2026-05-22 &nbsp;[↗](https://to.isometric.com/prj_1JY1YXDBS1S01Y05)
 
-<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
+**Puro.earth**
+- 3 projects · Enhanced Rock Weathering, 2022 · crediting period 2023-05-25 → 2029-06-12 (active)
+
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

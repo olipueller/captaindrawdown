@@ -27,7 +27,7 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 1,981</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 1,927</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a></span><span class="v"><b>8.1</b> activity</span><span class="m">Trent University, CA · 14 works since 2021</span></li>

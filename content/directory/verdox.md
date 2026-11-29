@@ -24,7 +24,6 @@ company_country: "United States"
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Method</th><td>Capture units</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Capture units.</strong> Builds complete capture units and sells them to others, who run them and decide where the CO2 goes; sells no removal itself.</p></details>

@@ -24,7 +24,6 @@ company_country: "Switzerland"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/energie-360/">Energie 360°</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>

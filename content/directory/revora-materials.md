@@ -31,9 +31,16 @@ aliases: ["/directory/carbon-to-stone/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Carbonation of waste and tailings.</strong> Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Carbon To Stone, now renamed Revora Materials, is a Cornell University spinout in Ithaca, New York. It develops a reactive crystallization process that captures CO2 from air or from industrial point sources and mineralizes it with alkaline industrial residues such as steel slag, aluminum dross and mine tailings. The process yields solid carbonates for construction and recovers energy-critical metals, and it is aimed at the iron, steel and aluminum industries. In 2026 the company joined the GoBuild2026 startup cohort with Amazon.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/revora-materials.png" alt="Homepage of Revora Materials" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

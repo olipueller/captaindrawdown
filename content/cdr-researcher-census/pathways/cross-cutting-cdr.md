@@ -5,7 +5,7 @@ url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
 aliases: ["/cdr-researcher-census/pathways/cdr-in-general/"]
 ---
 
-<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=cdr-in-general"><b>1,154</b> works since 2010</a></li><li><span><b>2,639</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/cross-cutting-cdr/"><b>2,278</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=cdr-in-general"><b>1,154</b> works since 2010</a></li><li><span><b>2,639</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/cross-cutting-cdr/"><b>2,256</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 189 works in 2025, 66 in 2020 {#works-per-year}
 

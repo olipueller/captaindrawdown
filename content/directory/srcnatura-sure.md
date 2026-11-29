@@ -22,7 +22,7 @@ company_country: "India"
   <tr><th>Method</th><td>Smallholder kiln projects</td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
-  <tr><th>Listed on registries</th><td>Verra (VCS) <small>(last issuance: 2025-06-30)</small></td></tr>
+  <tr><th>Listed on registries</th><td>Verra (VCS) <small>(newest project first issued 2025-06-30)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>
 
@@ -44,7 +44,7 @@ Projects that carbon-credit registries list under this company's name:
 **Verra (VCS)**
 - 2 projects · Biochar · 115,103 tCO₂ issued · 15,973 retired · first issued 2025-06-30 &nbsp;[↗](https://registry.verra.org/app/projectDetail/VCS/4812)
 
-<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

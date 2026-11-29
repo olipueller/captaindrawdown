@@ -27,14 +27,14 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 6,451</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 6,329</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/christopher-w-jones-a5052807/">Christopher W. Jones</a></span><span class="v"><b>32.0</b> activity</span><span class="m">Georgia Institute of Technology, US · 48 works since 2021</span></li>
 <li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/ryan-p-lively-a5021581/">Ryan P. Lively</a></span><span class="v"><b>25.3</b> activity</span><span class="m">Georgia Institute of Technology, US · 38 works since 2021</span></li>
-<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/matthew-j-realff-a5078923/">Matthew J. Realff</a></span><span class="v"><b>17.4</b> activity</span><span class="m">Georgia Institute of Technology, US · 28 works since 2021</span></li>
-<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a></span><span class="v"><b>14.2</b> activity</span><span class="m">Oak Ridge National Laboratory, US · 24 works since 2021</span></li>
-<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/simon-h-pang-a5037709/">Simon H. Pang</a></span><span class="v"><b>14.0</b> activity</span><span class="m">Lawrence Livermore National Laboratory, US · 19 works since 2021</span></li>
+<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/matthew-j-realff-a5078923/">Matthew J. Realff</a></span><span class="v"><b>16.7</b> activity</span><span class="m">Georgia Institute of Technology, US · 27 works since 2021</span></li>
+<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/simon-h-pang-a5037709/">Simon H. Pang</a></span><span class="v"><b>14.0</b> activity</span><span class="m">Lawrence Livermore National Laboratory, US · 19 works since 2021</span></li>
+<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a></span><span class="v"><b>13.9</b> activity</span><span class="m">Oak Ridge National Laboratory, US · 23 works since 2021</span></li>
 </ol>
 
 <p class="cd-more"><a href="/data/researchers/dac/">All top lists: most active, most cited, Europe →</a></p>

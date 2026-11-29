@@ -27,14 +27,14 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,479</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,453</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/lennart-t-bach-a5044360/">Lennart T. Bach</a></span><span class="v"><b>24.1</b> activity</span><span class="m">University of Tasmania, AU · 36 works since 2021</span></li>
-<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a></span><span class="v"><b>23.2</b> activity</span><span class="m">GEOMAR Helmholtz Centre for Ocean Research Kiel, DE · 33 works since 2021</span></li>
-<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/andreas-oschlies-a5063745/">Andreas Oschlies</a></span><span class="v"><b>18.5</b> activity</span><span class="m">GEOMAR Helmholtz Centre for Ocean Research Kiel, DE · 24 works since 2021</span></li>
-<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a></span><span class="v"><b>16.7</b> activity</span><span class="m">Heriot-Watt University, GB · 24 works since 2021</span></li>
-<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/romany-webb-a5110590/">Romany Webb</a></span><span class="v"><b>12.2</b> activity</span><span class="m">Columbia University, US · 15 works since 2021</span></li>
+<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/lennart-t-bach-a5044360/">Lennart T. Bach</a></span><span class="v"><b>24.4</b> activity</span><span class="m">University of Tasmania, AU · 36 works since 2021</span></li>
+<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a></span><span class="v"><b>22.4</b> activity</span><span class="m">GEOMAR Helmholtz Centre for Ocean Research Kiel, DE · 32 works since 2021</span></li>
+<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/andreas-oschlies-a5063745/">Andreas Oschlies</a></span><span class="v"><b>17.3</b> activity</span><span class="m">GEOMAR Helmholtz Centre for Ocean Research Kiel, DE · 22 works since 2021</span></li>
+<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a></span><span class="v"><b>15.7</b> activity</span><span class="m">Heriot-Watt University, GB · 23 works since 2021</span></li>
+<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/michael-d-tyka-a5073201/">Michael D. Tyka</a></span><span class="v"><b>12.2</b> activity</span><span class="m">Google (United States), US · 16 works since 2021</span></li>
 </ol>
 
 <p class="cd-more"><a href="/data/researchers/ocean-cdr/">All top lists: most active, most cited, Europe →</a></p>

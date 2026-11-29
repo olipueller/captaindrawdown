@@ -24,7 +24,6 @@ company_country: "United Kingdom"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/sungas-renewables/">SunGas Renewables</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>

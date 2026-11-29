@@ -27,7 +27,7 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 8,485</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 8,398</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/">Nikolas Hagemann</a></span><span class="v"><b>14.8</b> activity</span><span class="m">Ithaka Institute for Carbon Strategies, CH · 19 works since 2021</span></li>

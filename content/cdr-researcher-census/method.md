@@ -16,7 +16,7 @@ The numbers on the [homepage](/), the pathway pages and the data pages link to t
 
 ### Work {#work}
 
-A scientific work with carbon removal as its subject (level "core", [below](#reading-every-work)): article, review, commentary in a journal, preprint, thesis, book chapter, report or conference paper. Meeting abstracts, slides, posters, patents, project deliverables and magazine pieces are not works. A preprint and its journal version are one work. "Papers" and "works" mean the same count. The table of the homepage and the pathway pages count works since 2010; the data release and the top lists count works since 2021. A work on two pathways counts for both and once in "all pathways". More: [what a work is](#what-a-work-is).
+"Papers" is the name of the database and of its pages; the unit that is counted is the work. A scientific work with carbon removal as its subject (level "core", [below](#reading-every-work)): article, review, commentary in a journal, preprint, thesis, book chapter, report or conference paper. Meeting abstracts, slides, posters, patents, project deliverables and magazine pieces are not works. A preprint and its journal version are one work. "Papers" and "works" mean the same count. The table of the homepage and the pathway pages count works since 2010; the data release and the top lists count works since 2021. A work on two pathways counts for both and once in "all pathways". More: [what a work is](#what-a-work-is).
 
 ### Researcher {#researcher}
 
@@ -28,7 +28,7 @@ A researcher with at least one counted work in the year named. "Researchers 2025
 
 ### Company {#company}
 
-A company in the published part of the [CDR Company Directory](/directory/): active, and a supplier, a corporate division, an ecosystem company (verification, brokers, software) or a side business in carbon removal. Not counted: buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food). A company counts once, under its primary pathway. The directory is updated daily, so its count can run ahead of the last release. More: [company data](/data/companies/).
+A company in the published part of the [CDR Company Directory](/directory/): active, with a role (supplier: removes carbon itself; enabling: equipment, inputs or services), and with carbon removal as its core business, a division or a side business. Not counted: buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food). A company counts once, under its primary pathway. Corrections are applied as they come in and the search for new companies runs monthly, so the directory can run ahead of the last release by a few entries. More: [company data](/data/companies/).
 
 ### Shop {#shop}
 
@@ -36,7 +36,7 @@ A shop where a person can buy third-party certified carbon removal through a liv
 
 ### Growth factor {#growth-factor}
 
-Works of the last complete year divided by the works of the year five years earlier: ×9.2 means 9.2 times as many works in 2025 as in 2020. Without a work in the earlier year there is no factor, and both counts are shown instead (0 → 26). The running year never enters a factor.
+Works of the last complete year divided by the works of the year five years earlier: ×8.9 means 8.9 times as many works in 2025 as in 2020. Without a work in the earlier year there is no factor, and both counts are shown instead (0 → 22). The running year never enters a factor.
 
 ### Projection {#projection}
 
@@ -76,7 +76,7 @@ A language model reads the title and the abstract of every candidate and assigns
 | Peripheral | Removal is a real part but not the subject: one option among several, or underlying science the work frames as informing a method. | 19 % |
 | None | Not about removal, even when the vocabulary matches. | 59 % |
 
-Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 15,559 works that count, 895 (5.8 %) were judged from the title alone.
+Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 9,634 counted works on the published pathways, 659 (6.8 %) were judged from the title alone.
 
 Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 124 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
 

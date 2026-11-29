@@ -27,14 +27,14 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,468</span></h2></summary>
+<summary><h2 id="researchers">Most active researchers <span class="cd-n">of 2,433</span></h2></summary>
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/william-joe-sagues-a5008564/">William Joe Sagues</a></span><span class="v"><b>9.1</b> activity</span><span class="m">North Carolina State University, US · 11 works since 2021</span></li>
 <li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/philippe-ciais-a5070378/">Philippe Ciais</a></span><span class="v"><b>5.9</b> activity</span><span class="m">Laboratoire des Sciences du Climat et de l'Environnement, FR · 12 works since 2021</span></li>
 <li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a></span><span class="v"><b>5.8</b> activity</span><span class="m">Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA), FR · 9 works since 2021</span></li>
 <li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/">Mohamed Pourkashanian</a></span><span class="v"><b>5.3</b> activity</span><span class="m">University of Sheffield, GB · 10 works since 2021</span></li>
-<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/nilay-shah-a5078158/">Nilay Shah</a></span><span class="v"><b>5.1</b> activity</span><span class="m">Imperial College London, GB · 6 works since 2021</span></li>
+<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a></span><span class="v"><b>5.0</b> activity</span><span class="m">Helmholtz Centre for Environmental Research, DE · 6 works since 2021</span></li>
 </ol>
 
 <p class="cd-more"><a href="/data/researchers/beccs/">All top lists: most active, most cited, Europe →</a></p>

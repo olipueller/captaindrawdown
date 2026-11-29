@@ -24,7 +24,6 @@ aliases: ["/directory/agricarbonmicrochar/"]
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Czech Republic</td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
-  <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -39,14 +38,7 @@ BIOUHEL.CZ is the Czech company behind MicroCHAR, a biochar loaded with nutrient
 <figure class="cd-cshot"><img src="/screenshots/biouhel-cz.png" alt="Homepage of BIOUHEL.CZ" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
 </div>
 
-## Registry Activity
 
-Projects that carbon-credit registries list under this company's name:
-
-**Isometric**
-- 1 project · Biochar &nbsp;[↗](https://to.isometric.com/prj_1JPMVNV6K1S0WWRZ)
-
-<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). Refreshed monthly.</small>
 
 ## History
 

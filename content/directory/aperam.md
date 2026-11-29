@@ -26,6 +26,7 @@ company_country: "Brazil"
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
+  <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2026-11-30)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -40,10 +41,14 @@ Aperam BioEnergia is the forestry and bioenergy unit of the stainless steel grou
 <figure class="cd-cshot"><img src="/screenshots/aperam.png" alt="Homepage of Aperam" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
 </div>
 
+## Registry Activity
 
-## Registry Memberships
+Projects that carbon-credit registries list under this company's name:
 
-- Puro.earth
+**Puro.earth**
+- 1 project · Biochar, 2022 · crediting period 2021-12-01 → 2026-11-30 (active) &nbsp;[↗](https://my.puro.earth/CORC-co2-removal-certificate/supplier-listing/aperam-bioenergia)
+
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 

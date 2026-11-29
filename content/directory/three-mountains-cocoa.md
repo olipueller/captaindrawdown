@@ -24,7 +24,6 @@ company_country: "Ghana"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Ghana</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/terraton/">Terraton</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>

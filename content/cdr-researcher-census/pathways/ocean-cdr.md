@@ -4,7 +4,7 @@ description: "How the research on removing CO2 through the ocean grows: works an
 url: "/cdr-researcher-census/pathways/ocean-cdr/"
 ---
 
-<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=ocean-cdr"><b>806</b> works since 2010</a></li><li><span><b>2,665</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/ocean-cdr/"><b>2,479</b> of them with a work since 2021, the base of the top lists</a></li></ul>
+<ul class="cd-figs" aria-label="Works and researchers"><li><a href="/papers/?pathway=ocean-cdr"><b>806</b> works since 2010</a></li><li><span><b>2,665</b> researchers with a work since 2010</span></li><li><a href="/data/researchers/ocean-cdr/"><b>2,453</b> of them with a work since 2021, the base of the top lists</a></li></ul>
 
 ## 171 works in 2025, 12 in 2020 {#works-per-year}
 

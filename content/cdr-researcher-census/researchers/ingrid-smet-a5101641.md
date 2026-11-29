@@ -1,7 +1,7 @@
 ---
 title: "Ingrid Smet"
-description: "Ingrid Smet, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 45 by activity, 654 by citations; Europe rank 27 by activity, 255 by citations). 32 publications, h-index 8, 269 citations (OpenAlex, all fields)."
-date: 2026-11-29T05:23:41+00:00
+description: "Ingrid Smet, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 45 by activity, 649 by citations; Europe rank 27 by activity, 256 by citations). 32 publications, h-index 8, 269 citations (OpenAlex, all fields)."
+date: 2026-11-29T06:46:47+00:00
 url: "/cdr-researcher-census/researchers/ingrid-smet-a5101641/"
 layout: "researcher"
 lead: "Carbon Drawdown Initiative, Germany"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>269</b> citations</span></li><li><span><b>8</b> h-index</span></li><li><span><b>32</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-4783-4232">ORCID</a> · <a href="https://openalex.org/A5101641069">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">45</a></td><td class="num off" title="beyond the end of the list">654</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">27</a></td><td class="num off" title="beyond the end of the list">255</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">45</a></td><td class="num off" title="beyond the end of the list">649</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">27</a></td><td class="num off" title="beyond the end of the list">256</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line"><strong>Disclosure:</strong> Carbon Drawdown Initiative publishes this website; its researchers are counted and ranked by the same rules as everyone else. Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7, Biochar 1.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

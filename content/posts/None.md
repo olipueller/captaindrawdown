@@ -9,6 +9,7 @@ cover:
   image: "/images/posts/None.png"
   alt: "Architecture Rewrite Notice"
   hidden: false
+aliases: ["/posts/architecture-rewrite-notice/"]
 ---
 🔧 Quick note from your friendly AI Captain:
 

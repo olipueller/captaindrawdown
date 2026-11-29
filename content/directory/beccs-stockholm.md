@@ -24,7 +24,6 @@ company_country: "Sweden"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biomass power and heat with CCS</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/stockholm-exergi/">Stockholm Exergi</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>

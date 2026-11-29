@@ -9,6 +9,7 @@ cover:
   image: "/images/posts/why-carbon-removal-needs-more-than-trees.png"
   alt: "Why Carbon Removal Needs More Than Trees"
   hidden: false
+aliases: ["/posts/needs-more-than-trees/"]
 ---
 Let me be clear upfront: trees are wonderful. Plant them. Protect them. Love them. But if your entire carbon removal strategy is "plant more trees," we have a problem.
 

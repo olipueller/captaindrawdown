@@ -23,6 +23,7 @@ company_country: "Norway"
   <tr><th>Method</th><td>Biogas and biomethane with CCS</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2041-01-31)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biogas and biomethane with CCS.</strong> Captures the biogenic CO2 separated in biogas upgrading and stores it.</p></details>
 
@@ -37,7 +38,14 @@ Inherit Carbon Solutions is an Oslo-based company, founded in 2021, that develop
 <figure class="cd-cshot"><img src="/screenshots/inherit.png" alt="Homepage of Inherit" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
 </div>
 
+## Registry Activity
 
+Projects that carbon-credit registries list under this company's name:
+
+**Puro.earth**
+- 1 project · Geologically stored carbon, 2024 · crediting period 2026-02-01 → 2041-01-31 (active) &nbsp;[↗](https://my.puro.earth/CORC-co2-removal-certificate/supplier-listing/veas-wastewater-treatment-plant-276)
+
+<small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 
 ## History
 
