@@ -65,13 +65,13 @@ What the 2,934 works with an abstract are about, by variant of the method.
 | National Natural Science Foundation of China | 385 |
 | National Key Research and Development Program of China | 126 |
 | European Commission | 70 |
-| U.S. Department of Agriculture | 39 |
 | Fundamental Research Funds for the Central Universities | 39 |
-| National Science Foundation | 35 |
+| U.S. Department of Agriculture | 39 |
 | China Postdoctoral Science Foundation | 35 |
-| U.S. Department of Energy | 24 |
-| National Institute of Food and Agriculture | 24 |
+| National Science Foundation | 35 |
 | Chinese Academy of Sciences | 24 |
+| National Institute of Food and Agriculture | 24 |
+| U.S. Department of Energy | 24 |
 
 ## More
 

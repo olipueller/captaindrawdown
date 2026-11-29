@@ -57,13 +57,13 @@ What the 75 works with an abstract are about, by variant of the method.
 | U.S. Department of Energy | 9 |
 | European Commission | 4 |
 | Grantham Foundation for the Protection of the Environment | 4 |
-| National Oceanic and Atmospheric Administration | 3 |
 | Climate Program Office | 3 |
 | National Institute of Standards and Technology | 3 |
+| National Oceanic and Atmospheric Administration | 3 |
 | University of California, Santa Barbara | 3 |
-| National Science Foundation | 2 |
-| U.S. Department of Agriculture | 2 |
-| National Natural Science Foundation of China | 2 |
+| Center for Bioenergy Innovation | 2 |
+| HORIZON EUROPE Framework Programme | 2 |
+| National Laboratory of the Rockies | 2 |
 
 ## More
 

@@ -65,15 +65,15 @@ What the 1,092 works with an abstract are about, by variant of the method.
 | Funder | Works |
 |---|---:|
 | European Commission | 61 |
-| U.S. Department of Energy | 54 |
 | National Natural Science Foundation of China | 54 |
+| U.S. Department of Energy | 54 |
 | Energimyndigheten | 41 |
 | Engineering and Physical Sciences Research Council | 25 |
-| Natural Environment Research Council | 19 |
 | National Key Research and Development Program of China | 19 |
-| Norges Forskningsråd | 18 |
+| Natural Environment Research Council | 19 |
 | Conselho Nacional de Desenvolvimento Científico e Tecnológico | 18 |
 | HORIZON EUROPE Framework Programme | 18 |
+| Norges Forskningsråd | 18 |
 
 ## More
 

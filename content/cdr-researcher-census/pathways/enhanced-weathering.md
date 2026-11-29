@@ -75,7 +75,7 @@ What the 571 works with an abstract are about, by variant of the method.
 | National Science Foundation | 27 |
 | Grantham Foundation for the Protection of the Environment | 26 |
 | Fonds Wetenschappelijk Onderzoek | 24 |
-| UK Research and Innovation | 23 |
+| Horizon 2020 Framework Programme | 23 |
 
 ## More
 
