@@ -11,11 +11,11 @@
 {{- $pages := $essays }}
 {{- if eq .Params.postlist "archive" }}{{ $pages = $all | complement $issues $notes $essays }}{{ end }}
 {{ partial "page-head.html" (dict "page" .) }}
+{{ partial "section-subnav.html" . }}
 <ul class="cd-figs" aria-label="Key figures">
   <li><span><b>{{ lang.FormatNumber 0 (len $pages) }}</b> articles</span></li>
   {{- with index (sort $pages "Date" "asc") 0 }}<li><span><b>{{ .Date.Format "Jan 2006" }}</b> the first</span></li>{{ end }}
   {{- with index (sort $pages "Date" "desc") 0 }}<li><span><b>{{ .Date.Format "Jan 2006" }}</b> the newest</span></li>{{ end }}
-  <li><a href="/posts/">CDR Week and notes <span aria-hidden="true">→</span></a></li>
 </ul>
 {{- with .Content }}<div class="post-content">{{ . }}</div>{{ end }}
 <div class="cd-postlist" data-pagefind-ignore="all">

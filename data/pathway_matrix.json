@@ -19,12 +19,6 @@
    "growth": "×5.8",
    "growth_factor": 5.8,
    "researchers": 6329,
-   "toplists": {
-    "active": 100,
-    "active_europe": 50,
-    "cited": 99,
-    "cited_europe": 50
-   },
    "companies": 85,
    "enabling": 27,
    "shops": 4,
@@ -61,12 +55,6 @@
    "growth": "×3.7",
    "growth_factor": 3.7,
    "researchers": 8398,
-   "toplists": {
-    "active": 99,
-    "active_europe": 47,
-    "cited": 99,
-    "cited_europe": 49
-   },
    "companies": 357,
    "enabling": 64,
    "shops": 3,
@@ -103,12 +91,6 @@
    "growth": "×14.2",
    "growth_factor": 14.2,
    "researchers": 2453,
-   "toplists": {
-    "active": 99,
-    "active_europe": 47,
-    "cited": 100,
-    "cited_europe": 50
-   },
    "companies": 26,
    "enabling": 9,
    "shops": 0,
@@ -145,12 +127,6 @@
    "growth": "×1.5",
    "growth_factor": 1.5,
    "researchers": 2433,
-   "toplists": {
-    "active": 98,
-    "active_europe": 49,
-    "cited": 99,
-    "cited_europe": 50
-   },
    "companies": 76,
    "enabling": 11,
    "shops": 0,
@@ -187,12 +163,6 @@
    "growth": "×8.9",
    "growth_factor": 8.9,
    "researchers": 1983,
-   "toplists": {
-    "active": 97,
-    "active_europe": 50,
-    "cited": 100,
-    "cited_europe": 50
-   },
    "companies": 35,
    "enabling": 8,
    "shops": 2,
@@ -229,12 +199,6 @@
    "growth": "×5.9",
    "growth_factor": 5.9,
    "researchers": 1927,
-   "toplists": {
-    "active": 98,
-    "active_europe": 49,
-    "cited": 100,
-    "cited_europe": 50
-   },
    "companies": 34,
    "enabling": 0,
    "shops": 0,
@@ -271,12 +235,6 @@
    "growth": "0 → 22",
    "growth_factor": 0,
    "researchers": 327,
-   "toplists": {
-    "active": 25,
-    "active_europe": 10,
-    "cited": 100,
-    "cited_europe": 48
-   },
    "companies": 31,
    "enabling": 1,
    "shops": 3,
@@ -313,12 +271,6 @@
    "growth": "×2.9",
    "growth_factor": 2.9,
    "researchers": 2256,
-   "toplists": {
-    "active": 100,
-    "active_europe": 49,
-    "cited": 99,
-    "cited_europe": 42
-   },
    "companies": 0,
    "enabling": 139,
    "shops": 2,
