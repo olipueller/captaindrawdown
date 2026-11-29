@@ -1,4 +1,5 @@
 ---
+draft: true  # unpublished 2026-11-29: names a person on the blocked-names list (Dirk 2026-08-14); file kept, set false to restore
 title: "Captain's CDR Log #228: Four years of basalt in German soil returned no measurable carbon signal"
 date: 2026-08-16T00:13:49.012711+02:00
 slug: "captains-cdr-log-228"
