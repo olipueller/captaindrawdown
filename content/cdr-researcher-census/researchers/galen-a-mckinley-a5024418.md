@@ -1,7 +1,7 @@
 ---
 title: "Galen A. McKinley"
 description: "Galen A. McKinley, Lamont-Doherty Earth Observatory, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 178 by activity, 25 by citations). 220 publications, h-index 45, 10,226 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/galen-a-mckinley-a5024418/"
 layout: "researcher"
 lead: "Lamont-Doherty Earth Observatory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Galen A. McKinley",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/galen-a-mckinley-a5024418/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/galen-a-mckinley-a5024418/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lamont-Doherty Earth Observatory"

@@ -1,7 +1,7 @@
 ---
 title: "D.W.F. Brilman"
 description: "D.W.F. Brilman, University of Twente, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 70 by activity, 153 by citations; Europe rank 16 by activity, 51 by citations). 181 publications, h-index 53, 9,518 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dwf-brilman-a5004982/"
 layout: "researcher"
 lead: "University of Twente, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "D.W.F. Brilman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dwf-brilman-a5004982/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dwf-brilman-a5004982/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Twente"

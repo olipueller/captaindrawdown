@@ -1,7 +1,7 @@
 ---
 title: "Vyacheslav S. Bryantsev"
 description: "Vyacheslav S. Bryantsev, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 15 by activity, 256 by citations). 303 publications, h-index 52, 10,143 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Vyacheslav S. Bryantsev",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

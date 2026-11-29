@@ -1,7 +1,7 @@
 ---
 title: "Benjamin M. Tutolo"
 description: "Benjamin M. Tutolo, University of Calgary, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 44 by activity, 53 by citations). 202 publications, h-index 32, 3,305 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/"
 layout: "researcher"
 lead: "University of Calgary, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjamin M. Tutolo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjamin-m-tutolo-a5058264/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Calgary"

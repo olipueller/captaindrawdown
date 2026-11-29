@@ -1,7 +1,7 @@
 ---
 title: "Joachim Sauer"
 description: "Joachim Sauer, Humboldt-Universität zu Berlin, Germany. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 55 by citations; Europe rank 18 by citations). 588 publications, h-index 99, 32,355 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/joachim-sauer-a5079038/"
 layout: "researcher"
 lead: "Humboldt-Universität zu Berlin, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Joachim Sauer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/joachim-sauer-a5079038/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/joachim-sauer-a5079038/",
   "affiliation": {
     "@type": "Organization",
     "name": "Humboldt-Universit\u00e4t zu Berlin"

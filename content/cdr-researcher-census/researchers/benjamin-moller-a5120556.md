@@ -1,7 +1,7 @@
 ---
 title: "Benjamin Möller"
 description: "Benjamin Möller, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 91 by activity, 102 by citations; Europe rank 50 by activity, 65 by citations)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/benjamin-moller-a5120556/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjamin M\u00f6ller",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjamin-moller-a5120556/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjamin-moller-a5120556/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

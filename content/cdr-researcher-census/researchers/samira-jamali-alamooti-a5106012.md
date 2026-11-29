@@ -1,7 +1,7 @@
 ---
 title: "Samira Jamali Alamooti"
 description: "Samira Jamali Alamooti, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 60 by activity, 996 by citations; Europe rank 27 by activity, 364 by citations). 14 publications, h-index 3, 36 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/samira-jamali-alamooti-a5106012/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Samira Jamali Alamooti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/samira-jamali-alamooti-a5106012/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/samira-jamali-alamooti-a5106012/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

@@ -1,7 +1,7 @@
 ---
 title: "Gaurav Sant"
 description: "Gaurav Sant, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 47 by activity, 5 by citations), Ocean CDR (worldwide rank 78 by activity, 67 by citations). 309 publications, h-index 64, 13,052 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/gaurav-sant-a5044493/"
 layout: "researcher"
 lead: "University of California, Los Angeles, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gaurav Sant",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gaurav-sant-a5044493/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gaurav-sant-a5044493/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Los Angeles"

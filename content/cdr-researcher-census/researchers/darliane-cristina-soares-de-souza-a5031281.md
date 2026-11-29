@@ -1,7 +1,7 @@
 ---
 title: "Darliane Cristina Soares de Souza"
 description: "Darliane Cristina Soares de Souza, Universidade Federal Rural do Semi-Árido, Brazil. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 52 by activity, 2355 by citations). 18 publications, h-index 3, 45 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/darliane-cristina-soares-de-souza-a5031281/"
 layout: "researcher"
 lead: "Universidade Federal Rural do Semi-Árido, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Darliane Cristina Soares de Souza",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/darliane-cristina-soares-de-souza-a5031281/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/darliane-cristina-soares-de-souza-a5031281/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade Federal Rural do Semi-\u00c1rido"

@@ -1,7 +1,7 @@
 ---
 title: "Mike Kelland"
 description: "Mike Kelland, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 162 by activity, 95 by citations). 21 publications, h-index 5, 1,022 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mike-kelland-a5075310/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mike Kelland",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mike-kelland-a5075310/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mike-kelland-a5075310/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

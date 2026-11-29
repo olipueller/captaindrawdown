@@ -1,7 +1,7 @@
 ---
 title: "Tao Wang"
 description: "Tao Wang, Chinese Academy of Geological Sciences, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 28 by activity, 159 by citations). 206 publications, h-index 42, 6,188 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/tao-wang-a5100453/"
 layout: "researcher"
 lead: "Chinese Academy of Geological Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tao Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tao-wang-a5100453/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tao-wang-a5100453/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chinese Academy of Geological Sciences"

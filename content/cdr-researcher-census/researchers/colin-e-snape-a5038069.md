@@ -1,7 +1,7 @@
 ---
 title: "Colin E. Snape"
 description: "Colin E. Snape, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 79 by activity, 488 by citations; Europe rank 31 by activity, 91 by citations). 557 publications, h-index 76, 20,630 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/colin-e-snape-a5038069/"
 layout: "researcher"
 lead: "University of Nottingham, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Colin E. Snape",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/colin-e-snape-a5038069/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/colin-e-snape-a5038069/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Nottingham"

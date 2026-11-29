@@ -1,7 +1,7 @@
 ---
 title: "Sally Homsy"
 description: "Sally Homsy, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 80 by activity, 497 by citations). 54 publications, h-index 10, 625 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sally-homsy-a5087798/"
 layout: "researcher"
 lead: "National Energy Technology Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sally Homsy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sally-homsy-a5087798/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sally-homsy-a5087798/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Energy Technology Laboratory"

@@ -1,7 +1,7 @@
 ---
 title: "Heath Hasemer"
 description: "Heath Hasemer, Research School of Biology, Australia. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 368 by activity, 96 by citations). 5 publications, h-index 4, 238 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/heath-hasemer-a5080400/"
 layout: "researcher"
 lead: "Research School of Biology, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Heath Hasemer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/heath-hasemer-a5080400/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/heath-hasemer-a5080400/",
   "affiliation": {
     "@type": "Organization",
     "name": "Research School of Biology"

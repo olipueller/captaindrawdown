@@ -1,7 +1,7 @@
 ---
 title: "Beatriz A. Belmonte"
 description: "Beatriz A. Belmonte, University of Santo Tomas, Philippines. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 91 by activity, 2472 by citations). 27 publications, h-index 8, 194 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/beatriz-a-belmonte-a5022777/"
 layout: "researcher"
 lead: "University of Santo Tomas, Philippines"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Beatriz A. Belmonte",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/beatriz-a-belmonte-a5022777/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/beatriz-a-belmonte-a5022777/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Santo Tomas"

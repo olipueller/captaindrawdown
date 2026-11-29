@@ -1,7 +1,7 @@
 ---
 title: "Daniel L. Sanchez"
 description: "Daniel L. Sanchez, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 4 by activity, 1 by citations), BECCS (worldwide rank 6 by activity, 13 by citations), CDR in general (worldwide rank 335 by activity, 73 by citations). 96 publications, h-index 29, 4,937 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/"
 layout: "researcher"
 lead: "University of California, Berkeley, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel L. Sanchez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Berkeley"

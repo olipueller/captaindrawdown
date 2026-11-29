@@ -1,7 +1,7 @@
 ---
 title: "Hans‐Peter Schmidt"
 description: "Hans‐Peter Schmidt, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 8 by activity, 32 by citations; Europe rank 6 by activity, 12 by citations). 119 publications, h-index 39, 8,993 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/"
 layout: "researcher"
 lead: "Ithaka Institute for Carbon Strategies, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hans\u2010Peter Schmidt",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ithaka Institute for Carbon Strategies"

@@ -1,7 +1,7 @@
 ---
 title: "Nicolas Alaux"
 description: "Nicolas Alaux, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 11 by activity, 162 by citations; Europe rank 4 by activity, 64 by citations). 51 publications, h-index 12, 500 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nicolas-alaux-a5069741/"
 layout: "researcher"
 lead: "Graz University of Technology, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nicolas Alaux",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nicolas-alaux-a5069741/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nicolas-alaux-a5069741/",
   "affiliation": {
     "@type": "Organization",
     "name": "Graz University of Technology"

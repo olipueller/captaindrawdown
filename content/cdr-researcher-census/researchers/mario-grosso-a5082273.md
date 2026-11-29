@@ -1,7 +1,7 @@
 ---
 title: "Mario Grosso"
 description: "Mario Grosso, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 111 by activity, 40 by citations; Europe rank 53 by activity, 17 by citations). 329 publications, h-index 43, 5,646 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mario-grosso-a5082273/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mario Grosso",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mario-grosso-a5082273/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mario-grosso-a5082273/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

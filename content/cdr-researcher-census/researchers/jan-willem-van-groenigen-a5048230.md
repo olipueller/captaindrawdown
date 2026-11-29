@@ -1,7 +1,7 @@
 ---
 title: "Jan Willem van Groenigen"
 description: "Jan Willem van Groenigen, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 105 by activity, 68 by citations; Europe rank 57 by activity, 48 by citations). 253 publications, h-index 67, 19,148 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jan-willem-van-groenigen-a5048230/"
 layout: "researcher"
 lead: "Wageningen University & Research, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jan Willem van Groenigen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jan-willem-van-groenigen-a5048230/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jan-willem-van-groenigen-a5048230/",
   "affiliation": {
     "@type": "Organization",
     "name": "Wageningen University & Research"

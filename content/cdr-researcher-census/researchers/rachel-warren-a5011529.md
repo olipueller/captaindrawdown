@@ -1,7 +1,7 @@
 ---
 title: "Rachel Warren"
 description: "Rachel Warren, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 235 publications, h-index 49, 11,417 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/rachel-warren-a5011529/"
 layout: "researcher"
 lead: "University of East Anglia, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rachel Warren",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/rachel-warren-a5011529/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/rachel-warren-a5011529/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of East Anglia"

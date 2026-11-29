@@ -1,7 +1,7 @@
 ---
 title: "Cristina Lenardi"
 description: "Cristina Lenardi, Istituto Nazionale di Fisica Nucleare, Italy. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 28 by activity, 180 by citations). 302 publications, h-index 46, 7,598 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/cristina-lenardi-a5008278/"
 layout: "researcher"
 lead: "Istituto Nazionale di Fisica Nucleare, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Cristina Lenardi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/cristina-lenardi-a5008278/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/cristina-lenardi-a5008278/",
   "affiliation": {
     "@type": "Organization",
     "name": "Istituto Nazionale di Fisica Nucleare"

@@ -1,7 +1,7 @@
 ---
 title: "Daniel Valadão Silva"
 description: "Daniel Valadão Silva, Universidade Federal Rural do Semi-Árido, Brazil. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 52 by activity, 1756 by citations). 237 publications, h-index 24, 2,083 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/daniel-valadao-silva-a5018039/"
 layout: "researcher"
 lead: "Universidade Federal Rural do Semi-Árido, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel Valad\u00e3o Silva",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-valadao-silva-a5018039/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-valadao-silva-a5018039/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade Federal Rural do Semi-\u00c1rido"

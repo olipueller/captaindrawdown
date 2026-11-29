@@ -1,7 +1,7 @@
 ---
 title: "Buz Barstow"
 description: "Buz Barstow, Cornell University, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 8 by activity, 293 by citations). 78 publications, h-index 18, 1,113 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/buz-barstow-a5008906/"
 layout: "researcher"
 lead: "Cornell University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Buz Barstow",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/buz-barstow-a5008906/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/buz-barstow-a5008906/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cornell University"

@@ -6,7 +6,7 @@ description: "Two-stage ex-situ mineralisation process reacting magnesium hydrox
 url: "/directory/cambridge-carbon-capture/"
 closed: "true"
 seo_title: "Cambridge Carbon Capture (closed): former mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "United Kingdom"
 ---
 
@@ -26,7 +26,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Cambridge Carbon Capture Ltd was a UK startup developing the CO2LOC process, a two-stage ex-situ mineralisation technology reacting magnesium hydroxide with CO2 to produce magnesium carbonate for industrial and construction uses. The company entered creditors' voluntary liquidation on 3 June 2025, with KRE Corporate Recovery Limited appointed as liquidators.
+Cambridge Carbon Capture Ltd was a UK startup developing the CO2LOC process, a two-stage ex-situ mineralization technology reacting magnesium hydroxide with CO2 to produce magnesium carbonate for industrial and construction uses. The company entered creditors' voluntary liquidation on 3 June 2025, with KRE Corporate Recovery Limited appointed as liquidators.
 
 
 

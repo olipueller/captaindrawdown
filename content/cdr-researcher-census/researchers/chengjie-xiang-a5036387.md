@@ -1,7 +1,7 @@
 ---
 title: "Chengjie Xiang"
 description: "Chengjie Xiang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 70 by citations). 28 publications, h-index 17, 1,787 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chengjie-xiang-a5036387/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chengjie Xiang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chengjie-xiang-a5036387/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chengjie-xiang-a5036387/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

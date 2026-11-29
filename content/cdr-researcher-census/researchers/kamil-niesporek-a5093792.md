@@ -1,7 +1,7 @@
 ---
 title: "Kamil Niesporek"
 description: "Kamil Niesporek, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 23 by activity, 201 by citations). 29 publications, h-index 7, 259 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kamil-niesporek-a5093792/"
 layout: "researcher"
 lead: "Silesian University of Technology, Poland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kamil Niesporek",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kamil-niesporek-a5093792/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kamil-niesporek-a5093792/",
   "affiliation": {
     "@type": "Organization",
     "name": "Silesian University of Technology"

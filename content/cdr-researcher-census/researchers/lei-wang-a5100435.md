@@ -1,7 +1,7 @@
 ---
 title: "Lei Wang"
 description: "Lei Wang, Zhejiang University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 28 by activity, 39 by citations). 633 publications, h-index 76, 21,649 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lei-wang-a5100435/"
 layout: "researcher"
 lead: "Zhejiang University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lei Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lei-wang-a5100435/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lei-wang-a5100435/",
   "affiliation": {
     "@type": "Organization",
     "name": "Zhejiang University"

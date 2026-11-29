@@ -1,7 +1,7 @@
 ---
 title: "Dante Simonetti"
 description: "Dante Simonetti, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 47 by activity, 5 by citations), Ocean CDR (worldwide rank 124 by activity, 70 by citations). 73 publications, h-index 26, 4,102 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dante-simonetti-a5044603/"
 layout: "researcher"
 lead: "University of California, Los Angeles, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dante Simonetti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dante-simonetti-a5044603/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dante-simonetti-a5044603/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Los Angeles"

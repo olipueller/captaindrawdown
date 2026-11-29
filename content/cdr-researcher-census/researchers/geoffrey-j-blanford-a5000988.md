@@ -1,7 +1,7 @@
 ---
 title: "Geoffrey J. Blanford"
 description: "Geoffrey J. Blanford, Electric Power Research Institute, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 71 by citations). 77 publications, h-index 30, 3,387 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/"
 layout: "researcher"
 lead: "Electric Power Research Institute, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Geoffrey J. Blanford",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/geoffrey-j-blanford-a5000988/",
   "affiliation": {
     "@type": "Organization",
     "name": "Electric Power Research Institute"

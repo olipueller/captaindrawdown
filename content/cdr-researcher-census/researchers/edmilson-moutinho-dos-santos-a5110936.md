@@ -1,7 +1,7 @@
 ---
 title: "Edmilson Moutinho Dos Santos"
 description: "Edmilson Moutinho Dos Santos. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 84 by activity, 490 by citations). 23 publications, h-index 3, 54 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Edmilson Moutinho Dos Santos",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/edmilson-moutinho-dos-santos-a5110936/",
   "sameAs": "https://openalex.org/A5110936520"
 }
 </script>

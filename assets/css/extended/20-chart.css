@@ -109,3 +109,8 @@ figure.cdc { container-type: inline-size; }
   figure.cdc:not(.cdc--full) .cdc-zoom-t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   figure.cdc .cdc-zoom { margin-left: auto; }
 }
+
+/* A line chart that writes real counts at the line ends (an index chart): where the frame is too narrow for
+   end labels (cd-chart.js: WIDE = 560 px of plot), the key carries the number instead. */
+figure.cdc .cdc-key-n { display: none; font-weight: 600; }
+@container (max-width: 620px) { figure.cdc .cdc-key-n { display: inline; } }

@@ -35,7 +35,7 @@ company_country: "Netherlands"
 
 ## About
 
-Paebbl, based in Rotterdam with offices in Stockholm, Helsinki and London, turns captured CO2 into a stable mineral powder through accelerated mineralisation and sells it as Rebond, a supplementary cementitious material that replaces part of the cement in concrete. It runs a demo plant in Rotterdam, and its Rebond 300 product has an EPD with a net footprint of -149 kg CO2e per tonne. Rebond is used in more than 20 customer projects, including the Prinses Alexia Viaduct in the Port of Rotterdam with BAM and Albeton, an Amazon delivery station in Stockton-on-Tees, an AWS data centre in Aragón and an industrial floor slab in Germany with Holcim and GOLDBECK. Paebbl allocates the net negative part of its process to separate carbon removal credits.
+Paebbl, based in Rotterdam with offices in Stockholm, Helsinki and London, turns captured CO2 into a stable mineral powder through accelerated mineralization and sells it as Rebond, a supplementary cementitious material that replaces part of the cement in concrete. It runs a demo plant in Rotterdam, and its Rebond 300 product has an EPD with a net footprint of -149 kg CO2e per tonne. Rebond is used in more than 20 customer projects, including the Prinses Alexia Viaduct in the Port of Rotterdam with BAM and Albeton, an Amazon delivery station in Stockton-on-Tees, an AWS data centre in Aragón and an industrial floor slab in Germany with Holcim and GOLDBECK. Paebbl allocates the net negative part of its process to separate carbon removal credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/paebbl.png" alt="Homepage of Paebbl" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

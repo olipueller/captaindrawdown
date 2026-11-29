@@ -1,7 +1,7 @@
 ---
 title: "Katherine Blumanthal"
 description: "Katherine Blumanthal. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 20 by citations). 2 publications, h-index 1 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Katherine Blumanthal",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/",
   "sameAs": "https://openalex.org/A5007121740"
 }
 </script>

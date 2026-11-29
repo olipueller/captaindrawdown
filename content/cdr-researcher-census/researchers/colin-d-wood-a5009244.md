@@ -1,7 +1,7 @@
 ---
 title: "Colin D. Wood"
 description: "Colin D. Wood, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 94 by activity, 497 by citations). 144 publications, h-index 39, 8,766 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/colin-d-wood-a5009244/"
 layout: "researcher"
 lead: "Commonwealth Scientific and Industrial Research Organisation, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Colin D. Wood",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/colin-d-wood-a5009244/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/colin-d-wood-a5009244/",
   "affiliation": {
     "@type": "Organization",
     "name": "Commonwealth Scientific and Industrial Research Organisation"

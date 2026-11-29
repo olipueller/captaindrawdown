@@ -1,7 +1,7 @@
 ---
 title: "Chen Huang"
 description: "Chen Huang, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 411 by activity, 75 by citations; Europe rank 229 by activity, 43 by citations). 50 publications, h-index 20, 1,307 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chen-huang-a5101546/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chen Huang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chen-huang-a5101546/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chen-huang-a5101546/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

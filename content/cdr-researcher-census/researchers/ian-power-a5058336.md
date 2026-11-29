@@ -1,7 +1,7 @@
 ---
 title: "Ian Power"
 description: "Ian Power, Trent University, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 1 by activity, 1 by citations), Enhanced Weathering (worldwide rank 23 by activity, 39 by citations). 363 publications, h-index 51, 8,877 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ian-power-a5058336/"
 layout: "researcher"
 lead: "Trent University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ian Power",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ian-power-a5058336/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ian-power-a5058336/",
   "affiliation": {
     "@type": "Organization",
     "name": "Trent University"

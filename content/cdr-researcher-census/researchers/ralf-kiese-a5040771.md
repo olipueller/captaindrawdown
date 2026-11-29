@@ -1,7 +1,7 @@
 ---
 title: "Ralf Kiese"
 description: "Ralf Kiese, Karlsruhe Institute of Technology, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 40 by citations). 411 publications, h-index 63, 16,331 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ralf-kiese-a5040771/"
 layout: "researcher"
 lead: "Karlsruhe Institute of Technology, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ralf Kiese",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ralf-kiese-a5040771/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ralf-kiese-a5040771/",
   "affiliation": {
     "@type": "Organization",
     "name": "Karlsruhe Institute of Technology"

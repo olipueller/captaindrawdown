@@ -1,7 +1,7 @@
 ---
 title: "Spyros Foteinis"
 description: "Spyros Foteinis, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 13 by activity, 11 by citations; Europe rank 7 by activity, 4 by citations), Mineralization (worldwide rank 204 by activity, 38 by citations; Europe rank 46 by activity, 15 by citations), DAC (Europe rank 255 by activity, 36 by citations). 126 publications, h-index 37, 4,308 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/spyros-foteinis-a5057305/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Spyros Foteinis",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/spyros-foteinis-a5057305/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/spyros-foteinis-a5057305/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

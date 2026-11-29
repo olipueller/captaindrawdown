@@ -1,7 +1,7 @@
 ---
 title: "Alena Borisovna Kharissova"
 description: "Alena Borisovna Kharissova, Universidad Autónoma de Nuevo León, Mexico. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 29 by citations). 8 publications, h-index 3 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alena-borisovna-kharissova-a5019205/"
 layout: "researcher"
 lead: "Universidad Autónoma de Nuevo León, Mexico"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alena Borisovna Kharissova",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alena-borisovna-kharissova-a5019205/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alena-borisovna-kharissova-a5019205/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad Aut\u00f3noma de Nuevo Le\u00f3n"

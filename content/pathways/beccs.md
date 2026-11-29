@@ -7,7 +7,9 @@ pathway_name: "BECCS"
 hideMeta: true
 ---
 
-{{< chart "pathways/beccs-works-per-year" >}}
+{{< chart "pathways/beccs-over-time" >}}
+
+<p class="cd-links cd-behind">The history behind each line: <a href="/cdr-researcher-census/pathways/beccs/">papers per year and by kind</a> · <a href="/data/researchers/beccs/">the researchers and their top lists</a> · <a href="/directory/history/">founding years and status of the companies</a></p>
 
 <ul class="cd-keys">
 <li><b>150 works</b> appeared in 2025, 1.5 times the 103 of 2020. <a href="#chart-beccs-works-per-year">chart →</a></li>
@@ -45,10 +47,10 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 1,254</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,382</b> citations</span><span class="m">Sabine Fuss … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1039/c7ee00465f" rel="noopener">Can BECCS deliver sustainable and resource efficient negative emissions?</a></span><span class="v"><b>469</b> citations</span><span class="m">Mathilde Fajardy, Niall Mac Dowell · 2017 · Energy &amp; Environmental Science</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262" rel="noopener">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a></span><span class="v"><b>429</b> citations</span><span class="m">Mathilde Fajardy … Sergey Paltsev (6 authors) · 2021 · Global Environmental Change</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">Vera Heck … Alexander Popp (4 authors) · 2018 · Nature Climate Change</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,382</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1039/c7ee00465f" rel="noopener">Can BECCS deliver sustainable and resource efficient negative emissions?</a></span><span class="v"><b>469</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a> · 2017 · Energy &amp; Environmental Science</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262" rel="noopener">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a></span><span class="v"><b>429</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a> … <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a> (6 authors) · 2021 · Global Environmental Change</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">Vera Heck … <a href="/cdr-researcher-census/researchers/alexander-popp-a5088947/">Alexander Popp</a> (4 authors) · 2018 · Nature Climate Change</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1016/j.biortech.2016.03.060" rel="noopener">Atmospheric CO2 capture by algae: Negative carbon dioxide emission path</a></span><span class="v"><b>403</b> citations</span><span class="m">Diana Moreira, José C.M. Pires · 2016 · Bioresource Technology</span></li>
 </ol>
 

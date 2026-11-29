@@ -1,7 +1,7 @@
 ---
 title: "Nicoletta Brazzola"
 description: "Nicoletta Brazzola, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 87 by activity, 604 by citations; Europe rank 19 by activity, 174 by citations). 31 publications, h-index 5, 225 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nicoletta Brazzola",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

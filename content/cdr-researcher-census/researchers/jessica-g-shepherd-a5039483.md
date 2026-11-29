@@ -1,7 +1,7 @@
 ---
 title: "Jessica G. Shepherd"
 description: "Jessica G. Shepherd, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 16 by citations; Europe rank 5 by citations). 13 publications, h-index 11, 2,364 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/"
 layout: "researcher"
 lead: "University of Edinburgh, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jessica G. Shepherd",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jessica-g-shepherd-a5039483/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Edinburgh"

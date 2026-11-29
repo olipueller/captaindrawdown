@@ -1,7 +1,7 @@
 ---
 title: "Ahmed M. Elgarahy"
 description: "Ahmed M. Elgarahy, Port Said University, Egypt. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by citations). 106 publications, h-index 47, 11,415 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ahmed-m-elgarahy-a5076554/"
 layout: "researcher"
 lead: "Port Said University, Egypt"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ahmed M. Elgarahy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ahmed-m-elgarahy-a5076554/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ahmed-m-elgarahy-a5076554/",
   "affiliation": {
     "@type": "Organization",
     "name": "Port Said University"

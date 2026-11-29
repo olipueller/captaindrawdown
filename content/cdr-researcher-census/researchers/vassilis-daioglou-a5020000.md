@@ -1,7 +1,7 @@
 ---
 title: "Vassilis Daioglou"
 description: "Vassilis Daioglou, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 93 by activity, 50 by citations; Europe rank 66 by activity, 28 by citations). 171 publications, h-index 48, 11,016 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/"
 layout: "researcher"
 lead: "Netherlands Environmental Assessment Agency, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Vassilis Daioglou",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/vassilis-daioglou-a5020000/",
   "affiliation": {
     "@type": "Organization",
     "name": "Netherlands Environmental Assessment Agency"

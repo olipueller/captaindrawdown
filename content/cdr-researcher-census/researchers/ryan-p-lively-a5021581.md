@@ -1,7 +1,7 @@
 ---
 title: "Ryan P. Lively"
 description: "Ryan P. Lively, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 2 by activity, 6 by citations). 309 publications, h-index 65, 20,240 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ryan-p-lively-a5021581/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ryan P. Lively",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ryan-p-lively-a5021581/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ryan-p-lively-a5021581/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "D.A.H. Teagle"
 description: "D.A.H. Teagle, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 95 by activity, 92 by citations; Europe rank 21 by activity, 33 by citations). 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dah-teagle-a5086777/"
 layout: "researcher"
 lead: "University of Southampton, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "D.A.H. Teagle",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dah-teagle-a5086777/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dah-teagle-a5086777/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Southampton"

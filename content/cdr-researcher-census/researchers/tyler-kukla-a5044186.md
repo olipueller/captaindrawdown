@@ -1,7 +1,7 @@
 ---
 title: "Tyler Kukla"
 description: "Tyler Kukla, CarbonPlan, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 41 by activity, 450 by citations). 78 publications, h-index 13, 588 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tyler-kukla-a5044186/"
 layout: "researcher"
 lead: "CarbonPlan, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tyler Kukla",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tyler-kukla-a5044186/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tyler-kukla-a5044186/",
   "affiliation": {
     "@type": "Organization",
     "name": "CarbonPlan"

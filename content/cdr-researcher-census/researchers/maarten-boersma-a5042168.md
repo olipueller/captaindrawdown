@@ -1,7 +1,7 @@
 ---
 title: "Maarten Boersma"
 description: "Maarten Boersma, Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 47 by activity, 396 by citations; Europe rank 24 by activity, 139 by citations). 499 publications, h-index 49, 9,625 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/maarten-boersma-a5042168/"
 layout: "researcher"
 lead: "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maarten Boersma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maarten-boersma-a5042168/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maarten-boersma-a5042168/",
   "affiliation": {
     "@type": "Organization",
     "name": "Alfred-Wegener-Institut Helmholtz-Zentrum f\u00fcr Polar- und Meeresforschung"

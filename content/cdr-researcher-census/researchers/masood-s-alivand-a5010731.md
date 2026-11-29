@@ -1,7 +1,7 @@
 ---
 title: "Masood S. Alivand"
 description: "Masood S. Alivand, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 24 by activity, 238 by citations). 54 publications, h-index 26, 2,006 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/masood-s-alivand-a5010731/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Masood S. Alivand",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/masood-s-alivand-a5010731/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/masood-s-alivand-a5010731/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Melbourne"

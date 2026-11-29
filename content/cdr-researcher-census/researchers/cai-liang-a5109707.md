@@ -1,7 +1,7 @@
 ---
 title: "Cai Liang"
 description: "Cai Liang, Southeast University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 46 by activity, 691 by citations). 156 publications, h-index 24, 2,058 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/cai-liang-a5109707/"
 layout: "researcher"
 lead: "Southeast University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Cai Liang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/cai-liang-a5109707/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/cai-liang-a5109707/",
   "affiliation": {
     "@type": "Organization",
     "name": "Southeast University"

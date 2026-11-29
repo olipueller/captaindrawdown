@@ -1,7 +1,7 @@
 ---
 title: "Mark J. Hovenden"
 description: "Mark J. Hovenden, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 77 by citations). 148 publications, h-index 37, 6,361 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mark-j-hovenden-a5081513/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mark J. Hovenden",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mark-j-hovenden-a5081513/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mark-j-hovenden-a5081513/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"

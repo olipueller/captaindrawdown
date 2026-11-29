@@ -1,7 +1,7 @@
 ---
 title: "Céline Vaneeckhaute"
 description: "Céline Vaneeckhaute, Université Laval, Canada. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 58 by citations). 143 publications, h-index 30, 4,042 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/celine-vaneeckhaute-a5025215/"
 layout: "researcher"
 lead: "Université Laval, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "C\u00e9line Vaneeckhaute",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/celine-vaneeckhaute-a5025215/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/celine-vaneeckhaute-a5025215/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e9 Laval"

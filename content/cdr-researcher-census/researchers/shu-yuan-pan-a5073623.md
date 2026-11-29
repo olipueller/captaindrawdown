@@ -1,7 +1,7 @@
 ---
 title: "Shu-Yuan Pan"
 description: "Shu-Yuan Pan, National Taiwan University, Taiwan. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 76 by citations). 193 publications, h-index 61, 13,935 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/"
 layout: "researcher"
 lead: "National Taiwan University, Taiwan"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Shu-Yuan Pan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/shu-yuan-pan-a5073623/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Taiwan University"

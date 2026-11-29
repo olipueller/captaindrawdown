@@ -1,7 +1,7 @@
 ---
 title: "Iris Janssens"
 description: "Iris Janssens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 73 by activity, 422 by citations; Europe rank 41 by activity, 185 by citations). 27 publications, h-index 8, 237 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/iris-janssens-a5051345/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Iris Janssens",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/iris-janssens-a5051345/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/iris-janssens-a5051345/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

@@ -1,7 +1,7 @@
 ---
 title: "Beibei Dong"
 description: "Beibei Dong, Hebei University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 39 by activity, 412 by citations; Europe rank 27 by activity, 217 by citations). 32 publications, h-index 6, 106 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/beibei-dong-a5112316/"
 layout: "researcher"
 lead: "Hebei University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Beibei Dong",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/beibei-dong-a5112316/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/beibei-dong-a5112316/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hebei University of Technology"

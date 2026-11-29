@@ -1,7 +1,7 @@
 ---
 title: "Juan Adánez"
 description: "Juan Adánez, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 58 by activity, 607 by citations; Europe rank 42 by activity, 296 by citations). 361 publications, h-index 76, 21,928 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/juan-adanez-a5005651/"
 layout: "researcher"
 lead: "Instituto de Carboquímica, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Juan Ad\u00e1nez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/juan-adanez-a5005651/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/juan-adanez-a5005651/",
   "affiliation": {
     "@type": "Organization",
     "name": "Instituto de Carboqu\u00edmica"

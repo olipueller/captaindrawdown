@@ -1,7 +1,7 @@
 ---
 title: "A. Yu. Masanov"
 description: "A. Yu. Masanov, IPKON RAS, Russia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1227 by citations)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/a-yu-masanov-a5158533/"
 layout: "researcher"
 lead: "IPKON RAS, Russia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "A. Yu. Masanov",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/a-yu-masanov-a5158533/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/a-yu-masanov-a5158533/",
   "affiliation": {
     "@type": "Organization",
     "name": "IPKON RAS"

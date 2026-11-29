@@ -1,7 +1,7 @@
 ---
 title: "Nikolaos Zarokanellos"
 description: "Nikolaos Zarokanellos, Balearic Islands Coastal Observing and Forecasting System, Spain. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 110 publications, h-index 14, 693 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nikolaos-zarokanellos-a5062846/"
 layout: "researcher"
 lead: "Balearic Islands Coastal Observing and Forecasting System, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nikolaos Zarokanellos",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nikolaos-zarokanellos-a5062846/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nikolaos-zarokanellos-a5062846/",
   "affiliation": {
     "@type": "Organization",
     "name": "Balearic Islands Coastal Observing and Forecasting System"

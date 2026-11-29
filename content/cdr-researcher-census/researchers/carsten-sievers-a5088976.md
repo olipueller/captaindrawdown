@@ -1,7 +1,7 @@
 ---
 title: "Carsten Sievers"
 description: "Carsten Sievers, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 54 by activity, 110 by citations). 189 publications, h-index 55, 9,375 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/carsten-sievers-a5088976/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carsten Sievers",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carsten-sievers-a5088976/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carsten-sievers-a5088976/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Maria Debora Iglesias-Rodriguez"
 description: "Maria Debora Iglesias-Rodriguez, University of California Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 72 by activity, 103 by citations). 92 publications, h-index 27, 3,783 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/maria-debora-iglesias-rodriguez-a5103195/"
 layout: "researcher"
 lead: "University of California Santa Barbara, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maria Debora Iglesias-Rodriguez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-debora-iglesias-rodriguez-a5103195/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-debora-iglesias-rodriguez-a5103195/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California Santa Barbara"

@@ -1,7 +1,7 @@
 ---
 title: "Joscha N. Becker"
 description: "Joscha N. Becker, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 92 by activity, 2238 by citations; Europe rank 34 by activity, 472 by citations). 94 publications, h-index 18, 1,534 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/joscha-n-becker-a5012439/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Joscha N. Becker",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/joscha-n-becker-a5012439/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/joscha-n-becker-a5012439/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

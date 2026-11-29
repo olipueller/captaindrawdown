@@ -1,7 +1,7 @@
 ---
 title: "Eric C. D. Tan"
 description: "Eric C. D. Tan, National Laboratory of the Rockies, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 60 by citations). 129 publications, h-index 37, 5,256 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/"
 layout: "researcher"
 lead: "National Laboratory of the Rockies, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Eric C. D. Tan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/eric-c-d-tan-a5003973/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Laboratory of the Rockies"

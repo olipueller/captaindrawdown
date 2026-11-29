@@ -1,7 +1,7 @@
 ---
 title: "Karl‐Heinz Erb"
 description: "Karl‐Heinz Erb, BOKU University, Austria. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 93 by citations). 264 publications, h-index 83, 31,444 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/karlheinz-erb-a5027051/"
 layout: "researcher"
 lead: "BOKU University, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Karl\u2010Heinz Erb",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/karlheinz-erb-a5027051/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/karlheinz-erb-a5027051/",
   "affiliation": {
     "@type": "Organization",
     "name": "BOKU University"

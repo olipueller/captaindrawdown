@@ -1,7 +1,7 @@
 ---
 title: "Haiqing Lin"
 description: "Haiqing Lin, University at Buffalo - North Campus, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 82 by activity, 475 by citations). 225 publications, h-index 56, 12,813 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/haiqing-lin-a5027368/"
 layout: "researcher"
 lead: "University at Buffalo - North Campus, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Haiqing Lin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/haiqing-lin-a5027368/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/haiqing-lin-a5027368/",
   "affiliation": {
     "@type": "Organization",
     "name": "University at Buffalo - North Campus"

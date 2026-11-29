@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-CO2CO is an early-stage UK start-up that grows microalgae in outdoor ponds and turns the algal biomass into char in a two-step carbonisation process. Its process draws on hydrothermal carbonisation (hydrochar) and pyrolysis. The company plans to sell the char first to agriculture as a soil amendment, and it names afforestation and construction aggregate as further uses. It is also developing a microalgae-based bio-bitumen for roads with Innovate UK, Tarmac, Nanolyse Technologies, Imperial College London and the University of Sheffield.
+CO2CO is an early-stage UK start-up that grows microalgae in outdoor ponds and turns the algal biomass into char in a two-step carbonization process. Its process draws on hydrothermal carbonization (hydrochar) and pyrolysis. The company plans to sell the char first to agriculture as a soil amendment, and it names afforestation and construction aggregate as further uses. It is also developing a microalgae-based bio-bitumen for roads with Innovate UK, Tarmac, Nanolyse Technologies, Imperial College London and the University of Sheffield.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/co2co.png" alt="Homepage of CO2CO" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,7 +44,7 @@ CO2CO is an early-stage UK start-up that grows microalgae in outdoor ponds and t
 
 ### The entry
 
-- **2026-11-28:** Method set to Hydrothermal carbonisation ([source](https://www.co2co.earth/))
+- **2026-11-28:** Method set to Hydrothermal carbonization ([source](https://www.co2co.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.co2co.earth/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))

@@ -1,7 +1,7 @@
 ---
 title: "Yongqiang Wang"
 description: "Yongqiang Wang, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 97 by activity, 276 by citations; Europe rank 22 by activity, 102 by citations). 102 publications, h-index 20, 1,636 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yongqiang-wang-a5100339/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yongqiang Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yongqiang-wang-a5100339/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yongqiang-wang-a5100339/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Cambridge"

@@ -1,7 +1,7 @@
 ---
 title: "Kai G. Schulz"
 description: "Kai G. Schulz, Southern Cross University, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 17 by activity, 10 by citations). 272 publications, h-index 53, 9,203 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kai-g-schulz-a5091734/"
 layout: "researcher"
 lead: "Southern Cross University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kai G. Schulz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kai-g-schulz-a5091734/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kai-g-schulz-a5091734/",
   "affiliation": {
     "@type": "Organization",
     "name": "Southern Cross University"

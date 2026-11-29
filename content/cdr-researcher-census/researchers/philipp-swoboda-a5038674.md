@@ -1,7 +1,7 @@
 ---
 title: "Philipp Swoboda"
 description: "Philipp Swoboda, InPlanet GmbH, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 389 by activity, 55 by citations; Europe rank 161 by activity, 38 by citations). 18 publications, h-index 4, 545 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/philipp-swoboda-a5038674/"
 layout: "researcher"
 lead: "InPlanet GmbH, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philipp Swoboda",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philipp-swoboda-a5038674/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philipp-swoboda-a5038674/",
   "affiliation": {
     "@type": "Organization",
     "name": "InPlanet GmbH"

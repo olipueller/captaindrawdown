@@ -1,7 +1,7 @@
 ---
 title: "Giacomo Grassi"
 description: "Giacomo Grassi, Joint Research Centre, Italy. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 118 by activity, 39 by citations; Europe rank 74 by activity, 32 by citations). 233 publications, h-index 60, 18,635 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/giacomo-grassi-a5015410/"
 layout: "researcher"
 lead: "Joint Research Centre, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Giacomo Grassi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/giacomo-grassi-a5015410/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/giacomo-grassi-a5015410/",
   "affiliation": {
     "@type": "Organization",
     "name": "Joint Research Centre"

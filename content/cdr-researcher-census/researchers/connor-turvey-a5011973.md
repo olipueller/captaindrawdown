@@ -1,7 +1,7 @@
 ---
 title: "Connor Turvey"
 description: "Connor Turvey, University of Alberta, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 23 by activity, 79 by citations). 54 publications, h-index 16, 878 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/connor-turvey-a5011973/"
 layout: "researcher"
 lead: "University of Alberta, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Connor Turvey",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/connor-turvey-a5011973/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/connor-turvey-a5011973/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Alberta"

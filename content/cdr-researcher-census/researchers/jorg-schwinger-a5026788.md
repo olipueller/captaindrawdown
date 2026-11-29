@@ -1,7 +1,7 @@
 ---
 title: "Jörg Schwinger"
 description: "Jörg Schwinger, NORCE Research AS, Norway. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 58 by activity, 187 by citations; Europe rank 38 by activity, 134 by citations). 207 publications, h-index 44, 26,637 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jorg-schwinger-a5026788/"
 layout: "researcher"
 lead: "NORCE Research AS, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "J\u00f6rg Schwinger",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jorg-schwinger-a5026788/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jorg-schwinger-a5026788/",
   "affiliation": {
     "@type": "Organization",
     "name": "NORCE Research AS"

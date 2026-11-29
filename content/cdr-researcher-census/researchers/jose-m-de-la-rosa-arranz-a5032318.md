@@ -1,7 +1,7 @@
 ---
 title: "José M. de la Rosa Arranz"
 description: "José M. de la Rosa Arranz, Instituto de Recursos Naturales y Agrobiología de Sevilla, Spain. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 41 by activity, 274 by citations). 398 publications, h-index 33, 4,812 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jose-m-de-la-rosa-arranz-a5032318/"
 layout: "researcher"
 lead: "Instituto de Recursos Naturales y Agrobiología de Sevilla, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jos\u00e9 M. de la Rosa Arranz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jose-m-de-la-rosa-arranz-a5032318/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jose-m-de-la-rosa-arranz-a5032318/",
   "affiliation": {
     "@type": "Organization",
     "name": "Instituto de Recursos Naturales y Agrobiolog\u00eda de Sevilla"

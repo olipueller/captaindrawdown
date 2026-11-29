@@ -1,7 +1,7 @@
 ---
 title: "Zhangliu Du"
 description: "Zhangliu Du, China Agricultural University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 19 by activity, 58 by citations). 95 publications, h-index 36, 3,426 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zhangliu-du-a5069658/"
 layout: "researcher"
 lead: "China Agricultural University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhangliu Du",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhangliu-du-a5069658/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhangliu-du-a5069658/",
   "affiliation": {
     "@type": "Organization",
     "name": "China Agricultural University"

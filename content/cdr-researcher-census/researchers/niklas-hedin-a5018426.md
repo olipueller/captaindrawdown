@@ -1,7 +1,7 @@
 ---
 title: "Niklas Hedin"
 description: "Niklas Hedin, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 38 by activity, 984 by citations; Europe rank 10 by activity, 246 by citations). 248 publications, h-index 49, 8,879 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/niklas-hedin-a5018426/"
 layout: "researcher"
 lead: "Stockholm University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Niklas Hedin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/niklas-hedin-a5018426/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/niklas-hedin-a5018426/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stockholm University"

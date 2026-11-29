@@ -1,7 +1,7 @@
 ---
 title: "Simon Roussanaly"
 description: "Simon Roussanaly, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 33 by activity, 792 by citations; Europe rank 22 by activity, 383 by citations). 156 publications, h-index 39, 5,402 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/simon-roussanaly-a5006945/"
 layout: "researcher"
 lead: "SINTEF Energy Research, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Simon Roussanaly",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/simon-roussanaly-a5006945/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/simon-roussanaly-a5006945/",
   "affiliation": {
     "@type": "Organization",
     "name": "SINTEF Energy Research"

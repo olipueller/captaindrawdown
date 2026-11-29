@@ -1,7 +1,7 @@
 ---
 title: "Gordon McKay"
 description: "Gordon McKay, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 22 by citations). 991 publications, h-index 124, 84,440 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/gordon-mckay-a5022819/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gordon McKay",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gordon-mckay-a5022819/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gordon-mckay-a5022819/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

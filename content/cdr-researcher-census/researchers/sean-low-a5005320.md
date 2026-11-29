@@ -1,7 +1,7 @@
 ---
 title: "Sean Low"
 description: "Sean Low, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 4 by activity, 4 by citations; Europe rank 3 by activity, 3 by citations). 77 publications, h-index 25, 2,028 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sean-low-a5005320/"
 layout: "researcher"
 lead: "Aarhus University, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sean Low",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sean-low-a5005320/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sean-low-a5005320/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aarhus University"

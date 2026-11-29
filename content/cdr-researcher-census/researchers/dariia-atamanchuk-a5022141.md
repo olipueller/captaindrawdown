@@ -1,7 +1,7 @@
 ---
 title: "Dariia Atamanchuk"
 description: "Dariia Atamanchuk, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 44 by activity, 627 by citations). 67 publications, h-index 14, 745 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/"
 layout: "researcher"
 lead: "Dalhousie University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dariia Atamanchuk",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/",
   "affiliation": {
     "@type": "Organization",
     "name": "Dalhousie University"

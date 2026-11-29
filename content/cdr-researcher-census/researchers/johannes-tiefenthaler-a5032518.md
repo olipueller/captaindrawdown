@@ -1,7 +1,7 @@
 ---
 title: "Johannes Tiefenthaler"
 description: "Johannes Tiefenthaler, Neustark AG, Switzerland. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 47 by citations). 11 publications, h-index 6, 228 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/johannes-tiefenthaler-a5032518/"
 layout: "researcher"
 lead: "Neustark AG, Switzerland"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Johannes Tiefenthaler",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/johannes-tiefenthaler-a5032518/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/johannes-tiefenthaler-a5032518/",
   "affiliation": {
     "@type": "Organization",
     "name": "Neustark AG"

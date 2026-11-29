@@ -1,7 +1,7 @@
 ---
 title: "David S. Sholl"
 description: "David S. Sholl, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 20 by activity, 72 by citations). 626 publications, h-index 100, 41,774 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-s-sholl-a5031523/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David S. Sholl",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-s-sholl-a5031523/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-s-sholl-a5031523/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

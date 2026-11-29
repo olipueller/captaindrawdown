@@ -1,7 +1,7 @@
 ---
 title: "Niklas Hartmann"
 description: "Niklas Hartmann, Offenburg University of Applied Sciences, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 70 by activity, 2181 by citations; Europe rank 27 by activity, 444 by citations). 71 publications, h-index 11, 967 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/niklas-hartmann-a5005409/"
 layout: "researcher"
 lead: "Offenburg University of Applied Sciences, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Niklas Hartmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/niklas-hartmann-a5005409/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/niklas-hartmann-a5005409/",
   "affiliation": {
     "@type": "Organization",
     "name": "Offenburg University of Applied Sciences"

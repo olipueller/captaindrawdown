@@ -1,7 +1,7 @@
 ---
 title: "Pacharapol Nokpho"
 description: "Pacharapol Nokpho, Chulalongkorn University, Thailand. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 72 by activity, 538 by citations). 11 publications, h-index 6, 87 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/pacharapol-nokpho-a5076032/"
 layout: "researcher"
 lead: "Chulalongkorn University, Thailand"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pacharapol Nokpho",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pacharapol-nokpho-a5076032/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pacharapol-nokpho-a5076032/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chulalongkorn University"

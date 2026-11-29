@@ -1,7 +1,7 @@
 ---
 title: "Chen Fang"
 description: "Chen Fang, Tsinghua University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 411 by activity, 75 by citations). 6 publications, h-index 3, 187 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chen-fang-a5018989/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chen Fang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chen-fang-a5018989/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chen-fang-a5018989/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tsinghua University"

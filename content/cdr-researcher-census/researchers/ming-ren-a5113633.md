@@ -1,7 +1,7 @@
 ---
 title: "Ming Ren"
 description: "Ming Ren, Renmin University of China, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 411 by activity, 75 by citations). 18 publications, h-index 11, 699 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ming-ren-a5113633/"
 layout: "researcher"
 lead: "Renmin University of China, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ming Ren",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ming-ren-a5113633/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ming-ren-a5113633/",
   "affiliation": {
     "@type": "Organization",
     "name": "Renmin University of China"

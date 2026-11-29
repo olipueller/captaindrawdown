@@ -1,7 +1,7 @@
 ---
 title: "Christoph Vogt"
 description: "Christoph Vogt, University of Bremen, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 95 by citations; Europe rank 41 by citations). 404 publications, h-index 37, 3,872 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christoph-vogt-a5083142/"
 layout: "researcher"
 lead: "University of Bremen, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christoph Vogt",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christoph-vogt-a5083142/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christoph-vogt-a5083142/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Bremen"

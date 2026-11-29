@@ -1,7 +1,7 @@
 ---
 title: "Nanthi Bolan"
 description: "Nanthi Bolan, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 100 by activity, 14 by citations). 812 publications, h-index 146, 87,750 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nanthi-bolan-a5007065/"
 layout: "researcher"
 lead: "The University of Western Australia, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nanthi Bolan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nanthi-bolan-a5007065/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nanthi-bolan-a5007065/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Western Australia"

@@ -1,7 +1,7 @@
 ---
 title: "Fan Yang"
 description: "Fan Yang, Southwest Petroleum University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 399 by activity, 61 by citations). 25 publications, h-index 12, 664 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/fan-yang-a5114833/"
 layout: "researcher"
 lead: "Southwest Petroleum University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Fan Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/fan-yang-a5114833/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/fan-yang-a5114833/",
   "affiliation": {
     "@type": "Organization",
     "name": "Southwest Petroleum University"

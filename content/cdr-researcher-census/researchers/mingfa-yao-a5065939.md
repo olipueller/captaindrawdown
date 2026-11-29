@@ -1,7 +1,7 @@
 ---
 title: "Mingfa Yao"
 description: "Mingfa Yao, Tianjin University, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 87 by activity, 369 by citations). 454 publications, h-index 64, 16,003 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mingfa-yao-a5065939/"
 layout: "researcher"
 lead: "Tianjin University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mingfa Yao",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mingfa-yao-a5065939/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mingfa-yao-a5065939/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tianjin University"

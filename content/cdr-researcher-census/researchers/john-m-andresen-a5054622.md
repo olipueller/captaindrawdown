@@ -1,7 +1,7 @@
 ---
 title: "John M. Andrésen"
 description: "John M. Andrésen, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 47 by citations). 199 publications, h-index 34, 5,031 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/john-m-andresen-a5054622/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "John M. Andr\u00e9sen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/john-m-andresen-a5054622/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/john-m-andresen-a5054622/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

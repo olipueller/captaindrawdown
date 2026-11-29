@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Ehrling"
 description: "Sebastian Ehrling, 3P Instruments. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 55 by citations). 78 publications, h-index 25, 2,224 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sebastian-ehrling-a5015502/"
 layout: "researcher"
 lead: "3P Instruments"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sebastian Ehrling",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sebastian-ehrling-a5015502/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sebastian-ehrling-a5015502/",
   "affiliation": {
     "@type": "Organization",
     "name": "3P Instruments"

@@ -1,7 +1,7 @@
 ---
 title: "Miguel Ángel Sanjuán"
 description: "Miguel Ángel Sanjuán, Universidad Politécnica de Madrid, Spain. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 28 by activity, 186 by citations). 171 publications, h-index 32, 3,789 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/miguel-angel-sanjuan-a5058681/"
 layout: "researcher"
 lead: "Universidad Politécnica de Madrid, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Miguel \u00c1ngel Sanju\u00e1n",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/miguel-angel-sanjuan-a5058681/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/miguel-angel-sanjuan-a5058681/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad Polit\u00e9cnica de Madrid"

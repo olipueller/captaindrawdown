@@ -1,7 +1,7 @@
 ---
 title: "Brahim Aïssa"
 description: "Brahim Aïssa, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 94 by citations). 299 publications, h-index 36, 5,431 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/brahim-aissa-a5078722/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Brahim A\u00efssa",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/brahim-aissa-a5078722/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/brahim-aissa-a5078722/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

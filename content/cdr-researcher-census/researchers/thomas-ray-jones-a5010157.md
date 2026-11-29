@@ -1,7 +1,7 @@
 ---
 title: "Thomas Ray Jones"
 description: "Thomas Ray Jones, University of Queensland, Australia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 4 by activity, 84 by citations). 34 publications, h-index 8, 172 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/thomas-ray-jones-a5010157/"
 layout: "researcher"
 lead: "University of Queensland, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas Ray Jones",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-ray-jones-a5010157/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-ray-jones-a5010157/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Queensland"

@@ -1,7 +1,7 @@
 ---
 title: "Reto Knutti"
 description: "Reto Knutti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 181 by activity, 83 by citations). 634 publications, h-index 105, 72,157 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/reto-knutti-a5063323/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Reto Knutti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/reto-knutti-a5063323/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/reto-knutti-a5063323/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

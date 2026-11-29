@@ -48,7 +48,7 @@ Ocean Nourishment Corporation (ONC) is an Australian company incorporated in 200
 ### The entry
 
 - **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
-- **2026-11-28:** Method set to Ocean fertilisation ([source](https://www.oceannourishment.com/))
+- **2026-11-28:** Method set to Ocean fertilization ([source](https://www.oceannourishment.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.oceannourishment.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))

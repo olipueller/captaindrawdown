@@ -1,7 +1,7 @@
 ---
 title: "Kati Koponen"
 description: "Kati Koponen, VTT Technical Research Centre of Finland, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 23 by activity, 958 by citations; Europe rank 19 by activity, 451 by citations), CDR in general (worldwide rank 99 by activity, 690 by citations). 61 publications, h-index 15, 825 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kati-koponen-a5091330/"
 layout: "researcher"
 lead: "VTT Technical Research Centre of Finland, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kati Koponen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kati-koponen-a5091330/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kati-koponen-a5091330/",
   "affiliation": {
     "@type": "Organization",
     "name": "VTT Technical Research Centre of Finland"

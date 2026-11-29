@@ -1,7 +1,7 @@
 ---
 title: "Waldo Bustamante"
 description: "Waldo Bustamante, Pontificia Universidad Católica de Chile, Chile. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations). 98 publications, h-index 22, 1,586 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/waldo-bustamante-a5004129/"
 layout: "researcher"
 lead: "Pontificia Universidad Católica de Chile, Chile"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Waldo Bustamante",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/waldo-bustamante-a5004129/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/waldo-bustamante-a5004129/",
   "affiliation": {
     "@type": "Organization",
     "name": "Pontificia Universidad Cat\u00f3lica de Chile"

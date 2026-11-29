@@ -1,7 +1,7 @@
 ---
 title: "Hang Zhai"
 description: "Hang Zhai, Southwest University, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 121 by activity, 86 by citations). 30 publications, h-index 15, 484 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hang-zhai-a5085487/"
 layout: "researcher"
 lead: "Southwest University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hang Zhai",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hang-zhai-a5085487/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hang-zhai-a5085487/",
   "affiliation": {
     "@type": "Organization",
     "name": "Southwest University"

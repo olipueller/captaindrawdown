@@ -1,7 +1,7 @@
 ---
 title: "Elena Stoica"
 description: "Elena Stoica, Institutul Naţional de Cercetare Dezvoltare Marină Grigore Antipa, Romania. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 31 publications, h-index 8, 596 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elena-stoica-a5061383/"
 layout: "researcher"
 lead: "Institutul Naţional de Cercetare Dezvoltare Marină Grigore Antipa, Romania"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elena Stoica",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elena-stoica-a5061383/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elena-stoica-a5061383/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institutul Na\u0163ional de Cercetare Dezvoltare Marin\u0103 Grigore Antipa"

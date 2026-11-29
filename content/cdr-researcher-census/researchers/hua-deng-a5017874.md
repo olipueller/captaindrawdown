@@ -1,7 +1,7 @@
 ---
 title: "Hua Deng"
 description: "Hua Deng, Guangxi Normal University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 34 by activity, 687 by citations). 41 publications, h-index 18, 1,122 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hua-deng-a5017874/"
 layout: "researcher"
 lead: "Guangxi Normal University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hua Deng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hua-deng-a5017874/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hua-deng-a5017874/",
   "affiliation": {
     "@type": "Organization",
     "name": "Guangxi Normal University"

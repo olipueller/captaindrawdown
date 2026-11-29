@@ -32,7 +32,7 @@ aliases: ["/directory/coal-products-limited-cpl/"]
 
 ## About
 
-CPL Industries (Coal Products Limited) is a UK maker of smokeless solid fuel briquettes, part of the Invica Industries group, with headquarters in Chesterfield and its main plant in Immingham. It received UK government (BEIS) Greenhouse Gas Removal funding for a project with Severn Trent Green Power and the University of Nottingham to make biochar at Immingham. The project is designed to turn food-waste digestate into biocoal by hydrothermal carbonisation and then heat it to about 700°C to produce stable biochar.
+CPL Industries (Coal Products Limited) is a UK maker of smokeless solid fuel briquettes, part of the Invica Industries group, with headquarters in Chesterfield and its main plant in Immingham. It received UK government (BEIS) Greenhouse Gas Removal funding for a project with Severn Trent Green Power and the University of Nottingham to make biochar at Immingham. The project is designed to turn food-waste digestate into biocoal by hydrothermal carbonization and then heat it to about 700°C to produce stable biochar.
 
 
 
@@ -41,7 +41,7 @@ CPL Industries (Coal Products Limited) is a UK maker of smokeless solid fuel bri
 ### The entry
 
 - **2026-11-28:** Name changed from "Coal Products Limited (CPL)" to "Coal Products Limited"
-- **2026-11-28:** Method set to Hydrothermal carbonisation ([source](https://cplindustries.co.uk/))
+- **2026-11-28:** Method set to Hydrothermal carbonization ([source](https://cplindustries.co.uk/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Now listed as side business ([source](https://uk.linkedin.com/company/cpl-products))
 - **2026-11-16:** Reactivated: website answers again

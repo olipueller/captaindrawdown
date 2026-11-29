@@ -1,7 +1,7 @@
 ---
 title: "Paul R. Halloran"
 description: "Paul R. Halloran, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 81 by activity, 316 by citations; Europe rank 37 by activity, 110 by citations). 114 publications, h-index 34, 11,829 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/paul-r-halloran-a5048634/"
 layout: "researcher"
 lead: "University of Exeter, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paul R. Halloran",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paul-r-halloran-a5048634/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paul-r-halloran-a5048634/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Exeter"

@@ -1,7 +1,7 @@
 ---
 title: "Josh Wodak"
 description: "Josh Wodak, Western Sydney University, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 81 by activity, 703 by citations). 27 publications, h-index 7, 259 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/josh-wodak-a5063593/"
 layout: "researcher"
 lead: "Western Sydney University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Josh Wodak",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/josh-wodak-a5063593/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/josh-wodak-a5063593/",
   "affiliation": {
     "@type": "Organization",
     "name": "Western Sydney University"

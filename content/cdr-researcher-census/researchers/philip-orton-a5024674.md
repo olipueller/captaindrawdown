@@ -1,7 +1,7 @@
 ---
 title: "Philip Orton"
 description: "Philip Orton, Stevens Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations). 157 publications, h-index 33, 3,284 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/philip-orton-a5024674/"
 layout: "researcher"
 lead: "Stevens Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philip Orton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philip-orton-a5024674/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philip-orton-a5024674/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stevens Institute of Technology"

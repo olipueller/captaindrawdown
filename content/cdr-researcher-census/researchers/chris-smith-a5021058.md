@@ -1,7 +1,7 @@
 ---
 title: "Chris Smith"
 description: "Chris Smith, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 301 publications, h-index 67, 19,193 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/chris-smith-a5021058/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chris Smith",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chris-smith-a5021058/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chris-smith-a5021058/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

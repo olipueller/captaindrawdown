@@ -1,7 +1,7 @@
 ---
 title: "Lawrence M. Anovitz"
 description: "Lawrence M. Anovitz, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 47 by activity, 160 by citations). 340 publications, h-index 45, 8,375 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lawrence-m-anovitz-a5035018/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lawrence M. Anovitz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lawrence-m-anovitz-a5035018/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lawrence-m-anovitz-a5035018/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

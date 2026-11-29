@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Tierra Foods, based in Hemel Hempstead in the United Kingdom, develops agroforestry projects with oxalogenic trees such as the ramón. These trees turn atmospheric CO2 into calcium carbonate in the soil through the oxalate-carbonate pathway. The company works with local communities in Mexico, including a women's cooperative in Nuevo Becal, and sells ramón seeds as food ingredients. It runs pilot sites in Mexico and the UK, works with the University of Huddersfield on an Innovate UK project on AI-based measurement of biomineralisation, and keeps a waiting list for buyers of its carbon removal units.
+Tierra Foods, based in Hemel Hempstead in the United Kingdom, develops agroforestry projects with oxalogenic trees such as the ramón. These trees turn atmospheric CO2 into calcium carbonate in the soil through the oxalate-carbonate pathway. The company works with local communities in Mexico, including a women's cooperative in Nuevo Becal, and sells ramón seeds as food ingredients. It runs pilot sites in Mexico and the UK, works with the University of Huddersfield on an Innovate UK project on AI-based measurement of biomineralization, and keeps a waiting list for buyers of its carbon removal units.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/tierra-foods.png" alt="Homepage of Tierra Foods" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

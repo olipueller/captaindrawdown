@@ -1,7 +1,7 @@
 ---
 title: "Jiayin Yuan"
 description: "Jiayin Yuan, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 26 by activity, 952 by citations; Europe rank 7 by activity, 238 by citations). 376 publications, h-index 72, 20,234 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jiayin-yuan-a5045716/"
 layout: "researcher"
 lead: "Stockholm University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jiayin Yuan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jiayin-yuan-a5045716/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jiayin-yuan-a5045716/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stockholm University"

@@ -1,7 +1,7 @@
 ---
 title: "William Shobe"
 description: "William Shobe, University of Virginia, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 135 by activity, 74 by citations). 75 publications, h-index 19, 1,563 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/william-shobe-a5025016/"
 layout: "researcher"
 lead: "University of Virginia, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "William Shobe",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/william-shobe-a5025016/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/william-shobe-a5025016/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Virginia"

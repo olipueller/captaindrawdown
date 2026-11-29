@@ -1,7 +1,7 @@
 ---
 title: "Luka Ceyssens"
 description: "Luka Ceyssens, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 978 by citations; Europe rank 13 by activity, 204 by citations). 7 publications, h-index 3, 34 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/luka-ceyssens-a5106462/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Luka Ceyssens",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/luka-ceyssens-a5106462/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/luka-ceyssens-a5106462/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

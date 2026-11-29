@@ -1,7 +1,7 @@
 ---
 title: "Jean‐Pierre Gattuso"
 description: "Jean‐Pierre Gattuso, CNRS, France. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 20 by activity, 18 by citations; Europe rank 9 by activity, 8 by citations), BECCS (worldwide rank 88 by citations). 668 publications, h-index 95, 37,487 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/"
 layout: "researcher"
 lead: "CNRS, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jean\u2010Pierre Gattuso",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/",
   "affiliation": {
     "@type": "Organization",
     "name": "CNRS"

@@ -1,7 +1,7 @@
 ---
 title: "Wilfried Rickels"
 description: "Wilfried Rickels, Kiel Institute for the World Economy, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 45 by activity, 45 by citations; Europe rank 29 by activity, 36 by citations). 175 publications, h-index 28, 2,484 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/wilfried-rickels-a5020112/"
 layout: "researcher"
 lead: "Kiel Institute for the World Economy, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wilfried Rickels",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wilfried-rickels-a5020112/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wilfried-rickels-a5020112/",
   "affiliation": {
     "@type": "Organization",
     "name": "Kiel Institute for the World Economy"

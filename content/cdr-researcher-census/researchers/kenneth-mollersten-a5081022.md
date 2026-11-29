@@ -1,7 +1,7 @@
 ---
 title: "Kenneth Möllersten"
 description: "Kenneth Möllersten, IVL Swedish Environmental Research Institute, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 21 by activity, 193 by citations; Europe rank 17 by activity, 111 by citations). 71 publications, h-index 14, 1,720 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/"
 layout: "researcher"
 lead: "IVL Swedish Environmental Research Institute, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kenneth M\u00f6llersten",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/",
   "affiliation": {
     "@type": "Organization",
     "name": "IVL Swedish Environmental Research Institute"

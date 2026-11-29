@@ -1,7 +1,7 @@
 ---
 title: "Andreas Leemann"
 description: "Andreas Leemann, Empa, Switzerland. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 19 by citations; Europe rank 9 by citations). 193 publications, h-index 49, 7,642 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/andreas-leemann-a5084088/"
 layout: "researcher"
 lead: "Empa, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andreas Leemann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andreas-leemann-a5084088/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andreas-leemann-a5084088/",
   "affiliation": {
     "@type": "Organization",
     "name": "Empa"

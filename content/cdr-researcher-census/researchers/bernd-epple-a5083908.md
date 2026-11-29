@@ -1,7 +1,7 @@
 ---
 title: "Bernd Epple"
 description: "Bernd Epple, Technical University of Darmstadt, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 84 by activity, 1463 by citations). 342 publications, h-index 44, 6,944 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/bernd-epple-a5083908/"
 layout: "researcher"
 lead: "Technical University of Darmstadt, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Bernd Epple",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/bernd-epple-a5083908/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bernd-epple-a5083908/",
   "affiliation": {
     "@type": "Organization",
     "name": "Technical University of Darmstadt"

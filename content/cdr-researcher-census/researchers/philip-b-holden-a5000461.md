@@ -1,7 +1,7 @@
 ---
 title: "Philip B. Holden"
 description: "Philip B. Holden, The Open University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 305 by activity, 31 by citations; Europe rank 122 by activity, 23 by citations). 146 publications, h-index 38, 7,641 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/philip-b-holden-a5000461/"
 layout: "researcher"
 lead: "The Open University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philip B. Holden",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philip-b-holden-a5000461/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philip-b-holden-a5000461/",
   "affiliation": {
     "@type": "Organization",
     "name": "The Open University"

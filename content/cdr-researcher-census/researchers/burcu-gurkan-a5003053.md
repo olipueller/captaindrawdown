@@ -1,7 +1,7 @@
 ---
 title: "Burcu Gurkan"
 description: "Burcu Gurkan, Case Western Reserve University, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 169 by activity, 78 by citations). 155 publications, h-index 36, 9,462 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/burcu-gurkan-a5003053/"
 layout: "researcher"
 lead: "Case Western Reserve University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Burcu Gurkan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/burcu-gurkan-a5003053/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/burcu-gurkan-a5003053/",
   "affiliation": {
     "@type": "Organization",
     "name": "Case Western Reserve University"

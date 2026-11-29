@@ -1,7 +1,7 @@
 ---
 title: "Norman Julius Steinert"
 description: "Norman Julius Steinert, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 69 by activity, 33 by citations; Europe rank 47 by activity, 27 by citations). 125 publications, h-index 19, 1,394 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/"
 layout: "researcher"
 lead: "CICERO Center for International Climate Research, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Norman Julius Steinert",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/",
   "affiliation": {
     "@type": "Organization",
     "name": "CICERO Center for International Climate Research"

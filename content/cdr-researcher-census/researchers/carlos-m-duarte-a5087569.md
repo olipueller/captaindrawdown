@@ -1,7 +1,7 @@
 ---
 title: "Carlos M. Duarte"
 description: "Carlos M. Duarte, King Abdullah University of Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 285 by activity, 57 by citations), BECCS (worldwide rank 88 by citations). h-index 181, 157,864 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/"
 layout: "researcher"
 lead: "King Abdullah University of Science and Technology, Saudi Arabia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carlos M. Duarte",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/",
   "affiliation": {
     "@type": "Organization",
     "name": "King Abdullah University of Science and Technology"

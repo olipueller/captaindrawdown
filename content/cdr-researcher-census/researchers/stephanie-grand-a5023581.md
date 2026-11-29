@@ -1,7 +1,7 @@
 ---
 title: "Stéphanie Grand"
 description: "Stéphanie Grand, University of Lausanne, Switzerland. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 73 by activity, 90 by citations; Europe rank 41 by activity, 58 by citations). 58 publications, h-index 18, 2,881 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/stephanie-grand-a5023581/"
 layout: "researcher"
 lead: "University of Lausanne, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "St\u00e9phanie Grand",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/stephanie-grand-a5023581/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/stephanie-grand-a5023581/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Lausanne"

@@ -1,7 +1,7 @@
 ---
 title: "Matteo Gazzani"
 description: "Matteo Gazzani, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 145 by activity, 18 by citations; Europe rank 30 by activity, 3 by citations). 141 publications, h-index 38, 7,232 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/matteo-gazzani-a5040380/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matteo Gazzani",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matteo-gazzani-a5040380/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matteo-gazzani-a5040380/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

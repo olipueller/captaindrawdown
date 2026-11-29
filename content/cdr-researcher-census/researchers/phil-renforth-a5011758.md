@@ -1,7 +1,7 @@
 ---
 title: "Phil Renforth"
 description: "Phil Renforth, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 4 by activity, 2 by citations; Europe rank 3 by activity, 1 by citations), Mineralization (worldwide rank 3 by activity, 3 by citations; Europe rank 1 by activity, 1 by citations), Enhanced Weathering (worldwide rank 21 by activity, 7 by citations; Europe rank 13 by activity, 5 by citations), CDR in general (worldwide rank 49 by activity, 260 by citations; Europe rank 33 by activity, 171 by citations), DAC (Europe rank 114 by activity, 36 by citations). 150 publications, h-index 45, 10,655 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/phil-renforth-a5011758/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Phil Renforth",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/phil-renforth-a5011758/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/phil-renforth-a5011758/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

@@ -1,7 +1,7 @@
 ---
 title: "Hongxi Luo"
 description: "Hongxi Luo, Princeton University, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 73 by activity, 299 by citations). 60 publications, h-index 23, 1,957 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hongxi-luo-a5040314/"
 layout: "researcher"
 lead: "Princeton University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hongxi Luo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hongxi-luo-a5040314/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hongxi-luo-a5040314/",
   "affiliation": {
     "@type": "Organization",
     "name": "Princeton University"

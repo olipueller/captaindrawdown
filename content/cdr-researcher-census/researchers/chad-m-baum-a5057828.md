@@ -1,7 +1,7 @@
 ---
 title: "Chad M. Baum"
 description: "Chad M. Baum, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 2 by activity, 3 by citations; Europe rank 1 by activity, 2 by citations). 85 publications, h-index 26, 1,980 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chad-m-baum-a5057828/"
 layout: "researcher"
 lead: "Aarhus University, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chad M. Baum",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chad-m-baum-a5057828/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chad-m-baum-a5057828/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aarhus University"

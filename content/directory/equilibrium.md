@@ -47,7 +47,7 @@ Equilibrium is a Bangalore-based developer of carbon projects across India. It m
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Biochar · 1 tCO₂ issued · first issued 2026-01-30 &nbsp;[↗](https://to.isometric.com/prj_1K3VWSDS61S0QKV7)
+- 1 project · Biochar · 1 t CO2 issued · first issued 2026-01-30 &nbsp;[↗](https://to.isometric.com/prj_1K3VWSDS61S0QKV7)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

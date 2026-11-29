@@ -1,7 +1,7 @@
 ---
 title: "Iris Holzer"
 description: "Iris Holzer, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 72 by activity, 93 by citations). 20 publications, h-index 7, 235 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/iris-holzer-a5020373/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Iris Holzer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/iris-holzer-a5020373/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/iris-holzer-a5020373/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Santa Barbara"

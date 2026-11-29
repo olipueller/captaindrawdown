@@ -1,7 +1,7 @@
 ---
 title: "Ying‐Zhong Ma"
 description: "Ying‐Zhong Ma, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 64 by activity, 317 by citations). 126 publications, h-index 33, 4,042 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yingzhong-ma-a5012116/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ying\u2010Zhong Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yingzhong-ma-a5012116/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yingzhong-ma-a5012116/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

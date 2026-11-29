@@ -1,7 +1,7 @@
 ---
 title: "Mohamed Farghali"
 description: "Mohamed Farghali, Kobe University, Japan. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by citations). 75 publications, h-index 44, 13,010 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mohamed-farghali-a5073724/"
 layout: "researcher"
 lead: "Kobe University, Japan"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mohamed Farghali",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mohamed-farghali-a5073724/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mohamed-farghali-a5073724/",
   "affiliation": {
     "@type": "Organization",
     "name": "Kobe University"

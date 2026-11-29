@@ -1,7 +1,7 @@
 ---
 title: "Noah W. Sokol"
 description: "Noah W. Sokol, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 42 by activity, 110 by citations). h-index 23, 7,358 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/noah-w-sokol-a5011737/"
 layout: "researcher"
 lead: "Lawrence Livermore National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Noah W. Sokol",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/noah-w-sokol-a5011737/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/noah-w-sokol-a5011737/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Livermore National Laboratory"

@@ -1,7 +1,7 @@
 ---
 title: "Xin Chen"
 description: "Xin Chen, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 95 by activity, 18 by citations), Ocean CDR (worldwide rank 383 by activity, 71 by citations). 80 publications, h-index 28, 2,852 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xin-chen-a5101654/"
 layout: "researcher"
 lead: "University of California, Los Angeles, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xin Chen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xin-chen-a5101654/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xin-chen-a5101654/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Los Angeles"

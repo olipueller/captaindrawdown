@@ -7,7 +7,7 @@ url: "/directory/industrielle-werke-basel/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Industrielle Werke Basel: biochar as a side business, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.iwb.ch/"
 company_linkedin: "https://www.linkedin.com/company/iwb-industrielle-werke-basel/"
 company_country: "Switzerland"
@@ -32,7 +32,7 @@ company_country: "Switzerland"
 
 ## About
 
-IWB (Industrielle Werke Basel) is the municipal utility of Basel-City providing electricity, gas, district heat, water, and telecoms to the region. As a small sustainability initiative within its heat-services business, IWB operates two biomass pyrolysis plants (a PYREG PX1500 in Basel and a BIOMACON unit commissioned in Maisprach in December 2025) that carbonise regional wood and green waste into ~550 t/year of EBC-AgroBio-certified biochar while feeding the district heating network.
+IWB (Industrielle Werke Basel) is the municipal utility of Basel-City providing electricity, gas, district heat, water, and telecoms to the region. As a small sustainability initiative within its heat-services business, IWB operates two biomass pyrolysis plants (a PYREG PX1500 in Basel and a BIOMACON unit commissioned in Maisprach in December 2025) that carbonize regional wood and green waste into ~550 t/year of EBC-AgroBio-certified biochar while feeding the district heating network.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/industrielle-werke-basel.png" alt="Homepage of Industrielle Werke Basel" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

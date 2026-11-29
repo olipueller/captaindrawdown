@@ -1,7 +1,7 @@
 ---
 title: "Omar K. Farha"
 description: "Omar K. Farha, Northwestern University, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 43 by activity, 66 by citations). 1,235 publications, h-index 173, 122,784 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/omar-k-farha-a5017714/"
 layout: "researcher"
 lead: "Northwestern University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Omar K. Farha",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/omar-k-farha-a5017714/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/omar-k-farha-a5017714/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northwestern University"

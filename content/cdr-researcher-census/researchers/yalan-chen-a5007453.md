@@ -1,7 +1,7 @@
 ---
 title: "Yalan Chen"
 description: "Yalan Chen, Beijing Normal University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 9 by activity, 36 by citations). 77 publications, h-index 26, 2,167 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yalan-chen-a5007453/"
 layout: "researcher"
 lead: "Beijing Normal University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yalan Chen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yalan-chen-a5007453/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yalan-chen-a5007453/",
   "affiliation": {
     "@type": "Organization",
     "name": "Beijing Normal University"

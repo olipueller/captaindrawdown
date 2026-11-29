@@ -1,7 +1,7 @@
 ---
 title: "Sonja G. Keel"
 description: "Sonja G. Keel, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 38 by activity, 81 by citations). 86 publications, h-index 23, 3,552 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sonja-g-keel-a5055705/"
 layout: "researcher"
 lead: "Agroscope, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sonja G. Keel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sonja-g-keel-a5055705/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sonja-g-keel-a5055705/",
   "affiliation": {
     "@type": "Organization",
     "name": "Agroscope"

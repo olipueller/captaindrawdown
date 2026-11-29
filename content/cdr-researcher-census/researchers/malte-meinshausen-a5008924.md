@@ -1,7 +1,7 @@
 ---
 title: "Malte Meinshausen"
 description: "Malte Meinshausen, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 421 by activity, 23 by citations). 326 publications, h-index 70, 54,387 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/malte-meinshausen-a5008924/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Malte Meinshausen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/malte-meinshausen-a5008924/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/malte-meinshausen-a5008924/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Melbourne"

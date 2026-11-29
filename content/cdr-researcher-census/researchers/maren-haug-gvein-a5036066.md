@@ -1,7 +1,7 @@
 ---
 title: "Maren Haug Gvein"
 description: "Maren Haug Gvein, Cowi (Norway), Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 411 by activity, 87 by citations; Europe rank 229 by activity, 50 by citations). 5 publications, h-index 3 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/"
 layout: "researcher"
 lead: "Cowi (Norway), Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maren Haug Gvein",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cowi (Norway)"

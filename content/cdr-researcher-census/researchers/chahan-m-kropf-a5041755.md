@@ -1,7 +1,7 @@
 ---
 title: "Chahan M. Kropf"
 description: "Chahan M. Kropf, ETH Zürich, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 144 publications, h-index 19, 1,390 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/"
 layout: "researcher"
 lead: "ETH Zürich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chahan M. Kropf",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Z\u00fcrich"

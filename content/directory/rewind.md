@@ -45,7 +45,7 @@ Rewind is an Israeli company that stores sustainably sourced biomass, such as wo
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Biomass Burial · 108 tCO₂ issued · first issued 2026-05-01 &nbsp;[↗](https://to.isometric.com/prj_1KFDNVSDZ1S0QA39)
+- 1 project · Biomass Burial · 108 t CO2 issued · first issued 2026-05-01 &nbsp;[↗](https://to.isometric.com/prj_1KFDNVSDZ1S0QA39)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

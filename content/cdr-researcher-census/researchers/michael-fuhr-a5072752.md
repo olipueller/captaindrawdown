@@ -1,7 +1,7 @@
 ---
 title: "Michael Fuhr"
 description: "Michael Fuhr, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 27 by activity, 45 by citations; Europe rank 13 by activity, 19 by citations). 45 publications, h-index 11, 492 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/michael-fuhr-a5072752/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Michael Fuhr",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/michael-fuhr-a5072752/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/michael-fuhr-a5072752/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

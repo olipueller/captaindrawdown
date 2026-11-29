@@ -1,7 +1,7 @@
 ---
 title: "Selene Varliero"
 description: "Selene Varliero, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 36 by activity, 373 by citations; Europe rank 19 by activity, 132 by citations). 20 publications, h-index 6, 127 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/selene-varliero-a5063753/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Selene Varliero",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/selene-varliero-a5063753/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/selene-varliero-a5063753/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

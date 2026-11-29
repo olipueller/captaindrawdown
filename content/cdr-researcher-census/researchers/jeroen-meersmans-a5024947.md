@@ -1,7 +1,7 @@
 ---
 title: "Jeroen Meersmans"
 description: "Jeroen Meersmans, University of Liège, Belgium. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 46 by activity, 121 by citations). 173 publications, h-index 48, 9,330 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jeroen-meersmans-a5024947/"
 layout: "researcher"
 lead: "University of Liège, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jeroen Meersmans",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jeroen-meersmans-a5024947/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jeroen-meersmans-a5024947/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Li\u00e8ge"

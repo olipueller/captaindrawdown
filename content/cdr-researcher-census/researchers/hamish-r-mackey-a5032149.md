@@ -1,7 +1,7 @@
 ---
 title: "Hamish R. Mackey"
 description: "Hamish R. Mackey, University of Canterbury, New Zealand. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 22 by citations). 190 publications, h-index 52, 9,582 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/"
 layout: "researcher"
 lead: "University of Canterbury, New Zealand"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hamish R. Mackey",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hamish-r-mackey-a5032149/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Canterbury"

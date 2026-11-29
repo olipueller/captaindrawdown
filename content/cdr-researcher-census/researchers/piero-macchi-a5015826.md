@@ -1,7 +1,7 @@
 ---
 title: "Piero Macchi"
 description: "Piero Macchi, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 18 by activity, 506 by citations; Europe rank 8 by activity, 184 by citations). 541 publications, h-index 43, 6,671 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/piero-macchi-a5015826/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Piero Macchi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/piero-macchi-a5015826/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/piero-macchi-a5015826/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

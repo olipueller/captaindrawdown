@@ -1,7 +1,7 @@
 ---
 title: "Selene Cobo"
 description: "Selene Cobo, Universidad de Cantabria, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 375 by activity, 99 by citations). 37 publications, h-index 13, 827 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/selene-cobo-a5082806/"
 layout: "researcher"
 lead: "Universidad de Cantabria, Spain"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Selene Cobo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/selene-cobo-a5082806/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/selene-cobo-a5082806/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Cantabria"

@@ -1,7 +1,7 @@
 ---
 title: "Yi Jiang"
 description: "Yi Jiang, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 76 by citations). 64 publications, h-index 28, 4,760 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yi-jiang-a5010788/"
 layout: "researcher"
 lead: "Hong Kong Polytechnic University, Hong Kong"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yi Jiang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yi-jiang-a5010788/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yi-jiang-a5010788/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hong Kong Polytechnic University"

@@ -1,7 +1,7 @@
 ---
 title: "Éric Favre"
 description: "Éric Favre, Université de Lorraine, France. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 41 by activity, 95 by citations). 288 publications, h-index 46, 7,645 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/eric-favre-a5007951/"
 layout: "researcher"
 lead: "Université de Lorraine, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "\u00c9ric Favre",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/eric-favre-a5007951/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/eric-favre-a5007951/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e9 de Lorraine"

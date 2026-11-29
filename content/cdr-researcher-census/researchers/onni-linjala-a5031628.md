@@ -1,7 +1,7 @@
 ---
 title: "Onni Linjala"
 description: "Onni Linjala, VTT Technical Research Centre of Finland, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 84 by activity, 1463 by citations). 8 publications, h-index 4, 30 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/onni-linjala-a5031628/"
 layout: "researcher"
 lead: "VTT Technical Research Centre of Finland, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Onni Linjala",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/onni-linjala-a5031628/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/onni-linjala-a5031628/",
   "affiliation": {
     "@type": "Organization",
     "name": "VTT Technical Research Centre of Finland"

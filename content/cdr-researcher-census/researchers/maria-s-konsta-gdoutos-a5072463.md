@@ -1,7 +1,7 @@
 ---
 title: "Maria S. Konsta-Gdoutos"
 description: "Maria S. Konsta-Gdoutos, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 50 by citations). 124 publications, h-index 26, 5,041 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/"
 layout: "researcher"
 lead: "The University of Texas at Arlington, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maria S. Konsta-Gdoutos",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-s-konsta-gdoutos-a5072463/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Texas at Arlington"

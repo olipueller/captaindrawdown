@@ -1,7 +1,7 @@
 ---
 title: "Yuxiang Wang"
 description: "Yuxiang Wang, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 200 by activity, 89 by citations). 256 publications, h-index 59, 11,107 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yuxiang-wang-a5100394/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yuxiang Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yuxiang-wang-a5100394/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yuxiang-wang-a5100394/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Filip Johnsson"
 description: "Filip Johnsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 14 by activity, 20 by citations; Europe rank 11 by activity, 12 by citations). 578 publications, h-index 74, 18,436 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/filip-johnsson-a5027528/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Filip Johnsson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/filip-johnsson-a5027528/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/filip-johnsson-a5027528/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chalmers University of Technology"

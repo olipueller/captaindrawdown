@@ -1,7 +1,7 @@
 ---
 title: "Jukka Konttinen"
 description: "Jukka Konttinen, Tampere University, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 66 by citations; Europe rank 37 by citations). 87 publications, h-index 29, 2,707 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jukka-konttinen-a5070416/"
 layout: "researcher"
 lead: "Tampere University, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jukka Konttinen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jukka-konttinen-a5070416/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jukka-konttinen-a5070416/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tampere University"

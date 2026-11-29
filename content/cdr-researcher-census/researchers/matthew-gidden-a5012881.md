@@ -1,7 +1,7 @@
 ---
 title: "Matthew Gidden"
 description: "Matthew Gidden, Climate Analytics, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 3 by activity, 5 by citations; Europe rank 2 by activity, 4 by citations). 170 publications, h-index 41, 11,292 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/matthew-gidden-a5012881/"
 layout: "researcher"
 lead: "Climate Analytics, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthew Gidden",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthew-gidden-a5012881/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthew-gidden-a5012881/",
   "affiliation": {
     "@type": "Organization",
     "name": "Climate Analytics"

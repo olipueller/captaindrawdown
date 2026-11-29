@@ -1,7 +1,7 @@
 ---
 title: "Lijun Yu"
 description: "Lijun Yu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 86 by activity, 178 by citations). 89 publications, h-index 27, 2,434 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lijun-yu-a5101774/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lijun Yu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lijun-yu-a5101774/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lijun-yu-a5101774/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

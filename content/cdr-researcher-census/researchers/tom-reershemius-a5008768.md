@@ -1,7 +1,7 @@
 ---
 title: "Tom Reershemius"
 description: "Tom Reershemius, Newcastle University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 17 by activity, 13 by citations; Europe rank 10 by activity, 8 by citations). 38 publications, h-index 10, 645 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tom-reershemius-a5008768/"
 layout: "researcher"
 lead: "Newcastle University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tom Reershemius",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tom-reershemius-a5008768/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tom-reershemius-a5008768/",
   "affiliation": {
     "@type": "Organization",
     "name": "Newcastle University"

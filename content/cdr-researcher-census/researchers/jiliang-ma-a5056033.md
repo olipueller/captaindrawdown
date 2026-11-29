@@ -1,7 +1,7 @@
 ---
 title: "Jiliang Ma"
 description: "Jiliang Ma, Southeast University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 46 by activity, 691 by citations). 153 publications, h-index 26, 2,342 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jiliang-ma-a5056033/"
 layout: "researcher"
 lead: "Southeast University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jiliang Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jiliang-ma-a5056033/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jiliang-ma-a5056033/",
   "affiliation": {
     "@type": "Organization",
     "name": "Southeast University"

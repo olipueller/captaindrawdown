@@ -1,7 +1,7 @@
 ---
 title: "Renaud Joannes‐Boyau"
 description: "Renaud Joannes‐Boyau, Southern Cross University, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 457 by activity, 58 by citations). 186 publications, h-index 31, 4,464 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/renaud-joannesboyau-a5067586/"
 layout: "researcher"
 lead: "Southern Cross University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Renaud Joannes\u2010Boyau",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/renaud-joannesboyau-a5067586/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/renaud-joannesboyau-a5067586/",
   "affiliation": {
     "@type": "Organization",
     "name": "Southern Cross University"

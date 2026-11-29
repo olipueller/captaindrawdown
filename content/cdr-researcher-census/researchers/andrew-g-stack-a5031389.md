@@ -1,7 +1,7 @@
 ---
 title: "Andrew G. Stack"
 description: "Andrew G. Stack, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 27 by activity, 101 by citations). 181 publications, h-index 37, 3,929 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/andrew-g-stack-a5031389/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andrew G. Stack",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andrew-g-stack-a5031389/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andrew-g-stack-a5031389/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

@@ -1,7 +1,7 @@
 ---
 title: "Miguel Á. Sánchez-Monedero"
 description: "Miguel Á. Sánchez-Monedero, Centro de Edafología y Biología Aplicada del Segura, Spain. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 486 by activity, 45 by citations; Europe rank 112 by activity, 17 by citations). 167 publications, h-index 57, 16,461 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/miguel-a-sanchez-monedero-a5090060/"
 layout: "researcher"
 lead: "Centro de Edafología y Biología Aplicada del Segura, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Miguel \u00c1. S\u00e1nchez-Monedero",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/miguel-a-sanchez-monedero-a5090060/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/miguel-a-sanchez-monedero-a5090060/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centro de Edafolog\u00eda y Biolog\u00eda Aplicada del Segura"

@@ -1,7 +1,7 @@
 ---
 title: "Davey L. Jones"
 description: "Davey L. Jones, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 76 by activity, 80 by citations; Europe rank 29 by activity, 22 by citations). 1,043 publications, h-index 131, 73,346 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/davey-l-jones-a5064381/"
 layout: "researcher"
 lead: "Bangor University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Davey L. Jones",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/davey-l-jones-a5064381/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/davey-l-jones-a5064381/",
   "affiliation": {
     "@type": "Organization",
     "name": "Bangor University"

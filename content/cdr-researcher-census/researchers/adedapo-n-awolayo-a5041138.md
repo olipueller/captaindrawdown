@@ -1,7 +1,7 @@
 ---
 title: "Adedapo N. Awolayo"
 description: "Adedapo N. Awolayo, McMaster University, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 44 by activity, 53 by citations). 60 publications, h-index 16, 1,089 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/"
 layout: "researcher"
 lead: "McMaster University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Adedapo N. Awolayo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/adedapo-n-awolayo-a5041138/",
   "affiliation": {
     "@type": "Organization",
     "name": "McMaster University"

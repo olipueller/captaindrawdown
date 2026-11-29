@@ -5,9 +5,9 @@ type: "directory"
 description: "Captures fermentation CO2 at a corn ethanol plant in Richardton, North Dakota and stores it in an on-site geological well, selling Puro-certified removal credits."
 url: "/directory/gevo-north-dakota/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Gevo North Dakota: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://gevocarbon.com/"
 company_country: "United States"
 aliases: ["/directory/net-zero-richardton-llc/"]
@@ -16,7 +16,7 @@ aliases: ["/directory/net-zero-richardton-llc/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic fermentation CO2 injected into geological storage counts as durable removal. The ethanol fuel and the food and feed products the plant sells are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2027-06-29 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://gevocarbon.com/" target="_blank" rel="noopener">gevocarbon.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -39,6 +39,7 @@ Gevo North Dakota is Gevo, Inc.'s ethanol plant in Richardton, North Dakota. It 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Name changed from "Net-Zero Richardton LLC" to "Gevo North Dakota"
 - **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://gevocarbon.com/))
 - **2026-11-16:** Classified as BECCS, side business ([source](https://registry.puro.earth/projects/353054))

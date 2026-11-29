@@ -1,7 +1,7 @@
 ---
 title: "Alice Macente"
 description: "Alice Macente, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 55 by activity, 36 by citations). 45 publications, h-index 10, 562 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alice-macente-a5047412/"
 layout: "researcher"
 lead: "University of Leeds, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alice Macente",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alice-macente-a5047412/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alice-macente-a5047412/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Leeds"

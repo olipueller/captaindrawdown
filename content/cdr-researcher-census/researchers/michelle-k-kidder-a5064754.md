@@ -1,7 +1,7 @@
 ---
 title: "Michelle K. Kidder"
 description: "Michelle K. Kidder, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 51 by activity, 151 by citations). 141 publications, h-index 31, 3,536 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Michelle K. Kidder",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

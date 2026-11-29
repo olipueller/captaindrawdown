@@ -1,7 +1,7 @@
 ---
 title: "Paweł Ziółkowski"
 description: "Paweł Ziółkowski, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 11 by activity, 275 by citations; Europe rank 9 by activity, 149 by citations). 146 publications, h-index 24, 1,730 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/"
 layout: "researcher"
 lead: "Gdańsk University of Technology, Poland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pawe\u0142 Zi\u00f3\u0142kowski",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/",
   "affiliation": {
     "@type": "Organization",
     "name": "Gda\u0144sk University of Technology"

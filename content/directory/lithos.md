@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-29</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-07-29 (&quot;The original Frontier AMC has been nothing short of category-defining for CDR. This new …&quot;) and 3 more dated signs.</span> <a href="https://www.linkedin.com/company/lithoscarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-06-12 (registry read 2026-11-16) and 4 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.lithoscarbon.com/" target="_blank" rel="noopener">lithoscarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lithoscarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -45,7 +45,7 @@ Lithos Carbon spreads crushed basalt on cropland in the United States, where it 
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Rock Weathering · 1,602 tCO₂ issued · first issued 2026-05-22 &nbsp;[↗](https://to.isometric.com/prj_1JY1YXDBS1S01Y05)
+- 1 project · Rock Weathering · 1,602 t CO2 issued · first issued 2026-05-22 &nbsp;[↗](https://to.isometric.com/prj_1JY1YXDBS1S01Y05)
 
 **Puro.earth**
 - 3 projects · Enhanced Rock Weathering, 2022 · crediting period 2023-05-25 → 2029-06-12 (active)

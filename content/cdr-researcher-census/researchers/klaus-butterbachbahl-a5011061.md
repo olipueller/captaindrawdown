@@ -1,7 +1,7 @@
 ---
 title: "Klaus Butterbach‐Bahl"
 description: "Klaus Butterbach‐Bahl, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 151 by activity, 31 by citations). 799 publications, h-index 102, 42,279 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/"
 layout: "researcher"
 lead: "Aarhus University, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Klaus Butterbach\u2010Bahl",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aarhus University"

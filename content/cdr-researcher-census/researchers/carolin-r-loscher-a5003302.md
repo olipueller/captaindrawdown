@@ -1,7 +1,7 @@
 ---
 title: "Carolin R. Löscher"
 description: "Carolin R. Löscher, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 286 by activity, 88 by citations; Europe rank 118 by activity, 38 by citations). 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/"
 layout: "researcher"
 lead: "University of Southern Denmark, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carolin R. L\u00f6scher",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Southern Denmark"

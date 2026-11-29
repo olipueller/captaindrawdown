@@ -1,7 +1,7 @@
 ---
 title: "Dominic C.Y. Foo"
 description: "Dominic C.Y. Foo, University of Nottingham - Malaysia Campus, Malaysia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 77 by activity, 216 by citations). 425 publications, h-index 55, 10,263 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dominic-cy-foo-a5054417/"
 layout: "researcher"
 lead: "University of Nottingham - Malaysia Campus, Malaysia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dominic C.Y. Foo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dominic-cy-foo-a5054417/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dominic-cy-foo-a5054417/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Nottingham - Malaysia Campus"

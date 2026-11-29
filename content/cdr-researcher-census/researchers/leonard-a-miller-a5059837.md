@@ -1,7 +1,7 @@
 ---
 title: "Leonard A. Miller"
 description: "Leonard A. Miller. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations). 26 publications, h-index 3, 21 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/leonard-a-miller-a5059837/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Leonard A. Miller",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/leonard-a-miller-a5059837/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/leonard-a-miller-a5059837/",
   "sameAs": [
     "https://orcid.org/0000-0003-3114-3701",
     "https://openalex.org/A5059837266"

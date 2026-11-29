@@ -1,7 +1,7 @@
 ---
 title: "Miguel Portillo‐Estrada"
 description: "Miguel Portillo‐Estrada, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 305 by activity, 86 by citations). 70 publications, h-index 24, 2,090 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Miguel Portillo\u2010Estrada",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

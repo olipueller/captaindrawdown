@@ -1,7 +1,7 @@
 ---
 title: "Kees Jan van Groenigen"
 description: "Kees Jan van Groenigen, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 74 by activity, 32 by citations). 190 publications, h-index 61, 20,052 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/"
 layout: "researcher"
 lead: "University of Exeter, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kees Jan van Groenigen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Exeter"

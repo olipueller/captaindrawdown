@@ -1,7 +1,7 @@
 ---
 title: "Sílvia Poblador"
 description: "Sílvia Poblador, Universitat de Barcelona, Spain. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 157 by activity, 34 by citations; Europe rank 78 by activity, 25 by citations). 66 publications, h-index 14, 857 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/silvia-poblador-a5084556/"
 layout: "researcher"
 lead: "Universitat de Barcelona, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "S\u00edlvia Poblador",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/silvia-poblador-a5084556/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/silvia-poblador-a5084556/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universitat de Barcelona"

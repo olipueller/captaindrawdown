@@ -1,7 +1,7 @@
 ---
 title: "Norhuda Abdul Manaf"
 description: "Norhuda Abdul Manaf, University of Technology Malaysia, Malaysia. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 50 by activity, 1282 by citations). 77 publications, h-index 15, 740 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/"
 layout: "researcher"
 lead: "University of Technology Malaysia, Malaysia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Norhuda Abdul Manaf",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/norhuda-abdul-manaf-a5042262/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Technology Malaysia"

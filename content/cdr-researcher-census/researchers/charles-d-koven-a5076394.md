@@ -1,7 +1,7 @@
 ---
 title: "Charles D. Koven"
 description: "Charles D. Koven, Lawrence Berkeley National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 89 by activity, 447 by citations). 506 publications, h-index 85, 40,854 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/charles-d-koven-a5076394/"
 layout: "researcher"
 lead: "Lawrence Berkeley National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Charles D. Koven",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/charles-d-koven-a5076394/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/charles-d-koven-a5076394/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Berkeley National Laboratory"

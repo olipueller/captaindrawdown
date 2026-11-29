@@ -1,7 +1,7 @@
 ---
 title: "Injy Johnstone"
 description: "Injy Johnstone, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 57 by activity, 253 by citations; Europe rank 37 by activity, 167 by citations). 37 publications, h-index 9, 442 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/injy-johnstone-a5035898/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Injy Johnstone",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/injy-johnstone-a5035898/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/injy-johnstone-a5035898/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

@@ -1,7 +1,7 @@
 ---
 title: "Arthur Vienne"
 description: "Arthur Vienne, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 7 by activity, 14 by citations; Europe rank 5 by activity, 9 by citations). 54 publications"
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/arthur-vienne-a5086565/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Arthur Vienne",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/arthur-vienne-a5086565/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/arthur-vienne-a5086565/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

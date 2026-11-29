@@ -1,7 +1,7 @@
 ---
 title: "Susan E. Hartley"
 description: "Susan E. Hartley, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 430 by activity, 71 by citations; Europe rank 173 by activity, 49 by citations). 253 publications, h-index 69, 17,939 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/susan-e-hartley-a5038577/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Susan E. Hartley",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/susan-e-hartley-a5038577/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/susan-e-hartley-a5038577/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

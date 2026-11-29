@@ -1,7 +1,7 @@
 ---
 title: "Hector Pollitt"
 description: "Hector Pollitt, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 391 by activity, 35 by citations; Europe rank 163 by activity, 26 by citations). 170 publications, h-index 36, 7,131 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hector-pollitt-a5034117/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hector Pollitt",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hector-pollitt-a5034117/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hector-pollitt-a5034117/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Cambridge"

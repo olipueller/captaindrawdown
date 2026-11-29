@@ -1,7 +1,7 @@
 ---
 title: "Faisal W.K. Khudhur"
 description: "Faisal W.K. Khudhur, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 121 by activity, 98 by citations; Europe rank 25 by activity, 35 by citations). 25 publications, h-index 6, 185 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/"
 layout: "researcher"
 lead: "University of Edinburgh, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Faisal W.K. Khudhur",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/faisal-wk-khudhur-a5113985/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Edinburgh"

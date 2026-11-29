@@ -1,7 +1,7 @@
 ---
 title: "Zhuozhen Gan"
 description: "Zhuozhen Gan, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 53 by activity, 47 by citations). 14 publications, h-index 8, 626 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhuozhen Gan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

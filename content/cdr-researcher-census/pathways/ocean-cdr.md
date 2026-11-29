@@ -47,7 +47,7 @@ What the 753 works with an abstract are about, by variant of the method.
 | Alkalinity enhancement | 272 | 36 % |
 | Electrochemical | 70 | 9 % |
 | Macroalgae | 68 | 9 % |
-| Fertilisation | 54 | 7 % |
+| Fertilization | 54 | 7 % |
 | Coastal weathering | 49 | 7 % |
 | Upwelling and downwelling | 29 | 4 % |
 | Several variants | 83 | 11 % |

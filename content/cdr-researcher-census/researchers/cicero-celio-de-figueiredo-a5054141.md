@@ -1,7 +1,7 @@
 ---
 title: "Cícero Célio de Figueiredo"
 description: "Cícero Célio de Figueiredo, Universidade de Brasília, Brazil. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 38 by activity, 1492 by citations). 158 publications, h-index 33, 3,648 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/cicero-celio-de-figueiredo-a5054141/"
 layout: "researcher"
 lead: "Universidade de Brasília, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "C\u00edcero C\u00e9lio de Figueiredo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/cicero-celio-de-figueiredo-a5054141/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/cicero-celio-de-figueiredo-a5054141/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade de Bras\u00edlia"

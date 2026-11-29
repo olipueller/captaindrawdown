@@ -1,7 +1,7 @@
 ---
 title: "Muir Freer"
 description: "Muir Freer, Tyndall Centre for Climate Change Research, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 185 by activity, 25 by citations; Europe rank 110 by activity, 13 by citations). 11 publications, h-index 6, 470 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/muir-freer-a5002652/"
 layout: "researcher"
 lead: "Tyndall Centre for Climate Change Research, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Muir Freer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/muir-freer-a5002652/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/muir-freer-a5002652/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tyndall Centre for Climate Change Research"

@@ -1,7 +1,7 @@
 ---
 title: "Angelo Gurgel"
 description: "Angelo Gurgel, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 14 by citations). 231 publications, h-index 29, 3,629 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/angelo-gurgel-a5086031/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Angelo Gurgel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/angelo-gurgel-a5086031/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/angelo-gurgel-a5086031/",
   "affiliation": {
     "@type": "Organization",
     "name": "Massachusetts Institute of Technology"

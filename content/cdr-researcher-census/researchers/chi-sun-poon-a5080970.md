@@ -1,7 +1,7 @@
 ---
 title: "Chi Sun Poon"
 description: "Chi Sun Poon, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 10 by activity, 80 by citations). 923 publications, h-index 147, 74,364 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/chi-sun-poon-a5080970/"
 layout: "researcher"
 lead: "Hong Kong Polytechnic University, Hong Kong"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chi Sun Poon",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chi-sun-poon-a5080970/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chi-sun-poon-a5080970/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hong Kong Polytechnic University"

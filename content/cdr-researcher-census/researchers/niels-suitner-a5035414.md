@@ -1,7 +1,7 @@
 ---
 title: "Niels Suitner"
 description: "Niels Suitner, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 66 by activity, 38 by citations; Europe rank 31 by activity, 15 by citations). 24 publications, h-index 6 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/niels-suitner-a5035414/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Niels Suitner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/niels-suitner-a5035414/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/niels-suitner-a5035414/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

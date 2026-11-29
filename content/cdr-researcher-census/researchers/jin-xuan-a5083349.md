@@ -1,7 +1,7 @@
 ---
 title: "Jin Xuan"
 description: "Jin Xuan, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 51 by activity, 406 by citations; Europe rank 11 by activity, 101 by citations). 262 publications, h-index 58, 13,190 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jin-xuan-a5083349/"
 layout: "researcher"
 lead: "University of Surrey, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jin Xuan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jin-xuan-a5083349/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jin-xuan-a5083349/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Surrey"

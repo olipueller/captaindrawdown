@@ -1,7 +1,7 @@
 ---
 title: "Nitai Amiel"
 description: "Nitai Amiel, Weizmann Institute of Science, Israel. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 105 by citations). 14 publications, h-index 5, 76 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nitai-amiel-a5062583/"
 layout: "researcher"
 lead: "Weizmann Institute of Science, Israel"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nitai Amiel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nitai-amiel-a5062583/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nitai-amiel-a5062583/",
   "affiliation": {
     "@type": "Organization",
     "name": "Weizmann Institute of Science"

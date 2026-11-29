@@ -1,7 +1,7 @@
 ---
 title: "Mingjing He"
 description: "Mingjing He, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1000 by activity, 64 by citations). 35 publications, h-index 23, 5,231 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mingjing-he-a5068928/"
 layout: "researcher"
 lead: "Hong Kong Polytechnic University, Hong Kong"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mingjing He",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mingjing-he-a5068928/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mingjing-he-a5068928/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hong Kong Polytechnic University"

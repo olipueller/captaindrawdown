@@ -1,7 +1,7 @@
 ---
 title: "Mirjam Perner"
 description: "Mirjam Perner, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 84 by activity, 263 by citations; Europe rank 40 by activity, 92 by citations). 101 publications, h-index 24, 1,630 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mirjam-perner-a5015166/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mirjam Perner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mirjam-perner-a5015166/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mirjam-perner-a5015166/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

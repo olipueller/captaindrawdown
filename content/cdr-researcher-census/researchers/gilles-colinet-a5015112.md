@@ -1,7 +1,7 @@
 ---
 title: "Gilles Colinet"
 description: "Gilles Colinet, University of Liège, Belgium. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 233 by activity, 39 by citations). 476 publications, h-index 33, 3,472 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gilles-colinet-a5015112/"
 layout: "researcher"
 lead: "University of Liège, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gilles Colinet",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gilles-colinet-a5015112/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gilles-colinet-a5015112/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Li\u00e8ge"

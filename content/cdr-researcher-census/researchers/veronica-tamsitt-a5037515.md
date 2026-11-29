@@ -1,7 +1,7 @@
 ---
 title: "Veronica Tamsitt"
 description: "Veronica Tamsitt, University of South Florida St. Petersburg, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 271 by activity, 43 by citations). 69 publications, h-index 19, 1,520 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/"
 layout: "researcher"
 lead: "University of South Florida St. Petersburg, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Veronica Tamsitt",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/veronica-tamsitt-a5037515/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of South Florida St. Petersburg"

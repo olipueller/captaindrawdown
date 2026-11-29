@@ -1,7 +1,7 @@
 ---
 title: "Meijia Jiang"
 description: "Meijia Jiang, Xiamen University, China. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 91 by citations). 5 publications, h-index 4, 342 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/meijia-jiang-a5072765/"
 layout: "researcher"
 lead: "Xiamen University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Meijia Jiang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/meijia-jiang-a5072765/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/meijia-jiang-a5072765/",
   "affiliation": {
     "@type": "Organization",
     "name": "Xiamen University"

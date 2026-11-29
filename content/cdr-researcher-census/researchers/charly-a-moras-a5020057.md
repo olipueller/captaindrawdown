@@ -1,7 +1,7 @@
 ---
 title: "Charly A. Moras"
 description: "Charly A. Moras, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 21 by activity, 37 by citations; Europe rank 10 by activity, 14 by citations). 36 publications, h-index 8, 429 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/charly-a-moras-a5020057/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Charly A. Moras",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/charly-a-moras-a5020057/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/charly-a-moras-a5020057/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

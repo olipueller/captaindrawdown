@@ -45,7 +45,7 @@ Vaulted Deep is a Houston-based company that turns organic waste such as biosoli
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 2 projects · Biomass Injection · 59,083 tCO₂ issued · 13,372 retired · first issued 2023-12-23 &nbsp;[↗](https://to.isometric.com/prj_1HHYZFVGW1S044ZY)
+- 2 projects · Biomass Injection · 59,083 t CO2 issued · 13,372 retired · first issued 2023-12-23 &nbsp;[↗](https://to.isometric.com/prj_1HHYZFVGW1S044ZY)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

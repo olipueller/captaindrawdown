@@ -1,7 +1,7 @@
 ---
 title: "Man Zhang"
 description: "Man Zhang, Research Center of Solar Power & Refrigeration, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 433 by activity, 62 by citations). 4 publications, h-index 4 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/man-zhang-a5053529/"
 layout: "researcher"
 lead: "Research Center of Solar Power & Refrigeration, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Man Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/man-zhang-a5053529/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/man-zhang-a5053529/",
   "affiliation": {
     "@type": "Organization",
     "name": "Research Center of Solar Power & Refrigeration"

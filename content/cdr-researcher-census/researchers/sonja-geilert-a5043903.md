@@ -1,7 +1,7 @@
 ---
 title: "Sonja Geilert"
 description: "Sonja Geilert, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 24 by activity, 14 by citations; Europe rank 12 by activity, 6 by citations). 88 publications, h-index 23, 1,639 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sonja-geilert-a5043903/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sonja Geilert",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sonja-geilert-a5043903/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sonja-geilert-a5043903/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

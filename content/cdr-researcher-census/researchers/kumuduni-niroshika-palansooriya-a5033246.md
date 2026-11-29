@@ -1,7 +1,7 @@
 ---
 title: "Kumuduni Niroshika Palansooriya"
 description: "Kumuduni Niroshika Palansooriya, University of Regina, Canada. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 16 by citations). 54 publications, h-index 30, 8,148 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kumuduni-niroshika-palansooriya-a5033246/"
 layout: "researcher"
 lead: "University of Regina, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kumuduni Niroshika Palansooriya",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kumuduni-niroshika-palansooriya-a5033246/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kumuduni-niroshika-palansooriya-a5033246/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Regina"

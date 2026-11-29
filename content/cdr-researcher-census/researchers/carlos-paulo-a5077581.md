@@ -1,7 +1,7 @@
 ---
 title: "Carlos Paulo"
 description: "Carlos Paulo, Trent University, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 9 by activity, 4 by citations), Enhanced Weathering (worldwide rank 124 by activity, 80 by citations). 60 publications, h-index 17, 874 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/carlos-paulo-a5077581/"
 layout: "researcher"
 lead: "Trent University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carlos Paulo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carlos-paulo-a5077581/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carlos-paulo-a5077581/",
   "affiliation": {
     "@type": "Organization",
     "name": "Trent University"

@@ -1,7 +1,7 @@
 ---
 title: "Jochen Linßen"
 description: "Jochen Linßen, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 39 by activity, 800 by citations). 193 publications, h-index 34, 5,492 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jochen-linen-a5055909/"
 layout: "researcher"
 lead: "Forschungszentrum Jülich, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jochen Lin\u00dfen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jochen-linen-a5055909/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jochen-linen-a5055909/",
   "affiliation": {
     "@type": "Organization",
     "name": "Forschungszentrum J\u00fclich"

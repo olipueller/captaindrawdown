@@ -1,7 +1,7 @@
 ---
 title: "Muhammad Akram"
 description: "Muhammad Akram, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 46 by activity, 126 by citations; Europe rank 33 by activity, 77 by citations). 43 publications, h-index 17, 992 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/muhammad-akram-a5083409/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Muhammad Akram",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/muhammad-akram-a5083409/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/muhammad-akram-a5083409/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

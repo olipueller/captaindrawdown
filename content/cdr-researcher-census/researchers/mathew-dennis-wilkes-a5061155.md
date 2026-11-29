@@ -1,7 +1,7 @@
 ---
 title: "Mathew Dennis Wilkes"
 description: "Mathew Dennis Wilkes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 17 by activity, 846 by citations; Europe rank 14 by activity, 405 by citations). 24 publications, h-index 7, 248 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mathew Dennis Wilkes",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

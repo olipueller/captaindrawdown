@@ -1,7 +1,7 @@
 ---
 title: "Patricia Grasse"
 description: "Patricia Grasse, German Centre for Integrative Biodiversity Research, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 152 by activity, 80 by citations; Europe rank 69 by activity, 32 by citations). 118 publications, h-index 25, 1,796 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/patricia-grasse-a5066845/"
 layout: "researcher"
 lead: "German Centre for Integrative Biodiversity Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Patricia Grasse",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/patricia-grasse-a5066845/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/patricia-grasse-a5066845/",
   "affiliation": {
     "@type": "Organization",
     "name": "German Centre for Integrative Biodiversity Research"

@@ -1,7 +1,7 @@
 ---
 title: "Ayanne de Oliveira Maciel"
 description: "Ayanne de Oliveira Maciel, Luleå University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 28 by activity, 148 by citations). 12 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ayanne-de-oliveira-maciel-a5088560/"
 layout: "researcher"
 lead: "Luleå University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ayanne de Oliveira Maciel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ayanne-de-oliveira-maciel-a5088560/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ayanne-de-oliveira-maciel-a5088560/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lule\u00e5 University of Technology"

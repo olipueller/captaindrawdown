@@ -1,7 +1,7 @@
 ---
 title: "Tongtong Xu"
 description: "Tongtong Xu, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 117 by activity, 82 by citations). 35 publications, h-index 16, 724 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tongtong-xu-a5088061/"
 layout: "researcher"
 lead: "Northwestern Polytechnical University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tongtong Xu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tongtong-xu-a5088061/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tongtong-xu-a5088061/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northwestern Polytechnical University"

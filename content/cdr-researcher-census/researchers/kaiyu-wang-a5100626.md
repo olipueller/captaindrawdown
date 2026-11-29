@@ -1,7 +1,7 @@
 ---
 title: "Kaiyu Wang"
 description: "Kaiyu Wang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 494 by activity, 4 by citations). 62 publications, h-index 18, 2,212 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kaiyu-wang-a5100626/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kaiyu Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kaiyu-wang-a5100626/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kaiyu-wang-a5100626/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chinese Academy of Sciences"

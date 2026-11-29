@@ -1,7 +1,7 @@
 ---
 title: "Xuancan Zhu"
 description: "Xuancan Zhu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 6 by activity, 9 by citations). 67 publications, h-index 30, 4,118 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/xuancan-zhu-a5072713/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xuancan Zhu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xuancan-zhu-a5072713/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xuancan-zhu-a5072713/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

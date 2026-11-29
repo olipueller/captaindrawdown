@@ -1,7 +1,7 @@
 ---
 title: "Ronja Wollnik"
 description: "Ronja Wollnik, Deutsches Biomasseforschungszentrum, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 10 by activity, 1002 by citations; Europe rank 8 by activity, 464 by citations), CDR in general (worldwide rank 32 by activity, 678 by citations; Europe rank 21 by activity, 321 by citations), Biochar (worldwide rank 92 by activity, 4218 by citations; Europe rank 34 by activity, 843 by citations). 39 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ronja-wollnik-a5098773/"
 layout: "researcher"
 lead: "Deutsches Biomasseforschungszentrum, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ronja Wollnik",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ronja-wollnik-a5098773/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ronja-wollnik-a5098773/",
   "affiliation": {
     "@type": "Organization",
     "name": "Deutsches Biomasseforschungszentrum"

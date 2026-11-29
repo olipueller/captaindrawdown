@@ -1,7 +1,7 @@
 ---
 title: "Max Troell"
 description: "Max Troell, Royal Swedish Academy of Sciences, Sweden. CDR Researcher Census top lists (2026-12.2): Ocean CDR (Europe rank 187 by activity, 46 by citations). 209 publications, h-index 79, 42,494 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/max-troell-a5072886/"
 layout: "researcher"
 lead: "Royal Swedish Academy of Sciences, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Max Troell",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/max-troell-a5072886/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/max-troell-a5072886/",
   "affiliation": {
     "@type": "Organization",
     "name": "Royal Swedish Academy of Sciences"

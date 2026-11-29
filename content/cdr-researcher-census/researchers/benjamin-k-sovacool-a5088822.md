@@ -1,7 +1,7 @@
 ---
 title: "Benjamin K. Sovacool"
 description: "Benjamin K. Sovacool, Boston University, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 1 by activity, 1 by citations). 1,071 publications, h-index 144, 78,861 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/"
 layout: "researcher"
 lead: "Boston University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjamin K. Sovacool",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/",
   "affiliation": {
     "@type": "Organization",
     "name": "Boston University"

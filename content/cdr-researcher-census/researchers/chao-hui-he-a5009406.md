@@ -1,7 +1,7 @@
 ---
 title: "Chao Hui He"
 description: "Chao Hui He, Tampere University, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 66 by citations; Europe rank 37 by citations). 221 publications, h-index 45, 8,358 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/chao-hui-he-a5009406/"
 layout: "researcher"
 lead: "Tampere University, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chao Hui He",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chao-hui-he-a5009406/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chao-hui-he-a5009406/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tampere University"

@@ -1,7 +1,7 @@
 ---
 title: "Veronica Furey"
 description: "Veronica Furey, InPlanet, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations; Europe rank 60 by activity, 17 by citations). 3 publications, h-index 3, 114 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/veronica-furey-a5070505/"
 layout: "researcher"
 lead: "InPlanet, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Veronica Furey",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/veronica-furey-a5070505/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/veronica-furey-a5070505/",
   "affiliation": {
     "@type": "Organization",
     "name": "InPlanet"

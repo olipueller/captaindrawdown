@@ -1,7 +1,7 @@
 ---
 title: "Samer Fawzy"
 description: "Samer Fawzy, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 209 by activity, 22 by citations; Europe rank 57 by activity, 6 by citations). 30 publications, h-index 18, 7,655 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/samer-fawzy-a5023515/"
 layout: "researcher"
 lead: "Queen's University Belfast, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Samer Fawzy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/samer-fawzy-a5023515/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/samer-fawzy-a5023515/",
   "affiliation": {
     "@type": "Organization",
     "name": "Queen's University Belfast"

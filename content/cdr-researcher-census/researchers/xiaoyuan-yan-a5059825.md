@@ -1,7 +1,7 @@
 ---
 title: "Xiaoyuan Yan"
 description: "Xiaoyuan Yan, State Key Laboratory of Soil and Sustainable Agriculture, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 107 by activity, 96 by citations). 298 publications, h-index 74, 23,187 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/xiaoyuan-yan-a5059825/"
 layout: "researcher"
 lead: "State Key Laboratory of Soil and Sustainable Agriculture, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xiaoyuan Yan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xiaoyuan-yan-a5059825/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xiaoyuan-yan-a5059825/",
   "affiliation": {
     "@type": "Organization",
     "name": "State Key Laboratory of Soil and Sustainable Agriculture"

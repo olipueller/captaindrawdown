@@ -1,7 +1,7 @@
 ---
 title: "Tiia Luostarinen"
 description: "Tiia Luostarinen, University of Helsinki, Finland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 51 publications, h-index 4, 67 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tiia-luostarinen-a5042465/"
 layout: "researcher"
 lead: "University of Helsinki, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tiia Luostarinen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tiia-luostarinen-a5042465/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tiia-luostarinen-a5042465/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Helsinki"

@@ -1,7 +1,7 @@
 ---
 title: "Tianshu Ge"
 description: "Tianshu Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 12 by activity, 35 by citations). 192 publications, h-index 55, 9,529 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/tianshu-ge-a5063310/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tianshu Ge",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tianshu-ge-a5063310/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tianshu-ge-a5063310/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

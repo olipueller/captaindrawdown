@@ -1,7 +1,7 @@
 ---
 title: "Thomas Jusselme"
 description: "Thomas Jusselme, HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations; Europe rank 15 by citations). 90 publications, h-index 19, 1,138 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/thomas-jusselme-a5065368/"
 layout: "researcher"
 lead: "HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas Jusselme",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-jusselme-a5065368/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-jusselme-a5065368/",
   "affiliation": {
     "@type": "Organization",
     "name": "HES-SO University of Applied Sciences and Arts Western Switzerland"

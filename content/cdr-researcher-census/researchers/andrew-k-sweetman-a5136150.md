@@ -1,7 +1,7 @@
 ---
 title: "Andrew K. Sweetman"
 description: "Andrew K. Sweetman, Scottish Association For Marine Science, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 1 publications, h-index 1, 4 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/"
 layout: "researcher"
 lead: "Scottish Association For Marine Science, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andrew K. Sweetman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/",
   "affiliation": {
     "@type": "Organization",
     "name": "Scottish Association For Marine Science"

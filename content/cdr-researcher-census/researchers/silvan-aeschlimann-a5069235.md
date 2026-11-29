@@ -1,7 +1,7 @@
 ---
 title: "Silvan Aeschlimann"
 description: "Silvan Aeschlimann. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations). 4 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/silvan-aeschlimann-a5069235/"
 layout: "researcher"
 lead: ""
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Silvan Aeschlimann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/silvan-aeschlimann-a5069235/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/silvan-aeschlimann-a5069235/",
   "sameAs": [
     "https://orcid.org/0009-0001-8164-7089",
     "https://openalex.org/A5069235071"

@@ -1,7 +1,7 @@
 ---
 title: "Biqing Zhu"
 description: "Biqing Zhu, Laboratoire des Sciences du Climat et de l'Environnement, France. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 87 publications, h-index 21, 3,135 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/biqing-zhu-a5049041/"
 layout: "researcher"
 lead: "Laboratoire des Sciences du Climat et de l'Environnement, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Biqing Zhu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/biqing-zhu-a5049041/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/biqing-zhu-a5049041/",
   "affiliation": {
     "@type": "Organization",
     "name": "Laboratoire des Sciences du Climat et de l'Environnement"

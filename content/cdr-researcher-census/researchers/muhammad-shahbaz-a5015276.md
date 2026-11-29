@@ -1,7 +1,7 @@
 ---
 title: "Muhammad Shahbaz"
 description: "Muhammad Shahbaz, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 242 by activity, 12 by citations; Europe rank 142 by activity, 10 by citations). 114 publications, h-index 43, 6,976 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/"
 layout: "researcher"
 lead: "Teesside University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Muhammad Shahbaz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/muhammad-shahbaz-a5015276/",
   "affiliation": {
     "@type": "Organization",
     "name": "Teesside University"

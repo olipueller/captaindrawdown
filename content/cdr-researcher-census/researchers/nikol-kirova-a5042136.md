@@ -1,7 +1,7 @@
 ---
 title: "Nikol Kirova"
 description: "Nikol Kirova, Institute for Advanced Architecture of Catalonia, Spain. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 45 by activity, 726 by citations). 10 publications, h-index 3, 11 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nikol-kirova-a5042136/"
 layout: "researcher"
 lead: "Institute for Advanced Architecture of Catalonia, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nikol Kirova",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nikol-kirova-a5042136/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nikol-kirova-a5042136/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institute for Advanced Architecture of Catalonia"

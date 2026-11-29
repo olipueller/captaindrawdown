@@ -1,7 +1,7 @@
 ---
 title: "Lisa Braune"
 description: "Lisa Braune, The Hague University of Applied Sciences, Netherlands. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 47 by citations). 3 publications, h-index 1, 60 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lisa-braune-a5038545/"
 layout: "researcher"
 lead: "The Hague University of Applied Sciences, Netherlands"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lisa Braune",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lisa-braune-a5038545/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lisa-braune-a5038545/",
   "affiliation": {
     "@type": "Organization",
     "name": "The Hague University of Applied Sciences"

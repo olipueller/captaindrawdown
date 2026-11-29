@@ -1,7 +1,7 @@
 ---
 title: "Lucilla Losi"
 description: "Lucilla Losi, Boston University, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 81 by activity, 747 by citations). 30 publications, h-index 6, 183 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lucilla-losi-a5009632/"
 layout: "researcher"
 lead: "Boston University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lucilla Losi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lucilla-losi-a5009632/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lucilla-losi-a5009632/",
   "affiliation": {
     "@type": "Organization",
     "name": "Boston University"

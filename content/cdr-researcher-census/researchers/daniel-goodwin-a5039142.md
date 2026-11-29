@@ -1,7 +1,7 @@
 ---
 title: "Daniel Goodwin"
 description: "Daniel Goodwin, McGovern Institute, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations). 25 publications, h-index 13, 2,453 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/daniel-goodwin-a5039142/"
 layout: "researcher"
 lead: "McGovern Institute, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel Goodwin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-goodwin-a5039142/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-goodwin-a5039142/",
   "affiliation": {
     "@type": "Organization",
     "name": "McGovern Institute"

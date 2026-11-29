@@ -1,7 +1,7 @@
 ---
 title: "Alice Budai"
 description: "Alice Budai, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 188 by activity, 13 by citations; Europe rank 52 by activity, 4 by citations). 42 publications, h-index 17, 2,855 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alice-budai-a5036047/"
 layout: "researcher"
 lead: "Norwegian Institute of Bioeconomy Research, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alice Budai",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alice-budai-a5036047/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alice-budai-a5036047/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian Institute of Bioeconomy Research"

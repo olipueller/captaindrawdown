@@ -1,7 +1,7 @@
 ---
 title: "Helmut Haberl"
 description: "Helmut Haberl, BOKU University, Austria. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 93 by citations). 462 publications, h-index 93, 33,388 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/helmut-haberl-a5080948/"
 layout: "researcher"
 lead: "BOKU University, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Helmut Haberl",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/helmut-haberl-a5080948/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/helmut-haberl-a5080948/",
   "affiliation": {
     "@type": "Organization",
     "name": "BOKU University"

@@ -1,7 +1,7 @@
 ---
 title: "Paul J. Dauenhauer"
 description: "Paul J. Dauenhauer, University of Minnesota, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 29 by citations). 231 publications, h-index 53, 9,737 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/paul-j-dauenhauer-a5003718/"
 layout: "researcher"
 lead: "University of Minnesota, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paul J. Dauenhauer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paul-j-dauenhauer-a5003718/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paul-j-dauenhauer-a5003718/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Minnesota"

@@ -1,7 +1,7 @@
 ---
 title: "Kent O. Kirlikovali"
 description: "Kent O. Kirlikovali, Northwestern University, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 235 by activity, 91 by citations). 248 publications, h-index 48, 8,749 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/"
 layout: "researcher"
 lead: "Northwestern University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kent O. Kirlikovali",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northwestern University"

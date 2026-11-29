@@ -1,7 +1,7 @@
 ---
 title: "Christopher W. Jones"
 description: "Christopher W. Jones, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1 by activity, 1 by citations). 711 publications, h-index 103, 40,339 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christopher-w-jones-a5052807/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christopher W. Jones",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christopher-w-jones-a5052807/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christopher-w-jones-a5052807/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

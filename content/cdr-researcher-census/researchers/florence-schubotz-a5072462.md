@@ -1,7 +1,7 @@
 ---
 title: "Florence Schubotz"
 description: "Florence Schubotz, University of Bremen, Germany. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 199 publications, h-index 31, 3,573 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/florence-schubotz-a5072462/"
 layout: "researcher"
 lead: "University of Bremen, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Florence Schubotz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/florence-schubotz-a5072462/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/florence-schubotz-a5072462/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Bremen"

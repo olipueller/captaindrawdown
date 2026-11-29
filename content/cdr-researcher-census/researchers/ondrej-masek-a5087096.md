@@ -1,7 +1,7 @@
 ---
 title: "Ondřej Mašek"
 description: "Ondřej Mašek, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 5 by activity, 28 by citations; Europe rank 4 by activity, 9 by citations). 254 publications, h-index 67, 15,376 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ondrej-masek-a5087096/"
 layout: "researcher"
 lead: "University of Edinburgh, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ond\u0159ej Ma\u0161ek",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ondrej-masek-a5087096/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ondrej-masek-a5087096/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Edinburgh"

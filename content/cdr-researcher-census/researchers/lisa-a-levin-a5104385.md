@@ -1,7 +1,7 @@
 ---
 title: "Lisa A. Levin"
 description: "Lisa A. Levin, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 56 by activity, 13 by citations), Biomass Burial (worldwide rank 74 by citations). 651 publications, h-index 106, 47,976 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lisa-a-levin-a5104385/"
 layout: "researcher"
 lead: "Scripps Institution of Oceanography, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lisa A. Levin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lisa-a-levin-a5104385/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lisa-a-levin-a5104385/",
   "affiliation": {
     "@type": "Organization",
     "name": "Scripps Institution of Oceanography"

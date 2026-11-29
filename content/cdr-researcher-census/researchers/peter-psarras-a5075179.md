@@ -1,7 +1,7 @@
 ---
 title: "Peter Psarras"
 description: "Peter Psarras, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 93 by activity, 68 by citations). 63 publications, h-index 19, 3,102 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/peter-psarras-a5075179/"
 layout: "researcher"
 lead: "University of Pennsylvania, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Peter Psarras",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/peter-psarras-a5075179/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/peter-psarras-a5075179/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Pennsylvania"

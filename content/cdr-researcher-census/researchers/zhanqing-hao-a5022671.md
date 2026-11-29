@@ -1,7 +1,7 @@
 ---
 title: "Zhanqing Hao"
 description: "Zhanqing Hao, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 173 by activity, 98 by citations). 220 publications, h-index 52, 10,030 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zhanqing-hao-a5022671/"
 layout: "researcher"
 lead: "Northwestern Polytechnical University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhanqing Hao",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhanqing-hao-a5022671/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhanqing-hao-a5022671/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northwestern Polytechnical University"

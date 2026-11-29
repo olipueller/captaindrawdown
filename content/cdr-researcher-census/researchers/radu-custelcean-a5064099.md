@@ -1,7 +1,7 @@
 ---
 title: "Radu Custelcean"
 description: "Radu Custelcean, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 5 by activity, 49 by citations). 446 publications, h-index 48, 9,104 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/radu-custelcean-a5064099/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Radu Custelcean",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/radu-custelcean-a5064099/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/radu-custelcean-a5064099/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

@@ -1,7 +1,7 @@
 ---
 title: "Xianxian Zhang"
 description: "Xianxian Zhang. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 56 by activity, 941 by citations). 133 publications, h-index 22, 1,770 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xianxian-zhang-a5082681/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xianxian Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xianxian-zhang-a5082681/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xianxian-zhang-a5082681/",
   "sameAs": [
     "https://orcid.org/0000-0003-1238-1341",
     "https://openalex.org/A5082681724"

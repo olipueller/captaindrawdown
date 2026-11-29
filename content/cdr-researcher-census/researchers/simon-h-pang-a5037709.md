@@ -1,7 +1,7 @@
 ---
 title: "Simon H. Pang"
 description: "Simon H. Pang, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 4 by activity, 103 by citations). 93 publications, h-index 28, 3,476 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/simon-h-pang-a5037709/"
 layout: "researcher"
 lead: "Lawrence Livermore National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Simon H. Pang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/simon-h-pang-a5037709/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/simon-h-pang-a5037709/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Livermore National Laboratory"

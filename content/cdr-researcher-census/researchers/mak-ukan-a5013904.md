@@ -1,7 +1,7 @@
 ---
 title: "Mak Đukan"
 description: "Mak Đukan, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 39 by activity, 800 by citations). 53 publications, h-index 11, 326 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mak-ukan-a5013904/"
 layout: "researcher"
 lead: "Forschungszentrum Jülich, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mak \u0110ukan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mak-ukan-a5013904/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mak-ukan-a5013904/",
   "affiliation": {
     "@type": "Organization",
     "name": "Forschungszentrum J\u00fclich"

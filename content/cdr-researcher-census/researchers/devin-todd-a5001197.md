@@ -1,7 +1,7 @@
 ---
 title: "Devin Todd"
 description: "Devin Todd, Ocean Networks Canada, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 34 by activity, 448 by citations). 15 publications, h-index 7, 181 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/devin-todd-a5001197/"
 layout: "researcher"
 lead: "Ocean Networks Canada, Canada"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Devin Todd",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/devin-todd-a5001197/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/devin-todd-a5001197/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ocean Networks Canada"

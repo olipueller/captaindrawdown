@@ -1,7 +1,7 @@
 ---
 title: "Ahmed AlNouss"
 description: "Ahmed AlNouss, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 336 by activity, 18 by citations). 98 publications, h-index 28, 2,785 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ahmed AlNouss",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ahmed-alnouss-a5082948/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

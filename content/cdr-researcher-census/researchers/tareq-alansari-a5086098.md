@@ -1,7 +1,7 @@
 ---
 title: "Tareq Al‐Ansari"
 description: "Tareq Al‐Ansari, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 182 by activity, 11 by citations), DAC (worldwide rank 46 by activity, 87 by citations). 417 publications, h-index 65, 15,769 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/tareq-alansari-a5086098/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tareq Al\u2010Ansari",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tareq-alansari-a5086098/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tareq-alansari-a5086098/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

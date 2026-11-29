@@ -1,7 +1,7 @@
 ---
 title: "Quentin Lejeune"
 description: "Quentin Lejeune, Vrije Universiteit Brussel, Belgium. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 132 publications, h-index 25, 2,689 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/quentin-lejeune-a5054677/"
 layout: "researcher"
 lead: "Vrije Universiteit Brussel, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Quentin Lejeune",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/quentin-lejeune-a5054677/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/quentin-lejeune-a5054677/",
   "affiliation": {
     "@type": "Organization",
     "name": "Vrije Universiteit Brussel"

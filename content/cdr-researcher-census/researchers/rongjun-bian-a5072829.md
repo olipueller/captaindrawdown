@@ -1,7 +1,7 @@
 ---
 title: "Rongjun Bian"
 description: "Rongjun Bian, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 11 by activity, 113 by citations). 122 publications, h-index 41, 7,435 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/rongjun-bian-a5072829/"
 layout: "researcher"
 lead: "Nanjing Agricultural University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rongjun Bian",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/rongjun-bian-a5072829/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/rongjun-bian-a5072829/",
   "affiliation": {
     "@type": "Organization",
     "name": "Nanjing Agricultural University"

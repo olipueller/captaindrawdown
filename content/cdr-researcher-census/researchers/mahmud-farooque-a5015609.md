@@ -1,7 +1,7 @@
 ---
 title: "Mahmud Farooque"
 description: "Mahmud Farooque, Arizona State University, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 26 by citations). 31 publications, h-index 12, 1,017 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mahmud-farooque-a5015609/"
 layout: "researcher"
 lead: "Arizona State University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mahmud Farooque",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mahmud-farooque-a5015609/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mahmud-farooque-a5015609/",
   "affiliation": {
     "@type": "Organization",
     "name": "Arizona State University"

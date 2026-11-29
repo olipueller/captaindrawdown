@@ -1,7 +1,7 @@
 ---
 title: "Ruben W. Salvador"
 description: "Ruben W. Salvador, National Tsing Hua University, Taiwan. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 60 by citations). 3 publications, h-index 3, 24 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ruben-w-salvador-a5098910/"
 layout: "researcher"
 lead: "National Tsing Hua University, Taiwan"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ruben W. Salvador",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ruben-w-salvador-a5098910/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ruben-w-salvador-a5098910/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Tsing Hua University"

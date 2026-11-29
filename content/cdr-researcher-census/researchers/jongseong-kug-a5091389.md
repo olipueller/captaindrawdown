@@ -1,7 +1,7 @@
 ---
 title: "Jong‐Seong Kug"
 description: "Jong‐Seong Kug, Seoul National University, South Korea. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 25 by activity, 98 by citations). 543 publications, h-index 65, 22,032 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jongseong-kug-a5091389/"
 layout: "researcher"
 lead: "Seoul National University, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jong\u2010Seong Kug",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jongseong-kug-a5091389/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jongseong-kug-a5091389/",
   "affiliation": {
     "@type": "Organization",
     "name": "Seoul National University"

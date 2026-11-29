@@ -1,7 +1,7 @@
 ---
 title: "Steven A. Banwart"
 description: "Steven A. Banwart, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 113 by activity, 5 by citations; Europe rank 62 by activity, 3 by citations). 281 publications, h-index 70, 15,220 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/steven-a-banwart-a5021505/"
 layout: "researcher"
 lead: "University of Leeds, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Steven A. Banwart",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/steven-a-banwart-a5021505/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/steven-a-banwart-a5021505/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Leeds"

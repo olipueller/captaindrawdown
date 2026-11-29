@@ -1,7 +1,7 @@
 ---
 title: "Yong Sik Ok"
 description: "Yong Sik Ok, Korea University, South Korea. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 118 by activity, 11 by citations). 1,325 publications, h-index 188, 132,336 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yong-sik-ok-a5053298/"
 layout: "researcher"
 lead: "Korea University, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yong Sik Ok",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yong-sik-ok-a5053298/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yong-sik-ok-a5053298/",
   "affiliation": {
     "@type": "Organization",
     "name": "Korea University"

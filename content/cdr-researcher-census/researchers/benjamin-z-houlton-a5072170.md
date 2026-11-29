@@ -1,7 +1,7 @@
 ---
 title: "Benjamin Z. Houlton"
 description: "Benjamin Z. Houlton, Cornell University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 28 by activity, 51 by citations). 178 publications, h-index 46, 14,039 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/"
 layout: "researcher"
 lead: "Cornell University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjamin Z. Houlton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cornell University"

@@ -1,7 +1,7 @@
 ---
 title: "Frederico Ribeiro do Carmo"
 description: "Frederico Ribeiro do Carmo, Universidade Federal Rural do Semi-Árido, Brazil. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 32 by activity, 1756 by citations). 68 publications, h-index 12, 393 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/frederico-ribeiro-do-carmo-a5029577/"
 layout: "researcher"
 lead: "Universidade Federal Rural do Semi-Árido, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Frederico Ribeiro do Carmo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/frederico-ribeiro-do-carmo-a5029577/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/frederico-ribeiro-do-carmo-a5029577/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade Federal Rural do Semi-\u00c1rido"

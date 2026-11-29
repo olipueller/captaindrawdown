@@ -1,7 +1,7 @@
 ---
 title: "James E. Amonette"
 description: "James E. Amonette, Battelle, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1338 by activity, 25 by citations). 194 publications, h-index 54, 18,322 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/james-e-amonette-a5047097/"
 layout: "researcher"
 lead: "Battelle, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "James E. Amonette",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/james-e-amonette-a5047097/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/james-e-amonette-a5047097/",
   "affiliation": {
     "@type": "Organization",
     "name": "Battelle"

@@ -1,7 +1,7 @@
 ---
 title: "Emilia Jankowska"
 description: "Emilia Jankowska. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 70 by activity, 752 by citations). 37 publications, h-index 18, 3,040 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/emilia-jankowska-a5055160/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Emilia Jankowska",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/emilia-jankowska-a5055160/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/emilia-jankowska-a5055160/",
   "sameAs": [
     "https://orcid.org/0000-0002-7969-1400",
     "https://openalex.org/A5055160467"

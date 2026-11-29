@@ -1,7 +1,7 @@
 ---
 title: "Nicole Ferru"
 description: "Nicole Ferru, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 47 by activity, 260 by citations). 7 publications, h-index 5, 167 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nicole-ferru-a5053323/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nicole Ferru",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nicole-ferru-a5053323/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nicole-ferru-a5053323/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

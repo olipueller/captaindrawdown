@@ -1,7 +1,7 @@
 ---
 title: "Nilay Shah"
 description: "Nilay Shah, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 13 by activity, 123 by citations; Europe rank 3 by activity, 38 by citations), BECCS (worldwide rank 14 by activity, 846 by citations; Europe rank 11 by activity, 405 by citations). 779 publications, h-index 94, 45,594 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nilay-shah-a5078158/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nilay Shah",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nilay-shah-a5078158/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nilay-shah-a5078158/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

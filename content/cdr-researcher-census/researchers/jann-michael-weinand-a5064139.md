@@ -1,7 +1,7 @@
 ---
 title: "Jann Michael Weinand"
 description: "Jann Michael Weinand, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 57 by activity, 1288 by citations; Europe rank 12 by activity, 315 by citations). 282 publications, h-index 31, 2,611 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/"
 layout: "researcher"
 lead: "Forschungszentrum Jülich, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jann Michael Weinand",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jann-michael-weinand-a5064139/",
   "affiliation": {
     "@type": "Organization",
     "name": "Forschungszentrum J\u00fclich"

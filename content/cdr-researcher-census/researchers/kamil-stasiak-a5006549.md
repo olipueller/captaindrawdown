@@ -1,7 +1,7 @@
 ---
 title: "Kamil Stasiak"
 description: "Kamil Stasiak, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 43 by activity, 312 by citations; Europe rank 30 by activity, 170 by citations). 18 publications, h-index 8, 217 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kamil-stasiak-a5006549/"
 layout: "researcher"
 lead: "Gdańsk University of Technology, Poland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kamil Stasiak",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kamil-stasiak-a5006549/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kamil-stasiak-a5006549/",
   "affiliation": {
     "@type": "Organization",
     "name": "Gda\u0144sk University of Technology"

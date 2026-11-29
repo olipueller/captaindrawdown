@@ -1,7 +1,7 @@
 ---
 title: "Tania Timmermann"
 description: "Tania Timmermann, Andes Ag, Inc. (United States), United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 77 by activity, 383 by citations). 28 publications, h-index 16, 1,157 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tania-timmermann-a5054841/"
 layout: "researcher"
 lead: "Andes Ag, Inc. (United States), United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tania Timmermann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tania-timmermann-a5054841/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tania-timmermann-a5054841/",
   "affiliation": {
     "@type": "Organization",
     "name": "Andes Ag, Inc. (United States)"

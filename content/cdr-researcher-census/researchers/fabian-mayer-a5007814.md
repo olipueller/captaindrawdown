@@ -1,7 +1,7 @@
 ---
 title: "Fabian Mayer"
 description: "Fabian Mayer, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 40 by citations). 11 publications, h-index 5, 166 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/fabian-mayer-a5007814/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Fabian Mayer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/fabian-mayer-a5007814/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/fabian-mayer-a5007814/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

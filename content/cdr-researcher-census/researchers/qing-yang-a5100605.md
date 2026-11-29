@@ -1,7 +1,7 @@
 ---
 title: "Qing Yang"
 description: "Qing Yang, Harvard University, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 508 by activity, 68 by citations). 166 publications, h-index 47, 6,764 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/qing-yang-a5100605/"
 layout: "researcher"
 lead: "Harvard University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Qing Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/qing-yang-a5100605/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/qing-yang-a5100605/",
   "affiliation": {
     "@type": "Organization",
     "name": "Harvard University"

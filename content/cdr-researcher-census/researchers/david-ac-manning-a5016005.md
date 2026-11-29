@@ -1,7 +1,7 @@
 ---
 title: "David A.C. Manning"
 description: "David A.C. Manning, Newcastle University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 26 by activity, 94 by citations; Europe rank 16 by activity, 61 by citations). 318 publications, h-index 59, 20,381 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-ac-manning-a5016005/"
 layout: "researcher"
 lead: "Newcastle University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David A.C. Manning",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-ac-manning-a5016005/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-ac-manning-a5016005/",
   "affiliation": {
     "@type": "Organization",
     "name": "Newcastle University"

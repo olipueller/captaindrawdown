@@ -1,7 +1,7 @@
 ---
 title: "Zhengang Liu"
 description: "Zhengang Liu, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 849 by activity, 68 by citations). 120 publications, h-index 35, 4,059 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zhengang-liu-a5101703/"
 layout: "researcher"
 lead: "Northwestern Polytechnical University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhengang Liu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhengang-liu-a5101703/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhengang-liu-a5101703/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northwestern Polytechnical University"

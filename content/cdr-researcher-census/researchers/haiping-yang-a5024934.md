@@ -1,7 +1,7 @@
 ---
 title: "Haiping Yang"
 description: "Haiping Yang, State Key Laboratory of Coal Combustion, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 129 by activity, 29 by citations). 571 publications, h-index 90, 38,093 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/haiping-yang-a5024934/"
 layout: "researcher"
 lead: "State Key Laboratory of Coal Combustion, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Haiping Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/haiping-yang-a5024934/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/haiping-yang-a5024934/",
   "affiliation": {
     "@type": "Organization",
     "name": "State Key Laboratory of Coal Combustion"

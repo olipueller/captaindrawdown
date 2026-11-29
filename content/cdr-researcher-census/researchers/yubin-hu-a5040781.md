@@ -1,7 +1,7 @@
 ---
 title: "Yubin Hu"
 description: "Yubin Hu, Shandong University, China. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 58 by activity, 407 by citations). 64 publications, h-index 18, 889 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yubin-hu-a5040781/"
 layout: "researcher"
 lead: "Shandong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yubin Hu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yubin-hu-a5040781/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yubin-hu-a5040781/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University"

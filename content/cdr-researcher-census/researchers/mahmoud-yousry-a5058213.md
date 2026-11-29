@@ -1,7 +1,7 @@
 ---
 title: "Mahmoud Yousry"
 description: "Mahmoud Yousry, Ain Shams University, Egypt. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by citations). 3 publications, h-index 2, 661 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/"
 layout: "researcher"
 lead: "Ain Shams University, Egypt"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mahmoud Yousry",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mahmoud-yousry-a5058213/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ain Shams University"

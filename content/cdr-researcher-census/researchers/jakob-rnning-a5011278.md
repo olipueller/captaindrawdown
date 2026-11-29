@@ -1,7 +1,7 @@
 ---
 title: "Jakob Rønning"
 description: "Jakob Rønning, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 375 by activity, 85 by citations; Europe rank 150 by activity, 36 by citations). 10 publications, h-index 3 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jakob-rnning-a5011278/"
 layout: "researcher"
 lead: "University of Southern Denmark, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jakob R\u00f8nning",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jakob-rnning-a5011278/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jakob-rnning-a5011278/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Southern Denmark"

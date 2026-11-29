@@ -7,7 +7,7 @@ url: "/directory/the-carbon-removers/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "The Carbon Removers: BECCS company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://thecarbonremovers.com/"
 company_linkedin: "https://www.linkedin.com/company/thecarbonremovers/"
 company_country: "United Kingdom"
@@ -33,7 +33,7 @@ company_country: "United Kingdom"
 
 ## About
 
-The Carbon Removers (formerly Carbon Capture Scotland) is a Scottish CDR company founded by brothers Ed and Richard Nimmons, headquartered in Crocketford, Dumfries & Galloway. It captures biogenic CO₂ from whisky distilleries and biogas/biomethane plants using its proprietary Nimmon900 modules, and permanently stores it either via mineralisation in building aggregates or via geological sequestration in the North Sea through Project Greensand Future (operated by INEOS). Credits are certified through Puro.earth and Isometric, with customers including British Airways and NatWest.
+The Carbon Removers (formerly Carbon Capture Scotland) is a Scottish CDR company founded by brothers Ed and Richard Nimmons, headquartered in Crocketford, Dumfries & Galloway. It captures biogenic CO₂ from whisky distilleries and biogas/biomethane plants using its proprietary Nimmon900 modules, and permanently stores it either via mineralization in building aggregates or via geological sequestration in the North Sea through Project Greensand Future (operated by INEOS). Credits are certified through Puro.earth and Isometric, with customers including British Airways and NatWest.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/the-carbon-removers.png" alt="Homepage of The Carbon Removers" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

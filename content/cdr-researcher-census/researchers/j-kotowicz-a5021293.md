@@ -1,7 +1,7 @@
 ---
 title: "J. Kotowicz"
 description: "J. Kotowicz, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 35 by activity, 201 by citations). 216 publications, h-index 31, 2,994 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/j-kotowicz-a5021293/"
 layout: "researcher"
 lead: "Silesian University of Technology, Poland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "J. Kotowicz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/j-kotowicz-a5021293/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/j-kotowicz-a5021293/",
   "affiliation": {
     "@type": "Organization",
     "name": "Silesian University of Technology"

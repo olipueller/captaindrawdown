@@ -1,7 +1,7 @@
 ---
 title: "Ulf Riebesell"
 description: "Ulf Riebesell, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 2 by activity, 3 by citations; Europe rank 1 by activity, 2 by citations). 871 publications, h-index 99, 37,481 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ulf-riebesell-a5005675/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ulf Riebesell",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ulf-riebesell-a5005675/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ulf-riebesell-a5005675/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

@@ -1,7 +1,7 @@
 ---
 title: "Song Guan"
 description: "Song Guan, Jilin Agricultural University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 90 by activity, 1265 by citations). 34 publications, h-index 12, 735 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/song-guan-a5103926/"
 layout: "researcher"
 lead: "Jilin Agricultural University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Song Guan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/song-guan-a5103926/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/song-guan-a5103926/",
   "affiliation": {
     "@type": "Organization",
     "name": "Jilin Agricultural University"

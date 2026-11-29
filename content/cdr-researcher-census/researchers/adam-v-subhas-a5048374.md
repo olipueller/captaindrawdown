@@ -1,7 +1,7 @@
 ---
 title: "Adam V. Subhas"
 description: "Adam V. Subhas, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 9 by activity, 95 by citations). 111 publications, h-index 20, 1,601 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/adam-v-subhas-a5048374/"
 layout: "researcher"
 lead: "Woods Hole Oceanographic Institution, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Adam V. Subhas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/adam-v-subhas-a5048374/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/adam-v-subhas-a5048374/",
   "affiliation": {
     "@type": "Organization",
     "name": "Woods Hole Oceanographic Institution"

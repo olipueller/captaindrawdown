@@ -1,7 +1,7 @@
 ---
 title: "Nikita Hanikel"
 description: "Nikita Hanikel, University of Washington, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 83 by citations). 68 publications, h-index 24, 10,611 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nikita-hanikel-a5062979/"
 layout: "researcher"
 lead: "University of Washington, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nikita Hanikel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nikita-hanikel-a5062979/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nikita-hanikel-a5062979/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Washington"

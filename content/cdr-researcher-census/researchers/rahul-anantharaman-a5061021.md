@@ -1,7 +1,7 @@
 ---
 title: "Rahul Anantharaman"
 description: "Rahul Anantharaman, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 58 by activity, 846 by citations; Europe rank 42 by activity, 405 by citations). 166 publications, h-index 36, 4,734 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/"
 layout: "researcher"
 lead: "SINTEF Energy Research, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rahul Anantharaman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/",
   "affiliation": {
     "@type": "Organization",
     "name": "SINTEF Energy Research"

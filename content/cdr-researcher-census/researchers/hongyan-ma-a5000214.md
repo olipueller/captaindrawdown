@@ -1,7 +1,7 @@
 ---
 title: "Hongyan Ma"
 description: "Hongyan Ma, Missouri University of Science and Technology, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 978 by citations). 217 publications, h-index 58, 10,328 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hongyan-ma-a5000214/"
 layout: "researcher"
 lead: "Missouri University of Science and Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hongyan Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hongyan-ma-a5000214/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hongyan-ma-a5000214/",
   "affiliation": {
     "@type": "Organization",
     "name": "Missouri University of Science and Technology"

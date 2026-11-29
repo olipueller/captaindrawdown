@@ -1,7 +1,7 @@
 ---
 title: "Dror L. Angel"
 description: "Dror L. Angel, University of Haifa, Israel. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 105 by citations). 151 publications, h-index 36, 4,004 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dror-l-angel-a5021596/"
 layout: "researcher"
 lead: "University of Haifa, Israel"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dror L. Angel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dror-l-angel-a5021596/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dror-l-angel-a5021596/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Haifa"

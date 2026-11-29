@@ -1,7 +1,7 @@
 ---
 title: "Mijndert van der Spek"
 description: "Mijndert van der Spek, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 10 by activity, 22 by citations; Europe rank 1 by activity, 4 by citations). 118 publications, h-index 29, 3,745 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mijndert van der Spek",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mijndert-van-der-spek-a5062642/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

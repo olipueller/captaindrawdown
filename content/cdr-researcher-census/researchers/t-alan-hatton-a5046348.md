@@ -1,7 +1,7 @@
 ---
 title: "T. Alan Hatton"
 description: "T. Alan Hatton, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 63 by activity, 42 by citations), Ocean CDR (worldwide rank 64 by activity, 226 by citations). 623 publications, h-index 111, 42,502 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/t-alan-hatton-a5046348/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "T. Alan Hatton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/t-alan-hatton-a5046348/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/t-alan-hatton-a5046348/",
   "affiliation": {
     "@type": "Organization",
     "name": "Massachusetts Institute of Technology"

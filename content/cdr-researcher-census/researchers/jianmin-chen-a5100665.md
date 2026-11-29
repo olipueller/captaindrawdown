@@ -1,7 +1,7 @@
 ---
 title: "Jianmin Chen"
 description: "Jianmin Chen, Fudan University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 277 by activity, 30 by citations). h-index 118, 66,655 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jianmin-chen-a5100665/"
 layout: "researcher"
 lead: "Fudan University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jianmin Chen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jianmin-chen-a5100665/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jianmin-chen-a5100665/",
   "affiliation": {
     "@type": "Organization",
     "name": "Fudan University"

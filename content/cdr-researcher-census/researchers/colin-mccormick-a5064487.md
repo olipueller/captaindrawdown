@@ -1,7 +1,7 @@
 ---
 title: "Colin McCormick"
 description: "Colin McCormick, Georgetown University, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 25 by activity, 17 by citations), DAC (worldwide rank 1542 by activity, 18 by citations). 63 publications, h-index 11, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/colin-mccormick-a5064487/"
 layout: "researcher"
 lead: "Georgetown University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Colin McCormick",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/colin-mccormick-a5064487/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/colin-mccormick-a5064487/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgetown University"

@@ -1,7 +1,7 @@
 ---
 title: "Jiajun Wu"
 description: "Jiajun Wu, City University of Hong Kong, Hong Kong. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 174 by activity, 100 by citations). 23 publications, h-index 7 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jiajun-wu-a5075845/"
 layout: "researcher"
 lead: "City University of Hong Kong, Hong Kong"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jiajun Wu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jiajun-wu-a5075845/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jiajun-wu-a5075845/",
   "affiliation": {
     "@type": "Organization",
     "name": "City University of Hong Kong"

@@ -1,7 +1,7 @@
 ---
 title: "Alicia Karspeck"
 description: "Alicia Karspeck, [C]Worthy, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 79 by activity, 142 by citations). 73 publications, h-index 26, 3,713 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/alicia-karspeck-a5025380/"
 layout: "researcher"
 lead: "[C]Worthy, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alicia Karspeck",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alicia-karspeck-a5025380/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alicia-karspeck-a5025380/",
   "affiliation": {
     "@type": "Organization",
     "name": "[C]Worthy"

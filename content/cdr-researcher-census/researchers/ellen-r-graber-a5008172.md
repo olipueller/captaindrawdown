@@ -1,7 +1,7 @@
 ---
 title: "Ellen R. Gräber"
 description: "Ellen R. Gräber, Agricultural Research Organization, Israel. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 16 by citations). 147 publications, h-index 55, 13,554 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ellen-r-graber-a5008172/"
 layout: "researcher"
 lead: "Agricultural Research Organization, Israel"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ellen R. Gr\u00e4ber",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ellen-r-graber-a5008172/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ellen-r-graber-a5008172/",
   "affiliation": {
     "@type": "Organization",
     "name": "Agricultural Research Organization"

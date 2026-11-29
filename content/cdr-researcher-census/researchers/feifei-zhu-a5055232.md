@@ -1,7 +1,7 @@
 ---
 title: "Feifei Zhu"
 description: "Feifei Zhu, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 68 by activity, 295 by citations). 59 publications, h-index 24, 1,694 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/feifei-zhu-a5055232/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Feifei Zhu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/feifei-zhu-a5055232/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/feifei-zhu-a5055232/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chinese Academy of Sciences"

@@ -1,7 +1,7 @@
 ---
 title: "Philip A.E. Pogge von Strandmann"
 description: "Philip A.E. Pogge von Strandmann, Johannes Gutenberg University Mainz, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 97 by activity, 167 by citations). 257 publications, h-index 53, 9,010 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/philip-ae-pogge-von-strandmann-a5063694/"
 layout: "researcher"
 lead: "Johannes Gutenberg University Mainz, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philip A.E. Pogge von Strandmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philip-ae-pogge-von-strandmann-a5063694/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philip-ae-pogge-von-strandmann-a5063694/",
   "affiliation": {
     "@type": "Organization",
     "name": "Johannes Gutenberg University Mainz"

@@ -1,7 +1,7 @@
 ---
 title: "Robert Miehe"
 description: "Robert Miehe, Fraunhofer Institute for Manufacturing Engineering and Automation, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 78 by activity, 79 by citations; Europe rank 56 by activity, 44 by citations). 176 publications, h-index 22, 1,996 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/robert-miehe-a5070424/"
 layout: "researcher"
 lead: "Fraunhofer Institute for Manufacturing Engineering and Automation, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robert Miehe",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robert-miehe-a5070424/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robert-miehe-a5070424/",
   "affiliation": {
     "@type": "Organization",
     "name": "Fraunhofer Institute for Manufacturing Engineering and Automation"

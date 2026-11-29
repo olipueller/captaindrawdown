@@ -1,7 +1,7 @@
 ---
 title: "Damon Britton"
 description: "Damon Britton, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 146 by activity, 74 by citations). 44 publications, h-index 13, 838 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/damon-britton-a5004968/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Damon Britton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/damon-britton-a5004968/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/damon-britton-a5004968/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"

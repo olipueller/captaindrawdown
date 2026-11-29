@@ -1,7 +1,7 @@
 ---
 title: "Morgan Reed Raven"
 description: "Morgan Reed Raven, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 7 by activity, 48 by citations). 55 publications, h-index 16, 1,025 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Morgan Reed Raven",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/morgan-reed-raven-a5033457/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Santa Barbara"

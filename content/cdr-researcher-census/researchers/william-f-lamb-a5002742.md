@@ -1,7 +1,7 @@
 ---
 title: "William F. Lamb"
 description: "William F. Lamb, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 8 by activity, 19 by citations; Europe rank 6 by activity, 17 by citations). 107 publications, h-index 43, 14,577 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/william-f-lamb-a5002742/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "William F. Lamb",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/william-f-lamb-a5002742/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/william-f-lamb-a5002742/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

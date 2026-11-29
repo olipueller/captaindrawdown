@@ -1,7 +1,7 @@
 ---
 title: "Injun Park"
 description: "Injun Park, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 79 by activity, 1288 by citations). 31 publications, h-index 12, 464 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/injun-park-a5065407/"
 layout: "researcher"
 lead: "Korea Advanced Institute of Science and Technology, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Injun Park",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/injun-park-a5065407/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/injun-park-a5065407/",
   "affiliation": {
     "@type": "Organization",
     "name": "Korea Advanced Institute of Science and Technology"

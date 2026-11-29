@@ -1,7 +1,7 @@
 ---
 title: "Yann Quilcaille"
 description: "Yann Quilcaille, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 301 by activity, 56 by citations). 92 publications, h-index 17, 1,671 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yann-quilcaille-a5088021/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yann Quilcaille",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yann-quilcaille-a5088021/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yann-quilcaille-a5088021/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

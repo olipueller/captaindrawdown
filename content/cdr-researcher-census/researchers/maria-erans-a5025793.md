@@ -1,7 +1,7 @@
 ---
 title: "María Erans"
 description: "María Erans, Universitat de València, Spain. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1507 by activity, 27 by citations; Europe rank 314 by activity, 8 by citations). 43 publications, h-index 16, 1,736 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/maria-erans-a5025793/"
 layout: "researcher"
 lead: "Universitat de València, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mar\u00eda Erans",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-erans-a5025793/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-erans-a5025793/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universitat de Val\u00e8ncia"

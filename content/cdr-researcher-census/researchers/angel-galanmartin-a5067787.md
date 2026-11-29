@@ -1,7 +1,7 @@
 ---
 title: "Ángel Galán‐Martín"
 description: "Ángel Galán‐Martín, Universidad de Jaén, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 50 by activity, 29 by citations; Europe rank 36 by activity, 16 by citations). 81 publications, h-index 29, 2,789 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/angel-galanmartin-a5067787/"
 layout: "researcher"
 lead: "Universidad de Jaén, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "\u00c1ngel Gal\u00e1n\u2010Mart\u00edn",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/angel-galanmartin-a5067787/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/angel-galanmartin-a5067787/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Ja\u00e9n"

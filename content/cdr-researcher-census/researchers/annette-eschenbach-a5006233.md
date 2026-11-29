@@ -1,7 +1,7 @@
 ---
 title: "Annette Eschenbach"
 description: "Annette Eschenbach, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 62 by activity, 2060 by citations; Europe rank 24 by activity, 418 by citations). 138 publications, h-index 19, 1,292 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/annette-eschenbach-a5006233/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Annette Eschenbach",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/annette-eschenbach-a5006233/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/annette-eschenbach-a5006233/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

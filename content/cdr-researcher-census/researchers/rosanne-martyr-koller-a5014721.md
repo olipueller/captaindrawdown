@@ -1,7 +1,7 @@
 ---
 title: "Rosanne Martyr-Koller"
 description: "Rosanne Martyr-Koller, Climate Analytics, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 24 publications, h-index 8, 807 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/rosanne-martyr-koller-a5014721/"
 layout: "researcher"
 lead: "Climate Analytics, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rosanne Martyr-Koller",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/rosanne-martyr-koller-a5014721/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/rosanne-martyr-koller-a5014721/",
   "affiliation": {
     "@type": "Organization",
     "name": "Climate Analytics"

@@ -1,7 +1,7 @@
 ---
 title: "Yasser M. Abdullatif"
 description: "Yasser M. Abdullatif, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 30 by activity, 45 by citations). 23 publications, h-index 11, 1,168 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yasser M. Abdullatif",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yasser-m-abdullatif-a5059366/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

@@ -1,7 +1,7 @@
 ---
 title: "Yali Zhang"
 description: "Yali Zhang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 82 by citations). 23 publications, h-index 11, 560 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yali-zhang-a5100666/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yali Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yali-zhang-a5100666/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yali-zhang-a5100666/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chinese Academy of Sciences"

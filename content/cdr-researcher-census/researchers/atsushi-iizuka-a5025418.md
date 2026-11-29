@@ -1,7 +1,7 @@
 ---
 title: "Atsushi Iizuka"
 description: "Atsushi Iizuka, Tohoku University, Japan. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 87 by activity, 406 by citations). 167 publications, h-index 34, 4,632 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/atsushi-iizuka-a5025418/"
 layout: "researcher"
 lead: "Tohoku University, Japan"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Atsushi Iizuka",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/atsushi-iizuka-a5025418/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/atsushi-iizuka-a5025418/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tohoku University"

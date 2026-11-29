@@ -1,7 +1,7 @@
 ---
 title: "Shaoqin Ruan"
 description: "Shaoqin Ruan, Zhejiang University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1370 by activity, 87 by citations). 112 publications, h-index 38, 5,216 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/"
 layout: "researcher"
 lead: "Zhejiang University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Shaoqin Ruan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/",
   "affiliation": {
     "@type": "Organization",
     "name": "Zhejiang University"

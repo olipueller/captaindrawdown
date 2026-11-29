@@ -1,7 +1,7 @@
 ---
 title: "Manon Berger"
 description: "Manon Berger, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12.2): Ocean CDR (Europe rank 101 by activity, 47 by citations). 20 publications, h-index 6, 174 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/manon-berger-a5040534/"
 layout: "researcher"
 lead: "University of Bern, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Manon Berger",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/manon-berger-a5040534/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/manon-berger-a5040534/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Bern"

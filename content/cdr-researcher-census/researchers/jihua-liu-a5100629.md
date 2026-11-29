@@ -1,7 +1,7 @@
 ---
 title: "Jihua Liu"
 description: "Jihua Liu, Shandong University, China. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 16 by activity, 190 by citations). 183 publications, h-index 34, 5,657 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jihua-liu-a5100629/"
 layout: "researcher"
 lead: "Shandong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jihua Liu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jihua-liu-a5100629/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jihua-liu-a5100629/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University"

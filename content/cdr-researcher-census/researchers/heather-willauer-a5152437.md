@@ -1,7 +1,7 @@
 ---
 title: "Heather Willauer"
 description: "Heather Willauer. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 26 by citations). 1 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/heather-willauer-a5152437/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Heather Willauer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/heather-willauer-a5152437/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/heather-willauer-a5152437/",
   "sameAs": "https://openalex.org/A5152437739"
 }
 </script>

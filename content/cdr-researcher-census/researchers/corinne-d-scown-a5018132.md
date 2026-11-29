@@ -1,7 +1,7 @@
 ---
 title: "Corinne D. Scown"
 description: "Corinne D. Scown, Lawrence Berkeley National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 71 by citations). 181 publications, h-index 47, 6,942 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/corinne-d-scown-a5018132/"
 layout: "researcher"
 lead: "Lawrence Berkeley National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Corinne D. Scown",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/corinne-d-scown-a5018132/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/corinne-d-scown-a5018132/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Berkeley National Laboratory"

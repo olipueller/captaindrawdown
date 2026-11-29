@@ -1,7 +1,7 @@
 ---
 title: "Sina Hoseinpoori"
 description: "Sina Hoseinpoori, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 33 by activity, 394 by citations). 13 publications, h-index 5, 241 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sina Hoseinpoori",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chalmers University of Technology"

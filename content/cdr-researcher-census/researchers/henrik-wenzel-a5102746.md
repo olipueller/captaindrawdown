@@ -1,7 +1,7 @@
 ---
 title: "Henrik Wenzel"
 description: "Henrik Wenzel, Forschungszentrum Jülich, Germany. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 57 by activity, 1288 by citations; Europe rank 12 by activity, 315 by citations). 26 publications, h-index 3, 62 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/henrik-wenzel-a5102746/"
 layout: "researcher"
 lead: "Forschungszentrum Jülich, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Henrik Wenzel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/henrik-wenzel-a5102746/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/henrik-wenzel-a5102746/",
   "affiliation": {
     "@type": "Organization",
     "name": "Forschungszentrum J\u00fclich"

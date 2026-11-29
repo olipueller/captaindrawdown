@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Liquid Trees does research and field building on ocean iron fertilisation and does not yet deliver carbon removal. Its earlier river bioremediation and urban microalgae photobioreactor projects do not store carbon durably.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Liquid Trees does research and field building on ocean iron fertilization and does not yet deliver carbon removal. Its earlier river bioremediation and urban microalgae photobioreactor projects do not store carbon durably.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-29</span> <span class="why">Rests on a post dated 2026-07-29 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.liquidtrees.org/" target="_blank" rel="noopener">liquidtrees.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/liquidtrees/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Liquid Trees is a US-based company that researches ocean iron fertilisation (OIF), the addition of trace iron to high-nutrient, low-chlorophyll ocean waters to stimulate phytoplankton growth and move carbon into the deep ocean. It proposes a Southern Ocean OIF research programme and runs a public research portal on carbon fate, measurement, ecological risks and governance, drawing on past field experiments such as SERIES, SEEDS and EIFEX. Its position is that field research should proceed only once additional net removal, durability, ecological safety and lawful governance can be established.
+Liquid Trees is a US-based company that researches ocean iron fertilization (OIF), the addition of trace iron to high-nutrient, low-chlorophyll ocean waters to stimulate phytoplankton growth and move carbon into the deep ocean. It proposes a Southern Ocean OIF research programme and runs a public research portal on carbon fate, measurement, ecological risks and governance, drawing on past field experiments such as SERIES, SEEDS and EIFEX. Its position is that field research should proceed only once additional net removal, durability, ecological safety and lawful governance can be established.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/liquid-trees.png" alt="Homepage of Liquid Trees" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

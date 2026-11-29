@@ -1,7 +1,7 @@
 ---
 title: "Saumil Chheda"
 description: "Saumil Chheda, University of Minnesota, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 55 by citations). 54 publications, h-index 17, 2,139 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/saumil-chheda-a5038835/"
 layout: "researcher"
 lead: "University of Minnesota, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Saumil Chheda",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/saumil-chheda-a5038835/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/saumil-chheda-a5038835/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Minnesota"

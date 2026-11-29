@@ -1,7 +1,7 @@
 ---
 title: "Hewen Zhou"
 description: "Hewen Zhou, Shandong University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 646 by activity, 65 by citations). 30 publications, h-index 14, 1,342 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hewen-zhou-a5064117/"
 layout: "researcher"
 lead: "Shandong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hewen Zhou",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hewen-zhou-a5064117/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hewen-zhou-a5064117/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University"

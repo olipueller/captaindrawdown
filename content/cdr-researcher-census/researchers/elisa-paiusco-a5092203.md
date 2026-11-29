@@ -1,7 +1,7 @@
 ---
 title: "Elisa Paiusco"
 description: "Elisa Paiusco, University of Twente, Netherlands. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 73 by activity, 1096 by citations). 7 publications, h-index 2, 11 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elisa-paiusco-a5092203/"
 layout: "researcher"
 lead: "University of Twente, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elisa Paiusco",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elisa-paiusco-a5092203/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elisa-paiusco-a5092203/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Twente"

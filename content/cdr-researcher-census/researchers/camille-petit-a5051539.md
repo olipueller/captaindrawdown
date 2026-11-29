@@ -1,7 +1,7 @@
 ---
 title: "Camille Petit"
 description: "Camille Petit, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 29 by activity, 49 by citations). 191 publications, h-index 53, 15,768 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/camille-petit-a5051539/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Camille Petit",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/camille-petit-a5051539/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/camille-petit-a5051539/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

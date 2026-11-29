@@ -1,7 +1,7 @@
 ---
 title: "José Luiz de Medeiros"
 description: "José Luiz de Medeiros, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 31 by activity, 122 by citations). 198 publications, h-index 33, 3,261 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jose-luiz-de-medeiros-a5004811/"
 layout: "researcher"
 lead: "Universidade Federal do Rio de Janeiro, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jos\u00e9 Luiz de Medeiros",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jose-luiz-de-medeiros-a5004811/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jose-luiz-de-medeiros-a5004811/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade Federal do Rio de Janeiro"

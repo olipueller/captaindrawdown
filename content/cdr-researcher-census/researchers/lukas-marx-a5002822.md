@@ -1,7 +1,7 @@
 ---
 title: "Lukas Marx"
 description: "Lukas Marx, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 57 by activity, 161 by citations). 20 publications, h-index 6, 147 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lukas-marx-a5002822/"
 layout: "researcher"
 lead: "Woods Hole Oceanographic Institution, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lukas Marx",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lukas-marx-a5002822/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lukas-marx-a5002822/",
   "affiliation": {
     "@type": "Organization",
     "name": "Woods Hole Oceanographic Institution"

@@ -1,7 +1,7 @@
 ---
 title: "Binoy Sarkar"
 description: "Binoy Sarkar, University of South Australia, Australia. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 78 by citations). 310 publications, h-index 90, 26,731 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/binoy-sarkar-a5083577/"
 layout: "researcher"
 lead: "University of South Australia, Australia"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Binoy Sarkar",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/binoy-sarkar-a5083577/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/binoy-sarkar-a5083577/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of South Australia"

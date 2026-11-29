@@ -1,7 +1,7 @@
 ---
 title: "Bruno Glaser"
 description: "Bruno Glaser, Martin Luther University Halle-Wittenberg, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 3 by activity, 40 by citations; Europe rank 3 by activity, 15 by citations). 463 publications, h-index 82, 30,084 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/bruno-glaser-a5027366/"
 layout: "researcher"
 lead: "Martin Luther University Halle-Wittenberg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Bruno Glaser",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/bruno-glaser-a5027366/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bruno-glaser-a5027366/",
   "affiliation": {
     "@type": "Organization",
     "name": "Martin Luther University Halle-Wittenberg"

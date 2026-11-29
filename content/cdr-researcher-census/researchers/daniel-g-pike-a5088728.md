@@ -1,7 +1,7 @@
 ---
 title: "Daniel G. Pike"
 description: "Daniel G. Pike, NAMMCO – North Atlantic Marine Mammal Commission, Norway. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations; Europe rank 60 by activity, 17 by citations). 32 publications, h-index 14, 607 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/daniel-g-pike-a5088728/"
 layout: "researcher"
 lead: "NAMMCO – North Atlantic Marine Mammal Commission, Norway"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel G. Pike",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-g-pike-a5088728/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-g-pike-a5088728/",
   "affiliation": {
     "@type": "Organization",
     "name": "NAMMCO \u2013 North Atlantic Marine Mammal Commission"

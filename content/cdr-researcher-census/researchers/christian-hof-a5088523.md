@@ -1,7 +1,7 @@
 ---
 title: "Christian Hof"
 description: "Christian Hof, University of Würzburg, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 93 by citations). 116 publications, h-index 41, 8,754 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christian-hof-a5088523/"
 layout: "researcher"
 lead: "University of Würzburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christian Hof",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christian-hof-a5088523/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christian-hof-a5088523/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of W\u00fcrzburg"

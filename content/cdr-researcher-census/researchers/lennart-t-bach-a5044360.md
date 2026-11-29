@@ -1,7 +1,7 @@
 ---
 title: "Lennart T. Bach"
 description: "Lennart T. Bach, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 1 by activity, 1 by citations). 255 publications, h-index 49, 7,360 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lennart-t-bach-a5044360/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lennart T. Bach",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lennart-t-bach-a5044360/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lennart-t-bach-a5044360/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"

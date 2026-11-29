@@ -1,7 +1,7 @@
 ---
 title: "Yakov Kuzyakov"
 description: "Yakov Kuzyakov, Georg-August-Universität Göttingen, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 22 by activity, 4 by citations; Europe rank 13 by activity, 2 by citations). h-index 154, 105,246 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/"
 layout: "researcher"
 lead: "Georg-August-Universität Göttingen, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yakov Kuzyakov",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georg-August-Universit\u00e4t G\u00f6ttingen"

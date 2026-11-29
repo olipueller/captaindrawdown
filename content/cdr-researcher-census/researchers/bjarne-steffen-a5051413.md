@@ -1,7 +1,7 @@
 ---
 title: "Bjarne Steffen"
 description: "Bjarne Steffen, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 45 by activity, 58 by citations). 144 publications, h-index 39, 6,202 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/bjarne-steffen-a5051413/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Bjarne Steffen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/bjarne-steffen-a5051413/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bjarne-steffen-a5051413/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

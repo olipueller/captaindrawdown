@@ -1,7 +1,7 @@
 ---
 title: "Marta Camps Arbestain"
 description: "Marta Camps Arbestain, Massey University, New Zealand. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1180 by activity, 24 by citations). 208 publications, h-index 37, 10,302 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/"
 layout: "researcher"
 lead: "Massey University, New Zealand"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Marta Camps Arbestain",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/",
   "affiliation": {
     "@type": "Organization",
     "name": "Massey University"

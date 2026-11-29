@@ -1,7 +1,7 @@
 ---
 title: "Samantha Eleanor Tanzer"
 description: "Samantha Eleanor Tanzer, Delft University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 95 by activity, 168 by citations). 29 publications, h-index 7, 589 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/samantha-eleanor-tanzer-a5017437/"
 layout: "researcher"
 lead: "Delft University of Technology, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Samantha Eleanor Tanzer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/samantha-eleanor-tanzer-a5017437/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/samantha-eleanor-tanzer-a5017437/",
   "affiliation": {
     "@type": "Organization",
     "name": "Delft University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Otávio Cavalett"
 description: "Otávio Cavalett, Brazilian Center for Research in Energy and Materials, Brazil. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 9 by citations), BECCS (worldwide rank 210 by activity, 49 by citations). 120 publications, h-index 46, 7,023 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/otavio-cavalett-a5024402/"
 layout: "researcher"
 lead: "Brazilian Center for Research in Energy and Materials, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ot\u00e1vio Cavalett",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/otavio-cavalett-a5024402/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/otavio-cavalett-a5024402/",
   "affiliation": {
     "@type": "Organization",
     "name": "Brazilian Center for Research in Energy and Materials"

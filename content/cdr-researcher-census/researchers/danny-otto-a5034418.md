@@ -1,7 +1,7 @@
 ---
 title: "Danny Otto"
 description: "Danny Otto, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 62 by activity, 271 by citations; Europe rank 41 by activity, 176 by citations). 53 publications, h-index 11, 510 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/danny-otto-a5034418/"
 layout: "researcher"
 lead: "Helmholtz Centre for Environmental Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Danny Otto",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/danny-otto-a5034418/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/danny-otto-a5034418/",
   "affiliation": {
     "@type": "Organization",
     "name": "Helmholtz Centre for Environmental Research"

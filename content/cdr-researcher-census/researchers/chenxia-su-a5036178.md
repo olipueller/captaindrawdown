@@ -1,7 +1,7 @@
 ---
 title: "Chenxia Su"
 description: "Chenxia Su, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 88 by activity, 493 by citations). 22 publications, h-index 8, 129 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chenxia-su-a5036178/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chenxia Su",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chenxia-su-a5036178/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chenxia-su-a5036178/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chinese Academy of Sciences"

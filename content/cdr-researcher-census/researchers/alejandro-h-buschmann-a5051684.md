@@ -1,7 +1,7 @@
 ---
 title: "Alejandro H. Buschmann"
 description: "Alejandro H. Buschmann, Universidad de Los Lagos, Chile. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 521 by activity, 78 by citations). 196 publications, h-index 60, 18,575 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/"
 layout: "researcher"
 lead: "Universidad de Los Lagos, Chile"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alejandro H. Buschmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alejandro-h-buschmann-a5051684/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Los Lagos"

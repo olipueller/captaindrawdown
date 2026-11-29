@@ -1,7 +1,7 @@
 ---
 title: "M. van Sint Annaland"
 description: "M. van Sint Annaland, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 234 by activity, 54 by citations; Europe rank 54 by activity, 17 by citations). 550 publications, h-index 72, 20,378 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/"
 layout: "researcher"
 lead: "Eindhoven University of Technology, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "M. van Sint Annaland",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/",
   "affiliation": {
     "@type": "Organization",
     "name": "Eindhoven University of Technology"

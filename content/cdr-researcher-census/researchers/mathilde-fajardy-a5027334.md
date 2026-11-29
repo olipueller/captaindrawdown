@@ -1,7 +1,7 @@
 ---
 title: "Mathilde Fajardy"
 description: "Mathilde Fajardy, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 149 by activity, 5 by citations; Europe rank 98 by activity, 4 by citations). 37 publications, h-index 18, 1,883 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mathilde Fajardy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Cambridge"

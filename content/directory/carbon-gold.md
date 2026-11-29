@@ -7,7 +7,7 @@ url: "/directory/carbon-gold/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Carbon Gold: biochar services, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbongold.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-gold-ltd/"
 company_country: "United Kingdom"
@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbon Gold is a UK-based biochar supplier founded in 2007 and headquartered in Bristol, selling Soil Association-approved biochar-enriched composts, fertilisers and tree-care products to commercial growers, landscapers and (via a 2024 Westland Horticulture partnership) home gardeners. The company is B-Corp certified, holds a Royal Warrant, and positions biochar as a negative-emissions soil amendment.
+Carbon Gold is a UK-based biochar supplier founded in 2007 and headquartered in Bristol, selling Soil Association-approved biochar-enriched composts, fertilizers and tree-care products to commercial growers, landscapers and (via a 2024 Westland Horticulture partnership) home gardeners. The company is B-Corp certified, holds a Royal Warrant, and positions biochar as a negative-emissions soil amendment.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-gold.png" alt="Homepage of Carbon Gold" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

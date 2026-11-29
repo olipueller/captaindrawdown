@@ -1,7 +1,7 @@
 ---
 title: "Abdulaziz A. Alturki"
 description: "Abdulaziz A. Alturki, King Abdulaziz University, Saudi Arabia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 262 by activity, 23 by citations). 27 publications, h-index 9, 447 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/"
 layout: "researcher"
 lead: "King Abdulaziz University, Saudi Arabia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Abdulaziz A. Alturki",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/abdulaziz-a-alturki-a5002659/",
   "affiliation": {
     "@type": "Organization",
     "name": "King Abdulaziz University"

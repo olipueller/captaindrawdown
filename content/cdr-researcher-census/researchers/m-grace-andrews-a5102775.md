@@ -1,7 +1,7 @@
 ---
 title: "M. Grace Andrews"
 description: "M. Grace Andrews. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 41 by activity, 130 by citations). 25 publications, h-index 14, 1,751 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/m-grace-andrews-a5102775/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "M. Grace Andrews",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/m-grace-andrews-a5102775/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/m-grace-andrews-a5102775/",
   "sameAs": [
     "https://orcid.org/0000-0002-2849-1863",
     "https://openalex.org/A5102775076"

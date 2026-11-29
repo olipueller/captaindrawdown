@@ -1,7 +1,7 @@
 ---
 title: "James Anthony Ippolito"
 description: "James Anthony Ippolito, The Ohio State University, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1012 by activity, 16 by citations). 247 publications, h-index 54, 14,288 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/"
 layout: "researcher"
 lead: "The Ohio State University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "James Anthony Ippolito",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/james-anthony-ippolito-a5048558/",
   "affiliation": {
     "@type": "Organization",
     "name": "The Ohio State University"

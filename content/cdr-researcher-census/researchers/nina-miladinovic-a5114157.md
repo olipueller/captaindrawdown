@@ -1,7 +1,7 @@
 ---
 title: "Nina Miladinović"
 description: "Nina Miladinović, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 20 by activity, 559 by citations; Europe rank 5 by activity, 129 by citations). 10 publications, h-index 4, 33 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nina-miladinovic-a5114157/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nina Miladinovi\u0107",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nina-miladinovic-a5114157/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nina-miladinovic-a5114157/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

@@ -1,7 +1,7 @@
 ---
 title: "Emily Theokritoff"
 description: "Emily Theokritoff, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 50 publications, h-index 13, 1,778 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/emily-theokritoff-a5088455/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Emily Theokritoff",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/emily-theokritoff-a5088455/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/emily-theokritoff-a5088455/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

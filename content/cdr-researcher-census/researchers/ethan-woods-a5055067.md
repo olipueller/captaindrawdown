@@ -1,7 +1,7 @@
 ---
 title: "Ethan Woods"
 description: "Ethan Woods, North Carolina State University, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 18 by citations), BECCS (worldwide rank 60 by activity, 253 by citations). 11 publications, h-index 3, 94 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ethan-woods-a5055067/"
 layout: "researcher"
 lead: "North Carolina State University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ethan Woods",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ethan-woods-a5055067/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ethan-woods-a5055067/",
   "affiliation": {
     "@type": "Organization",
     "name": "North Carolina State University"

@@ -1,7 +1,7 @@
 ---
 title: "Herbert T. Schaef"
 description: "Herbert T. Schaef, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 13 by activity, 56 by citations). 241 publications, h-index 49, 9,319 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Herbert T. Schaef",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/",
   "affiliation": {
     "@type": "Organization",
     "name": "Pacific Northwest National Laboratory"

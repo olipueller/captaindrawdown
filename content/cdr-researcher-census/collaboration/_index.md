@@ -117,14 +117,14 @@ This matrix shows co-authorship links between researchers from different CDR met
 <div style="overflow-x:auto;margin:1.5rem 0">
 <table style="border-collapse:collapse;font-size:0.82em;min-width:500px">
 <tr><th style="padding:6px 8px"></th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">Biochar</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">DAC</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">EW</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">BECCS</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">Ocean</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">Mineral.</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">Burial</th>
-<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px">General</th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="Biochar" style="text-decoration:none">Biochar</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="DAC" style="text-decoration:none">DAC</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="Enhanced Weathering" style="text-decoration:none">EW</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="BECCS" style="text-decoration:none">BECCS</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="Ocean CDR" style="text-decoration:none">Ocean</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="Mineralization" style="text-decoration:none">Mineral.</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="Biomass Burial" style="text-decoration:none">Burial</abbr></th>
+<th style="padding:6px 4px;text-align:center;font-size:0.85em;writing-mode:vertical-lr;transform:rotate(180deg);height:80px"><abbr title="CDR in general" style="text-decoration:none">General</abbr></th>
 </tr>
 <tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Biochar</td>
 <td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Biochar ↔ Biochar: 30,923">31k</td>
@@ -146,7 +146,7 @@ This matrix shows co-authorship links between researchers from different CDR met
 <td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="DAC ↔ Biomass Burial: 4">4</td>
 <td style="padding:4px;text-align:center;background:rgb(55,75,155);color:#fff;min-width:50px;font-size:0.85em" title="DAC ↔ CDR in general: 924">924</td>
 </tr>
-<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">EW</td>
+<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Enhanced Weathering</td>
 <td style="padding:4px;text-align:center;background:rgb(104,119,179);color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Biochar: 696">696</td>
 <td style="padding:4px;text-align:center;background:rgb(214,218,234);color:#333;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ DAC: 189">189</td>
 <td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Enhanced Weathering ↔ Enhanced Weathering: 9,365">9.4k</td>
@@ -166,7 +166,7 @@ This matrix shows co-authorship links between researchers from different CDR met
 <td style="padding:4px;text-align:center;background:rgb(245,246,250);color:#333;min-width:50px;font-size:0.85em" title="BECCS ↔ Biomass Burial: 43">43</td>
 <td style="padding:4px;text-align:center;background:rgb(80,97,167);color:#fff;min-width:50px;font-size:0.85em" title="BECCS ↔ CDR in general: 807">807</td>
 </tr>
-<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Ocean</td>
+<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Ocean CDR</td>
 <td style="padding:4px;text-align:center;background:rgb(238,240,246);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Biochar: 77">77</td>
 <td style="padding:4px;text-align:center;background:rgb(163,172,209);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ DAC: 425">425</td>
 <td style="padding:4px;text-align:center;background:rgb(119,132,187);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Enhanced Weathering: 628">628</td>
@@ -176,7 +176,7 @@ This matrix shows co-authorship links between researchers from different CDR met
 <td style="padding:4px;text-align:center;background:rgb(251,251,253);color:#333;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ Biomass Burial: 16">16</td>
 <td style="padding:4px;text-align:center;background:rgb(124,137,189);color:#fff;min-width:50px;font-size:0.85em" title="Ocean CDR ↔ CDR in general: 604">604</td>
 </tr>
-<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Mineral.</td>
+<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Mineralization</td>
 <td style="padding:4px;text-align:center;background:rgb(227,230,241);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Biochar: 125">125</td>
 <td style="padding:4px;text-align:center;background:rgb(190,197,222);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ DAC: 296">296</td>
 <td style="padding:4px;text-align:center;background:rgb(188,195,221);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Enhanced Weathering: 306">306</td>
@@ -186,7 +186,7 @@ This matrix shows co-authorship links between researchers from different CDR met
 <td style="padding:4px;text-align:center;background:rgb(238,239,246);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ Biomass Burial: 78">78</td>
 <td style="padding:4px;text-align:center;background:rgb(247,248,251);color:#333;min-width:50px;font-size:0.85em" title="Mineralization ↔ CDR in general: 35">35</td>
 </tr>
-<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Burial</td>
+<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">Biomass Burial</td>
 <td style="padding:4px;text-align:center;background:rgb(246,247,250);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Biochar: 38">38</td>
 <td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ DAC: 4">4</td>
 <td style="padding:4px;text-align:center;background:rgb(254,254,254);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Enhanced Weathering: 4">4</td>
@@ -196,7 +196,7 @@ This matrix shows co-authorship links between researchers from different CDR met
 <td style="padding:4px;text-align:center;background:#555;color:#fff;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ Biomass Burial: 453">453</td>
 <td style="padding:4px;text-align:center;background:rgb(246,247,250);color:#333;min-width:50px;font-size:0.85em" title="Biomass Burial ↔ CDR in general: 40">40</td>
 </tr>
-<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">General</td>
+<tr><td style="padding:4px 8px;font-weight:600;white-space:nowrap;font-size:0.9em">CDR in general</td>
 <td style="padding:4px;text-align:center;background:rgb(202,207,228);color:#333;min-width:50px;font-size:0.85em" title="CDR in general ↔ Biochar: 244">244</td>
 <td style="padding:4px;text-align:center;background:rgb(55,75,155);color:#fff;min-width:50px;font-size:0.85em" title="CDR in general ↔ DAC: 924">924</td>
 <td style="padding:4px;text-align:center;background:rgb(190,197,222);color:#333;min-width:50px;font-size:0.85em" title="CDR in general ↔ Enhanced Weathering: 297">297</td>

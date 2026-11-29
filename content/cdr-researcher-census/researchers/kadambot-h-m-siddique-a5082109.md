@@ -1,7 +1,7 @@
 ---
 title: "Kadambot H. M. Siddique"
 description: "Kadambot H. M. Siddique, The University of Western Australia, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 27 by activity, 406 by citations). 1,429 publications, h-index 139, 76,253 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/"
 layout: "researcher"
 lead: "The University of Western Australia, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kadambot H. M. Siddique",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Western Australia"

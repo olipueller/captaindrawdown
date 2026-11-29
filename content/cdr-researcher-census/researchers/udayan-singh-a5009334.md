@@ -1,7 +1,7 @@
 ---
 title: "Udayan Singh"
 description: "Udayan Singh, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 26 by citations), Biomass Burial (worldwide rank 60 by citations). 65 publications, h-index 19, 1,076 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/udayan-singh-a5009334/"
 layout: "researcher"
 lead: "Argonne National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Udayan Singh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/udayan-singh-a5009334/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/udayan-singh-a5009334/",
   "affiliation": {
     "@type": "Organization",
     "name": "Argonne National Laboratory"

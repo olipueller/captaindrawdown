@@ -1,7 +1,7 @@
 ---
 title: "María Luz Cayuela"
 description: "María Luz Cayuela, Centro de Edafología y Biología Aplicada del Segura, Spain. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 236 by activity, 3 by citations; Europe rank 65 by activity, 1 by citations). 137 publications, h-index 50, 14,290 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/"
 layout: "researcher"
 lead: "Centro de Edafología y Biología Aplicada del Segura, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mar\u00eda Luz Cayuela",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centro de Edafolog\u00eda y Biolog\u00eda Aplicada del Segura"

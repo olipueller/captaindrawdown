@@ -1,7 +1,7 @@
 ---
 title: "Alberto Almena"
 description: "Alberto Almena, Universidad de Salamanca, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 57 by activity, 7 by citations; Europe rank 41 by activity, 6 by citations). 24 publications, h-index 10, 784 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alberto-almena-a5045274/"
 layout: "researcher"
 lead: "Universidad de Salamanca, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alberto Almena",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alberto-almena-a5045274/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alberto-almena-a5045274/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Salamanca"

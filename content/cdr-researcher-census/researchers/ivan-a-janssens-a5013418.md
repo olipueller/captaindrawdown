@@ -1,7 +1,7 @@
 ---
 title: "Ivan A. Janssens"
 description: "Ivan A. Janssens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 18 by activity, 17 by citations; Europe rank 11 by activity, 12 by citations), BECCS (worldwide rank 458 by activity, 39 by citations; Europe rank 249 by activity, 20 by citations). 725 publications, h-index 123, 76,492 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ivan A. Janssens",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

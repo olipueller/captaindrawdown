@@ -1,7 +1,7 @@
 ---
 title: "Scott C. Doney"
 description: "Scott C. Doney, University of Virginia, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 197 by activity, 5 by citations), CDR in general (worldwide rank 135 by activity, 74 by citations). 660 publications, h-index 134, 84,856 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/scott-c-doney-a5019762/"
 layout: "researcher"
 lead: "University of Virginia, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Scott C. Doney",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/scott-c-doney-a5019762/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/scott-c-doney-a5019762/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Virginia"

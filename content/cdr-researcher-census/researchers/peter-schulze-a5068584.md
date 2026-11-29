@@ -1,7 +1,7 @@
 ---
 title: "Peter Schulze"
 description: "Peter Schulze, Institute for Fire and Desaster Prevention Heyrothsberge, Germany. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 32 by activity, 124 by citations). 207 publications, h-index 19, 1,358 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/peter-schulze-a5068584/"
 layout: "researcher"
 lead: "Institute for Fire and Desaster Prevention Heyrothsberge, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Peter Schulze",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/peter-schulze-a5068584/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/peter-schulze-a5068584/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institute for Fire and Desaster Prevention Heyrothsberge"

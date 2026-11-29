@@ -1,7 +1,7 @@
 ---
 title: "Lufan Li"
 description: "Lufan Li. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 76 by citations). 48 publications, h-index 17, 1,383 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lufan-li-a5011320/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lufan Li",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lufan-li-a5011320/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lufan-li-a5011320/",
   "sameAs": "https://openalex.org/A5011320648"
 }
 </script>

@@ -1,7 +1,7 @@
 ---
 title: "Sabine Fuss"
 description: "Sabine Fuss, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 5 by activity, 7 by citations; Europe rank 4 by activity, 6 by citations). 271 publications, h-index 51, 21,982 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/sabine-fuss-a5011197/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sabine Fuss",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sabine-fuss-a5011197/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sabine-fuss-a5011197/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

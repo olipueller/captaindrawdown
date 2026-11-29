@@ -1,7 +1,7 @@
 ---
 title: "Guanhe Rim"
 description: "Guanhe Rim, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 74 by activity, 13 by citations). 31 publications, h-index 19, 1,466 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/guanhe-rim-a5017072/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Guanhe Rim",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/guanhe-rim-a5017072/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/guanhe-rim-a5017072/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

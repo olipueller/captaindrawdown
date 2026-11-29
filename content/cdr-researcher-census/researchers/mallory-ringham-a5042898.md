@@ -1,7 +1,7 @@
 ---
 title: "Mallory Ringham"
 description: "Mallory Ringham, Stony Brook University, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 15 by activity, 119 by citations). 28 publications, h-index 9, 306 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mallory-ringham-a5042898/"
 layout: "researcher"
 lead: "Stony Brook University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mallory Ringham",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mallory-ringham-a5042898/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mallory-ringham-a5042898/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stony Brook University"

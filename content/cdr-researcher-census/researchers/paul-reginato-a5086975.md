@@ -1,7 +1,7 @@
 ---
 title: "Paul Reginato"
 description: "Paul Reginato, Homeworld Collective. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 178 by activity, 53 by citations). 43 publications, h-index 7, 1,022 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/paul-reginato-a5086975/"
 layout: "researcher"
 lead: "Homeworld Collective"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paul Reginato",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paul-reginato-a5086975/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paul-reginato-a5086975/",
   "affiliation": {
     "@type": "Organization",
     "name": "Homeworld Collective"

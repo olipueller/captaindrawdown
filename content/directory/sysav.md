@@ -7,7 +7,7 @@ url: "/directory/sysav/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Sysav: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.sysav.se"
 company_linkedin: "https://www.linkedin.com/company/sysav/"
 company_country: "Sweden"
@@ -35,7 +35,7 @@ aliases: ["/directory/sydskånes-avfallsaktiebolag-sysav/"]
 
 ## About
 
-Sysav (Sydskånes avfallsaktiebolag) is a municipally owned waste company in southern Skåne, Sweden. It runs recycling centres and waste facilities across the region and a waste-to-energy combined heat and power plant in Malmö, and turns food waste into biogas and biofertiliser. Through a project called SkyZero, it plans to capture CO2 at the Malmö plant by 2030 and store it permanently. The project has a page on the company's website.
+Sysav (Sydskånes avfallsaktiebolag) is a municipally owned waste company in southern Skåne, Sweden. It runs recycling centres and waste facilities across the region and a waste-to-energy combined heat and power plant in Malmö, and turns food waste into biogas and biofertilizer. Through a project called SkyZero, it plans to capture CO2 at the Malmö plant by 2030 and store it permanently. The project has a page on the company's website.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sysav.png" alt="Homepage of Sysav" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

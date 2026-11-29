@@ -1,7 +1,7 @@
 ---
 title: "Corey Myers"
 description: "Corey Myers, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 89 by activity, 837 by citations). 32 publications, h-index 8, 267 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/corey-myers-a5065047/"
 layout: "researcher"
 lead: "Lawrence Livermore National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Corey Myers",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/corey-myers-a5065047/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/corey-myers-a5065047/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Livermore National Laboratory"

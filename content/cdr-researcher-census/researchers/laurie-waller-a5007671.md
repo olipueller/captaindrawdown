@@ -1,7 +1,7 @@
 ---
 title: "Laurie Waller"
 description: "Laurie Waller. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 88 by activity, 434 by citations). 36 publications, h-index 8, 260 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/laurie-waller-a5007671/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Laurie Waller",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/laurie-waller-a5007671/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/laurie-waller-a5007671/",
   "sameAs": [
     "https://orcid.org/0000-0001-8071-4908",
     "https://openalex.org/A5007671586"

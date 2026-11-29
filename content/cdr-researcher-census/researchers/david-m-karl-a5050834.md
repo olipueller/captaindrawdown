@@ -1,7 +1,7 @@
 ---
 title: "David M. Karl"
 description: "David M. Karl, University of Hawaiʻi at Mānoa, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 302 by activity, 23 by citations). 637 publications, h-index 128, 66,060 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-m-karl-a5050834/"
 layout: "researcher"
 lead: "University of Hawaiʻi at Mānoa, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David M. Karl",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-m-karl-a5050834/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-m-karl-a5050834/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Hawai\u02bbi at M\u0101noa"

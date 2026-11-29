@@ -1,7 +1,7 @@
 ---
 title: "Giuseppe Cipolla"
 description: "Giuseppe Cipolla, University of Palermo, Italy. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 209 by activity, 66 by citations; Europe rank 96 by activity, 46 by citations). 65 publications, h-index 11, 614 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/giuseppe-cipolla-a5019374/"
 layout: "researcher"
 lead: "University of Palermo, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Giuseppe Cipolla",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/giuseppe-cipolla-a5019374/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/giuseppe-cipolla-a5019374/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Palermo"

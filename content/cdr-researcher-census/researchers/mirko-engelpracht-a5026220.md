@@ -1,7 +1,7 @@
 ---
 title: "Mirko Engelpracht"
 description: "Mirko Engelpracht, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 25 by activity, 115 by citations). 39 publications, h-index 8, 197 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/"
 layout: "researcher"
 lead: "RWTH Aachen University, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mirko Engelpracht",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/",
   "affiliation": {
     "@type": "Organization",
     "name": "RWTH Aachen University"

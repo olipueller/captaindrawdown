@@ -1,7 +1,7 @@
 ---
 title: "Gianlorenzo Bussetti"
 description: "Gianlorenzo Bussetti, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 43 by activity, 492 by citations; Europe rank 10 by activity, 114 by citations). 245 publications, h-index 28, 2,818 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gianlorenzo-bussetti-a5012213/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gianlorenzo Bussetti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gianlorenzo-bussetti-a5012213/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gianlorenzo-bussetti-a5012213/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

@@ -34,7 +34,7 @@ company_country: "Brazil"
 
 ## About
 
-Circle Carbon is a biochar project developer, owner and operator that is developing industrial-scale pyrolysis plants in Brazil, using sawmill residues as feedstock. Its first Brazilian plant is in the development phase, with a secured site and DeCarbo Engineering as engineering partner, and is designed to produce 20,000 tonnes of biochar per year at full capacity. The biochar is to be sold pure or blended with compost into soil substrates and bio-fertilisers, with carbon removal credits as a further revenue stream. The company ran a demonstration site in Mallorca, Spain from 2018 until its planned closure in 2023, and in November 2026 announced a partnership with Aperam BioEnergia.
+Circle Carbon is a biochar project developer, owner and operator that is developing industrial-scale pyrolysis plants in Brazil, using sawmill residues as feedstock. Its first Brazilian plant is in the development phase, with a secured site and DeCarbo Engineering as engineering partner, and is designed to produce 20,000 tonnes of biochar per year at full capacity. The biochar is to be sold pure or blended with compost into soil substrates and bio-fertilizers, with carbon removal credits as a further revenue stream. The company ran a demonstration site in Mallorca, Spain from 2018 until its planned closure in 2023, and in November 2026 announced a partnership with Aperam BioEnergia.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/circle-carbon.png" alt="Homepage of Circle Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

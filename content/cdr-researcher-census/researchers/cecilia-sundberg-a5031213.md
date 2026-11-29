@@ -1,7 +1,7 @@
 ---
 title: "Cecilia Sundberg"
 description: "Cecilia Sundberg, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 18 by activity, 59 by citations; Europe rank 11 by activity, 18 by citations). 152 publications, h-index 42, 5,284 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/"
 layout: "researcher"
 lead: "Swedish University of Agricultural Sciences, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Cecilia Sundberg",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/",
   "affiliation": {
     "@type": "Organization",
     "name": "Swedish University of Agricultural Sciences"

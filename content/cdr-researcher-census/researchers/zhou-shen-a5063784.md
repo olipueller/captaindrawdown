@@ -1,7 +1,7 @@
 ---
 title: "Zhou Shen"
 description: "Zhou Shen, Shaoxing University, China. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 26 by citations). 27 publications, h-index 12, 406 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zhou-shen-a5063784/"
 layout: "researcher"
 lead: "Shaoxing University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhou Shen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhou-shen-a5063784/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhou-shen-a5063784/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shaoxing University"

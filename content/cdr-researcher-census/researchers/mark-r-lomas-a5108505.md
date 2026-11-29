@@ -1,7 +1,7 @@
 ---
 title: "Mark R. Lomas"
 description: "Mark R. Lomas, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 475 by activity, 47 by citations; Europe rank 188 by activity, 33 by citations). 65 publications, h-index 35, 15,244 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mark-r-lomas-a5108505/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mark R. Lomas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mark-r-lomas-a5108505/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mark-r-lomas-a5108505/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

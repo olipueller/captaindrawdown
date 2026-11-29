@@ -1,7 +1,7 @@
 ---
 title: "Jamie W. McCaughey"
 description: "Jamie W. McCaughey, ETH Zürich, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 66 publications, h-index 16, 1,251 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jamie-w-mccaughey-a5070843/"
 layout: "researcher"
 lead: "ETH Zürich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jamie W. McCaughey",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jamie-w-mccaughey-a5070843/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jamie-w-mccaughey-a5070843/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Z\u00fcrich"

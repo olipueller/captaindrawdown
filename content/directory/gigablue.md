@@ -47,7 +47,7 @@ Founded in 2022, Gigablue develops and deploys a marine carbon removal pathway b
 
 ### The entry
 
-- **2026-11-28:** Method set to Ocean fertilisation ([source](https://www.gigablue.co/))
+- **2026-11-28:** Method set to Ocean fertilization ([source](https://www.gigablue.co/))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.gigablue.co/news/skiesfifty-200kton-carboncredit-announcement-gigablue))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 

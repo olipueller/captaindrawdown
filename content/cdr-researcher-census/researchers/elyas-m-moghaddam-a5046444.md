@@ -1,7 +1,7 @@
 ---
 title: "Elyas M. Moghaddam"
 description: "Elyas M. Moghaddam, Delft University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 66 by citations; Europe rank 37 by citations). 15 publications, h-index 9, 544 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elyas-m-moghaddam-a5046444/"
 layout: "researcher"
 lead: "Delft University of Technology, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elyas M. Moghaddam",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elyas-m-moghaddam-a5046444/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elyas-m-moghaddam-a5046444/",
   "affiliation": {
     "@type": "Organization",
     "name": "Delft University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Seok-In Yun"
 description: "Seok-In Yun, Wonkwang University, South Korea. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 98 by activity, 1756 by citations). 67 publications, h-index 12, 651 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/seok-in-yun-a5058829/"
 layout: "researcher"
 lead: "Wonkwang University, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Seok-In Yun",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/seok-in-yun-a5058829/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/seok-in-yun-a5058829/",
   "affiliation": {
     "@type": "Organization",
     "name": "Wonkwang University"

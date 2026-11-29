@@ -1,7 +1,7 @@
 ---
 title: "Hirdan Katarina de Medeiros Costa"
 description: "Hirdan Katarina de Medeiros Costa, Universidade de São Paulo, Brazil. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 29 by activity, 490 by citations). 58 publications, h-index 7, 961 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hirdan-katarina-de-medeiros-costa-a5070667/"
 layout: "researcher"
 lead: "Universidade de São Paulo, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hirdan Katarina de Medeiros Costa",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hirdan-katarina-de-medeiros-costa-a5070667/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hirdan-katarina-de-medeiros-costa-a5070667/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade de S\u00e3o Paulo"

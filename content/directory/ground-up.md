@@ -7,7 +7,7 @@ url: "/directory/ground-up/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Ground Up: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ground-up.in"
 company_linkedin: "https://www.linkedin.com/company/ground-up-in/"
 company_country: "India"
@@ -34,7 +34,7 @@ company_country: "India"
 
 ## About
 
-Ground Up (Ground Up Ecowaste Private Limited) is an Indian company that builds industrial pyrolysis hubs to turn agricultural crop residues into biochar, which it sells to farmers as biochar-based fertilisers. Its pilot project, Nandani, sits in the sugarcane belt of Kolhapur, Maharashtra. Nandani has issued its first carbon removal credits on the Isometric registry and holds an A rating from Sylvera. In September 2026 the company signed an exclusive deal with Supercritical to scale biochar carbon removal across India.
+Ground Up (Ground Up Ecowaste Private Limited) is an Indian company that builds industrial pyrolysis hubs to turn agricultural crop residues into biochar, which it sells to farmers as biochar-based fertilizers. Its pilot project, Nandani, sits in the sugarcane belt of Kolhapur, Maharashtra. Nandani has issued its first carbon removal credits on the Isometric registry and holds an A rating from Sylvera. In September 2026 the company signed an exclusive deal with Supercritical to scale biochar carbon removal across India.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ground-up.png" alt="Homepage of Ground Up" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,7 +45,7 @@ Ground Up (Ground Up Ecowaste Private Limited) is an Indian company that builds 
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Biochar · 4 tCO₂ issued · first issued 2026-04-17 &nbsp;[↗](https://to.isometric.com/prj_1JWX91R5E1S00PN0)
+- 1 project · Biochar · 4 t CO2 issued · first issued 2026-04-17 &nbsp;[↗](https://to.isometric.com/prj_1JWX91R5E1S00PN0)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

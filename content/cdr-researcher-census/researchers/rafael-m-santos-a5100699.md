@@ -1,7 +1,7 @@
 ---
 title: "Rafael M. Santos"
 description: "Rafael M. Santos, University of Guelph, Canada. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 12 by activity, 60 by citations), Mineralization (worldwide rank 95 by activity, 176 by citations). 218 publications, h-index 40, 6,700 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/rafael-m-santos-a5100699/"
 layout: "researcher"
 lead: "University of Guelph, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rafael M. Santos",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/rafael-m-santos-a5100699/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/rafael-m-santos-a5100699/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Guelph"

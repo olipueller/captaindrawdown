@@ -1,7 +1,7 @@
 ---
 title: "George Victor Brigagão"
 description: "George Victor Brigagão, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 76 by activity, 568 by citations). 25 publications, h-index 14, 559 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/george-victor-brigagao-a5054167/"
 layout: "researcher"
 lead: "Universidade Federal do Rio de Janeiro, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "George Victor Brigag\u00e3o",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/george-victor-brigagao-a5054167/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/george-victor-brigagao-a5054167/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade Federal do Rio de Janeiro"

@@ -2,7 +2,7 @@
 title: "Vault 44.01"
 layout: "single"
 type: "directory"
-description: "Develops near-site CCS projects (Class VI injection wells) at ethanol plants and other industrial emitters, capturing biogenic CO2 from corn fermentation and injecting it into deep saline reservoirs for permanent geologic sequestration."
+description: "Develops and operates near-site CO2 capture, transport and geologic storage projects with ethanol producers and other industrial emitters in North America."
 url: "/directory/vault-4401/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
@@ -13,6 +13,8 @@ company_linkedin: "https://www.linkedin.com/company/vault-44-01/"
 company_country: "Canada"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Storing biogenic CO2 from ethanol fermentation counts as durable carbon removal. Storing CO2 from fossil industrial sources is emissions reduction, not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.vault4401.com/" target="_blank" rel="noopener">vault4401.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/vault-44-01/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ company_country: "Canada"
 
 ## About
 
-Vault 44.01 is a Calgary- and Denver-based CCS project developer, backed by Grey Rock Investment Partners, that partners with ethanol producers and other industrial emitters to capture, transport, and permanently sequester CO2 in deep geologic reservoirs. Their flagship One Carbon Partnership joint venture with Cardinal Ethanol received a final EPA Class VI permit in April 2026 and plans to store up to 450,000 tonnes of CO2 per year. Because corn-fermentation CO2 is biogenic, the storage delivers BECCS-style carbon removal.
+Vault 44.01 develops carbon capture and storage projects with industrial emitters across North America, covering compression, transport, injection and long-term monitoring of CO2 in deep geologic formations. Its current projects capture fermentation CO2 at ethanol plants. One Carbon Partnership, its joint venture with Cardinal Ethanol near Union City, Indiana, received a final EPA Class VI permit in April 2026 and is designed to store up to 450,000 tonnes of CO2 a year. It also has a CO2 transportation and sequestration agreement with Alto Ingredients for its Pekin, Illinois campus, and a US$150 million capital commitment from Grey Rock Investment Partners.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/vault-4401.png" alt="Homepage of Vault 44.01" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

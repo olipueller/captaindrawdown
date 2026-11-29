@@ -1,7 +1,7 @@
 ---
 title: "Philip W. Boyd"
 description: "Philip W. Boyd, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 7 by activity, 4 by citations). 511 publications, h-index 105, 45,717 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/philip-w-boyd-a5091179/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philip W. Boyd",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philip-w-boyd-a5091179/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philip-w-boyd-a5091179/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"

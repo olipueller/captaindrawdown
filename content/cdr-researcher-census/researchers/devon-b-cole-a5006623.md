@@ -1,7 +1,7 @@
 ---
 title: "Devon B. Cole"
 description: "Devon B. Cole. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 60 by activity, 1147 by citations). 51 publications, h-index 23, 2,514 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/devon-b-cole-a5006623/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Devon B. Cole",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/devon-b-cole-a5006623/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/devon-b-cole-a5006623/",
   "sameAs": [
     "https://orcid.org/0000-0002-5669-3817",
     "https://openalex.org/A5006623094"

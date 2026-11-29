@@ -1,7 +1,7 @@
 ---
 title: "Lening Hu"
 description: "Lening Hu, Guangxi Normal University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 14 by activity, 440 by citations). 52 publications, h-index 13, 407 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lening-hu-a5025163/"
 layout: "researcher"
 lead: "Guangxi Normal University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lening Hu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lening-hu-a5025163/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lening-hu-a5025163/",
   "affiliation": {
     "@type": "Organization",
     "name": "Guangxi Normal University"

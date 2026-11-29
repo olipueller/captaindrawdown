@@ -1,7 +1,7 @@
 ---
 title: "Marjorie Morales"
 description: "Marjorie Morales, Luxembourg Institute of Science and Technology, Luxembourg. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 9 by citations; Europe rank 6 by citations). 30 publications, h-index 16, 1,301 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/marjorie-morales-a5103436/"
 layout: "researcher"
 lead: "Luxembourg Institute of Science and Technology, Luxembourg"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Marjorie Morales",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/marjorie-morales-a5103436/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/marjorie-morales-a5103436/",
   "affiliation": {
     "@type": "Organization",
     "name": "Luxembourg Institute of Science and Technology"

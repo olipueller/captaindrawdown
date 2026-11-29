@@ -1,7 +1,7 @@
 ---
 title: "Dominik Keiner"
 description: "Dominik Keiner, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 42 by activity, 78 by citations). 52 publications, h-index 20, 1,989 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/dominik-keiner-a5015267/"
 layout: "researcher"
 lead: "Lappeenranta-Lahti University of Technology, Finland"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dominik Keiner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dominik-keiner-a5015267/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dominik-keiner-a5015267/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lappeenranta-Lahti University of Technology"

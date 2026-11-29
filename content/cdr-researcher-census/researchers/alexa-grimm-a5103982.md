@@ -1,7 +1,7 @@
 ---
 title: "Alexa Grimm"
 description: "Alexa Grimm, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 884 by activity, 40 by citations; Europe rank 188 by activity, 14 by citations). 12 publications, h-index 8, 1,161 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alexa-grimm-a5103982/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alexa Grimm",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alexa-grimm-a5103982/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alexa-grimm-a5103982/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

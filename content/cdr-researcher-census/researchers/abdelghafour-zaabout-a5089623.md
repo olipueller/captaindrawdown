@@ -1,7 +1,7 @@
 ---
 title: "Abdelghafour Zaabout"
 description: "Abdelghafour Zaabout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 26 by activity, 167 by citations), BECCS (worldwide rank 26 by activity, 273 by citations). 104 publications, h-index 24, 2,030 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/"
 layout: "researcher"
 lead: "Université Mohammed VI Polytechnique, Morocco"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Abdelghafour Zaabout",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e9 Mohammed VI Polytechnique"

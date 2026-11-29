@@ -7,7 +7,7 @@ url: "/directory/bigadan/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Bigadan: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bigadan.com/"
 company_linkedin: "https://www.linkedin.com/company/bigadan/"
 company_country: "Denmark"
@@ -36,7 +36,7 @@ aliases: ["/directory/bigadan-as/"]
 
 ## About
 
-Bigadan A/S is a Danish company that develops, builds, owns and operates biogas plants that digest manure and organic residues from farms, cities and industry into biogas, biomethane and fertiliser. Biogenic CO2 separated during biogas production is captured and purified, and is either sold to the food industry and Power-to-X or stored underground, with the stored share sold as carbon removal credits. Through its Bioman subsidiary it won a 2024 Danish NECCS tender to capture and permanently store 25,000 tonnes of biogenic CO2 per year from the Kalundborg Bioenergi plant, which it built with Ørsted to process residues from Novo and Novonesis. The company has a project listed with the Isometric registry.
+Bigadan A/S is a Danish company that develops, builds, owns and operates biogas plants that digest manure and organic residues from farms, cities and industry into biogas, biomethane and fertilizer. Biogenic CO2 separated during biogas production is captured and purified, and is either sold to the food industry and Power-to-X or stored underground, with the stored share sold as carbon removal credits. Through its Bioman subsidiary it won a 2024 Danish NECCS tender to capture and permanently store 25,000 tonnes of biogenic CO2 per year from the Kalundborg Bioenergi plant, which it built with Ørsted to process residues from Novo and Novonesis. The company has a project listed with the Isometric registry.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bigadan.png" alt="Homepage of Bigadan" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

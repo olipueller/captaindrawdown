@@ -1,7 +1,7 @@
 ---
 title: "Olga Beatrice Carcassi"
 description: "Olga Beatrice Carcassi, Columbia University, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 4 by citations). 34 publications, h-index 8, 407 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/"
 layout: "researcher"
 lead: "Columbia University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Olga Beatrice Carcassi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/olga-beatrice-carcassi-a5020135/",
   "affiliation": {
     "@type": "Organization",
     "name": "Columbia University"

@@ -1,7 +1,7 @@
 ---
 title: "Jaime B. Palter"
 description: "Jaime B. Palter, University of Rhode Island, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 302 by activity, 75 by citations). 115 publications, h-index 33, 3,507 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jaime-b-palter-a5056289/"
 layout: "researcher"
 lead: "University of Rhode Island, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jaime B. Palter",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jaime-b-palter-a5056289/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jaime-b-palter-a5056289/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Rhode Island"

@@ -1,7 +1,7 @@
 ---
 title: "Shuai Deng"
 description: "Shuai Deng, Tianjin University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 68 by activity, 332 by citations). 334 publications, h-index 56, 10,531 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/shuai-deng-a5068203/"
 layout: "researcher"
 lead: "Tianjin University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Shuai Deng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/shuai-deng-a5068203/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/shuai-deng-a5068203/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tianjin University"

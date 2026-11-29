@@ -1,7 +1,7 @@
 ---
 title: "H. Damon Matthews"
 description: "H. Damon Matthews, Concordia University, Canada. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 194 by activity, 81 by citations). 257 publications, h-index 58, 18,623 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/h-damon-matthews-a5051571/"
 layout: "researcher"
 lead: "Concordia University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "H. Damon Matthews",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/h-damon-matthews-a5051571/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/h-damon-matthews-a5051571/",
   "affiliation": {
     "@type": "Organization",
     "name": "Concordia University"

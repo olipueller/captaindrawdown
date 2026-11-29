@@ -1,7 +1,7 @@
 ---
 title: "Chunxue Yu"
 description: "Chunxue Yu, Dongguan University of Technology, China. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 82 by citations). 39 publications, h-index 17, 756 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chunxue-yu-a5112423/"
 layout: "researcher"
 lead: "Dongguan University of Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chunxue Yu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chunxue-yu-a5112423/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chunxue-yu-a5112423/",
   "affiliation": {
     "@type": "Organization",
     "name": "Dongguan University of Technology"

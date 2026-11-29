@@ -1,7 +1,7 @@
 ---
 title: "Robbie A. McDonald"
 description: "Robbie A. McDonald, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 42 by activity, 87 by citations). 264 publications, h-index 56, 10,675 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/robbie-a-mcdonald-a5073073/"
 layout: "researcher"
 lead: "University of Exeter, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robbie A. McDonald",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robbie-a-mcdonald-a5073073/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robbie-a-mcdonald-a5073073/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Exeter"

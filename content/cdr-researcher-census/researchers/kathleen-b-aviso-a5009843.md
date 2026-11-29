@@ -1,7 +1,7 @@
 ---
 title: "Kathleen B. Aviso"
 description: "Kathleen B. Aviso, De La Salle University, Philippines. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 30 by activity, 212 by citations), Enhanced Weathering (worldwide rank 66 by activity, 108 by citations), Biochar (worldwide rank 82 by activity, 918 by citations). 355 publications, h-index 44, 6,456 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/"
 layout: "researcher"
 lead: "De La Salle University, Philippines"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kathleen B. Aviso",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kathleen-b-aviso-a5009843/",
   "affiliation": {
     "@type": "Organization",
     "name": "De La Salle University"

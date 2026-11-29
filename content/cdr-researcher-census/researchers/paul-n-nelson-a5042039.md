@@ -1,7 +1,7 @@
 ---
 title: "Paul N. Nelson"
 description: "Paul N. Nelson, James Cook University, Australia. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 129 by activity, 44 by citations). 195 publications, h-index 42, 8,193 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/paul-n-nelson-a5042039/"
 layout: "researcher"
 lead: "James Cook University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paul N. Nelson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paul-n-nelson-a5042039/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paul-n-nelson-a5042039/",
   "affiliation": {
     "@type": "Organization",
     "name": "James Cook University"

@@ -1,7 +1,7 @@
 ---
 title: "Ofélia de Queiroz Fernandes Araújo"
 description: "Ofélia de Queiroz Fernandes Araújo, Universidade Federal do Rio de Janeiro, Brazil. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 31 by activity, 122 by citations). 221 publications, h-index 36, 3,802 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ofelia-de-queiroz-fernandes-araujo-a5005281/"
 layout: "researcher"
 lead: "Universidade Federal do Rio de Janeiro, Brazil"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Of\u00e9lia de Queiroz Fernandes Ara\u00fajo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ofelia-de-queiroz-fernandes-araujo-a5005281/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ofelia-de-queiroz-fernandes-araujo-a5005281/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidade Federal do Rio de Janeiro"

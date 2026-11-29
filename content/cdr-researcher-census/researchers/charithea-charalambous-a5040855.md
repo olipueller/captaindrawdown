@@ -1,7 +1,7 @@
 ---
 title: "Charithea Charalambous"
 description: "Charithea Charalambous, RMI, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 542 by activity, 80 by citations). 39 publications, h-index 13, 1,096 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/charithea-charalambous-a5040855/"
 layout: "researcher"
 lead: "RMI, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Charithea Charalambous",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/charithea-charalambous-a5040855/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/charithea-charalambous-a5040855/",
   "affiliation": {
     "@type": "Organization",
     "name": "RMI"

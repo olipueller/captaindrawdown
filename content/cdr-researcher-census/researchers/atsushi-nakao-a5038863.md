@@ -1,7 +1,7 @@
 ---
 title: "Atsushi Nakao"
 description: "Atsushi Nakao, Kyoto Prefectural University, Japan. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 83 by activity, 437 by citations). 103 publications, h-index 23, 1,416 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/atsushi-nakao-a5038863/"
 layout: "researcher"
 lead: "Kyoto Prefectural University, Japan"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Atsushi Nakao",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/atsushi-nakao-a5038863/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/atsushi-nakao-a5038863/",
   "affiliation": {
     "@type": "Organization",
     "name": "Kyoto Prefectural University"

@@ -1,7 +1,7 @@
 ---
 title: "Arash Ostovar"
 description: "Arash Ostovar, Malek Ashtar University of Technology, Iran. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 94 by citations). 9 publications, h-index 4, 384 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/arash-ostovar-a5019334/"
 layout: "researcher"
 lead: "Malek Ashtar University of Technology, Iran"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Arash Ostovar",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/arash-ostovar-a5019334/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/arash-ostovar-a5019334/",
   "affiliation": {
     "@type": "Organization",
     "name": "Malek Ashtar University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Artem Baklanov"
 description: "Artem Baklanov, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 123 by activity, 90 by citations). 53 publications, h-index 9, 633 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/artem-baklanov-a5010965/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Artem Baklanov",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/artem-baklanov-a5010965/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/artem-baklanov-a5010965/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

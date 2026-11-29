@@ -1,7 +1,7 @@
 ---
 title: "Sergey Paltsev"
 description: "Sergey Paltsev, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 286 by activity, 14 by citations). 381 publications, h-index 60, 12,367 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/sergey-paltsev-a5010348/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sergey Paltsev",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sergey-paltsev-a5010348/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sergey-paltsev-a5010348/",
   "affiliation": {
     "@type": "Organization",
     "name": "Massachusetts Institute of Technology"

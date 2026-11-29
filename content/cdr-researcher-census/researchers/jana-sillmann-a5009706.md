@@ -1,7 +1,7 @@
 ---
 title: "Jana Sillmann"
 description: "Jana Sillmann, CICERO, Norway. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 247 publications, h-index 62, 17,637 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jana-sillmann-a5009706/"
 layout: "researcher"
 lead: "CICERO, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jana Sillmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jana-sillmann-a5009706/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jana-sillmann-a5009706/",
   "affiliation": {
     "@type": "Organization",
     "name": "CICERO"

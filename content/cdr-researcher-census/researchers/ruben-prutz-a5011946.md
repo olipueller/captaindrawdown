@@ -1,7 +1,7 @@
 ---
 title: "Ruben Prütz"
 description: "Ruben Prütz, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 36 by activity, 26 by citations; Europe rank 24 by activity, 21 by citations). 44 publications, h-index 8 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ruben-prutz-a5011946/"
 layout: "researcher"
 lead: "Leibniz Association, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ruben Pr\u00fctz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ruben-prutz-a5011946/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ruben-prutz-a5011946/",
   "affiliation": {
     "@type": "Organization",
     "name": "Leibniz Association"

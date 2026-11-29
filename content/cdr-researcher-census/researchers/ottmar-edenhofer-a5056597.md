@@ -1,7 +1,7 @@
 ---
 title: "Ottmar Edenhofer"
 description: "Ottmar Edenhofer, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 27 by activity, 46 by citations; Europe rank 18 by activity, 37 by citations). 620 publications, h-index 81, 31,943 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ottmar Edenhofer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

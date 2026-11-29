@@ -1,7 +1,7 @@
 ---
 title: "Nashaat N. Nassar"
 description: "Nashaat N. Nassar, University of Calgary, Canada. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 889 by activity, 81 by citations). 185 publications, h-index 50, 8,228 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/"
 layout: "researcher"
 lead: "University of Calgary, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nashaat N. Nassar",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nashaat-n-nassar-a5009532/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Calgary"

@@ -1,7 +1,7 @@
 ---
 title: "Tianqiong Ma"
 description: "Tianqiong Ma, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 503 by activity, 29 by citations). 56 publications, h-index 19, 4,410 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/tianqiong-ma-a5025902/"
 layout: "researcher"
 lead: "King Abdulaziz City for Science and Technology, Saudi Arabia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tianqiong Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tianqiong-ma-a5025902/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tianqiong-ma-a5025902/",
   "affiliation": {
     "@type": "Organization",
     "name": "King Abdulaziz City for Science and Technology"

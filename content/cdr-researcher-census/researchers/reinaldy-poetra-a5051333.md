@@ -1,7 +1,7 @@
 ---
 title: "Reinaldy Poetra"
 description: "Reinaldy Poetra, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 24 by activity, 129 by citations; Europe rank 15 by activity, 76 by citations). 28 publications, h-index 6 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/reinaldy-poetra-a5051333/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Reinaldy Poetra",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/reinaldy-poetra-a5051333/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/reinaldy-poetra-a5051333/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

@@ -7,7 +7,9 @@ pathway_name: "Enhanced Weathering"
 hideMeta: true
 ---
 
-{{< chart "pathways/enhanced-weathering-works-per-year" >}}
+{{< chart "pathways/enhanced-weathering-over-time" >}}
+
+<p class="cd-links cd-behind">The history behind each line: <a href="/cdr-researcher-census/pathways/enhanced-weathering/">papers per year and by kind</a> · <a href="/data/researchers/enhanced-weathering/">the researchers and their top lists</a> · <a href="/directory/history/">founding years and status of the companies</a></p>
 
 <ul class="cd-keys">
 <li><b>151 works</b> appeared in 2025, 8.9 times the 17 of 2020. <a href="#chart-enhanced-weathering-works-per-year">chart →</a></li>
@@ -45,11 +47,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 682</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-020-2448-9" rel="noopener">Potential for large-scale CO2 removal via enhanced rock weathering with croplands</a></span><span class="v"><b>897</b> citations</span><span class="m">David J. Beerling … Steven A. Banwart (21 authors) · 2020 · Nature</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1002/rog.20004" rel="noopener">Enhanced chemical weathering as a geoengineering strategy to reduce atmospheric carbon dioxide, supply nutrients, and mitigate ocean acidification</a></span><span class="v"><b>881</b> citations</span><span class="m">Jens Hartmann … Jürgen Scheffran (8 authors) · 2013 · Reviews of Geophysics</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/s41477-018-0108-y" rel="noopener">Farming with crops and rocks to address global climate, food and soil security</a></span><span class="v"><b>605</b> citations</span><span class="m">David J. Beerling … James E. Hansen (16 authors) · 2018 · Nature Plants</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1073/pnas.1000545107" rel="noopener">Geoengineering potential of artificially enhanced silicate weathering of olivine</a></span><span class="v"><b>454</b> citations</span><span class="m">Peter Köhler, Jens Hartmann, Dieter Wolf‐Gladrow · 2010 · Proceedings of the National Academy of Sciences</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aaa9c4" rel="noopener">Potential and costs of carbon dioxide removal by enhanced weathering of rocks</a></span><span class="v"><b>451</b> citations</span><span class="m">Jessica Strefler … Jens Hartmann (5 authors) · 2018 · Environmental Research Letters</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-020-2448-9" rel="noopener">Potential for large-scale CO2 removal via enhanced rock weathering with croplands</a></span><span class="v"><b>897</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a> … <a href="/cdr-researcher-census/researchers/steven-a-banwart-a5021505/">Steven A. Banwart</a> (21 authors) · 2020 · Nature</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1002/rog.20004" rel="noopener">Enhanced chemical weathering as a geoengineering strategy to reduce atmospheric carbon dioxide, supply nutrients, and mitigate ocean acidification</a></span><span class="v"><b>881</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a> … Jürgen Scheffran (8 authors) · 2013 · Reviews of Geophysics</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/s41477-018-0108-y" rel="noopener">Farming with crops and rocks to address global climate, food and soil security</a></span><span class="v"><b>605</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a> … James E. Hansen (16 authors) · 2018 · Nature Plants</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1073/pnas.1000545107" rel="noopener">Geoengineering potential of artificially enhanced silicate weathering of olivine</a></span><span class="v"><b>454</b> citations</span><span class="m">Peter Köhler, <a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a>, Dieter Wolf‐Gladrow · 2010 · Proceedings of the National Academy of Sciences</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aaa9c4" rel="noopener">Potential and costs of carbon dioxide removal by enhanced weathering of rocks</a></span><span class="v"><b>451</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/jessica-strefler-a5056511/">Jessica Strefler</a> … <a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a> (5 authors) · 2018 · Environmental Research Letters</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=enhanced-weathering">Search all 682 works →</a> · <a href="/papers/start-here/#enhanced-weathering">Ten works to start with →</a></p>

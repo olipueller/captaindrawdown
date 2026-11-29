@@ -1,7 +1,7 @@
 ---
 title: "Katie Chong"
 description: "Katie Chong, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 375 by activity, 10 by citations; Europe rank 209 by activity, 9 by citations). 93 publications, h-index 17, 1,317 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/katie-chong-a5068103/"
 layout: "researcher"
 lead: "Aston University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Katie Chong",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/katie-chong-a5068103/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/katie-chong-a5068103/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aston University"

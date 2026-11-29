@@ -1,7 +1,7 @@
 ---
 title: "Adam Subhas"
 description: "Adam Subhas. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 26 by citations). 2 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/adam-subhas-a5126282/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Adam Subhas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/adam-subhas-a5126282/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/adam-subhas-a5126282/",
   "sameAs": "https://openalex.org/A5126282170"
 }
 </script>

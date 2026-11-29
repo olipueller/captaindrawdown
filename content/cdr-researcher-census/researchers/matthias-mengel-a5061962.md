@@ -1,7 +1,7 @@
 ---
 title: "Matthias Mengel"
 description: "Matthias Mengel, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 435 by activity, 44 by citations; Europe rank 227 by activity, 35 by citations). 165 publications, h-index 36, 8,846 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/matthias-mengel-a5061962/"
 layout: "researcher"
 lead: "Leibniz Association, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthias Mengel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthias-mengel-a5061962/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthias-mengel-a5061962/",
   "affiliation": {
     "@type": "Organization",
     "name": "Leibniz Association"

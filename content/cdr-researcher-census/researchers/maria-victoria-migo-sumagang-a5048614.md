@@ -1,7 +1,7 @@
 ---
 title: "Maria Victoria Migo-Sumagang"
 description: "Maria Victoria Migo-Sumagang, University of the Philippines Los Baños, Philippines. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 25 by activity, 212 by citations). 52 publications, h-index 10, 517 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/maria-victoria-migo-sumagang-a5048614/"
 layout: "researcher"
 lead: "University of the Philippines Los Baños, Philippines"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maria Victoria Migo-Sumagang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-victoria-migo-sumagang-a5048614/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-victoria-migo-sumagang-a5048614/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of the Philippines Los Ba\u00f1os"

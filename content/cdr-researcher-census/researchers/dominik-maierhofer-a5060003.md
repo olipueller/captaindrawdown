@@ -1,7 +1,7 @@
 ---
 title: "Dominik Maierhofer"
 description: "Dominik Maierhofer, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 5 by activity, 136 by citations; Europe rank 1 by activity, 49 by citations). 26 publications, h-index 8, 344 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/"
 layout: "researcher"
 lead: "Graz University of Technology, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dominik Maierhofer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/",
   "affiliation": {
     "@type": "Organization",
     "name": "Graz University of Technology"

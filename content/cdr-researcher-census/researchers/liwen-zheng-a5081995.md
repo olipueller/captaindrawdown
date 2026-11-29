@@ -1,7 +1,7 @@
 ---
 title: "Liwen Zheng"
 description: "Liwen Zheng, Shandong University, China. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 87 by activity, 543 by citations). 43 publications, h-index 10, 429 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/liwen-zheng-a5081995/"
 layout: "researcher"
 lead: "Shandong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Liwen Zheng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/liwen-zheng-a5081995/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/liwen-zheng-a5081995/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University"

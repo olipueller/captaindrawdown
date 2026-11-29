@@ -1,7 +1,7 @@
 ---
 title: "Federico Viganò"
 description: "Federico Viganò, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 62 by activity, 922 by citations; Europe rank 45 by activity, 442 by citations). 43 publications, h-index 11, 656 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/federico-vigano-a5050500/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Federico Vigan\u00f2",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/federico-vigano-a5050500/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/federico-vigano-a5050500/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

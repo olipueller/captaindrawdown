@@ -1,7 +1,7 @@
 ---
 title: "Amirhossein Filsouf"
 description: "Amirhossein Filsouf, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 67 by activity, 1034 by citations). 14 publications, h-index 4, 66 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/"
 layout: "researcher"
 lead: "Instituto de Carboquímica, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Amirhossein Filsouf",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/",
   "affiliation": {
     "@type": "Organization",
     "name": "Instituto de Carboqu\u00edmica"

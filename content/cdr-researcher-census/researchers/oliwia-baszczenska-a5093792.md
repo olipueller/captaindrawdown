@@ -1,7 +1,7 @@
 ---
 title: "Oliwia Baszczeńska"
 description: "Oliwia Baszczeńska, Silesian University of Technology, Poland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 35 by activity, 209 by citations). 16 publications, h-index 6, 141 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/oliwia-baszczenska-a5093792/"
 layout: "researcher"
 lead: "Silesian University of Technology, Poland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Oliwia Baszcze\u0144ska",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/oliwia-baszczenska-a5093792/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/oliwia-baszczenska-a5093792/",
   "affiliation": {
     "@type": "Organization",
     "name": "Silesian University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Kerryn Brent"
 description: "Kerryn Brent, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 75 by activity, 186 by citations). 57 publications, h-index 10, 385 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kerryn-brent-a5025199/"
 layout: "researcher"
 lead: "Commonwealth Scientific and Industrial Research Organisation, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kerryn Brent",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kerryn-brent-a5025199/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kerryn-brent-a5025199/",
   "affiliation": {
     "@type": "Organization",
     "name": "Commonwealth Scientific and Industrial Research Organisation"

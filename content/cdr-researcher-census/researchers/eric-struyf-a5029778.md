@@ -1,7 +1,7 @@
 ---
 title: "Eric Struyf"
 description: "Eric Struyf, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 135 by activity, 44 by citations; Europe rank 69 by activity, 32 by citations). 168 publications, h-index 40, 5,558 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/eric-struyf-a5029778/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Eric Struyf",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/eric-struyf-a5029778/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/eric-struyf-a5029778/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

@@ -1,7 +1,7 @@
 ---
 title: "Carolina Font-Palma"
 description: "Carolina Font-Palma, University of Hull, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 235 by activity, 86 by citations; Europe rank 55 by activity, 26 by citations). 55 publications, h-index 19, 2,162 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/carolina-font-palma-a5026211/"
 layout: "researcher"
 lead: "University of Hull, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carolina Font-Palma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carolina-font-palma-a5026211/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carolina-font-palma-a5026211/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Hull"

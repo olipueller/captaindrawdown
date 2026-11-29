@@ -1,7 +1,7 @@
 ---
 title: "Matthew G. Boebinger"
 description: "Matthew G. Boebinger, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 27 by activity, 101 by citations). 104 publications, h-index 21, 1,802 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/matthew-g-boebinger-a5088080/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthew G. Boebinger",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthew-g-boebinger-a5088080/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthew-g-boebinger-a5088080/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

@@ -1,7 +1,7 @@
 ---
 title: "Alix Vidal"
 description: "Alix Vidal, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 84 by activity, 259 by citations; Europe rank 46 by activity, 121 by citations). 93 publications, h-index 19, 2,056 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alix-vidal-a5059677/"
 layout: "researcher"
 lead: "Wageningen University & Research, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alix Vidal",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alix-vidal-a5059677/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alix-vidal-a5059677/",
   "affiliation": {
     "@type": "Organization",
     "name": "Wageningen University & Research"

@@ -1,7 +1,7 @@
 ---
 title: "Ahmed Sodiq"
 description: "Ahmed Sodiq, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 139 by activity, 48 by citations). 31 publications, h-index 17, 3,052 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ahmed Sodiq",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ahmed-sodiq-a5005608/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

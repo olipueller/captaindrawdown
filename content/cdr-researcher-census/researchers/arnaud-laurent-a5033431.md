@@ -1,7 +1,7 @@
 ---
 title: "Arnaud Laurent"
 description: "Arnaud Laurent, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 85 by activity, 146 by citations). 60 publications, h-index 19, 1,442 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/arnaud-laurent-a5033431/"
 layout: "researcher"
 lead: "Dalhousie University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Arnaud Laurent",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/arnaud-laurent-a5033431/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/arnaud-laurent-a5033431/",
   "affiliation": {
     "@type": "Organization",
     "name": "Dalhousie University"

@@ -1,7 +1,7 @@
 ---
 title: "Claudia Labianca"
 description: "Claudia Labianca, The Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 285 by activity, 90 by citations). 38 publications, h-index 17, 1,363 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/claudia-labianca-a5077531/"
 layout: "researcher"
 lead: "The Hong Kong Polytechnic University, Hong Kong"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Claudia Labianca",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/claudia-labianca-a5077531/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/claudia-labianca-a5077531/",
   "affiliation": {
     "@type": "Organization",
     "name": "The Hong Kong Polytechnic University"

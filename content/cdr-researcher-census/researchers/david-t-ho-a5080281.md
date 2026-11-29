@@ -1,7 +1,7 @@
 ---
 title: "David T. Ho"
 description: "David T. Ho, University of Hawaiʻi at Mānoa, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 10 by activity, 16 by citations), CDR in general (worldwide rank 44 by activity, 108 by citations). 154 publications, h-index 40, 5,513 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-t-ho-a5080281/"
 layout: "researcher"
 lead: "University of Hawaiʻi at Mānoa, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David T. Ho",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-t-ho-a5080281/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-t-ho-a5080281/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Hawai\u02bbi at M\u0101noa"

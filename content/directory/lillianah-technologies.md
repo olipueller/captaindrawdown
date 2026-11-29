@@ -46,7 +46,7 @@ Lillianah Technologies is a Houston-based company that grows selected diatom var
 ### The entry
 
 - **2026-11-28:** Listed as side business: No named project or registry entry in the text read; the website describes self-manufactured photobioreactors and buoy dissolved-oxygen monitoring, and offers carbon purchases on its 'Buy … ([source](https://www.lillianah.com/buy-carbon-contact))
-- **2026-11-28:** Method set to Ocean fertilisation ([source](https://www.lillianah.com/))
+- **2026-11-28:** Method set to Ocean fertilization ([source](https://www.lillianah.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.lillianah.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))

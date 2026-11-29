@@ -1,7 +1,7 @@
 ---
 title: "Daniela Thrän"
 description: "Daniela Thrän, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 5 by activity, 586 by citations; Europe rank 4 by activity, 282 by citations), CDR in general (worldwide rank 39 by activity, 102 by citations; Europe rank 27 by activity, 77 by citations). 473 publications, h-index 52, 8,895 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/daniela-thran-a5012569/"
 layout: "researcher"
 lead: "Helmholtz Centre for Environmental Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniela Thr\u00e4n",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniela-thran-a5012569/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniela-thran-a5012569/",
   "affiliation": {
     "@type": "Organization",
     "name": "Helmholtz Centre for Environmental Research"

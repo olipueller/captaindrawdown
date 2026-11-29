@@ -1,7 +1,7 @@
 ---
 title: "Manon T. Duret"
 description: "Manon T. Duret, University of Chicago, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 41 by activity, 799 by citations). 15 publications, h-index 7, 288 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/manon-t-duret-a5089768/"
 layout: "researcher"
 lead: "University of Chicago, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Manon T. Duret",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/manon-t-duret-a5089768/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/manon-t-duret-a5089768/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Chicago"

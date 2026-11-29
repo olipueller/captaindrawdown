@@ -1,7 +1,7 @@
 ---
 title: "Tariq Ahmed"
 description: "Tariq Ahmed, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 37 by citations). 44 publications, h-index 14, 905 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tariq-ahmed-a5059615/"
 layout: "researcher"
 lead: "Teesside University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tariq Ahmed",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tariq-ahmed-a5059615/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tariq-ahmed-a5059615/",
   "affiliation": {
     "@type": "Organization",
     "name": "Teesside University"

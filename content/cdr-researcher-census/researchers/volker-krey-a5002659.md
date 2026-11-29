@@ -1,7 +1,7 @@
 ---
 title: "Volker Krey"
 description: "Volker Krey, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 96 by activity, 266 by citations). 388 publications, h-index 73, 40,856 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/volker-krey-a5002659/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Volker Krey",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/volker-krey-a5002659/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/volker-krey-a5002659/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

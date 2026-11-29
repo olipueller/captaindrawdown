@@ -1,7 +1,7 @@
 ---
 title: "Raymond R. Tan"
 description: "Raymond R. Tan, De La Salle University, Philippines. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 23 by activity, 118 by citations), Enhanced Weathering (worldwide rank 50 by activity, 105 by citations), Biochar (worldwide rank 60 by activity, 918 by citations). 642 publications, h-index 68, 19,771 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/raymond-r-tan-a5016388/"
 layout: "researcher"
 lead: "De La Salle University, Philippines"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Raymond R. Tan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/raymond-r-tan-a5016388/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/raymond-r-tan-a5016388/",
   "affiliation": {
     "@type": "Organization",
     "name": "De La Salle University"

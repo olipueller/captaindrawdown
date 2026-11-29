@@ -1,7 +1,7 @@
 ---
 title: "Jet Rijnders"
 description: "Jet Rijnders, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 22 by activity, 37 by citations; Europe rank 14 by activity, 28 by citations). 34 publications, h-index 10, 451 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jet-rijnders-a5052294/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jet Rijnders",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jet-rijnders-a5052294/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jet-rijnders-a5052294/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

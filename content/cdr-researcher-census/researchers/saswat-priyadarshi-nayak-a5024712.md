@@ -1,7 +1,7 @@
 ---
 title: "Saswat Priyadarshi Nayak"
 description: "Saswat Priyadarshi Nayak, University of California Riverside, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 74 by citations). 8 publications, h-index 4, 434 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/saswat-priyadarshi-nayak-a5024712/"
 layout: "researcher"
 lead: "University of California Riverside, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Saswat Priyadarshi Nayak",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/saswat-priyadarshi-nayak-a5024712/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/saswat-priyadarshi-nayak-a5024712/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California Riverside"

@@ -1,7 +1,7 @@
 ---
 title: "Carol Morris"
 description: "Carol Morris, University of Nottingham, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 49 by activity, 1242 by citations; Europe rank 23 by activity, 250 by citations). 101 publications, h-index 34, 6,017 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/carol-morris-a5102821/"
 layout: "researcher"
 lead: "University of Nottingham, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carol Morris",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carol-morris-a5102821/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carol-morris-a5102821/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Nottingham"

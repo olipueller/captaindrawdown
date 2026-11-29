@@ -1,7 +1,7 @@
 ---
 title: "Laura Boicenco"
 description: "Laura Boicenco, Institutul Naţional de Cercetare Dezvoltare Marină Grigore Antipa, Romania. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 99 publications, h-index 15, 828 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/laura-boicenco-a5045455/"
 layout: "researcher"
 lead: "Institutul Naţional de Cercetare Dezvoltare Marină Grigore Antipa, Romania"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Laura Boicenco",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/laura-boicenco-a5045455/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/laura-boicenco-a5045455/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institutul Na\u0163ional de Cercetare Dezvoltare Marin\u0103 Grigore Antipa"

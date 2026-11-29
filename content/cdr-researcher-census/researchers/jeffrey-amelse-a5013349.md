@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey Amelse"
 description: "Jeffrey Amelse, University of Aveiro, Portugal. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 24 by activity, 85 by citations; Europe rank 10 by activity, 15 by citations). 35 publications, h-index 11, 733 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/"
 layout: "researcher"
 lead: "University of Aveiro, Portugal"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jeffrey Amelse",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jeffrey-amelse-a5013349/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Aveiro"

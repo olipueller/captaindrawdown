@@ -1,7 +1,7 @@
 ---
 title: "Johannes Meyer zu Drewer"
 description: "Johannes Meyer zu Drewer, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 13 by activity, 1696 by citations; Europe rank 8 by activity, 328 by citations), Enhanced Weathering (worldwide rank 20 by activity, 368 by citations; Europe rank 12 by activity, 158 by citations). 20 publications, h-index 4, 65 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/"
 layout: "researcher"
 lead: "Ithaka Institute for Carbon Strategies, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Johannes Meyer zu Drewer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ithaka Institute for Carbon Strategies"

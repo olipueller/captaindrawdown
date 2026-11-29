@@ -1,7 +1,7 @@
 ---
 title: "Neha Mehta"
 description: "Neha Mehta, University of Birmingham, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 49 by citations). 69 publications, h-index 20, 3,512 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/neha-mehta-a5026278/"
 layout: "researcher"
 lead: "University of Birmingham, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Neha Mehta",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/neha-mehta-a5026278/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/neha-mehta-a5026278/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Birmingham"

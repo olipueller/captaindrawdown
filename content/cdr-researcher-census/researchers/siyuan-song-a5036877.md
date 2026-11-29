@@ -1,7 +1,7 @@
 ---
 title: "Siyuan Song"
 description: "Siyuan Song, Brown University, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 46 by citations). 58 publications, h-index 16, 1,198 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/siyuan-song-a5036877/"
 layout: "researcher"
 lead: "Brown University, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Siyuan Song",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/siyuan-song-a5036877/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/siyuan-song-a5036877/",
   "affiliation": {
     "@type": "Organization",
     "name": "Brown University"

@@ -91,7 +91,7 @@ A work gets one to three pathways. A work on two pathways counts for both.
 | Biochar | Char and the persistence of its carbon in soil or materials |
 | Enhanced weathering | Rock or alkaline minerals spread on land; alkalinity added to inland waters: rivers, wastewater treatment plants, pit lakes |
 | Mineralization | Carbonation of rock, tailings, slag or concrete outside the soil, as part of a removal process |
-| Ocean CDR | Only what goes directly into the sea: alkalinity enhancement, minerals such as olivine in the open ocean, on beaches or in coastal waters, electrochemistry, fertilisation, macroalgae sinking ([test](#storage-time)) |
+| Ocean CDR | Only what goes directly into the sea: alkalinity enhancement, minerals such as olivine in the open ocean, on beaches or in coastal waters, electrochemistry, fertilization, macroalgae sinking ([test](#storage-time)) |
 | Biomass burial | Biomass or bio-oil stored without burning: buried or injected underground, sunk in the deep sea, or bound in long-lived materials such as buildings |
 | CDR in general | Removal across methods: comparisons, portfolios, policy, markets, verification, perception |
 
@@ -177,6 +177,8 @@ Years that are over still grow: 2024 held 1,239 works twelve months after its cu
 ## Charts and their pictures {#charts-and-their-pictures}
 
 The bar and line charts of the pathway pages are interactive: values under the pointer, series switched on and off, a table view, the data as CSV. Each chart also exists as a picture, which is what loads without JavaScript and what the download gives. Picture and interactive chart are drawn from the same numbers by the same code, so they cannot show different things.
+
+The first chart of a pathway's overview page sets papers, researchers and companies side by side, each as an index that is 100 in 2020 (or in the first later year in which all three reach five). Papers and researchers are the counts of this census per year. The line of companies counts the companies of the directory that are listed today and whose core business is carbon removal, from the year their domain was registered: the directory holds no founding year, and the domain year is a stand-in for it. Companies that closed before today are missing from that line, so its early years are a little low.
 
 ## How the quality is checked {#how-the-quality-is-checked}
 

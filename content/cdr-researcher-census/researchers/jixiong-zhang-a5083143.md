@@ -1,7 +1,7 @@
 ---
 title: "Jixiong Zhang"
 description: "Jixiong Zhang, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 636 by citations). 269 publications, h-index 52, 8,488 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jixiong-zhang-a5083143/"
 layout: "researcher"
 lead: "China University of Mining and Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jixiong Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jixiong-zhang-a5083143/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jixiong-zhang-a5083143/",
   "affiliation": {
     "@type": "Organization",
     "name": "China University of Mining and Technology"

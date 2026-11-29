@@ -1,7 +1,7 @@
 ---
 title: "Mengxiang Fang"
 description: "Mengxiang Fang, Zhejiang University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 99 by activity, 578 by citations). 332 publications, h-index 51, 9,716 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mengxiang-fang-a5054422/"
 layout: "researcher"
 lead: "Zhejiang University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mengxiang Fang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mengxiang-fang-a5054422/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mengxiang-fang-a5054422/",
   "affiliation": {
     "@type": "Organization",
     "name": "Zhejiang University"

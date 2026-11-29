@@ -1,7 +1,7 @@
 ---
 title: "Guoming Liu"
 description: "Guoming Liu, Shandong University of Science and Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 216 by activity, 36 by citations). 128 publications, h-index 26, 2,203 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/guoming-liu-a5101514/"
 layout: "researcher"
 lead: "Shandong University of Science and Technology, China"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Guoming Liu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/guoming-liu-a5101514/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/guoming-liu-a5101514/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University of Science and Technology"

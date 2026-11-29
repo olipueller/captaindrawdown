@@ -1,7 +1,7 @@
 ---
 title: "Anne Merfort"
 description: "Anne Merfort, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 73 by activity, 665 by citations). 31 publications, h-index 6, 394 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/anne-merfort-a5022363/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Anne Merfort",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/anne-merfort-a5022363/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/anne-merfort-a5022363/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

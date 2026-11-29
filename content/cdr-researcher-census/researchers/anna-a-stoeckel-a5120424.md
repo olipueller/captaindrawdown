@@ -1,7 +1,7 @@
 ---
 title: "Anna A. Stoeckel"
 description: "Anna A. Stoeckel, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 77 by activity, 814 by citations; Europe rank 43 by activity, 301 by citations). 9 publications, h-index 2, 8 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/"
 layout: "researcher"
 lead: "Carbon Drawdown Initiative, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Anna A. Stoeckel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/",
   "affiliation": {
     "@type": "Organization",
     "name": "Carbon Drawdown Initiative"

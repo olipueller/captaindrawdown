@@ -1,7 +1,7 @@
 ---
 title: "Alexandra J. Ringsby"
 description: "Alexandra J. Ringsby, Stanford University, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 66 by activity, 951 by citations). 8 publications, h-index 4, 200 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/"
 layout: "researcher"
 lead: "Stanford University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alexandra J. Ringsby",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alexandra-j-ringsby-a5082283/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stanford University"

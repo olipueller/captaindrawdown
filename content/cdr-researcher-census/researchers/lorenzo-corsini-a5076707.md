@@ -1,7 +1,7 @@
 ---
 title: "Lorenzo Corsini"
 description: "Lorenzo Corsini, BioNTech R&D (Austria) GmbH, Germany. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 38 by activity, 37 by citations). 40 publications, h-index 18, 1,448 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/"
 layout: "researcher"
 lead: "BioNTech R&D (Austria) GmbH, Germany"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lorenzo Corsini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/",
   "affiliation": {
     "@type": "Organization",
     "name": "BioNTech R&D (Austria) GmbH"

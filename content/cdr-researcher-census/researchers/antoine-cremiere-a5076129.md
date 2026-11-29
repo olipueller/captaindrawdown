@@ -1,7 +1,7 @@
 ---
 title: "Antoine Crémière"
 description: "Antoine Crémière, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 68 publications, h-index 22, 1,561 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/antoine-cremiere-a5076129/"
 layout: "researcher"
 lead: "Centre National de la Recherche Scientifique, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Antoine Cr\u00e9mi\u00e8re",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/antoine-cremiere-a5076129/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/antoine-cremiere-a5076129/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre National de la Recherche Scientifique"

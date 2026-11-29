@@ -1,7 +1,7 @@
 ---
 title: "Alexander Popp"
 description: "Alexander Popp, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 301 by activity, 88 by citations). 344 publications, h-index 95, 43,263 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/alexander-popp-a5088947/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alexander Popp",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alexander-popp-a5088947/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alexander-popp-a5088947/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

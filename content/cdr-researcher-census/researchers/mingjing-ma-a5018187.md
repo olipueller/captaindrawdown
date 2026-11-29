@@ -1,7 +1,7 @@
 ---
 title: "Mingjing Ma"
 description: "Mingjing Ma, Shenyang Institute of Engineering, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 89 by activity, 198 by citations). 25 publications, h-index 7, 213 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mingjing-ma-a5018187/"
 layout: "researcher"
 lead: "Shenyang Institute of Engineering, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mingjing Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mingjing-ma-a5018187/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mingjing-ma-a5018187/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shenyang Institute of Engineering"

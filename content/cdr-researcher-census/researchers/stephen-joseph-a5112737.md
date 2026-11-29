@@ -1,7 +1,7 @@
 ---
 title: "Stephen Joseph"
 description: "Stephen Joseph, UNSW Sydney, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 16 by activity, 10 by citations). 132 publications, h-index 66, 24,847 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/stephen-joseph-a5112737/"
 layout: "researcher"
 lead: "UNSW Sydney, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Stephen Joseph",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/stephen-joseph-a5112737/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/stephen-joseph-a5112737/",
   "affiliation": {
     "@type": "Organization",
     "name": "UNSW Sydney"

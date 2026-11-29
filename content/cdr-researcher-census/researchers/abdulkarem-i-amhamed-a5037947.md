@@ -1,7 +1,7 @@
 ---
 title: "Abdulkarem I. Amhamed"
 description: "Abdulkarem I. Amhamed, Hamad bin Khalifa University, Qatar. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 17 by activity, 43 by citations). 81 publications, h-index 26, 2,470 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/"
 layout: "researcher"
 lead: "Hamad bin Khalifa University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Abdulkarem I. Amhamed",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/abdulkarem-i-amhamed-a5037947/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hamad bin Khalifa University"

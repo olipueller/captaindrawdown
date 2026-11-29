@@ -1,7 +1,7 @@
 ---
 title: "Matthias Honegger"
 description: "Matthias Honegger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 38 by activity, 21 by citations; Europe rank 26 by activity, 18 by citations). 82 publications, h-index 16, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/matthias-honegger-a5079084/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthias Honegger",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthias-honegger-a5079084/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthias-honegger-a5079084/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

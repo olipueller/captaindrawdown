@@ -1,7 +1,7 @@
 ---
 title: "Carter M. Powis"
 description: "Carter M. Powis, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 435 by activity, 88 by citations). 12 publications, h-index 7, 2,304 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/carter-m-powis-a5038337/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carter M. Powis",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carter-m-powis-a5038337/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carter-m-powis-a5038337/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

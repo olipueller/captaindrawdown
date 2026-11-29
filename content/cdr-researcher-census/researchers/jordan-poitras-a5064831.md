@@ -1,7 +1,7 @@
 ---
 title: "Jordan Poitras"
 description: "Jordan Poitras, The University of Queensland, Australia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 34 by activity, 248 by citations). 29 publications, h-index 8, 243 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jordan-poitras-a5064831/"
 layout: "researcher"
 lead: "The University of Queensland, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jordan Poitras",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jordan-poitras-a5064831/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jordan-poitras-a5064831/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Queensland"

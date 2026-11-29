@@ -1,7 +1,7 @@
 ---
 title: "Thorben Amann"
 description: "Thorben Amann, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 46 by activity, 27 by citations; Europe rank 28 by activity, 20 by citations). 78 publications, h-index 18, 4,244 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/thorben-amann-a5051923/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thorben Amann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thorben-amann-a5051923/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thorben-amann-a5051923/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

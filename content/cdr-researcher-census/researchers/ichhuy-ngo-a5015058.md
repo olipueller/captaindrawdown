@@ -1,7 +1,7 @@
 ---
 title: "Ichhuy Ngo"
 description: "Ichhuy Ngo, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 978 by citations). 47 publications, h-index 13, 507 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/"
 layout: "researcher"
 lead: "China University of Mining and Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ichhuy Ngo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ichhuy-ngo-a5015058/",
   "affiliation": {
     "@type": "Organization",
     "name": "China University of Mining and Technology"

@@ -1,7 +1,7 @@
 ---
 title: "André Faaij"
 description: "André Faaij, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 139 by activity, 52 by citations; Europe rank 94 by activity, 29 by citations). 637 publications, h-index 105, 42,558 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/andre-faaij-a5068756/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andr\u00e9 Faaij",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andre-faaij-a5068756/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andre-faaij-a5068756/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

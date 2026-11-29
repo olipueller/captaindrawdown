@@ -1,7 +1,7 @@
 ---
 title: "Dariusz Mikielewicz"
 description: "Dariusz Mikielewicz, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 11 by activity, 275 by citations; Europe rank 9 by activity, 149 by citations). 253 publications, h-index 29, 2,747 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/"
 layout: "researcher"
 lead: "Gdańsk University of Technology, Poland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dariusz Mikielewicz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/",
   "affiliation": {
     "@type": "Organization",
     "name": "Gda\u0144sk University of Technology"

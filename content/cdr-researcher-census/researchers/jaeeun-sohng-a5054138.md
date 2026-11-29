@@ -1,7 +1,7 @@
 ---
 title: "Jaeeun Sohng"
 description: "Jaeeun Sohng, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 47 by activity, 125 by citations). 16 publications, h-index 7, 262 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/"
 layout: "researcher"
 lead: "University of California, Davis, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jaeeun Sohng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Davis"

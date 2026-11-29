@@ -1,7 +1,7 @@
 ---
 title: "Reza Khalidy"
 description: "Reza Khalidy, University of Guelph. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 73 by activity, 128 by citations). 27 publications, h-index 9, 301 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/reza-khalidy-a5010802/"
 layout: "researcher"
 lead: "University of Guelph"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Reza Khalidy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/reza-khalidy-a5010802/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/reza-khalidy-a5010802/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Guelph"

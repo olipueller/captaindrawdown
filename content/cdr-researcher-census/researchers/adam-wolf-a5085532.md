@@ -1,7 +1,7 @@
 ---
 title: "Adam Wolf"
 description: "Adam Wolf, Eion, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 93 by activity, 69 by citations). 62 publications, h-index 29, 5,294 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/adam-wolf-a5085532/"
 layout: "researcher"
 lead: "Eion, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Adam Wolf",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/adam-wolf-a5085532/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/adam-wolf-a5085532/",
   "affiliation": {
     "@type": "Organization",
     "name": "Eion"

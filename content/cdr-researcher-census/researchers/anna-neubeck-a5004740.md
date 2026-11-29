@@ -1,7 +1,7 @@
 ---
 title: "Anna Neubeck"
 description: "Anna Neubeck, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 31 by activity, 61 by citations; Europe rank 20 by activity, 42 by citations). 117 publications, h-index 18, 1,508 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/anna-neubeck-a5004740/"
 layout: "researcher"
 lead: "Uppsala University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Anna Neubeck",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/anna-neubeck-a5004740/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/anna-neubeck-a5004740/",
   "affiliation": {
     "@type": "Organization",
     "name": "Uppsala University"

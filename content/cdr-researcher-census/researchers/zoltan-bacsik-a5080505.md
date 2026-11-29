@@ -1,7 +1,7 @@
 ---
 title: "Zoltán Bacsik"
 description: "Zoltán Bacsik, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 26 by activity, 358 by citations). 91 publications, h-index 32, 4,190 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zoltan-bacsik-a5080505/"
 layout: "researcher"
 lead: "University of Miskolc, Hungary"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zolt\u00e1n Bacsik",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zoltan-bacsik-a5080505/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zoltan-bacsik-a5080505/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Miskolc"

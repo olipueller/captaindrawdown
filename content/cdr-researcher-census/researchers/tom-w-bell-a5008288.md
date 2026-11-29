@@ -1,7 +1,7 @@
 ---
 title: "Tom W. Bell"
 description: "Tom W. Bell, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 578 by activity, 75 by citations). 258 publications, h-index 32, 3,925 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/tom-w-bell-a5008288/"
 layout: "researcher"
 lead: "Woods Hole Oceanographic Institution, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tom W. Bell",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tom-w-bell-a5008288/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tom-w-bell-a5008288/",
   "affiliation": {
     "@type": "Organization",
     "name": "Woods Hole Oceanographic Institution"

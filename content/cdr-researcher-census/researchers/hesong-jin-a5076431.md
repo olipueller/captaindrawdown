@@ -1,7 +1,7 @@
 ---
 title: "Hesong Jin"
 description: "Hesong Jin, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 161 by activity, 26 by citations). 86 publications, h-index 36, 2,999 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hesong-jin-a5076431/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hesong Jin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hesong-jin-a5076431/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hesong-jin-a5076431/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Melbourne"

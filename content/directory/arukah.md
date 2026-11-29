@@ -7,7 +7,7 @@ url: "/directory/arukah/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Arukah: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.arukahcapital.com/"
 company_linkedin: "https://www.linkedin.com/company/arukah-capital/"
 company_country: "Singapore"
@@ -33,7 +33,7 @@ company_country: "Singapore"
 
 ## About
 
-Arukah is a Singapore-headquartered CDR project developer operating what it describes as Southeast Asia's largest biochar plant in Bati Province, Cambodia (with partner Soma Group), converting rice husk and other agricultural residues into durable carbon removal credits and biochar-based fertiliser. In March 2026 it became the first company to issue Puro.earth Biochar CORCs in Cambodia, and it shares 50% of gross carbon revenue with participating smallholder farmers. The company also has biogas projects in development in India.
+Arukah is a Singapore-headquartered CDR project developer operating what it describes as Southeast Asia's largest biochar plant in Bati Province, Cambodia (with partner Soma Group), converting rice husk and other agricultural residues into durable carbon removal credits and biochar-based fertilizer. In March 2026 it became the first company to issue Puro.earth Biochar CORCs in Cambodia, and it shares 50% of gross carbon revenue with participating smallholder farmers. The company also has biogas projects in development in India.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/arukah.png" alt="Homepage of Arukah" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

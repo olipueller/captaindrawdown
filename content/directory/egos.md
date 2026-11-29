@@ -13,7 +13,7 @@ company_country: "Germany"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar the company makes and sells for soil and feed counts as removal. Its trade in rock dusts, zeolite, kieselguhr and fertilisers does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar the company makes and sells for soil and feed counts as removal. Its trade in rock dusts, zeolite, kieselguhr and fertilizers does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.pflanzenkohle24.de/" target="_blank" rel="noopener">pflanzenkohle24.de <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-EGoS makes biochar by pyrolysis of biomass at a permitted plant in Bottrop-Kirchhellen, Germany, and uses the gas from the process to generate electricity and heat. It sells the char as PremiumPlus biochar approved for organic farming, as feed charcoal for livestock, and blended into Terra Preta and mulch through its online shop Pflanzenkohle24.de. The shop also sells rock dusts, zeolite, kieselguhr and organic fertilisers. Thomas Krause took over from founder Theo Houy in July 2025.
+EGoS makes biochar by pyrolysis of biomass at a permitted plant in Bottrop-Kirchhellen, Germany, and uses the gas from the process to generate electricity and heat. It sells the char as PremiumPlus biochar approved for organic farming, as feed charcoal for livestock, and blended into Terra Preta and mulch through its online shop Pflanzenkohle24.de. The shop also sells rock dusts, zeolite, kieselguhr and organic fertilizers. Thomas Krause took over from founder Theo Houy in July 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/egos.png" alt="Homepage of EGoS" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

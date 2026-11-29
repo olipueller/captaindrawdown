@@ -1,7 +1,7 @@
 ---
 title: "Sarah Delmenico"
 description: "Sarah Delmenico, HES-SO Genève, Switzerland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations; Europe rank 15 by citations). 3 publications, h-index 1, 9 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sarah-delmenico-a5114437/"
 layout: "researcher"
 lead: "HES-SO Genève, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sarah Delmenico",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sarah-delmenico-a5114437/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sarah-delmenico-a5114437/",
   "affiliation": {
     "@type": "Organization",
     "name": "HES-SO Gen\u00e8ve"

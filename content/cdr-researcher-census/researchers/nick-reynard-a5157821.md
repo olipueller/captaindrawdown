@@ -1,7 +1,7 @@
 ---
 title: "Nick Reynard"
 description: "Nick Reynard, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 4 publications, h-index 3, 38 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nick-reynard-a5157821/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nick Reynard",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nick-reynard-a5157821/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nick-reynard-a5157821/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Cambridge"

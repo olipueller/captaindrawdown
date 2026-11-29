@@ -1,7 +1,7 @@
 ---
 title: "Alberto Abad"
 description: "Alberto Abad, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 41 by activity, 238 by citations; Europe rank 28 by activity, 132 by citations). 279 publications, h-index 76, 21,212 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/alberto-abad-a5100666/"
 layout: "researcher"
 lead: "Instituto de Carboquímica, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alberto Abad",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alberto-abad-a5100666/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alberto-abad-a5100666/",
   "affiliation": {
     "@type": "Organization",
     "name": "Instituto de Carboqu\u00edmica"

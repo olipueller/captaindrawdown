@@ -1,7 +1,7 @@
 ---
 title: "Jay Fuhrman"
 description: "Jay Fuhrman, Joint Global Change Research Institute, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 7 by activity, 18 by citations). 67 publications, h-index 21, 1,793 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jay-fuhrman-a5034052/"
 layout: "researcher"
 lead: "Joint Global Change Research Institute, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jay Fuhrman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jay-fuhrman-a5034052/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jay-fuhrman-a5034052/",
   "affiliation": {
     "@type": "Organization",
     "name": "Joint Global Change Research Institute"

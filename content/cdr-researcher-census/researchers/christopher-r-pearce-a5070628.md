@@ -1,7 +1,7 @@
 ---
 title: "Christopher R. Pearce"
 description: "Christopher R. Pearce, National Oceanography Centre, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 143 by activity, 38 by citations; Europe rank 71 by activity, 29 by citations), Biomass Burial (Europe rank 29 by citations). 117 publications, h-index 35, 4,619 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/"
 layout: "researcher"
 lead: "National Oceanography Centre, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christopher R. Pearce",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Oceanography Centre"

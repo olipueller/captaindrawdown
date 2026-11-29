@@ -1,7 +1,7 @@
 ---
 title: "Vanessa Álvarez‐López"
 description: "Vanessa Álvarez‐López, University of A Coruña, Spain. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 38 by activity, 246 by citations). 42 publications, h-index 12, 844 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/vanessa-alvarezlopez-a5067850/"
 layout: "researcher"
 lead: "University of A Coruña, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Vanessa \u00c1lvarez\u2010L\u00f3pez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/vanessa-alvarezlopez-a5067850/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/vanessa-alvarezlopez-a5067850/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of A Coru\u00f1a"

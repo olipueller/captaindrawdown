@@ -42,7 +42,7 @@ SRCNatura Sure Pvt Ltd is an India-based project developer that registered the f
 Projects that carbon-credit registries list under this company's name:
 
 **Verra (VCS)**
-- 2 projects · Biochar · 115,103 tCO₂ issued · 15,973 retired · first issued 2025-06-30 &nbsp;[↗](https://registry.verra.org/app/projectDetail/VCS/4812)
+- 2 projects · Biochar · 115,103 t CO2 issued · 15,973 retired · first issued 2025-06-30 &nbsp;[↗](https://registry.verra.org/app/projectDetail/VCS/4812)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

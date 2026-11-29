@@ -1,7 +1,7 @@
 ---
 title: "Andrew J. Frierdich"
 description: "Andrew J. Frierdich, Monash University, Australia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1094 by citations). 67 publications, h-index 25, 1,960 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/"
 layout: "researcher"
 lead: "Monash University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andrew J. Frierdich",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/",
   "affiliation": {
     "@type": "Organization",
     "name": "Monash University"

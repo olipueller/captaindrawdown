@@ -1,7 +1,7 @@
 ---
 title: "Quirin Grossmann"
 description: "Quirin Grossmann, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 34 by activity, 71 by citations). 10 publications, h-index 7, 261 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/quirin-grossmann-a5051401/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Quirin Grossmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/quirin-grossmann-a5051401/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/quirin-grossmann-a5051401/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

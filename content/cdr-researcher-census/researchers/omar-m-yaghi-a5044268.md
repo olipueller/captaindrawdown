@@ -1,7 +1,7 @@
 ---
 title: "Omar M. Yaghi"
 description: "Omar M. Yaghi, University of California Berkeley, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 52 by activity, 2 by citations). 945 publications, h-index 201, 256,849 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/omar-m-yaghi-a5044268/"
 layout: "researcher"
 lead: "University of California Berkeley, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Omar M. Yaghi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/omar-m-yaghi-a5044268/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/omar-m-yaghi-a5044268/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California Berkeley"

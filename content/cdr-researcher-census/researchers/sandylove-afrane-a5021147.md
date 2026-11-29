@@ -1,7 +1,7 @@
 ---
 title: "Sandylove Afrane"
 description: "Sandylove Afrane, Tianjin University, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 24 by activity, 118 by citations). 53 publications, h-index 27, 2,374 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sandylove-afrane-a5021147/"
 layout: "researcher"
 lead: "Tianjin University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sandylove Afrane",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sandylove-afrane-a5021147/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sandylove-afrane-a5021147/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tianjin University"

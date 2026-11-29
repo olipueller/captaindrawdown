@@ -1,7 +1,7 @@
 ---
 title: "Andrew Jones"
 description: "Andrew Jones. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 29 by citations). 58 publications, h-index 25, 2,299 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/andrew-jones-a5040203/"
 layout: "researcher"
 lead: ""
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andrew Jones",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andrew-jones-a5040203/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andrew-jones-a5040203/",
   "sameAs": [
     "https://orcid.org/0009-0003-7006-8959",
     "https://openalex.org/A5040203154"

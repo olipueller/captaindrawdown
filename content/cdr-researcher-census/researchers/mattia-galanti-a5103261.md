@@ -1,7 +1,7 @@
 ---
 title: "Mattia Galanti"
 description: "Mattia Galanti, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 28 by activity, 344 by citations). 17 publications, h-index 4, 41 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mattia-galanti-a5103261/"
 layout: "researcher"
 lead: "Eindhoven University of Technology, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mattia Galanti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mattia-galanti-a5103261/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mattia-galanti-a5103261/",
   "affiliation": {
     "@type": "Organization",
     "name": "Eindhoven University of Technology"

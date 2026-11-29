@@ -1,7 +1,7 @@
 ---
 title: "Maria C. Iliuta"
 description: "Maria C. Iliuta, Université Laval, Canada. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 58 by citations). 148 publications, h-index 44, 5,596 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/maria-c-iliuta-a5076481/"
 layout: "researcher"
 lead: "Université Laval, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maria C. Iliuta",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-c-iliuta-a5076481/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-c-iliuta-a5076481/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e9 Laval"

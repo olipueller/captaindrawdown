@@ -1,7 +1,7 @@
 ---
 title: "Hamed Sanei"
 description: "Hamed Sanei, Aarhus University, Denmark. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 2 by activity, 88 by citations; Europe rank 2 by activity, 27 by citations). 316 publications, h-index 50, 8,297 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hamed-sanei-a5054476/"
 layout: "researcher"
 lead: "Aarhus University, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hamed Sanei",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hamed-sanei-a5054476/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hamed-sanei-a5054476/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aarhus University"

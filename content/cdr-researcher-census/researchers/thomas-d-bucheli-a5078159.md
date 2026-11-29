@@ -1,7 +1,7 @@
 ---
 title: "Thomas D. Bucheli"
 description: "Thomas D. Bucheli, Agroscope, Switzerland. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 65 by activity, 38 by citations; Europe rank 26 by activity, 14 by citations). 284 publications, h-index 69, 19,057 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/thomas-d-bucheli-a5078159/"
 layout: "researcher"
 lead: "Agroscope, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas D. Bucheli",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-d-bucheli-a5078159/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-d-bucheli-a5078159/",
   "affiliation": {
     "@type": "Organization",
     "name": "Agroscope"

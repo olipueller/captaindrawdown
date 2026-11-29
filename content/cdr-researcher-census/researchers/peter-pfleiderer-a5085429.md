@@ -1,7 +1,7 @@
 ---
 title: "Peter Pfleiderer"
 description: "Peter Pfleiderer, Leipzig University, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 97 publications, h-index 18, 1,725 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/peter-pfleiderer-a5085429/"
 layout: "researcher"
 lead: "Leipzig University, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Peter Pfleiderer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/peter-pfleiderer-a5085429/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/peter-pfleiderer-a5085429/",
   "affiliation": {
     "@type": "Organization",
     "name": "Leipzig University"

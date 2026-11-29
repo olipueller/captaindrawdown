@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Nature Broking is a London carbon credit broker that builds tailored, diversified credit portfolios for companies and manages its clients' credits through public registries. It also offers a due diligence service that rates projects for integrity, co-benefits and risk, drawing on the ICVCM Core Carbon Principles and CORSIA criteria. Its supply centres on nature-based projects such as UK afforestation, regenerative agriculture, peatland restoration and blue carbon. It also sells credits from biochar, enhanced rock weathering, direct air capture, bioenergy with carbon capture and storage, and CO2 mineralised in concrete.
+Nature Broking is a London carbon credit broker that builds tailored, diversified credit portfolios for companies and manages its clients' credits through public registries. It also offers a due diligence service that rates projects for integrity, co-benefits and risk, drawing on the ICVCM Core Carbon Principles and CORSIA criteria. Its supply centres on nature-based projects such as UK afforestation, regenerative agriculture, peatland restoration and blue carbon. It also sells credits from biochar, enhanced rock weathering, direct air capture, bioenergy with carbon capture and storage, and CO2 mineralized in concrete.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nature-broking.png" alt="Homepage of Nature Broking" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

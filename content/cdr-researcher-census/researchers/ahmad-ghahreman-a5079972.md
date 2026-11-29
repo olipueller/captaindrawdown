@@ -1,7 +1,7 @@
 ---
 title: "Ahmad Ghahreman"
 description: "Ahmad Ghahreman, Queen's University, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 241 by activity, 94 by citations). 108 publications, h-index 32, 4,939 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/"
 layout: "researcher"
 lead: "Queen's University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ahmad Ghahreman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ahmad-ghahreman-a5079972/",
   "affiliation": {
     "@type": "Organization",
     "name": "Queen's University"

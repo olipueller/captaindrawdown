@@ -1,7 +1,7 @@
 ---
 title: "Kate Maher"
 description: "Kate Maher, Stanford University, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 66 by activity, 951 by citations), Enhanced Weathering (worldwide rank 94 by activity, 580 by citations). 343 publications, h-index 53, 10,963 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/kate-maher-a5001814/"
 layout: "researcher"
 lead: "Stanford University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kate Maher",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kate-maher-a5001814/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kate-maher-a5001814/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stanford University"

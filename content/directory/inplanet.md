@@ -46,7 +46,7 @@ InPlanet is a Brazil/Germany-based climate tech startup pioneering tropical Enha
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 3 projects · Rock Weathering · 709 tCO₂ issued · 81 retired · first issued 2024-12-23 &nbsp;[↗](https://to.isometric.com/prj_1JQ775W7D1S0WYSA)
+- 3 projects · Rock Weathering · 709 t CO2 issued · 81 retired · first issued 2024-12-23 &nbsp;[↗](https://to.isometric.com/prj_1JQ775W7D1S0WYSA)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

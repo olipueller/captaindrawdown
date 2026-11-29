@@ -1,7 +1,7 @@
 ---
 title: "Shaopan Xia"
 description: "Shaopan Xia, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 61 by activity, 941 by citations). 56 publications, h-index 19, 2,036 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/shaopan-xia-a5049488/"
 layout: "researcher"
 lead: "Nanjing Agricultural University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Shaopan Xia",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/shaopan-xia-a5049488/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/shaopan-xia-a5049488/",
   "affiliation": {
     "@type": "Organization",
     "name": "Nanjing Agricultural University"

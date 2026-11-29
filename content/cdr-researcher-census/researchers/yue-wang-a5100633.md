@@ -1,7 +1,7 @@
 ---
 title: "Yue Wang"
 description: "Yue Wang, Nanjing University of Science and Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1395 by citations). h-index 64, 22,813 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yue-wang-a5100633/"
 layout: "researcher"
 lead: "Nanjing University of Science and Technology, China"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yue Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yue-wang-a5100633/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yue-wang-a5100633/",
   "affiliation": {
     "@type": "Organization",
     "name": "Nanjing University of Science and Technology"

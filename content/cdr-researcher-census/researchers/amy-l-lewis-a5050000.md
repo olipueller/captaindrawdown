@@ -1,7 +1,7 @@
 ---
 title: "Amy L. Lewis"
 description: "Amy L. Lewis, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 489 by activity, 22 by citations; Europe rank 194 by activity, 17 by citations). 6 publications, h-index 5, 806 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/amy-l-lewis-a5050000/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Amy L. Lewis",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/amy-l-lewis-a5050000/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/amy-l-lewis-a5050000/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

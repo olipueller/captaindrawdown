@@ -1,7 +1,7 @@
 ---
 title: "Laura Marín-Samper"
 description: "Laura Marín-Samper, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 64 by activity, 50 by citations; Europe rank 30 by activity, 22 by citations). 24 publications, h-index 4 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/laura-marin-samper-a5013241/"
 layout: "researcher"
 lead: "Universidad de Las Palmas de Gran Canaria, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Laura Mar\u00edn-Samper",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/laura-marin-samper-a5013241/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/laura-marin-samper-a5013241/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Las Palmas de Gran Canaria"

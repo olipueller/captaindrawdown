@@ -1,7 +1,7 @@
 ---
 title: "Ippei Maruyama"
 description: "Ippei Maruyama, The University of Tokyo, Japan. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 206 by citations). 379 publications, h-index 44, 7,009 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ippei-maruyama-a5025611/"
 layout: "researcher"
 lead: "The University of Tokyo, Japan"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ippei Maruyama",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ippei-maruyama-a5025611/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ippei-maruyama-a5025611/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Tokyo"

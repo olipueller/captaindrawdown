@@ -1,7 +1,7 @@
 ---
 title: "Xiangping Hu"
 description: "Xiangping Hu, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 302 by activity, 79 by citations; Europe rank 174 by activity, 44 by citations). 127 publications, h-index 28, 2,576 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xiangping-hu-a5044551/"
 layout: "researcher"
 lead: "Norwegian University of Science and Technology, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xiangping Hu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xiangping-hu-a5044551/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xiangping-hu-a5044551/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian University of Science and Technology"

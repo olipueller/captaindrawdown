@@ -1,7 +1,7 @@
 ---
 title: "Andrea Ramírez"
 description: "Andrea Ramírez, Technische Universiteit Delft, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 95 by activity, 175 by citations). 275 publications, h-index 51, 8,694 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/andrea-ramirez-a5005562/"
 layout: "researcher"
 lead: "Technische Universiteit Delft, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andrea Ram\u00edrez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andrea-ramirez-a5005562/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andrea-ramirez-a5005562/",
   "affiliation": {
     "@type": "Organization",
     "name": "Technische Universiteit Delft"

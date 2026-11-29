@@ -1,7 +1,7 @@
 ---
 title: "Romany Webb"
 description: "Romany Webb, Columbia University, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 6 by activity, 9 by citations). 98 publications, h-index 9 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/romany-webb-a5110590/"
 layout: "researcher"
 lead: "Columbia University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Romany Webb",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/romany-webb-a5110590/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/romany-webb-a5110590/",
   "affiliation": {
     "@type": "Organization",
     "name": "Columbia University"

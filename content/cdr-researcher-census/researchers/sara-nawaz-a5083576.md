@@ -1,7 +1,7 @@
 ---
 title: "Sara Nawaz"
 description: "Sara Nawaz, American University, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 28 by activity, 62 by citations), Mineralization (worldwide rank 54 by activity, 98 by citations). 41 publications, h-index 15, 504 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sara-nawaz-a5083576/"
 layout: "researcher"
 lead: "American University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sara Nawaz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sara-nawaz-a5083576/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sara-nawaz-a5083576/",
   "affiliation": {
     "@type": "Organization",
     "name": "American University"

@@ -1,7 +1,7 @@
 ---
 title: "Thomas Helmer Pedersen"
 description: "Thomas Helmer Pedersen, Aalborg University, Denmark. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 27 by activity, 510 by citations). 135 publications, h-index 32, 3,503 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/"
 layout: "researcher"
 lead: "Aalborg University, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas Helmer Pedersen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aalborg University"

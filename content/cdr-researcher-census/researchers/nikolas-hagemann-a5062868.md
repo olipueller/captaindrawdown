@@ -1,7 +1,7 @@
 ---
 title: "Nikolas Hagemann"
 description: "Nikolas Hagemann, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1 by activity, 34 by citations; Europe rank 1 by activity, 13 by citations), Enhanced Weathering (worldwide rank 43 by activity, 404 by citations; Europe rank 26 by activity, 172 by citations). 92 publications, h-index 23, 4,544 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/"
 layout: "researcher"
 lead: "Ithaka Institute for Carbon Strategies, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nikolas Hagemann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ithaka Institute for Carbon Strategies"

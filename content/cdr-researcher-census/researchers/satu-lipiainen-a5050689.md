@@ -1,7 +1,7 @@
 ---
 title: "Satu Lipiäinen"
 description: "Satu Lipiäinen, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 61 by activity, 560 by citations; Europe rank 44 by activity, 268 by citations). 20 publications, h-index 8, 421 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/satu-lipiainen-a5050689/"
 layout: "researcher"
 lead: "Lappeenranta-Lahti University of Technology, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Satu Lipi\u00e4inen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/satu-lipiainen-a5050689/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/satu-lipiainen-a5050689/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lappeenranta-Lahti University of Technology"

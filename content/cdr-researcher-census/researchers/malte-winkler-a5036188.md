@@ -1,7 +1,7 @@
 ---
 title: "Malte Winkler"
 description: "Malte Winkler. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 90 by activity, 156 by citations). 29 publications, h-index 7, 291 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/malte-winkler-a5036188/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Malte Winkler",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/malte-winkler-a5036188/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/malte-winkler-a5036188/",
   "sameAs": [
     "https://orcid.org/0000-0003-2527-5572",
     "https://openalex.org/A5036188644"

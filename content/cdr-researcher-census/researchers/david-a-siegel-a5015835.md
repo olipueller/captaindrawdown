@@ -1,7 +1,7 @@
 ---
 title: "David A. Siegel"
 description: "David A. Siegel, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 23 by activity, 7 by citations). 680 publications, h-index 96, 38,393 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-a-siegel-a5015835/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David A. Siegel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-a-siegel-a5015835/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-a-siegel-a5015835/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Santa Barbara"

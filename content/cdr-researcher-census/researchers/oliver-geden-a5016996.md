@@ -1,7 +1,7 @@
 ---
 title: "Oliver Geden"
 description: "Oliver Geden, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 6 by activity, 2 by citations; Europe rank 5 by activity, 1 by citations). 212 publications, h-index 35, 14,328 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/oliver-geden-a5016996/"
 layout: "researcher"
 lead: "Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Oliver Geden",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/oliver-geden-a5016996/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/oliver-geden-a5016996/",
   "affiliation": {
     "@type": "Organization",
     "name": "Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs"

@@ -1,7 +1,7 @@
 ---
 title: "Ali Zavabeti"
 description: "Ali Zavabeti, RMIT University, Australia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 38 by activity, 430 by citations). 200 publications, h-index 56, 10,352 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ali-zavabeti-a5014874/"
 layout: "researcher"
 lead: "RMIT University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ali Zavabeti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ali-zavabeti-a5014874/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ali-zavabeti-a5014874/",
   "affiliation": {
     "@type": "Organization",
     "name": "RMIT University"

@@ -1,7 +1,7 @@
 ---
 title: "Stanislav V. Vassilev"
 description: "Stanislav V. Vassilev, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 45 by citations). 106 publications, h-index 45, 13,453 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/"
 layout: "researcher"
 lead: "Bulgarian Academy of Sciences, Bulgaria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Stanislav V. Vassilev",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/stanislav-v-vassilev-a5011931/",
   "affiliation": {
     "@type": "Organization",
     "name": "Bulgarian Academy of Sciences"

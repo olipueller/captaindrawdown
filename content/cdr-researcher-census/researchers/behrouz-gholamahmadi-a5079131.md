@@ -1,7 +1,7 @@
 ---
 title: "Behrouz Gholamahmadi"
 description: "Behrouz Gholamahmadi, University of Aveiro, Portugal. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 39 by activity, 1784 by citations; Europe rank 18 by activity, 362 by citations). 51 publications, h-index 5, 214 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/"
 layout: "researcher"
 lead: "University of Aveiro, Portugal"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Behrouz Gholamahmadi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/behrouz-gholamahmadi-a5079131/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Aveiro"

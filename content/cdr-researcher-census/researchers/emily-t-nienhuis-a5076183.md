@@ -1,7 +1,7 @@
 ---
 title: "Emily T. Nienhuis"
 description: "Emily T. Nienhuis, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 37 by activity, 298 by citations). 98 publications, h-index 15, 620 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Emily T. Nienhuis",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/",
   "affiliation": {
     "@type": "Organization",
     "name": "Pacific Northwest National Laboratory"

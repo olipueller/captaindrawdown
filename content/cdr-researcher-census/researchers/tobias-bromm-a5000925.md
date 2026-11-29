@@ -1,7 +1,7 @@
 ---
 title: "Tobias Bromm"
 description: "Tobias Bromm, Martin Luther University Halle-Wittenberg, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 136 by activity, 92 by citations; Europe rank 44 by activity, 28 by citations). 57 publications, h-index 11, 728 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tobias-bromm-a5000925/"
 layout: "researcher"
 lead: "Martin Luther University Halle-Wittenberg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tobias Bromm",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tobias-bromm-a5000925/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tobias-bromm-a5000925/",
   "affiliation": {
     "@type": "Organization",
     "name": "Martin Luther University Halle-Wittenberg"

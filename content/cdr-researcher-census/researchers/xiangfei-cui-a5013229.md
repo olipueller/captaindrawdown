@@ -1,7 +1,7 @@
 ---
 title: "Xiangfei Cui"
 description: "Xiangfei Cui, Shandong University of Science and Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 46 by citations). 17 publications, h-index 11, 315 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xiangfei-cui-a5013229/"
 layout: "researcher"
 lead: "Shandong University of Science and Technology, China"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xiangfei Cui",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xiangfei-cui-a5013229/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xiangfei-cui-a5013229/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University of Science and Technology"

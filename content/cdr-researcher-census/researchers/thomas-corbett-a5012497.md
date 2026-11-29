@@ -1,7 +1,7 @@
 ---
 title: "Thomas Corbett"
 description: "Thomas Corbett, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 84 by activity, 276 by citations; Europe rank 46 by activity, 124 by citations). 17 publications, h-index 5, 80 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/thomas-corbett-a5012497/"
 layout: "researcher"
 lead: "Uppsala University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas Corbett",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-corbett-a5012497/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-corbett-a5012497/",
   "affiliation": {
     "@type": "Organization",
     "name": "Uppsala University"

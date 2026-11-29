@@ -1,7 +1,7 @@
 ---
 title: "Kamal Elyasi Gomari"
 description: "Kamal Elyasi Gomari, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 54 by activity, 37 by citations). 11 publications, h-index 8, 195 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/"
 layout: "researcher"
 lead: "Teesside University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kamal Elyasi Gomari",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kamal-elyasi-gomari-a5037854/",
   "affiliation": {
     "@type": "Organization",
     "name": "Teesside University"

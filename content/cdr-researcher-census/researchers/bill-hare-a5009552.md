@@ -1,7 +1,7 @@
 ---
 title: "Bill Hare"
 description: "Bill Hare, Murdoch University, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 487 by activity, 97 by citations). 124 publications, h-index 38, 11,621 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/bill-hare-a5009552/"
 layout: "researcher"
 lead: "Murdoch University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Bill Hare",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/bill-hare-a5009552/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bill-hare-a5009552/",
   "affiliation": {
     "@type": "Organization",
     "name": "Murdoch University"

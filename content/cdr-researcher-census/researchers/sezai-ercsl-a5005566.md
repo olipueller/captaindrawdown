@@ -1,7 +1,7 @@
 ---
 title: "Sezai Erċışlı"
 description: "Sezai Erċışlı, Atatürk University, Turkey. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 43 by citations). 876 publications, h-index 71, 23,222 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/sezai-ercsl-a5005566/"
 layout: "researcher"
 lead: "Atatürk University, Turkey"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sezai Er\u010b\u0131\u015fl\u0131",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sezai-ercsl-a5005566/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sezai-ercsl-a5005566/",
   "affiliation": {
     "@type": "Organization",
     "name": "Atat\u00fcrk University"

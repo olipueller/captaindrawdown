@@ -1,7 +1,7 @@
 ---
 title: "S.C. Lenny Koh"
 description: "S.C. Lenny Koh, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 96 by activity, 25 by citations; Europe rank 52 by activity, 19 by citations). 223 publications, h-index 60, 15,683 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/sc-lenny-koh-a5112728/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "S.C. Lenny Koh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sc-lenny-koh-a5112728/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sc-lenny-koh-a5112728/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

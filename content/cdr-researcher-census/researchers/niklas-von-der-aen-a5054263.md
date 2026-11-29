@@ -1,7 +1,7 @@
 ---
 title: "Niklas von der Aßen"
 description: "Niklas von der Aßen, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 11 by activity, 308 by citations; Europe rank 2 by activity, 107 by citations). 101 publications, h-index 21, 2,808 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/"
 layout: "researcher"
 lead: "RWTH Aachen University, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Niklas von der A\u00dfen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/",
   "affiliation": {
     "@type": "Organization",
     "name": "RWTH Aachen University"

@@ -1,7 +1,7 @@
 ---
 title: "Ella Milliken"
 description: "Ella Milliken, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 13 by activity, 353 by citations). 20 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ella-milliken-a5117487/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ella Milliken",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ella-milliken-a5117487/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ella-milliken-a5117487/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

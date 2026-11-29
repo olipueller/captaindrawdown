@@ -1,7 +1,7 @@
 ---
 title: "Jacob D. Klug"
 description: "Jacob D. Klug, Cornell University, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 10 by activity, 438 by citations). 11 publications, h-index 4, 48 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jacob-d-klug-a5087611/"
 layout: "researcher"
 lead: "Cornell University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jacob D. Klug",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jacob-d-klug-a5087611/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jacob-d-klug-a5087611/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cornell University"

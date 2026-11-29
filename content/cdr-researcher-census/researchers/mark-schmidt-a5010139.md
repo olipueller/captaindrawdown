@@ -1,7 +1,7 @@
 ---
 title: "Mark Schmidt"
 description: "Mark Schmidt, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 270 by activity, 63 by citations; Europe rank 113 by activity, 28 by citations). 381 publications, h-index 46, 5,734 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mark-schmidt-a5010139/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mark Schmidt",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mark-schmidt-a5010139/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mark-schmidt-a5010139/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

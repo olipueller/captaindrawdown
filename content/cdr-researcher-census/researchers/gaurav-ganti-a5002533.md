@@ -1,7 +1,7 @@
 ---
 title: "Gaurav Ganti"
 description: "Gaurav Ganti, Humboldt-Universität zu Berlin, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by activity, 34 by citations; Europe rank 36 by activity, 28 by citations). 48 publications, h-index 11, 853 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gaurav-ganti-a5002533/"
 layout: "researcher"
 lead: "Humboldt-Universität zu Berlin, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gaurav Ganti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gaurav-ganti-a5002533/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gaurav-ganti-a5002533/",
   "affiliation": {
     "@type": "Organization",
     "name": "Humboldt-Universit\u00e4t zu Berlin"

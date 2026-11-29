@@ -1,7 +1,7 @@
 ---
 title: "Can Wang"
 description: "Can Wang, Tsinghua University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 458 by activity, 52 by citations). 351 publications, h-index 69, 13,354 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/can-wang-a5100428/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Can Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/can-wang-a5100428/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/can-wang-a5100428/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tsinghua University"

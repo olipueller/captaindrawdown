@@ -1,7 +1,7 @@
 ---
 title: "Huanyu Li"
 description: "Huanyu Li, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 169 by activity, 94 by citations). 101 publications, h-index 34, 3,739 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/huanyu-li-a5020963/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Huanyu Li",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/huanyu-li-a5020963/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/huanyu-li-a5020963/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

@@ -165,21 +165,35 @@
     var t = tokens(), cats = spec.x.categories, vis = visibleSeries(spec, st), big = st.scale || 1;
     var ends = wide && spec.end_labels !== false;
     // room at the right for the longest end label ("Enhanced weathering 1,016")
-    var room = vis.reduce(function (m, s) { return Math.max(m, ((s.short || s.name) + " " + fmt(s.values[s.values.length - 1])).length); }, 8) * 6.9 + 16;
-    var series = vis.map(function (s) {
-      return {
-        type: "line", name: s.name, data: s.values, symbol: "circle", showSymbol: false, symbolSize: 6,
-        lineStyle: {color: s.color, width: 2.2 * big}, itemStyle: {color: s.color}, emphasis: {focus: "series"},
+    var room = vis.reduce(function (m, s) { return Math.max(m, (s.end || ((s.short || s.name) + " " + fmt(s.values[s.values.length - 1]))).length); }, 8) * 6.9 + 16;
+    // a running period: from `dashed_from` on a line is dashed (two series, the label sits at the end of the second)
+    var df = spec.dashed_from, series = [];
+    vis.forEach(function (s) {
+      var base = {
+        type: "line", name: s.name, symbol: "circle", showSymbol: false, symbolSize: 6,
+        lineStyle: {color: s.color, width: 2.2 * big}, itemStyle: {color: s.color}, emphasis: {focus: df == null ? "series" : "none"}
+      };
+      var label = {
         endLabel: {show: ends, color: s.color, fontSize: 12 * big, fontFamily: t.sans, distance: 6, padding: [2, 0],
-                   formatter: function (p) { return (s.short || s.name) + " " + fmt(p.value); }},
+                   fontWeight: s.end ? 600 : 400,
+                   formatter: function (p) { return s.end || ((s.short || s.name) + " " + fmt(p.value)); }},
         labelLayout: {moveOverlap: "shiftY"}
       };
+      if (df == null || s.solid) { series.push(Object.assign({}, base, label, {data: s.values})); return; }
+      series.push(Object.assign({}, base, {data: s.values.map(function (v, i) { return i <= df ? v : null; })}));
+      series.push(Object.assign({}, base, label, {data: s.values.map(function (v, i) { return i >= df ? v : null; }),
+        lineStyle: {color: s.color, width: 2.2 * big, type: [4, 4], opacity: 0.8}}));
     });
+    if (spec.baseline != null && series.length) {
+      series[0].markLine = {silent: true, symbol: "none", animation: false, label: {show: false},
+                            lineStyle: {color: t.muted, width: 1, type: [2, 3]}, data: [{yAxis: spec.baseline}]};
+    }
     var tip = Object.assign(tooltipBase(), {
       trigger: "axis", axisPointer: {type: "line", lineStyle: {color: t.muted, type: "solid", opacity: 0.5}},
       formatter: function (ps) {
         var i = ps[0].dataIndex;
-        var rows = vis.map(function (s) { return {s: s, v: s.values[i]}; }).sort(function (a, b) { return (b.v || 0) - (a.v || 0); });
+        var rows = vis.map(function (s) { return {s: s, v: (s.real || s.values)[i]}; });
+        if (!vis.some(function (s) { return s.real; })) rows.sort(function (a, b) { return (b.v || 0) - (a.v || 0); });
         return "<b>" + esc((spec.x.tooltip_labels || cats)[i]) + "</b><br>" + rows.map(function (r) {
           return dot(r.s.color) + esc(r.s.name) + ' <b style="float:right;margin-left:14px">' + fmt(r.v) + "</b>";
         }).join("<br>");
@@ -340,9 +354,13 @@
     var out = showKey ? S.map(function (s) {
       var sw = '<span class="cdc-sw" style="background-color:' + s.color + '"></span>';
       return toggles
-        ? '<button type="button" class="cdc-key" data-k="' + esc(s.name) + '" aria-pressed="' + (st.on[s.name] !== false) + '">' + sw + esc(s.name) + "</button>"
+        ? '<button type="button" class="cdc-key" data-k="' + esc(s.name) + '" aria-pressed="' + (st.on[s.name] !== false) + '">' + sw + esc(s.name)
+          + (s.end_short ? '<span class="cdc-key-n"> ' + esc(s.end_short) + "</span>" : "") + "</button>"
         : plain(sw, s.name);
     }) : [];
+    if (spec.dashed_from != null && spec.dashed_label) {
+      out.push(plain('<span class="cdc-sw cdc-sw--dash"></span>', spec.dashed_label));
+    }
     if ((spec.incomplete || []).length && spec.incomplete_label) {
       out.push(plain('<span class="cdc-sw cdc-sw--stripe" style="background-color:' + (spec.incomplete_color || S[0].color) + '"></span>', spec.incomplete_label));
     }

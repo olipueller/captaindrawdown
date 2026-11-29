@@ -1,7 +1,7 @@
 ---
 title: "Yong‐Guan Zhu"
 description: "Yong‐Guan Zhu, University of Nottingham Ningbo China, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1302 by activity, 93 by citations). 1,232 publications, h-index 168, 109,113 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yongguan-zhu-a5100434/"
 layout: "researcher"
 lead: "University of Nottingham Ningbo China, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yong\u2010Guan Zhu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yongguan-zhu-a5100434/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yongguan-zhu-a5100434/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Nottingham Ningbo China"

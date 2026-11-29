@@ -1,7 +1,7 @@
 ---
 title: "Zhen Huang"
 description: "Zhen Huang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 84 by activity, 258 by citations). 576 publications, h-index 60, 15,191 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zhen-huang-a5100778/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhen Huang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhen-huang-a5100778/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhen-huang-a5100778/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

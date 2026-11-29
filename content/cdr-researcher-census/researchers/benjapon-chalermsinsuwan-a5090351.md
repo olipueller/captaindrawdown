@@ -1,7 +1,7 @@
 ---
 title: "Benjapon Chalermsinsuwan"
 description: "Benjapon Chalermsinsuwan, Chulalongkorn University, Thailand. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 42 by activity, 514 by citations). 243 publications, h-index 30, 3,495 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/"
 layout: "researcher"
 lead: "Chulalongkorn University, Thailand"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjapon Chalermsinsuwan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjapon-chalermsinsuwan-a5090351/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chulalongkorn University"

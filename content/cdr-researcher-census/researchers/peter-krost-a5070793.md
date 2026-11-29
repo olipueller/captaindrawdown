@@ -1,7 +1,7 @@
 ---
 title: "Peter Krost"
 description: "Peter Krost, University Centre of the Westfjords, Iceland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 105 by citations; Europe rank 6 by activity, 29 by citations). 42 publications, h-index 12, 600 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/peter-krost-a5070793/"
 layout: "researcher"
 lead: "University Centre of the Westfjords, Iceland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Peter Krost",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/peter-krost-a5070793/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/peter-krost-a5070793/",
   "affiliation": {
     "@type": "Organization",
     "name": "University Centre of the Westfjords"

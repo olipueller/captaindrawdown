@@ -1,7 +1,7 @@
 ---
 title: "Yimin Zhang"
 description: "Yimin Zhang. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 60 by citations). 1 publications, h-index 1, 17 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yimin-zhang-a5138799/"
 layout: "researcher"
 lead: ""
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yimin Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yimin-zhang-a5138799/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yimin-zhang-a5138799/",
   "sameAs": "https://openalex.org/A5138799040"
 }
 </script>

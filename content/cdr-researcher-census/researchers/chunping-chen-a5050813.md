@@ -1,7 +1,7 @@
 ---
 title: "Chunping Chen"
 description: "Chunping Chen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 447 by activity, 44 by citations; Europe rank 108 by activity, 16 by citations). 86 publications, h-index 32, 3,894 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/chunping-chen-a5050813/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chunping Chen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chunping-chen-a5050813/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chunping-chen-a5050813/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

@@ -1,7 +1,7 @@
 ---
 title: "Jorge A. R. Navarro"
 description: "Jorge A. R. Navarro, Universidad de Granada, Spain. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 34 by citations). 328 publications, h-index 52, 11,010 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jorge-a-r-navarro-a5000234/"
 layout: "researcher"
 lead: "Universidad de Granada, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jorge A. R. Navarro",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jorge-a-r-navarro-a5000234/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jorge-a-r-navarro-a5000234/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Granada"

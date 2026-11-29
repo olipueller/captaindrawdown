@@ -1,7 +1,7 @@
 ---
 title: "David R. Chadwick"
 description: "David R. Chadwick, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 40 by activity, 83 by citations; Europe rank 19 by activity, 25 by citations). 486 publications, h-index 76, 19,032 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-r-chadwick-a5000532/"
 layout: "researcher"
 lead: "Bangor University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David R. Chadwick",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-r-chadwick-a5000532/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-r-chadwick-a5000532/",
   "affiliation": {
     "@type": "Organization",
     "name": "Bangor University"

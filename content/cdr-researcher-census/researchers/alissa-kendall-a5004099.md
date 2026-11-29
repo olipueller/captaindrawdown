@@ -1,7 +1,7 @@
 ---
 title: "Alissa Kendall"
 description: "Alissa Kendall, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 43 by citations). 167 publications, h-index 53, 11,050 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/alissa-kendall-a5004099/"
 layout: "researcher"
 lead: "University of California, Davis, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alissa Kendall",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alissa-kendall-a5004099/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alissa-kendall-a5004099/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Davis"

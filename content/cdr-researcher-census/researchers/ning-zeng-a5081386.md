@@ -1,7 +1,7 @@
 ---
 title: "Ning Zeng"
 description: "Ning Zeng, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 1 by activity, 2 by citations). 286 publications, h-index 75, 31,807 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ning-zeng-a5081386/"
 layout: "researcher"
 lead: "University of Maryland, College Park, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ning Zeng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ning-zeng-a5081386/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ning-zeng-a5081386/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Maryland, College Park"

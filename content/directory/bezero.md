@@ -7,7 +7,7 @@ url: "/directory/bezero/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "BeZero: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bezerocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/bezero-carbon/"
 company_country: "United Kingdom"
@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose carbon credit ratings allow market participants to price and manage risk. It is headquartered in London with subsidiaries in New York and Singapore. In January 2025 it closed a US$32 million Series C investment round led by Temasek-founded GenZero, a Singapore-based decarbonisation investment firm.
+BeZero Carbon is a global ratings agency for the Voluntary Carbon Market whose carbon credit ratings allow market participants to price and manage risk. It is headquartered in London with subsidiaries in New York and Singapore. In January 2025 it closed a US$32 million Series C investment round led by Temasek-founded GenZero, a Singapore-based decarbonization investment firm.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bezero.png" alt="Homepage of BeZero" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

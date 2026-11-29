@@ -1,7 +1,7 @@
 ---
 title: "Timo Repo"
 description: "Timo Repo, University of Helsinki, Finland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 35 by activity, 133 by citations). 474 publications, h-index 47, 8,588 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/timo-repo-a5030844/"
 layout: "researcher"
 lead: "University of Helsinki, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Timo Repo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/timo-repo-a5030844/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/timo-repo-a5030844/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Helsinki"

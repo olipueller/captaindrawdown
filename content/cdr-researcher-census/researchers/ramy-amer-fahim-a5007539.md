@@ -1,7 +1,7 @@
 ---
 title: "Ramy Amer Fahim"
 description: "Ramy Amer Fahim, Egyptian Atomic Energy Authority, Egypt. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by citations). 30 publications, h-index 21, 2,248 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ramy-amer-fahim-a5007539/"
 layout: "researcher"
 lead: "Egyptian Atomic Energy Authority, Egypt"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ramy Amer Fahim",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ramy-amer-fahim-a5007539/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ramy-amer-fahim-a5007539/",
   "affiliation": {
     "@type": "Organization",
     "name": "Egyptian Atomic Energy Authority"

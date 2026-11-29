@@ -1,7 +1,7 @@
 ---
 title: "David L. Valentine"
 description: "David L. Valentine, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 56 by citations). 272 publications, h-index 55, 14,141 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-l-valentine-a5054505/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David L. Valentine",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-l-valentine-a5054505/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-l-valentine-a5054505/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Santa Barbara"

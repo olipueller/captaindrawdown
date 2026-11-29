@@ -1,7 +1,7 @@
 ---
 title: "Uvinduni I. Premadasa"
 description: "Uvinduni I. Premadasa, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 64 by activity, 349 by citations). 52 publications, h-index 16, 595 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Uvinduni I. Premadasa",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

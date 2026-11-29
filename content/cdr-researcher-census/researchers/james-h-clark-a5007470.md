@@ -1,7 +1,7 @@
 ---
 title: "James H. Clark"
 description: "James H. Clark, University of York, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 458 by activity, 39 by citations; Europe rank 249 by activity, 20 by citations). 974 publications, h-index 108, 48,821 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/james-h-clark-a5007470/"
 layout: "researcher"
 lead: "University of York, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "James H. Clark",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/james-h-clark-a5007470/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/james-h-clark-a5007470/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of York"

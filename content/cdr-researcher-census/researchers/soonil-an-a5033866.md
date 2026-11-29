@@ -1,7 +1,7 @@
 ---
 title: "Soon‐Il An"
 description: "Soon‐Il An, Yonsei University, South Korea. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 35 by activity, 111 by citations). 368 publications, h-index 53, 15,280 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/soonil-an-a5033866/"
 layout: "researcher"
 lead: "Yonsei University, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Soon\u2010Il An",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/soonil-an-a5033866/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/soonil-an-a5033866/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yonsei University"

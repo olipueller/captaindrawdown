@@ -1,7 +1,7 @@
 ---
 title: "Wolfram Buss"
 description: "Wolfram Buss, Australian National University, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 105 by activity, 12 by citations), Enhanced Weathering (worldwide rank 236 by activity, 86 by citations). 65 publications, h-index 30, 4,677 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/wolfram-buss-a5038598/"
 layout: "researcher"
 lead: "Australian National University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wolfram Buss",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wolfram-buss-a5038598/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wolfram-buss-a5038598/",
   "affiliation": {
     "@type": "Organization",
     "name": "Australian National University"

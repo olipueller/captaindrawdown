@@ -1,7 +1,7 @@
 ---
 title: "Dawid P. Hanak"
 description: "Dawid P. Hanak, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 30 by citations; Europe rank 10 by citations). 95 publications, h-index 37, 4,212 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/"
 layout: "researcher"
 lead: "Teesside University, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dawid P. Hanak",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dawid-p-hanak-a5070456/",
   "affiliation": {
     "@type": "Organization",
     "name": "Teesside University"

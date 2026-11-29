@@ -1,7 +1,7 @@
 ---
 title: "Robert Malina"
 description: "Robert Malina, Hasselt University, Belgium. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 323 by activity, 80 by citations; Europe rank 82 by activity, 22 by citations). 224 publications, h-index 43, 5,666 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/robert-malina-a5063845/"
 layout: "researcher"
 lead: "Hasselt University, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robert Malina",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robert-malina-a5063845/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robert-malina-a5063845/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hasselt University"

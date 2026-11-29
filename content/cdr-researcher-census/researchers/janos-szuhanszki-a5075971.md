@@ -1,7 +1,7 @@
 ---
 title: "Janos Szuhánszki"
 description: "Janos Szuhánszki, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 89 by activity, 1002 by citations). 33 publications, h-index 12, 474 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/janos-szuhanszki-a5075971/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Janos Szuh\u00e1nszki",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/janos-szuhanszki-a5075971/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/janos-szuhanszki-a5075971/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

@@ -1,7 +1,7 @@
 ---
 title: "Ali H. Alawadhi"
 description: "Ali H. Alawadhi, United Arab Emirates University, United Arab Emirates. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 730 by activity, 12 by citations). 23 publications, h-index 13, 1,953 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/"
 layout: "researcher"
 lead: "United Arab Emirates University, United Arab Emirates"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ali H. Alawadhi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ali-h-alawadhi-a5032842/",
   "affiliation": {
     "@type": "Organization",
     "name": "United Arab Emirates University"

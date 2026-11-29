@@ -1,7 +1,7 @@
 ---
 title: "Avishek Goel"
 description: "Avishek Goel, Tampere University, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 66 by citations; Europe rank 37 by citations). 12 publications, h-index 6, 387 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/avishek-goel-a5019326/"
 layout: "researcher"
 lead: "Tampere University, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Avishek Goel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/avishek-goel-a5019326/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/avishek-goel-a5019326/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tampere University"

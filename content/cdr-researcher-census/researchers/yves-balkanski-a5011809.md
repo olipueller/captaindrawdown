@@ -1,7 +1,7 @@
 ---
 title: "Yves Balkanski"
 description: "Yves Balkanski, Institut Pascal, France. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 458 by activity, 39 by citations; Europe rank 249 by activity, 20 by citations). 465 publications, h-index 80, 35,730 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yves-balkanski-a5011809/"
 layout: "researcher"
 lead: "Institut Pascal, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yves Balkanski",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yves-balkanski-a5011809/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yves-balkanski-a5011809/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institut Pascal"

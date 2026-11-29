@@ -1,7 +1,12 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-{{- if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) | and (ne .Kind "404") | and (not (in (slice "taxonomy" "term") .Kind)) }}
+{{- /* Page 2 and later of a paginated list (home stream, /posts/) are followed and not indexed (3.5). */}}
+{{- $paged := false }}
+{{- if or .IsHome (and (eq .Kind "section") (eq .RelPermalink "/posts/")) }}{{ $paged = gt (partial "list-paginator.html" .).PageNumber 1 }}{{ end }}
+{{- if $paged }}
+<meta name="robots" content="noindex, follow">
+{{- else if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) | and (ne .Kind "404") | and (not (in (slice "taxonomy" "term") .Kind)) }}
 <meta name="robots" content="index, follow">
 {{- else }}
 <meta name="robots" content="noindex, nofollow">

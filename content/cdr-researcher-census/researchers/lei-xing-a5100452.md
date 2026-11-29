@@ -1,7 +1,7 @@
 ---
 title: "Lei Xing"
 description: "Lei Xing, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 51 by activity, 406 by citations; Europe rank 11 by activity, 101 by citations). 175 publications, h-index 42, 6,168 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lei-xing-a5100452/"
 layout: "researcher"
 lead: "University of Surrey, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lei Xing",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lei-xing-a5100452/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lei-xing-a5100452/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Surrey"

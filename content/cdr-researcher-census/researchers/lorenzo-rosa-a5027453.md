@@ -1,7 +1,7 @@
 ---
 title: "Lorenzo Rosa"
 description: "Lorenzo Rosa, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 119 by activity, 2 by citations), CDR in general (worldwide rank 26 by citations), Mineralization (worldwide rank 72 by citations). 185 publications, h-index 41, 9,161 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/"
 layout: "researcher"
 lead: "Carnegie Institution for Science, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lorenzo Rosa",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/",
   "affiliation": {
     "@type": "Organization",
     "name": "Carnegie Institution for Science"

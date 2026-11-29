@@ -1,7 +1,7 @@
 ---
 title: "Thomas Gasser"
 description: "Thomas Gasser, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 20 by activity, 12 by citations; Europe rank 15 by activity, 11 by citations), BECCS (worldwide rank 53 by activity, 44 by citations; Europe rank 38 by activity, 23 by citations). 240 publications, h-index 51, 21,159 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/thomas-gasser-a5062044/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas Gasser",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-gasser-a5062044/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-gasser-a5062044/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

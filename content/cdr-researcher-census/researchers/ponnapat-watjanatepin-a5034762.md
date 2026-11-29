@@ -1,7 +1,7 @@
 ---
 title: "Ponnapat Watjanatepin"
 description: "Ponnapat Watjanatepin, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 677 by citations; Europe rank 13 by activity, 164 by citations). 27 publications, h-index 7, 175 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ponnapat-watjanatepin-a5034762/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ponnapat Watjanatepin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ponnapat-watjanatepin-a5034762/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ponnapat-watjanatepin-a5034762/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

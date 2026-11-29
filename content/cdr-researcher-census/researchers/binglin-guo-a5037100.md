@@ -1,7 +1,7 @@
 ---
 title: "Binglin Guo"
 description: "Binglin Guo, Hefei University of Technology, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 73 by activity, 343 by citations). 95 publications, h-index 30, 2,907 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/binglin-guo-a5037100/"
 layout: "researcher"
 lead: "Hefei University of Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Binglin Guo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/binglin-guo-a5037100/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/binglin-guo-a5037100/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hefei University of Technology"

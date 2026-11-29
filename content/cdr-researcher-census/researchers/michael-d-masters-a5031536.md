@@ -1,7 +1,7 @@
 ---
 title: "Michael D. Masters"
 description: "Michael D. Masters, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 66 by activity, 11 by citations). 67 publications, h-index 23, 2,480 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/michael-d-masters-a5031536/"
 layout: "researcher"
 lead: "University of Illinois Urbana-Champaign, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Michael D. Masters",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/michael-d-masters-a5031536/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/michael-d-masters-a5031536/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Illinois Urbana-Champaign"

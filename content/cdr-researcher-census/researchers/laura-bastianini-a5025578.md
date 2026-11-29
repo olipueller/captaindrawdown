@@ -1,7 +1,7 @@
 ---
 title: "Laura Bastianini"
 description: "Laura Bastianini, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 271 by activity, 89 by citations; Europe rank 114 by activity, 39 by citations). 18 publications, h-index 5, 223 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/laura-bastianini-a5025578/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Laura Bastianini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/laura-bastianini-a5025578/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/laura-bastianini-a5025578/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

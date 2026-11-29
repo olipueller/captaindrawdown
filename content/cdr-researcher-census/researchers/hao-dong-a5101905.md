@@ -1,7 +1,7 @@
 ---
 title: "Hao Dong"
 description: "Hao Dong, Zhejiang University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 54 by activity, 179 by citations). 25 publications, h-index 12, 469 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hao-dong-a5101905/"
 layout: "researcher"
 lead: "Zhejiang University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hao Dong",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hao-dong-a5101905/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hao-dong-a5101905/",
   "affiliation": {
     "@type": "Organization",
     "name": "Zhejiang University"

@@ -1,7 +1,7 @@
 ---
 title: "Paul S. Fennell"
 description: "Paul S. Fennell, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 274 by activity, 82 by citations; Europe rank 63 by activity, 25 by citations). 214 publications, h-index 62, 27,351 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/paul-s-fennell-a5053737/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paul S. Fennell",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paul-s-fennell-a5053737/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paul-s-fennell-a5053737/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

@@ -7,7 +7,7 @@ url: "/directory/herbacarbo/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "HerbaCarbo: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.herbacarbo.com/"
 company_country: "Germany"
 ---
@@ -30,7 +30,7 @@ company_country: "Germany"
 
 ## About
 
-HerbaCarbo GbR is a biochar producer in Andernach, Rhineland-Palatinate, Germany, run by Timo Ferdinand and Andreas Scherer. It makes its biochar exclusively from the pomace left over from medicinal-herb extraction, using the Pyreg pyrolysis process. The company sells EBC-certified plant biochar for soil use and Terra Preta, feed biochar for livestock, and bundled sets through its online shop. Its biochar is approved as a soil additive under Austrian fertiliser law, and the company is a member of the German Biochar Association (Fachverband Pflanzenkohle).
+HerbaCarbo GbR is a biochar producer in Andernach, Rhineland-Palatinate, Germany, run by Timo Ferdinand and Andreas Scherer. It makes its biochar exclusively from the pomace left over from medicinal-herb extraction, using the Pyreg pyrolysis process. The company sells EBC-certified plant biochar for soil use and Terra Preta, feed biochar for livestock, and bundled sets through its online shop. Its biochar is approved as a soil additive under Austrian fertilizer law, and the company is a member of the German Biochar Association (Fachverband Pflanzenkohle).
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/herbacarbo.png" alt="Homepage of HerbaCarbo" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

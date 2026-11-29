@@ -1,7 +1,7 @@
 ---
 title: "Zhiwei Liu"
 description: "Zhiwei Liu, Sun Yat-sen University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 33 by activity, 278 by citations). 96 publications, h-index 26, 2,054 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zhiwei-liu-a5100321/"
 layout: "researcher"
 lead: "Sun Yat-sen University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhiwei Liu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhiwei-liu-a5100321/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhiwei-liu-a5100321/",
   "affiliation": {
     "@type": "Organization",
     "name": "Sun Yat-sen University"

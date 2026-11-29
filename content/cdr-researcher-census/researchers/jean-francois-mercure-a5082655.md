@@ -1,7 +1,7 @@
 ---
 title: "Jean-François Mercure"
 description: "Jean-François Mercure, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 391 by activity, 35 by citations; Europe rank 163 by activity, 26 by citations). 193 publications, h-index 39, 7,390 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/"
 layout: "researcher"
 lead: "University of Exeter, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jean-Fran\u00e7ois Mercure",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jean-francois-mercure-a5082655/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Exeter"

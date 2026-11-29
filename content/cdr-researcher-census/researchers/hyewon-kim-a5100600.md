@@ -1,7 +1,7 @@
 ---
 title: "Hyewon Kim"
 description: "Hyewon Kim, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 47 by activity, 434 by citations). 127 publications, h-index 23, 1,530 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hyewon-kim-a5100600/"
 layout: "researcher"
 lead: "Woods Hole Oceanographic Institution, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hyewon Kim",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hyewon-kim-a5100600/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hyewon-kim-a5100600/",
   "affiliation": {
     "@type": "Organization",
     "name": "Woods Hole Oceanographic Institution"

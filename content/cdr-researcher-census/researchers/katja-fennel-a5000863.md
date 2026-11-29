@@ -1,7 +1,7 @@
 ---
 title: "Katja Fennel"
 description: "Katja Fennel, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 14 by activity, 73 by citations). 321 publications, h-index 54, 11,897 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/katja-fennel-a5000863/"
 layout: "researcher"
 lead: "Dalhousie University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Katja Fennel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/katja-fennel-a5000863/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/katja-fennel-a5000863/",
   "affiliation": {
     "@type": "Organization",
     "name": "Dalhousie University"

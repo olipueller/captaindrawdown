@@ -1,7 +1,7 @@
 ---
 title: "Unnikrishnan Kuzhiumparambil"
 description: "Unnikrishnan Kuzhiumparambil, University of Technology Sydney, Australia. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 50 by citations). 131 publications, h-index 32, 3,704 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/unnikrishnan-kuzhiumparambil-a5103099/"
 layout: "researcher"
 lead: "University of Technology Sydney, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Unnikrishnan Kuzhiumparambil",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/unnikrishnan-kuzhiumparambil-a5103099/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/unnikrishnan-kuzhiumparambil-a5103099/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Technology Sydney"

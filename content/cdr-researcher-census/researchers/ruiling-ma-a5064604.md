@@ -1,7 +1,7 @@
 ---
 title: "Ruiling Ma"
 description: "Ruiling Ma, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 52 by activity, 511 by citations). 18 publications, h-index 5, 134 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ruiling-ma-a5064604/"
 layout: "researcher"
 lead: "Nanjing Agricultural University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ruiling Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ruiling-ma-a5064604/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ruiling-ma-a5064604/",
   "affiliation": {
     "@type": "Organization",
     "name": "Nanjing Agricultural University"

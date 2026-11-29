@@ -7,14 +7,14 @@ url: "/directory/adsorb-carbon/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Adsorb Carbon: biochar company, South Africa | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://adsorb.co.za/"
 company_linkedin: "https://www.linkedin.com/company/adsorb-technologies-pty-ltd/"
 company_country: "South Africa"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar and activated carbon sold for agriculture, fertilisers and growing media can count as removal; activated carbon sold for water treatment, mining, aquaculture and deodorising, where it is often regenerated or burned, does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar and activated carbon sold for agriculture, fertilizers and growing media can count as removal; activated carbon sold for water treatment, mining, aquaculture and deodorising, where it is often regenerated or burned, does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://adsorb.co.za/" target="_blank" rel="noopener">adsorb.co.za <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/adsorb-technologies-pty-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "South Africa"
 
 ## About
 
-Adsorb is a South African manufacturer of activated carbon operating a plant in Brakpan, east of Johannesburg. The company pyrolyzes wood chips from pallet repair centres (sourced from responsibly managed forests) at 1,000°C to produce biochar and activated charcoal, supplying the fertiliser, animal feed, cosmetics, water treatment and mining industries. They reported capturing approximately 750 tonnes of CO2 in 2024.
+Adsorb is a South African manufacturer of activated carbon operating a plant in Brakpan, east of Johannesburg. The company pyrolyzes wood chips from pallet repair centres (sourced from responsibly managed forests) at 1,000°C to produce biochar and activated charcoal, supplying the fertilizer, animal feed, cosmetics, water treatment and mining industries. They reported capturing approximately 750 tonnes of CO2 in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/adsorb-carbon.png" alt="Homepage of Adsorb Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

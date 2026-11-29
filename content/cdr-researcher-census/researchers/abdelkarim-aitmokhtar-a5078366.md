@@ -1,7 +1,7 @@
 ---
 title: "Abdelkarim Aït‐Mokhtar"
 description: "Abdelkarim Aït‐Mokhtar, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 121 by activity, 90 by citations; Europe rank 25 by activity, 31 by citations). 233 publications, h-index 42, 5,081 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/"
 layout: "researcher"
 lead: "Centre National de la Recherche Scientifique, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Abdelkarim A\u00eft\u2010Mokhtar",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre National de la Recherche Scientifique"

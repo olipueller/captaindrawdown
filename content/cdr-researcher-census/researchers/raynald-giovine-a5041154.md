@@ -1,7 +1,7 @@
 ---
 title: "Raynald Giovine"
 description: "Raynald Giovine, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 503 by activity, 51 by citations). 93 publications, h-index 24, 2,329 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/raynald-giovine-a5041154/"
 layout: "researcher"
 lead: "University of California, Berkeley, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Raynald Giovine",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/raynald-giovine-a5041154/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/raynald-giovine-a5041154/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Berkeley"

@@ -1,7 +1,7 @@
 ---
 title: "Sang‐Wook Yeh"
 description: "Sang‐Wook Yeh, Hanyang University, South Korea. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 42 by activity, 215 by citations). 442 publications, h-index 51, 14,545 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/sangwook-yeh-a5031307/"
 layout: "researcher"
 lead: "Hanyang University, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sang\u2010Wook Yeh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sangwook-yeh-a5031307/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sangwook-yeh-a5031307/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hanyang University"

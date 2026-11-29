@@ -1,7 +1,7 @@
 ---
 title: "Nicklas Forsell"
 description: "Nicklas Forsell, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 69 by activity, 679 by citations). 174 publications, h-index 33, 5,436 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nicklas-forsell-a5027318/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nicklas Forsell",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nicklas-forsell-a5027318/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nicklas-forsell-a5027318/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

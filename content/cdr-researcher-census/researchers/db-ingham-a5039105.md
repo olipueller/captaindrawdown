@@ -1,7 +1,7 @@
 ---
 title: "D.B. Ingham"
 description: "D.B. Ingham, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 64 by activity, 45 by citations; Europe rank 47 by activity, 24 by citations). 834 publications, h-index 69, 20,459 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/db-ingham-a5039105/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "D.B. Ingham",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/db-ingham-a5039105/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/db-ingham-a5039105/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

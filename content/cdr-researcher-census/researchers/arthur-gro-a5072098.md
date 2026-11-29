@@ -1,7 +1,7 @@
 ---
 title: "Arthur Groß"
 description: "Arthur Groß, Martin Luther University Halle-Wittenberg, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 17 by activity, 85 by citations; Europe rank 10 by activity, 26 by citations). 38 publications, h-index 9, 935 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/arthur-gro-a5072098/"
 layout: "researcher"
 lead: "Martin Luther University Halle-Wittenberg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Arthur Gro\u00df",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/arthur-gro-a5072098/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/arthur-gro-a5072098/",
   "affiliation": {
     "@type": "Organization",
     "name": "Martin Luther University Halle-Wittenberg"

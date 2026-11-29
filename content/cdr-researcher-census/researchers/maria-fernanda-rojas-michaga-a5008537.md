@@ -1,7 +1,7 @@
 ---
 title: "Maria Fernanda Rojas Michaga"
 description: "Maria Fernanda Rojas Michaga, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 96 by citations; Europe rank 30 by citations). 16 publications, h-index 5, 718 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maria Fernanda Rojas Michaga",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

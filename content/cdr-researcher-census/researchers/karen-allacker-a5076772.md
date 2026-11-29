@@ -1,7 +1,7 @@
 ---
 title: "Karen Allacker"
 description: "Karen Allacker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 136 by citations; Europe rank 6 by activity, 49 by citations), Mineralization (worldwide rank 54 by activity, 879 by citations; Europe rank 13 by activity, 195 by citations). 275 publications, h-index 33, 4,175 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/karen-allacker-a5076772/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Karen Allacker",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/karen-allacker-a5076772/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/karen-allacker-a5076772/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

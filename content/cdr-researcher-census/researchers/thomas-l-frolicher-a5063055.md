@@ -1,7 +1,7 @@
 ---
 title: "Thomas L. Frölicher"
 description: "Thomas L. Frölicher, University of Bern, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 301 by activity, 56 by citations). 402 publications, h-index 67, 18,236 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/thomas-l-frolicher-a5063055/"
 layout: "researcher"
 lead: "University of Bern, Switzerland"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Thomas L. Fr\u00f6licher",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/thomas-l-frolicher-a5063055/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/thomas-l-frolicher-a5063055/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Bern"

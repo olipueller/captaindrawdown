@@ -1,7 +1,7 @@
 ---
 title: "Andreas Neumann"
 description: "Andreas Neumann, Helmholtz-Zentrum Hereon, Germany. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 4 publications, h-index 1, 4 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/andreas-neumann-a5119531/"
 layout: "researcher"
 lead: "Helmholtz-Zentrum Hereon, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andreas Neumann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andreas-neumann-a5119531/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andreas-neumann-a5119531/",
   "affiliation": {
     "@type": "Organization",
     "name": "Helmholtz-Zentrum Hereon"

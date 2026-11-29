@@ -1,7 +1,7 @@
 ---
 title: "Fraser Kennedy"
 description: "Fraser Kennedy, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 94 by citations). 27 publications, h-index 10, 561 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/fraser-kennedy-a5065554/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Fraser Kennedy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/fraser-kennedy-a5065554/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/fraser-kennedy-a5065554/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"

@@ -1,7 +1,7 @@
 ---
 title: "Aaron M. Martinez"
 description: "Aaron M. Martinez, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 81 by citations). 25 publications, h-index 10, 319 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Aaron M. Martinez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Santa Barbara"

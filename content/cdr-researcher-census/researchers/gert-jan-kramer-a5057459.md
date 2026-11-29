@@ -1,7 +1,7 @@
 ---
 title: "Gert Jan Kramer"
 description: "Gert Jan Kramer, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1498 by activity, 67 by citations; Europe rank 313 by activity, 22 by citations). 207 publications, h-index 51, 12,579 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gert Jan Kramer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

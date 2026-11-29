@@ -1,7 +1,7 @@
 ---
 title: "Julia Pongratz"
 description: "Julia Pongratz, Ludwig-Maximilians-Universität München, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 59 by activity, 295 by citations; Europe rank 39 by activity, 189 by citations). 434 publications, h-index 86, 44,787 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/julia-pongratz-a5054849/"
 layout: "researcher"
 lead: "Ludwig-Maximilians-Universität München, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Julia Pongratz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/julia-pongratz-a5054849/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/julia-pongratz-a5054849/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen"

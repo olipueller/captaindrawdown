@@ -1,7 +1,7 @@
 ---
 title: "Carl‐Friedrich Schleussner"
 description: "Carl‐Friedrich Schleussner, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 63 by activity, 14 by citations; Europe rank 42 by activity, 13 by citations). 363 publications, h-index 61, 15,762 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Carl\u2010Friedrich Schleussner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

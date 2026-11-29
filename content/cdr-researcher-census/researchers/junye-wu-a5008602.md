@@ -1,7 +1,7 @@
 ---
 title: "Junye Wu"
 description: "Junye Wu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 77 by activity, 38 by citations). 19 publications, h-index 12, 1,101 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/junye-wu-a5008602/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Junye Wu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/junye-wu-a5008602/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/junye-wu-a5008602/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

@@ -1,7 +1,7 @@
 ---
 title: "Oliviér Boucher"
 description: "Oliviér Boucher, Institut Pierre-Simon Laplace, France. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 149 by activity, 19 by citations; Europe rank 98 by activity, 11 by citations). 798 publications, h-index 112, 59,572 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/olivier-boucher-a5077051/"
 layout: "researcher"
 lead: "Institut Pierre-Simon Laplace, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Olivi\u00e9r Boucher",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/olivier-boucher-a5077051/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/olivier-boucher-a5077051/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institut Pierre-Simon Laplace"

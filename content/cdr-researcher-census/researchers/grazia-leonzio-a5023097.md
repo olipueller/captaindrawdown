@@ -1,7 +1,7 @@
 ---
 title: "Grazia Leonzio"
 description: "Grazia Leonzio, University of Cagliari, Italy. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 81 by activity, 132 by citations; Europe rank 18 by activity, 40 by citations). 89 publications, h-index 29, 2,450 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/grazia-leonzio-a5023097/"
 layout: "researcher"
 lead: "University of Cagliari, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Grazia Leonzio",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/grazia-leonzio-a5023097/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/grazia-leonzio-a5023097/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Cagliari"

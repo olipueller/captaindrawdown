@@ -1,7 +1,7 @@
 ---
 title: "Klaus S. Lackner"
 description: "Klaus S. Lackner, Arizona State University, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 91 by activity, 207 by citations). 245 publications, h-index 48, 15,918 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/klaus-s-lackner-a5040701/"
 layout: "researcher"
 lead: "Arizona State University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Klaus S. Lackner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/klaus-s-lackner-a5040701/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/klaus-s-lackner-a5040701/",
   "affiliation": {
     "@type": "Organization",
     "name": "Arizona State University"

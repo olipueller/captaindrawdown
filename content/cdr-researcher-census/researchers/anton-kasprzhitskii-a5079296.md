@@ -1,7 +1,7 @@
 ---
 title: "Anton Kasprzhitskii"
 description: "Anton Kasprzhitskii, Novosibirsk State University, Russia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1395 by citations). 105 publications, h-index 24, 2,007 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/anton-kasprzhitskii-a5079296/"
 layout: "researcher"
 lead: "Novosibirsk State University, Russia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Anton Kasprzhitskii",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/anton-kasprzhitskii-a5079296/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/anton-kasprzhitskii-a5079296/",
   "affiliation": {
     "@type": "Organization",
     "name": "Novosibirsk State University"

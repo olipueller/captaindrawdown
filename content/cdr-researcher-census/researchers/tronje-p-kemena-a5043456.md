@@ -1,7 +1,7 @@
 ---
 title: "Tronje P. Kemena"
 description: "Tronje P. Kemena, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 79 by activity, 1073 by citations; Europe rank 36 by activity, 395 by citations). 43 publications, h-index 5, 126 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tronje-p-kemena-a5043456/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tronje P. Kemena",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tronje-p-kemena-a5043456/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tronje-p-kemena-a5043456/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

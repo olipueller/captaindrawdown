@@ -1,7 +1,7 @@
 ---
 title: "Guillaume Habert"
 description: "Guillaume Habert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 23 by activity, 3 by citations; Europe rank 9 by activity, 1 by citations). 487 publications, h-index 71, 22,272 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/guillaume-habert-a5027931/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Guillaume Habert",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/guillaume-habert-a5027931/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/guillaume-habert-a5027931/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

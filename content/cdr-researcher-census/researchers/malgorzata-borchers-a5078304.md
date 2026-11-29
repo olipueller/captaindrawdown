@@ -1,7 +1,7 @@
 ---
 title: "Malgorzata Borchers"
 description: "Malgorzata Borchers, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 34 by activity, 1157 by citations; Europe rank 23 by activity, 536 by citations). 37 publications, h-index 10, 358 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/"
 layout: "researcher"
 lead: "Helmholtz Centre for Environmental Research, Germany"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Malgorzata Borchers",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/",
   "affiliation": {
     "@type": "Organization",
     "name": "Helmholtz Centre for Environmental Research"

@@ -1,7 +1,7 @@
 ---
 title: "Chengkun Peng"
 description: "Chengkun Peng, Shenyang University of Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 978 by citations). 17 publications, h-index 4, 33 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chengkun-peng-a5101353/"
 layout: "researcher"
 lead: "Shenyang University of Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chengkun Peng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chengkun-peng-a5101353/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chengkun-peng-a5101353/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shenyang University of Technology"

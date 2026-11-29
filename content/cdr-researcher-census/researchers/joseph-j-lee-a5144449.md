@@ -1,7 +1,7 @@
 ---
 title: "Joseph J. Lee"
 description: "Joseph J. Lee, Cornell University, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1395 by citations). 0 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/joseph-j-lee-a5144449/"
 layout: "researcher"
 lead: "Cornell University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Joseph J. Lee",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/joseph-j-lee-a5144449/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/joseph-j-lee-a5144449/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cornell University"

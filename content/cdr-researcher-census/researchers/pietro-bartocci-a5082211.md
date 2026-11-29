@@ -1,7 +1,7 @@
 ---
 title: "Pietro Bartocci"
 description: "Pietro Bartocci, RISE Processum AB, Sweden. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 71 by citations; Europe rank 19 by citations), BECCS (worldwide rank 52 by activity, 231 by citations; Europe rank 37 by activity, 130 by citations). 209 publications, h-index 47, 6,637 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/pietro-bartocci-a5082211/"
 layout: "researcher"
 lead: "RISE Processum AB, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pietro Bartocci",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pietro-bartocci-a5082211/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pietro-bartocci-a5082211/",
   "affiliation": {
     "@type": "Organization",
     "name": "RISE Processum AB"

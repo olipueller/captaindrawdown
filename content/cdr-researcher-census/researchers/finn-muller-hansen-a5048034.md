@@ -1,7 +1,7 @@
 ---
 title: "Finn Müller-Hansen"
 description: "Finn Müller-Hansen, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 47 by activity, 78 by citations; Europe rank 31 by activity, 60 by citations). 69 publications, h-index 23, 2,720 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Finn M\u00fcller-Hansen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

@@ -1,7 +1,7 @@
 ---
 title: "Marwa El‐Azazy"
 description: "Marwa El‐Azazy, Qatar University, Qatar. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by citations). 81 publications, h-index 26, 2,292 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/marwa-elazazy-a5089720/"
 layout: "researcher"
 lead: "Qatar University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Marwa El\u2010Azazy",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/marwa-elazazy-a5089720/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/marwa-elazazy-a5089720/",
   "affiliation": {
     "@type": "Organization",
     "name": "Qatar University"

@@ -1,7 +1,7 @@
 ---
 title: "Yalun Zhao"
 description: "Yalun Zhao, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 36 by activity, 220 by citations). 14 publications, h-index 4, 60 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yalun-zhao-a5002498/"
 layout: "researcher"
 lead: "University of Surrey, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yalun Zhao",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yalun-zhao-a5002498/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yalun-zhao-a5002498/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Surrey"

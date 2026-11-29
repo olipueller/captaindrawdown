@@ -1,7 +1,7 @@
 ---
 title: "Phillip Williamson"
 description: "Phillip Williamson, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 63 by activity, 61 by citations; Europe rank 29 by activity, 27 by citations), BECCS (worldwide rank 88 by citations). 93 publications, h-index 32, 4,523 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/phillip-williamson-a5039444/"
 layout: "researcher"
 lead: "University of East Anglia, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Phillip Williamson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/phillip-williamson-a5039444/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/phillip-williamson-a5039444/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of East Anglia"

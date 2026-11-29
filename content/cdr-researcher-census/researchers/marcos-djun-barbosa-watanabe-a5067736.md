@@ -1,7 +1,7 @@
 ---
 title: "Marcos Djun Barbosa Watanabe"
 description: "Marcos Djun Barbosa Watanabe, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 324 by activity, 65 by citations; Europe rank 184 by activity, 36 by citations). 62 publications, h-index 28, 2,370 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/"
 layout: "researcher"
 lead: "Norwegian University of Science and Technology, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Marcos Djun Barbosa Watanabe",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/marcos-djun-barbosa-watanabe-a5067736/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian University of Science and Technology"

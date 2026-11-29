@@ -1,7 +1,7 @@
 ---
 title: "Panagiotis A. Danoglidis"
 description: "Panagiotis A. Danoglidis, The University of Texas at Arlington, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 50 by citations). 42 publications, h-index 13, 1,195 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/"
 layout: "researcher"
 lead: "The University of Texas at Arlington, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Panagiotis A. Danoglidis",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/panagiotis-a-danoglidis-a5023739/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Texas at Arlington"

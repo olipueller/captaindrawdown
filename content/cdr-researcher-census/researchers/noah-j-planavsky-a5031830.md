@@ -1,7 +1,7 @@
 ---
 title: "Noah J. Planavsky"
 description: "Noah J. Planavsky, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 1 by activity, 3 by citations), Ocean CDR (worldwide rank 88 by activity, 211 by citations). 557 publications, h-index 87, 31,118 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Noah J. Planavsky",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

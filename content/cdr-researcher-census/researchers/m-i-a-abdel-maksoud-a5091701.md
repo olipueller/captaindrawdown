@@ -1,7 +1,7 @@
 ---
 title: "M. I. A. Abdel Maksoud"
 description: "M. I. A. Abdel Maksoud, Egyptian Atomic Energy Authority, Egypt. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by citations). 79 publications, h-index 38, 6,117 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/"
 layout: "researcher"
 lead: "Egyptian Atomic Energy Authority, Egypt"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "M. I. A. Abdel Maksoud",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/m-i-a-abdel-maksoud-a5091701/",
   "affiliation": {
     "@type": "Organization",
     "name": "Egyptian Atomic Energy Authority"

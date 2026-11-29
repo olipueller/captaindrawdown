@@ -1,7 +1,7 @@
 ---
 title: "Dong‐Yeun Koh"
 description: "Dong‐Yeun Koh, Korea Advanced Institute of Science and Technology, South Korea. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 8 by activity, 386 by citations). 136 publications, h-index 33, 3,544 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/dongyeun-koh-a5082658/"
 layout: "researcher"
 lead: "Korea Advanced Institute of Science and Technology, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dong\u2010Yeun Koh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dongyeun-koh-a5082658/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dongyeun-koh-a5082658/",
   "affiliation": {
     "@type": "Organization",
     "name": "Korea Advanced Institute of Science and Technology"

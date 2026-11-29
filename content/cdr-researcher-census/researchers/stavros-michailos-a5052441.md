@@ -1,7 +1,7 @@
 ---
 title: "Stavros Michailos"
 description: "Stavros Michailos, University of Hull, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 64 by activity, 45 by citations; Europe rank 47 by activity, 24 by citations), DAC (worldwide rank 1022 by activity, 90 by citations; Europe rank 215 by activity, 27 by citations). 86 publications, h-index 29, 2,956 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/stavros-michailos-a5052441/"
 layout: "researcher"
 lead: "University of Hull, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Stavros Michailos",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/stavros-michailos-a5052441/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/stavros-michailos-a5052441/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Hull"

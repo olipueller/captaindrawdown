@@ -1,7 +1,7 @@
 ---
 title: "Jaswanth Yaddala"
 description: "Jaswanth Yaddala, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1094 by citations; Europe rank 13 by activity, 220 by citations). 11 publications, h-index 2, 6 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jaswanth-yaddala-a5116659/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jaswanth Yaddala",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jaswanth-yaddala-a5116659/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jaswanth-yaddala-a5116659/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

@@ -128,8 +128,8 @@
 .post-content details.cd-more--bar .cd-aside { position: static; }
 .post-content details.cd-more--bar .cd-panel { border: 0; box-shadow: none; background: none; padding: 0 0 var(--space-4); columns: 3 260px; column-gap: var(--space-6); }
 .post-content details.cd-more--bar .cd-panel > * { break-inside: avoid; }
-.post-content details.cd-more--bar .cd-panel h4 { margin-top: var(--space-3); break-after: avoid; }
-.post-content details.cd-more--bar .cd-panel h4:first-child { margin-top: var(--space-3); }
+.post-content details.cd-more--bar .cd-panel h4, .post-content details.cd-more--bar .cd-panel .cd-panel-h { margin-top: var(--space-3); break-after: avoid; }
+.post-content details.cd-more--bar .cd-panel h4:first-child, .post-content details.cd-more--bar .cd-panel .cd-panel-h:first-child { margin-top: var(--space-3); }
 
 /* The theme's reset gives section, nav, figure and aside `display: block`, and an author rule beats the browser's
    own rule for the hidden attribute: a hidden section stayed visible. Hidden means hidden. */
@@ -576,3 +576,7 @@ p.cd-showmore .cd-btn { cursor: pointer; font-family: var(--font-sans); }
 .post-content table.cd-pp-table td:has(> a:only-child), .cd-pp-table td:has(> a:only-child) { white-space: normal; }
 /* the line that says under which release a post was written */
 p.cd-asof { margin: 0 0 var(--space-5); color: var(--ink-muted); }
+
+/* Under the first chart of a pathway's overview: the way to the history behind each of its three lines, as a
+   quiet line that belongs to the chart (2026-11-29). */
+.post-content p.cd-behind { font-family: var(--font-sans); font-size: 14px; line-height: 1.6; color: var(--ink-muted); margin: calc(-1 * var(--space-3)) 0 var(--space-5); max-width: none; }

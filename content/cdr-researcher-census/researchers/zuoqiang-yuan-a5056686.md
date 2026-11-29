@@ -1,7 +1,7 @@
 ---
 title: "Zuoqiang Yuan"
 description: "Zuoqiang Yuan, Northwestern Polytechnical University, China. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 117 by activity, 82 by citations). 133 publications, h-index 36, 5,535 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zuoqiang-yuan-a5056686/"
 layout: "researcher"
 lead: "Northwestern Polytechnical University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zuoqiang Yuan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zuoqiang-yuan-a5056686/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zuoqiang-yuan-a5056686/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northwestern Polytechnical University"

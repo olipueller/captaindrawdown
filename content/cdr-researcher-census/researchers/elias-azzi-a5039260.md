@@ -1,7 +1,7 @@
 ---
 title: "Elias Azzi"
 description: "Elias Azzi, Swedish University of Agricultural Sciences, Sweden. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 24 by activity, 31 by citations; Europe rank 14 by activity, 11 by citations). 32 publications, h-index 14, 873 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elias-azzi-a5039260/"
 layout: "researcher"
 lead: "Swedish University of Agricultural Sciences, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elias Azzi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elias-azzi-a5039260/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elias-azzi-a5039260/",
   "affiliation": {
     "@type": "Organization",
     "name": "Swedish University of Agricultural Sciences"

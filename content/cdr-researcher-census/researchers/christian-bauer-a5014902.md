@@ -1,7 +1,7 @@
 ---
 title: "Christian Bauer"
 description: "Christian Bauer, Paul Scherrer Institute, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 26 by citations; Europe rank 21 by citations), DAC (Europe rank 32 by citations), Mineralization (Europe rank 47 by citations). 129 publications, h-index 55, 18,988 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christian-bauer-a5014902/"
 layout: "researcher"
 lead: "Paul Scherrer Institute, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christian Bauer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christian-bauer-a5014902/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christian-bauer-a5014902/",
   "affiliation": {
     "@type": "Organization",
     "name": "Paul Scherrer Institute"

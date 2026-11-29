@@ -1,7 +1,7 @@
 ---
 title: "Geoffrey W. Stevens"
 description: "Geoffrey W. Stevens, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 75 by activity, 321 by citations). 578 publications, h-index 77, 21,406 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/geoffrey-w-stevens-a5012386/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Geoffrey W. Stevens",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/geoffrey-w-stevens-a5012386/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/geoffrey-w-stevens-a5012386/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Melbourne"

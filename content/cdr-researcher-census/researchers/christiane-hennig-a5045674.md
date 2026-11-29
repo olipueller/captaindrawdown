@@ -1,7 +1,7 @@
 ---
 title: "Christiane Hennig"
 description: "Christiane Hennig, Deutsches Biomasseforschungszentrum, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 67 by activity, 1282 by citations). 59 publications, h-index 11, 728 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/christiane-hennig-a5045674/"
 layout: "researcher"
 lead: "Deutsches Biomasseforschungszentrum, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christiane Hennig",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christiane-hennig-a5045674/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christiane-hennig-a5045674/",
   "affiliation": {
     "@type": "Organization",
     "name": "Deutsches Biomasseforschungszentrum"

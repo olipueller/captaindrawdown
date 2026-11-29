@@ -1,7 +1,7 @@
 ---
 title: "Johannes Bednar"
 description: "Johannes Bednar, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 51 by activity, 90 by citations; Europe rank 34 by activity, 69 by citations). 23 publications, h-index 4, 448 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/johannes-bednar-a5005030/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Johannes Bednar",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/johannes-bednar-a5005030/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/johannes-bednar-a5005030/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

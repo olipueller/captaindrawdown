@@ -1,7 +1,7 @@
 ---
 title: "Christiana Dietzen"
 description: "Christiana Dietzen, University of Copenhagen, Denmark. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 35 by activity, 99 by citations; Europe rank 23 by activity, 64 by citations). 31 publications, h-index 7, 352 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/christiana-dietzen-a5050210/"
 layout: "researcher"
 lead: "University of Copenhagen, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christiana Dietzen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christiana-dietzen-a5050210/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christiana-dietzen-a5050210/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Copenhagen"

@@ -1,7 +1,7 @@
 ---
 title: "Xiaoli Wang"
 description: "Xiaoli Wang, Yantai Institute of Coastal Zone Research, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 20 by citations). 117 publications, h-index 22, 1,676 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xiaoli-wang-a5100698/"
 layout: "researcher"
 lead: "Yantai Institute of Coastal Zone Research, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xiaoli Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xiaoli-wang-a5100698/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xiaoli-wang-a5100698/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yantai Institute of Coastal Zone Research"

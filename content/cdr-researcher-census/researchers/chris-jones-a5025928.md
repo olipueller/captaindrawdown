@@ -1,7 +1,7 @@
 ---
 title: "Chris Jones"
 description: "Chris Jones, Met Office, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 60 by activity, 49 by citations; Europe rank 40 by activity, 39 by citations). 499 publications, h-index 97, 61,233 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/chris-jones-a5025928/"
 layout: "researcher"
 lead: "Met Office, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chris Jones",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chris-jones-a5025928/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chris-jones-a5025928/",
   "affiliation": {
     "@type": "Organization",
     "name": "Met Office"

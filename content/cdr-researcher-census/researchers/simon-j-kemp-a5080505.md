@@ -1,7 +1,7 @@
 ---
 title: "Simon J. Kemp"
 description: "Simon J. Kemp, British Geological Survey, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 523 by activity, 54 by citations; Europe rank 205 by activity, 37 by citations). 125 publications, h-index 26, 2,234 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/simon-j-kemp-a5080505/"
 layout: "researcher"
 lead: "British Geological Survey, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Simon J. Kemp",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/simon-j-kemp-a5080505/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/simon-j-kemp-a5080505/",
   "affiliation": {
     "@type": "Organization",
     "name": "British Geological Survey"

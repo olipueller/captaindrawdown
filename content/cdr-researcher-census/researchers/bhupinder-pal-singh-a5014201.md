@@ -1,7 +1,7 @@
 ---
 title: "Bhupinder Pal Singh"
 description: "Bhupinder Pal Singh, University of New England, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 129 by activity, 63 by citations). 145 publications, h-index 55, 13,686 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/"
 layout: "researcher"
 lead: "University of New England, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Bhupinder Pal Singh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of New England"

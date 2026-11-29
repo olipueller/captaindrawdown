@@ -1,7 +1,7 @@
 ---
 title: "Michael S. Shafer"
 description: "Michael S. Shafer, Rutgers, The State University of New Jersey, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 31 by activity, 5301 by citations). 22 publications, h-index 6, 375 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/michael-s-shafer-a5101963/"
 layout: "researcher"
 lead: "Rutgers, The State University of New Jersey, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Michael S. Shafer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/michael-s-shafer-a5101963/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/michael-s-shafer-a5101963/",
   "affiliation": {
     "@type": "Organization",
     "name": "Rutgers, The State University of New Jersey"

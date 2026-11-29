@@ -1,7 +1,7 @@
 ---
 title: "Francesco Sabatino"
 description: "Francesco Sabatino, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1575 by activity, 62 by citations; Europe rank 331 by activity, 20 by citations). 9 publications, h-index 6, 826 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/francesco-sabatino-a5010085/"
 layout: "researcher"
 lead: "Eindhoven University of Technology, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Francesco Sabatino",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/francesco-sabatino-a5010085/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/francesco-sabatino-a5010085/",
   "affiliation": {
     "@type": "Organization",
     "name": "Eindhoven University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Yasmine Dominique Priore"
 description: "Yasmine Dominique Priore, HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations; Europe rank 15 by citations). 18 publications, h-index 5, 137 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/"
 layout: "researcher"
 lead: "HES-SO University of Applied Sciences and Arts Western Switzerland, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yasmine Dominique Priore",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yasmine-dominique-priore-a5032735/",
   "affiliation": {
     "@type": "Organization",
     "name": "HES-SO University of Applied Sciences and Arts Western Switzerland"

@@ -1,7 +1,7 @@
 ---
 title: "Matthew J. Realff"
 description: "Matthew J. Realff, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 3 by activity, 15 by citations). 310 publications, h-index 48, 8,830 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/matthew-j-realff-a5078923/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthew J. Realff",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthew-j-realff-a5078923/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthew-j-realff-a5078923/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

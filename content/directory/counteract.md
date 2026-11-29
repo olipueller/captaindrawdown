@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Counteract is a London-based venture capital firm that invests only in carbon removal startups at pre-seed and seed stage, with typical first tickets of $250k to $1m. Its first fund, Counteract One, targets about £35M and backs founders worldwide across all removal pathways, from direct air capture and mineralisation to enhanced weathering, ocean alkalinity and biomass burial. The portfolio includes Phlair, Parallel Carbon, RepAir, Vesta, Alithic, CREW Carbon, Magrathea and Mafix.
+Counteract is a London-based venture capital firm that invests only in carbon removal startups at pre-seed and seed stage, with typical first tickets of $250k to $1m. Its first fund, Counteract One, targets about £35M and backs founders worldwide across all removal pathways, from direct air capture and mineralization to enhanced weathering, ocean alkalinity and biomass burial. The portfolio includes Phlair, Parallel Carbon, RepAir, Vesta, Alithic, CREW Carbon, Magrathea and Mafix.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/counteract.png" alt="Homepage of Counteract" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

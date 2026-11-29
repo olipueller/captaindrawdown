@@ -1,7 +1,7 @@
 ---
 title: "Kavya Madhu"
 description: "Kavya Madhu, University of Freiburg, Germany. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 41 by citations). 6 publications, h-index 5, 357 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kavya-madhu-a5071396/"
 layout: "researcher"
 lead: "University of Freiburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kavya Madhu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kavya-madhu-a5071396/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kavya-madhu-a5071396/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Freiburg"

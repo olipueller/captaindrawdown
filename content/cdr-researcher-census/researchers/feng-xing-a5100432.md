@@ -1,7 +1,7 @@
 ---
 title: "Feng Xing"
 description: "Feng Xing, Jinan University, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 161 by activity, 26 by citations). 702 publications, h-index 86, 26,824 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/feng-xing-a5100432/"
 layout: "researcher"
 lead: "Jinan University, China"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Feng Xing",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/feng-xing-a5100432/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/feng-xing-a5100432/",
   "affiliation": {
     "@type": "Organization",
     "name": "Jinan University"

@@ -1,7 +1,7 @@
 ---
 title: "Mark Mba Wright"
 description: "Mark Mba Wright, Iowa State University, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 77 by citations). 167 publications, h-index 42, 7,012 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mark-mba-wright-a5032583/"
 layout: "researcher"
 lead: "Iowa State University, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mark Mba Wright",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mark-mba-wright-a5032583/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mark-mba-wright-a5032583/",
   "affiliation": {
     "@type": "Organization",
     "name": "Iowa State University"

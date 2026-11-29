@@ -1,7 +1,7 @@
 ---
 title: "Seth Whiteaker"
 description: "Seth Whiteaker, Institute of the Environment, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 88 by activity, 490 by citations). 6 publications, h-index 1 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/seth-whiteaker-a5115658/"
 layout: "researcher"
 lead: "Institute of the Environment, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Seth Whiteaker",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/seth-whiteaker-a5115658/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/seth-whiteaker-a5115658/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institute of the Environment"

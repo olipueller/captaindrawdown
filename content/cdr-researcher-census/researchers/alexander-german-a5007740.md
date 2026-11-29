@@ -1,7 +1,7 @@
 ---
 title: "Alexander German"
 description: "Alexander German, Empa, Switzerland. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 241 by activity, 14 by citations; Europe rank 55 by activity, 6 by citations). 18 publications, h-index 11, 681 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alexander-german-a5007740/"
 layout: "researcher"
 lead: "Empa, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alexander German",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alexander-german-a5007740/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alexander-german-a5007740/",
   "affiliation": {
     "@type": "Organization",
     "name": "Empa"

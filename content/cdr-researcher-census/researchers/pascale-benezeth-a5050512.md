@@ -1,7 +1,7 @@
 ---
 title: "Pascale Bénézeth"
 description: "Pascale Bénézeth, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 36 by activity, 220 by citations). 164 publications, h-index 44, 5,247 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/pascale-benezeth-a5050512/"
 layout: "researcher"
 lead: "Centre National de la Recherche Scientifique, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pascale B\u00e9n\u00e9zeth",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pascale-benezeth-a5050512/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pascale-benezeth-a5050512/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre National de la Recherche Scientifique"

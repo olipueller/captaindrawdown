@@ -7,7 +7,9 @@ pathway_name: "Ocean CDR"
 hideMeta: true
 ---
 
-{{< chart "pathways/ocean-cdr-works-per-year" >}}
+{{< chart "pathways/ocean-cdr-over-time" >}}
+
+<p class="cd-links cd-behind">The history behind each line: <a href="/cdr-researcher-census/pathways/ocean-cdr/">papers per year and by kind</a> · <a href="/data/researchers/ocean-cdr/">the researchers and their top lists</a> · <a href="/directory/history/">founding years and status of the companies</a></p>
 
 <ul class="cd-keys">
 <li><b>171 works</b> appeared in 2025, 14.2 times the 12 of 2020. <a href="#chart-ocean-cdr-works-per-year">chart →</a></li>
@@ -45,11 +47,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 806</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1002/2016rg000533" rel="noopener">Assessing ocean alkalinity for carbon sequestration</a></span><span class="v"><b>787</b> citations</span><span class="m">Phil Renforth, Gideon M. Henderson · 2017 · Reviews of Geophysics</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1002/2016rg000533" rel="noopener">Assessing ocean alkalinity for carbon sequestration</a></span><span class="v"><b>787</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a>, Gideon M. Henderson · 2017 · Reviews of Geophysics</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/nature11229" rel="noopener">Deep carbon export from a Southern Ocean iron-fertilized diatom bloom</a></span><span class="v"><b>543</b> citations</span><span class="m">Victor Smetacek … Dieter Wolf‐Gladrow (30 authors) · 2012 · Nature</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.3389/fclim.2019.00007" rel="noopener">CO2 Removal With Enhanced Weathering and Ocean Alkalinity Enhancement: Potential Risks and Co-benefits for Marine Pelagic Ecosystems</a></span><span class="v"><b>528</b> citations</span><span class="m">Lennart T. Bach … Phil Renforth (5 authors) · 2019 · Frontiers in Climate</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://nap.nationalacademies.org/pubs/29342/index.html" rel="noopener">A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration</a></span><span class="v"><b>486</b> citations</span><span class="m">Scott C. Doney … Heather Willauer (18 authors) · 2026 · NVA (Nasjonalt vitenarkiv)</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/ncomms4304" rel="noopener">Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario</a></span><span class="v"><b>408</b> citations</span><span class="m">David P. Keller, Ellias Yuming Feng, Andreas Oschlies · 2014 · Nature Communications</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.3389/fclim.2019.00007" rel="noopener">CO2 Removal With Enhanced Weathering and Ocean Alkalinity Enhancement: Potential Risks and Co-benefits for Marine Pelagic Ecosystems</a></span><span class="v"><b>528</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/lennart-t-bach-a5044360/">Lennart T. Bach</a> … <a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a> (5 authors) · 2019 · Frontiers in Climate</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://nap.nationalacademies.org/pubs/29342/index.html" rel="noopener">A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration</a></span><span class="v"><b>486</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/scott-c-doney-a5019762/">Scott C. Doney</a> … <a href="/cdr-researcher-census/researchers/heather-willauer-a5152437/">Heather Willauer</a> (18 authors) · 2026 · NVA (Nasjonalt vitenarkiv)</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/ncomms4304" rel="noopener">Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario</a></span><span class="v"><b>408</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/david-p-keller-a5068205/">David P. Keller</a>, Ellias Yuming Feng, <a href="/cdr-researcher-census/researchers/andreas-oschlies-a5063745/">Andreas Oschlies</a> · 2014 · Nature Communications</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=ocean-cdr">Search all 806 works →</a> · <a href="/papers/start-here/#ocean-cdr">Ten works to start with →</a></p>

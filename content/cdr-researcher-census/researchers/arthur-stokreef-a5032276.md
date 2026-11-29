@@ -1,7 +1,7 @@
 ---
 title: "Arthur Stokreef"
 description: "Arthur Stokreef, Glencore (Canada), Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 94 by citations). 4 publications, h-index 3, 99 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/arthur-stokreef-a5032276/"
 layout: "researcher"
 lead: "Glencore (Canada), Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Arthur Stokreef",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/arthur-stokreef-a5032276/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/arthur-stokreef-a5032276/",
   "affiliation": {
     "@type": "Organization",
     "name": "Glencore (Canada)"

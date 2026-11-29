@@ -1,7 +1,7 @@
 ---
 title: "Elliot Chang"
 description: "Elliot Chang, Lithos Carbon, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 82 by activity, 116 by citations). 44 publications, h-index 13, 608 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elliot-chang-a5085507/"
 layout: "researcher"
 lead: "Lithos Carbon, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elliot Chang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elliot-chang-a5085507/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elliot-chang-a5085507/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lithos Carbon"

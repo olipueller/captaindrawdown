@@ -1,7 +1,7 @@
 ---
 title: "Hans Meerman"
 description: "Hans Meerman, Hogeschool van Arnhem en Nijmegen, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 399 by activity, 61 by citations; Europe rank 224 by activity, 33 by citations). 38 publications, h-index 22, 1,521 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hans-meerman-a5050679/"
 layout: "researcher"
 lead: "Hogeschool van Arnhem en Nijmegen, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hans Meerman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hans-meerman-a5050679/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hans-meerman-a5050679/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hogeschool van Arnhem en Nijmegen"

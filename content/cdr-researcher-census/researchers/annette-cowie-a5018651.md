@@ -1,7 +1,7 @@
 ---
 title: "Annette Cowie"
 description: "Annette Cowie, University of New England, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 55 by activity, 2 by citations). 285 publications, h-index 69, 23,571 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/annette-cowie-a5018651/"
 layout: "researcher"
 lead: "University of New England, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Annette Cowie",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/annette-cowie-a5018651/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/annette-cowie-a5018651/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of New England"

@@ -1,7 +1,7 @@
 ---
 title: "Elwin Hunter‐Sellars"
 description: "Elwin Hunter‐Sellars, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 32 by activity, 405 by citations). 29 publications, h-index 14, 786 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/"
 layout: "researcher"
 lead: "Lawrence Livermore National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elwin Hunter\u2010Sellars",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Livermore National Laboratory"

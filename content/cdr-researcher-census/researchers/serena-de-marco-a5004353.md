@@ -1,7 +1,7 @@
 ---
 title: "Serena De Marco"
 description: "Serena De Marco, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (Europe rank 149 by activity, 45 by citations). 8 publications, h-index 5, 206 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/serena-de-marco-a5004353/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Serena De Marco",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/serena-de-marco-a5004353/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/serena-de-marco-a5004353/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

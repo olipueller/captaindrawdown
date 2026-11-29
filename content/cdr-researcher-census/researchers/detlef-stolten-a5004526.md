@@ -1,7 +1,7 @@
 ---
 title: "Detlef Stolten"
 description: "Detlef Stolten, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 72 by activity, 1071 by citations; Europe rank 17 by activity, 263 by citations). 1,341 publications, h-index 88, 34,894 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/detlef-stolten-a5004526/"
 layout: "researcher"
 lead: "RWTH Aachen University, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Detlef Stolten",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/detlef-stolten-a5004526/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/detlef-stolten-a5004526/",
   "affiliation": {
     "@type": "Organization",
     "name": "RWTH Aachen University"

@@ -1,7 +1,7 @@
 ---
 title: "Philipp Suessle"
 description: "Philipp Suessle, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 60 by activity, 533 by citations; Europe rank 27 by activity, 199 by citations). 29 publications, h-index 3, 37 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/philipp-suessle-a5032614/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philipp Suessle",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philipp-suessle-a5032614/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philipp-suessle-a5032614/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

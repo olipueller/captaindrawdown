@@ -1,7 +1,7 @@
 ---
 title: "Barbara Lothenbach"
 description: "Barbara Lothenbach, Empa, Switzerland. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 241 by activity, 14 by citations; Europe rank 55 by activity, 6 by citations). 507 publications, h-index 114, 56,662 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/"
 layout: "researcher"
 lead: "Empa, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Barbara Lothenbach",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/barbara-lothenbach-a5073259/",
   "affiliation": {
     "@type": "Organization",
     "name": "Empa"

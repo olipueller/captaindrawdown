@@ -81,8 +81,8 @@ All files of release 2026-12.2 on GitHub: [folder `v1/2026-12.2/`](https://githu
 
 | File | Rows | Size | Format |
 |---|---|---|---|
-| cdr_papers_by_year | 6 | 0 KB | [CSV](/data/v1/2026-12.2/cdr_papers_by_year.csv) · [JSON](/data/v1/2026-12.2/cdr_papers_by_year.json) |
-| papers | 9,634 | 3364 KB | [CSV](/data/v1/2026-12.2/papers.csv) · [JSON](/data/v1/2026-12.2/papers.json) |
+| cdr_papers_by_year | 6 | < 1 KB | [CSV](/data/v1/2026-12.2/cdr_papers_by_year.csv) · [JSON](/data/v1/2026-12.2/cdr_papers_by_year.json) |
+| papers | 9,634 | 3,364 KB | [CSV](/data/v1/2026-12.2/papers.csv) · [JSON](/data/v1/2026-12.2/papers.json) |
 | top100_dac_papers | 1,490 | 355 KB | [CSV](/data/v1/2026-12.2/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.2/top100_dac_papers.json) |
 | top100_beccs_papers | 715 | 179 KB | [CSV](/data/v1/2026-12.2/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.2/top100_beccs_papers.json) |
 | top100_enhanced-weathering_papers | 1,197 | 315 KB | [CSV](/data/v1/2026-12.2/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.2/top100_enhanced-weathering_papers.json) |

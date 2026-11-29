@@ -1,7 +1,7 @@
 ---
 title: "Chaewoon Oh"
 description: "Chaewoon Oh, National Institute of Green Technology, South Korea. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 85 by activity, 1351 by citations). 38 publications, h-index 7, 173 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chaewoon-oh-a5008685/"
 layout: "researcher"
 lead: "National Institute of Green Technology, South Korea"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chaewoon Oh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chaewoon-oh-a5008685/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chaewoon-oh-a5008685/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Institute of Green Technology"

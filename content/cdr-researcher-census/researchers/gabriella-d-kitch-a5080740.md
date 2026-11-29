@@ -1,7 +1,7 @@
 ---
 title: "Gabriella D. Kitch"
 description: "Gabriella D. Kitch, National Oceanic and Atmospheric Administration, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 47 by activity, 20 by citations). 88 publications, h-index 8 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/"
 layout: "researcher"
 lead: "National Oceanic and Atmospheric Administration, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gabriella D. Kitch",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Oceanic and Atmospheric Administration"

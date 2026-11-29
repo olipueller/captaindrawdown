@@ -1,7 +1,7 @@
 ---
 title: "Jorge Cristóbal"
 description: "Jorge Cristóbal, European Commission, Belgium. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 95 by citations; Europe rank 21 by citations). 45 publications, h-index 25, 2,495 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jorge-cristobal-a5061644/"
 layout: "researcher"
 lead: "European Commission, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jorge Crist\u00f3bal",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jorge-cristobal-a5061644/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jorge-cristobal-a5061644/",
   "affiliation": {
     "@type": "Organization",
     "name": "European Commission"

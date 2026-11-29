@@ -1,7 +1,7 @@
 ---
 title: "Andreas Oschlies"
 description: "Andreas Oschlies, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 3 by activity, 16 by citations; Europe rank 2 by activity, 7 by citations), CDR in general (worldwide rank 68 by activity, 195 by citations; Europe rank 46 by activity, 137 by citations). 655 publications, h-index 77, 27,244 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/andreas-oschlies-a5063745/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andreas Oschlies",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andreas-oschlies-a5063745/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andreas-oschlies-a5063745/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

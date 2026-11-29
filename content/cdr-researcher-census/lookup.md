@@ -24,7 +24,6 @@ Search covers the researchers in the public top lists of the [CDR Researcher Cen
   const input = document.getElementById("searchInput");
   const out = document.getElementById("results");
   const info = document.getElementById("countInfo");
-  const TIER = { verified: "verified", confirmed: "confirmed", estimated: "estimated", incomplete: "incomplete" };
   function slugOf(name, id) {
     const base = name.normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^\w\s-]/g, "").trim().replace(/[-\s]+/g, "-").toLowerCase().slice(0, 50).replace(/-+$/, "");
     return base + "-" + (id ? id.split("/").pop().slice(0, 8).toLowerCase() : "unknown");
@@ -67,7 +66,7 @@ Search covers the researchers in the public top lists of the [CDR Researcher Cen
     info.textContent = hits.length === 0 ? "No name matches. Try another spelling; only the top-list researchers are in the index." : hits.length + (hits.length === 1 ? " match" : " matches") + (hits.length > 20 ? ", showing 20" : "");
     out.innerHTML = top.map(({ r }) => `<li class="cd-result">
       <a class="cd-result-name" href="/cdr-researcher-census/researchers/${esc(r.slug)}/">${esc(r.name)}</a>
-      <span class="cd-result-meta">${esc(r.pathway || "pathway unknown")}${r.country ? " · " + esc(r.country) : ""} · h-index ${r.h}${r.tier ? " · data " + esc(TIER[r.tier] || r.tier) : ""}</span>
+      <span class="cd-result-meta">${esc(r.pathway || "pathway unknown")}${r.country ? " · " + esc(r.country) : ""} · h-index ${r.h}</span>
       ${r.id ? `<a class="cd-result-ext" href="${esc(r.id)}">OpenAlex</a>` : ""}
     </li>`).join("");
   }

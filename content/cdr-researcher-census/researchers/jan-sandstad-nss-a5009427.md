@@ -1,7 +1,7 @@
 ---
 title: "Jan Sandstad Næss"
 description: "Jan Sandstad Næss, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 234 by activity, 83 by citations; Europe rank 137 by activity, 48 by citations). 38 publications, h-index 11, 781 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/"
 layout: "researcher"
 lead: "Norwegian University of Science and Technology, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jan Sandstad N\u00e6ss",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jan-sandstad-nss-a5009427/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian University of Science and Technology"

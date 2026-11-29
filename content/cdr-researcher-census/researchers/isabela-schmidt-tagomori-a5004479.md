@@ -1,7 +1,7 @@
 ---
 title: "Isabela Schmidt Tagomori"
 description: "Isabela Schmidt Tagomori, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 375 by activity, 92 by citations). 49 publications, h-index 12, 748 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/"
 layout: "researcher"
 lead: "Netherlands Environmental Assessment Agency, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Isabela Schmidt Tagomori",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/isabela-schmidt-tagomori-a5004479/",
   "affiliation": {
     "@type": "Organization",
     "name": "Netherlands Environmental Assessment Agency"

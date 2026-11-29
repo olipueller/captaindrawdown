@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the share of mineralised CO2 that comes from the atmosphere or from biogenic sources counts as removal, net of production emissions as issued in CORCs. The waste treatment and aggregate sales are not removal in themselves, and any fossil CO2 bound in the aggregate is storage, not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the share of mineralized CO2 that comes from the atmosphere or from biogenic sources counts as removal, net of production emissions as issued in CORCs. The waste treatment and aggregate sales are not removal in themselves, and any fossil CO2 bound in the aggregate is storage, not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-09-30 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://oco.co.uk/" target="_blank" rel="noopener">oco.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/o-c-o-technology-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>

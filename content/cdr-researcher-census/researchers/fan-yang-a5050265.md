@@ -1,7 +1,7 @@
 ---
 title: "Fan Yang"
 description: "Fan Yang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1030 by activity, 61 by citations). 125 publications, h-index 35, 4,540 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/fan-yang-a5050265/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Fan Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/fan-yang-a5050265/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/fan-yang-a5050265/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

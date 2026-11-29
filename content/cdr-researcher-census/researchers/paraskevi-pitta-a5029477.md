@@ -1,7 +1,7 @@
 ---
 title: "Paraskevi Pitta"
 description: "Paraskevi Pitta, Hellenic Centre for Marine Research, Greece. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 92 by activity, 759 by citations; Europe rank 42 by activity, 267 by citations). 137 publications, h-index 38, 5,093 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/paraskevi-pitta-a5029477/"
 layout: "researcher"
 lead: "Hellenic Centre for Marine Research, Greece"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paraskevi Pitta",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paraskevi-pitta-a5029477/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paraskevi-pitta-a5029477/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hellenic Centre for Marine Research"

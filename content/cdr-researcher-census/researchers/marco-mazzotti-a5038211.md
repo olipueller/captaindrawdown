@@ -1,7 +1,7 @@
 ---
 title: "Marco Mazzotti"
 description: "Marco Mazzotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 89 by activity, 1 by citations; Europe rank 62 by activity, 1 by citations), DAC (worldwide rank 22 by activity, 17 by citations; Europe rank 5 by activity, 2 by citations), Mineralization (worldwide rank 262 by activity, 29 by citations; Europe rank 62 by activity, 13 by citations), CDR in general (worldwide rank 197 by activity, 25 by citations; Europe rank 114 by activity, 20 by citations). 657 publications, h-index 89, 31,177 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/marco-mazzotti-a5038211/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Marco Mazzotti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/marco-mazzotti-a5038211/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/marco-mazzotti-a5038211/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

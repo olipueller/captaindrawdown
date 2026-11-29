@@ -1,7 +1,7 @@
 ---
 title: "Zeke Hausfather"
 description: "Zeke Hausfather, Berkeley Earth, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 79 by activity, 209 by citations). 85 publications, h-index 34, 8,481 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zeke-hausfather-a5085329/"
 layout: "researcher"
 lead: "Berkeley Earth, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zeke Hausfather",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zeke-hausfather-a5085329/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zeke-hausfather-a5085329/",
   "affiliation": {
     "@type": "Organization",
     "name": "Berkeley Earth"

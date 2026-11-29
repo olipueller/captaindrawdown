@@ -1,7 +1,7 @@
 ---
 title: "Jessica Strefler"
 description: "Jessica Strefler, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 17 by activity, 26 by citations; Europe rank 13 by activity, 21 by citations). 115 publications, h-index 35, 14,540 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jessica-strefler-a5056511/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jessica Strefler",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jessica-strefler-a5056511/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jessica-strefler-a5056511/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

@@ -1,7 +1,7 @@
 ---
 title: "Ken Oshiro"
 description: "Ken Oshiro, Hokkaido University, Japan. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 52 by activity, 225 by citations). 124 publications, h-index 30, 3,481 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ken-oshiro-a5057996/"
 layout: "researcher"
 lead: "Hokkaido University, Japan"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ken Oshiro",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ken-oshiro-a5057996/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ken-oshiro-a5057996/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hokkaido University"

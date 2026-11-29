@@ -1,7 +1,7 @@
 ---
 title: "Sibel Eker"
 description: "Sibel Eker, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 62 by citations; Europe rank 43 by citations). 119 publications, h-index 22, 1,794 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sibel-eker-a5013637/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sibel Eker",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sibel-eker-a5013637/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sibel-eker-a5013637/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

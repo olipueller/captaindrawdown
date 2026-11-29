@@ -1,7 +1,7 @@
 ---
 title: "Xiaoyun Xu"
 description: "Xiaoyun Xu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 34 by activity, 41 by citations). 162 publications, h-index 57, 11,469 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xiaoyun Xu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xiaoyun-xu-a5067165/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

@@ -1,7 +1,7 @@
 ---
 title: "Baoshan Xing"
 description: "Baoshan Xing, University of Massachusetts Amherst, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 81 by activity, 62 by citations). 1,321 publications, h-index 158, 106,753 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/baoshan-xing-a5035633/"
 layout: "researcher"
 lead: "University of Massachusetts Amherst, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Baoshan Xing",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/baoshan-xing-a5035633/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/baoshan-xing-a5035633/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Massachusetts Amherst"

@@ -1,7 +1,7 @@
 ---
 title: "Susanna Lidström"
 description: "Susanna Lidström, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 74 by citations). 63 publications, h-index 11, 523 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/susanna-lidstrom-a5039082/"
 layout: "researcher"
 lead: "Scripps Institution of Oceanography, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Susanna Lidstr\u00f6m",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/susanna-lidstrom-a5039082/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/susanna-lidstrom-a5039082/",
   "affiliation": {
     "@type": "Organization",
     "name": "Scripps Institution of Oceanography"

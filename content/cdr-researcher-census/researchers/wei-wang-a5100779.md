@@ -1,7 +1,7 @@
 ---
 title: "Wei Wang"
 description: "Wei Wang, Shaoxing University, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 879 by citations). 163 publications, h-index 30, 2,555 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/wei-wang-a5100779/"
 layout: "researcher"
 lead: "Shaoxing University, China"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wei Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wei-wang-a5100779/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wei-wang-a5100779/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shaoxing University"

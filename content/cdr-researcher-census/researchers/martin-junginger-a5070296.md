@@ -1,7 +1,7 @@
 ---
 title: "Martin Junginger"
 description: "Martin Junginger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 55 by activity, 222 by citations; Europe rank 39 by activity, 123 by citations). 383 publications, h-index 70, 16,335 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/martin-junginger-a5070296/"
 layout: "researcher"
 lead: "Utrecht University, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Martin Junginger",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/martin-junginger-a5070296/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/martin-junginger-a5070296/",
   "affiliation": {
     "@type": "Organization",
     "name": "Utrecht University"

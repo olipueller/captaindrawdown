@@ -1,7 +1,7 @@
 ---
 title: "Solène Chiquier"
 description: "Solène Chiquier, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 86 by activity, 95 by citations). 17 publications, h-index 6, 352 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/solene-chiquier-a5024511/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sol\u00e8ne Chiquier",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/solene-chiquier-a5024511/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/solene-chiquier-a5024511/",
   "affiliation": {
     "@type": "Organization",
     "name": "Massachusetts Institute of Technology"

@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbonaires is a London-based carbon finance firm that helps organisations plan net-zero pathways, build portfolios of carbon removal credits and finance removal projects through structured instruments such as offtake-backed deals and credit streaming. It also offers Roadmapr, a software agent that drafts decarbonisation plans and prices removal purchases. For the law firm Shoosmiths it bought and retired EBC-certified biochar credits from HUSK in Cambodia and Vietnam for the 2024–2025 financial year, followed by a five-year forward offtake of HUSK biochar removals signed in July 2026.
+Carbonaires is a London-based carbon finance firm that helps organisations plan net-zero pathways, build portfolios of carbon removal credits and finance removal projects through structured instruments such as offtake-backed deals and credit streaming. It also offers Roadmapr, a software agent that drafts decarbonization plans and prices removal purchases. For the law firm Shoosmiths it bought and retired EBC-certified biochar credits from HUSK in Cambodia and Vietnam for the 2024–2025 financial year, followed by a five-year forward offtake of HUSK biochar removals signed in July 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonaires.png" alt="Homepage of Carbonaires" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

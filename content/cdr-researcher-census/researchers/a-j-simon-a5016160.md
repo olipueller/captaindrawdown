@@ -1,7 +1,7 @@
 ---
 title: "A. J. Simon"
 description: "A. J. Simon, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 18 by citations). 38 publications, h-index 12, 593 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/a-j-simon-a5016160/"
 layout: "researcher"
 lead: "Lawrence Livermore National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "A. J. Simon",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/a-j-simon-a5016160/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/a-j-simon-a5016160/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lawrence Livermore National Laboratory"

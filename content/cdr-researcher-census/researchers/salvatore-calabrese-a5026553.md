@@ -1,7 +1,7 @@
 ---
 title: "Salvatore Calabrese"
 description: "Salvatore Calabrese, Texas A&M University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 53 by activity, 57 by citations). 104 publications, h-index 21, 1,106 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/"
 layout: "researcher"
 lead: "Texas A&M University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Salvatore Calabrese",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/salvatore-calabrese-a5026553/",
   "affiliation": {
     "@type": "Organization",
     "name": "Texas A&M University"

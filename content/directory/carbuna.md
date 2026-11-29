@@ -34,7 +34,7 @@ company_country: "Germany"
 
 ## About
 
-Carbuna AG is a biochar company in Memmingen, Germany, that refines certified biochar into fertilisers, soil conditioners, animal feed charcoal, urban tree and green-roof substrates, and an additive for concrete and other building materials. Its biochar is certified as a carbon sink under EBC C-Sink and has an Environmental Product Declaration, and the company sells the carbon sink value of its products. It also sells metallurgical biocoke as a reducing agent and fuel for foundries and furnaces. Its urban greening work includes the Jungfernheide field trial in Berlin, which the Berliner Regenwasseragentur awarded in 2024.
+Carbuna AG is a biochar company in Memmingen, Germany, that refines certified biochar into fertilizers, soil conditioners, animal feed charcoal, urban tree and green-roof substrates, and an additive for concrete and other building materials. Its biochar is certified as a carbon sink under EBC C-Sink and has an Environmental Product Declaration, and the company sells the carbon sink value of its products. It also sells metallurgical biocoke as a reducing agent and fuel for foundries and furnaces. Its urban greening work includes the Jungfernheide field trial in Berlin, which the Berliner Regenwasseragentur awarded in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbuna.png" alt="Homepage of Carbuna" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

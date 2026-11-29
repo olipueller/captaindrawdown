@@ -1,7 +1,7 @@
 ---
 title: "Ghislain Poisson"
 description: "Ghislain Poisson, Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec, Canada. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 32 by citations). 1 publications, h-index 1 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ghislain-poisson-a5107514/"
 layout: "researcher"
 lead: "Ministère de l'Agriculture, des Pêcheries et de l'Alimentation du Québec, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ghislain Poisson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ghislain-poisson-a5107514/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ghislain-poisson-a5107514/",
   "affiliation": {
     "@type": "Organization",
     "name": "Minist\u00e8re de l'Agriculture, des P\u00eacheries et de l'Alimentation du Qu\u00e9bec"

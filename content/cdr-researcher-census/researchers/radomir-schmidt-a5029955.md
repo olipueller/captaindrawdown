@@ -1,7 +1,7 @@
 ---
 title: "Radomir Schmidt"
 description: "Radomir Schmidt, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 68 by activity, 202 by citations). 52 publications, h-index 19, 2,105 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/radomir-schmidt-a5029955/"
 layout: "researcher"
 lead: "University of California, Davis, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Radomir Schmidt",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/radomir-schmidt-a5029955/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/radomir-schmidt-a5029955/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Davis"

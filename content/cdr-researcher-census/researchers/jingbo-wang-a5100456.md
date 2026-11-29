@@ -1,7 +1,7 @@
 ---
 title: "Jingbo Wang"
 description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 34 by citations; Europe rank 14 by citations), Ocean CDR (Europe rank 49 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jingbo-wang-a5100456/"
 layout: "researcher"
 lead: "University of Liverpool, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jingbo Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jingbo-wang-a5100456/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jingbo-wang-a5100456/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Liverpool"

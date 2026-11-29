@@ -1,7 +1,7 @@
 ---
 title: "Matthew Langholtz"
 description: "Matthew Langholtz, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 54 by activity, 846 by citations). 90 publications, h-index 26, 3,599 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/matthew-langholtz-a5034227/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthew Langholtz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthew-langholtz-a5034227/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthew-langholtz-a5034227/",
   "affiliation": {
     "@type": "Organization",
     "name": "Oak Ridge National Laboratory"

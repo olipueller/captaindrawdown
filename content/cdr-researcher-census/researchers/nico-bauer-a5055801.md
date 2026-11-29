@@ -1,7 +1,7 @@
 ---
 title: "Nico Bauer"
 description: "Nico Bauer, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 76 by activity, 37 by citations; Europe rank 53 by activity, 31 by citations). 194 publications, h-index 58, 21,153 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nico-bauer-a5055801/"
 layout: "researcher"
 lead: "Potsdam Institute for Climate Impact Research, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nico Bauer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nico-bauer-a5055801/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nico-bauer-a5055801/",
   "affiliation": {
     "@type": "Organization",
     "name": "Potsdam Institute for Climate Impact Research"

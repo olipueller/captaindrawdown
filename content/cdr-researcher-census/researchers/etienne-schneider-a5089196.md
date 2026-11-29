@@ -1,7 +1,7 @@
 ---
 title: "Etienne Schneider"
 description: "Etienne Schneider, University of Vienna, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 64 by activity, 137 by citations; Europe rank 43 by activity, 100 by citations). 41 publications, h-index 13, 746 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/etienne-schneider-a5089196/"
 layout: "researcher"
 lead: "University of Vienna, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Etienne Schneider",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/etienne-schneider-a5089196/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/etienne-schneider-a5089196/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Vienna"

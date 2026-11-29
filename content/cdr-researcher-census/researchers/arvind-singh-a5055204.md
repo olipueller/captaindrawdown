@@ -1,7 +1,7 @@
 ---
 title: "Arvind Singh"
 description: "Arvind Singh, Physical Research Laboratory, India. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 85 by activity, 375 by citations). 126 publications, h-index 28, 2,573 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/arvind-singh-a5055204/"
 layout: "researcher"
 lead: "Physical Research Laboratory, India"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Arvind Singh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/arvind-singh-a5055204/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/arvind-singh-a5055204/",
   "affiliation": {
     "@type": "Organization",
     "name": "Physical Research Laboratory"

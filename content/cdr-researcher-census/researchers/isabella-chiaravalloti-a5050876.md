@@ -1,7 +1,7 @@
 ---
 title: "Isabella Chiaravalloti"
 description: "Isabella Chiaravalloti, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 76 by activity, 169 by citations). 17 publications, h-index 4 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/isabella-chiaravalloti-a5050876/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Isabella Chiaravalloti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/isabella-chiaravalloti-a5050876/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/isabella-chiaravalloti-a5050876/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

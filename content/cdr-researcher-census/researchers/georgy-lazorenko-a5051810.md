@@ -1,7 +1,7 @@
 ---
 title: "Georgy Lazorenko"
 description: "Georgy Lazorenko, Novosibirsk State University, Russia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1395 by citations). 96 publications, h-index 26, 2,136 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/georgy-lazorenko-a5051810/"
 layout: "researcher"
 lead: "Novosibirsk State University, Russia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Georgy Lazorenko",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/georgy-lazorenko-a5051810/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/georgy-lazorenko-a5051810/",
   "affiliation": {
     "@type": "Organization",
     "name": "Novosibirsk State University"

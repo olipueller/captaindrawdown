@@ -1,7 +1,7 @@
 ---
 title: "Katrin Sievert"
 description: "Katrin Sievert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 92 by activity, 153 by citations; Europe rank 21 by activity, 51 by citations). 19 publications, h-index 6, 276 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/katrin-sievert-a5094051/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Katrin Sievert",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/katrin-sievert-a5094051/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/katrin-sievert-a5094051/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

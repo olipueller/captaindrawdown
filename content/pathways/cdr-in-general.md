@@ -8,7 +8,9 @@ pathway_name: "General CDR"
 hideMeta: true
 ---
 
-{{< chart "pathways/cross-cutting-cdr-works-per-year" >}}
+{{< chart "pathways/cross-cutting-cdr-over-time" >}}
+
+<p class="cd-links cd-behind">The history behind each line: <a href="/cdr-researcher-census/pathways/cross-cutting-cdr/">papers per year and by kind</a> · <a href="/data/researchers/cross-cutting-cdr/">the researchers and their top lists</a> · <a href="/directory/history/">founding years and status of the companies</a></p>
 
 <ul class="cd-keys">
 <li><b>189 works</b> appeared in 2025, 2.9 times the 66 of 2020. <a href="#chart-cross-cutting-cdr-works-per-year">chart →</a></li>
@@ -46,10 +48,10 @@ hideMeta: true
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-019-1681-6" rel="noopener">The technological and economic prospects for CO2 utilization and removal</a></span><span class="v"><b>2,751</b> citations</span><span class="m">Cameron Hepburn … Charlotte K. Williams (9 authors) · 2019 · Nature</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9f" rel="noopener">Negative emissions—Part 2: Costs, potentials and side effects</a></span><span class="v"><b>1,887</b> citations</span><span class="m">Sabine Fuss … Jan C. Minx (18 authors) · 2018 · Environmental Research Letters</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/nclimate2870" rel="noopener">Biophysical and economic limits to negative CO2 emissions</a></span><span class="v"><b>1,782</b> citations</span><span class="m">Pete Smith … Yongsung Cho (40 authors) · 2015 · Nature Climate Change</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1126/science.aah4567" rel="noopener">The trouble with negative emissions</a></span><span class="v"><b>1,469</b> citations</span><span class="m">Kevin Anderson, Glen P. Peters · 2016</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9b" rel="noopener">Negative emissions—Part 1: Research landscape and synthesis</a></span><span class="v"><b>1,066</b> citations</span><span class="m">Jan C. Minx … Maria del Mar Zamora Dominguez (19 authors) · 2018 · Environmental Research Letters</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9f" rel="noopener">Negative emissions—Part 2: Costs, potentials and side effects</a></span><span class="v"><b>1,887</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … <a href="/cdr-researcher-census/researchers/jan-c-minx-a5060648/">Jan C. Minx</a> (18 authors) · 2018 · Environmental Research Letters</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/nclimate2870" rel="noopener">Biophysical and economic limits to negative CO2 emissions</a></span><span class="v"><b>1,782</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/pete-smith-a5028843/">Pete Smith</a> … Yongsung Cho (40 authors) · 2015 · Nature Climate Change</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1126/science.aah4567" rel="noopener">The trouble with negative emissions</a></span><span class="v"><b>1,469</b> citations</span><span class="m">Kevin Anderson, <a href="/cdr-researcher-census/researchers/glen-p-peters-a5040159/">Glen P. Peters</a> · 2016</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9b" rel="noopener">Negative emissions—Part 1: Research landscape and synthesis</a></span><span class="v"><b>1,066</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/jan-c-minx-a5060648/">Jan C. Minx</a> … Maria del Mar Zamora Dominguez (19 authors) · 2018 · Environmental Research Letters</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=cdr-in-general">Search all 1,154 works →</a> · <a href="/papers/start-here/#cdr-in-general">Ten works to start with →</a></p>

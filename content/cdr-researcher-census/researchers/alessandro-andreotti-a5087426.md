@@ -1,7 +1,7 @@
 ---
 title: "Alessandro Andreotti"
 description: "Alessandro Andreotti, Istituto Superiore per la Protezione e la Ricerca Ambientale, Italy. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 72 by citations; Europe rank 25 by citations). 51 publications, h-index 12, 509 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/"
 layout: "researcher"
 lead: "Istituto Superiore per la Protezione e la Ricerca Ambientale, Italy"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alessandro Andreotti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/",
   "affiliation": {
     "@type": "Organization",
     "name": "Istituto Superiore per la Protezione e la Ricerca Ambientale"

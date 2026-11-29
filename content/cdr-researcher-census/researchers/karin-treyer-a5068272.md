@@ -1,7 +1,7 @@
 ---
 title: "Karin Treyer"
 description: "Karin Treyer, Paul Scherrer Institute, Switzerland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 32 by citations). 40 publications, h-index 15, 2,513 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/karin-treyer-a5068272/"
 layout: "researcher"
 lead: "Paul Scherrer Institute, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Karin Treyer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/karin-treyer-a5068272/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/karin-treyer-a5068272/",
   "affiliation": {
     "@type": "Organization",
     "name": "Paul Scherrer Institute"

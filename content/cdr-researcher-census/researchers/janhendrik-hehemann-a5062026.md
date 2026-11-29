@@ -1,7 +1,7 @@
 ---
 title: "Jan‐Hendrik Hehemann"
 description: "Jan‐Hendrik Hehemann, University of Bremen, Germany. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 217 publications, h-index 44, 8,326 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/janhendrik-hehemann-a5062026/"
 layout: "researcher"
 lead: "University of Bremen, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jan\u2010Hendrik Hehemann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/janhendrik-hehemann-a5062026/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/janhendrik-hehemann-a5062026/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Bremen"

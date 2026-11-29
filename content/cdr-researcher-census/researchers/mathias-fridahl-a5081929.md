@@ -1,7 +1,7 @@
 ---
 title: "Mathias Fridahl"
 description: "Mathias Fridahl, Linköping University, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 8 by activity, 48 by citations; Europe rank 6 by activity, 27 by citations), CDR in general (worldwide rank 77 by activity, 13 by citations; Europe rank 54 by activity, 12 by citations). 85 publications, h-index 29, 2,303 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mathias-fridahl-a5081929/"
 layout: "researcher"
 lead: "Linköping University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mathias Fridahl",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mathias-fridahl-a5081929/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mathias-fridahl-a5081929/",
   "affiliation": {
     "@type": "Organization",
     "name": "Link\u00f6ping University"

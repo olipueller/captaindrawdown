@@ -1,7 +1,7 @@
 ---
 title: "Zhouping Shangguan"
 description: "Zhouping Shangguan, 中国科学院水利部水土保持研究所, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 64 by activity, 1042 by citations). 414 publications, h-index 78, 19,570 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zhouping-shangguan-a5071526/"
 layout: "researcher"
 lead: "中国科学院水利部水土保持研究所, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhouping Shangguan",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhouping-shangguan-a5071526/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhouping-shangguan-a5071526/",
   "affiliation": {
     "@type": "Organization",
     "name": "\u4e2d\u56fd\u79d1\u5b66\u9662\u6c34\u5229\u90e8\u6c34\u571f\u4fdd\u6301\u7814\u7a76\u6240"

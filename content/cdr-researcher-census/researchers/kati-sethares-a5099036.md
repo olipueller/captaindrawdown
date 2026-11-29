@@ -1,7 +1,7 @@
 ---
 title: "Kati Sethares"
 description: "Kati Sethares, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 43 by citations). 1 publications, h-index 1 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kati-sethares-a5099036/"
 layout: "researcher"
 lead: "University of California, Davis, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kati Sethares",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kati-sethares-a5099036/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kati-sethares-a5099036/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Davis"

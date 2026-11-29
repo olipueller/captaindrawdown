@@ -1,7 +1,7 @@
 ---
 title: "David Paterson"
 description: "David Paterson, Australian Nuclear Science and Technology Organisation, Australia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 87 by activity, 107 by citations). 210 publications, h-index 55, 9,323 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-paterson-a5009233/"
 layout: "researcher"
 lead: "Australian Nuclear Science and Technology Organisation, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David Paterson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-paterson-a5009233/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-paterson-a5009233/",
   "affiliation": {
     "@type": "Organization",
     "name": "Australian Nuclear Science and Technology Organisation"

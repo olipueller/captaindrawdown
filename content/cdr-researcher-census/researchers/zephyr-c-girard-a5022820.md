@@ -1,7 +1,7 @@
 ---
 title: "Zephyr C Girard"
 description: "Zephyr C Girard, University of California, Santa Barbara, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 56 by citations). 1 publications, h-index 1, 22 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zephyr-c-girard-a5022820/"
 layout: "researcher"
 lead: "University of California, Santa Barbara, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zephyr C Girard",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zephyr-c-girard-a5022820/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zephyr-c-girard-a5022820/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Santa Barbara"

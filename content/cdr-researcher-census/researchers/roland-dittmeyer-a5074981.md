@@ -1,7 +1,7 @@
 ---
 title: "Roland Dittmeyer"
 description: "Roland Dittmeyer, Karlsruhe Institute of Technology, Germany. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 47 by activity, 420 by citations). 416 publications, h-index 43, 6,600 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/roland-dittmeyer-a5074981/"
 layout: "researcher"
 lead: "Karlsruhe Institute of Technology, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Roland Dittmeyer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/roland-dittmeyer-a5074981/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/roland-dittmeyer-a5074981/",
   "affiliation": {
     "@type": "Organization",
     "name": "Karlsruhe Institute of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Jens Hartmann"
 description: "Jens Hartmann, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 5 by activity, 6 by citations; Europe rank 3 by activity, 4 by citations), Ocean CDR (worldwide rank 31 by activity, 32 by citations; Europe rank 16 by activity, 11 by citations), Biochar (worldwide rank 92 by activity, 2023 by citations; Europe rank 34 by activity, 411 by citations). 365 publications, h-index 71, 25,415 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jens-hartmann-a5019869/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jens Hartmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jens-hartmann-a5019869/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jens-hartmann-a5019869/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

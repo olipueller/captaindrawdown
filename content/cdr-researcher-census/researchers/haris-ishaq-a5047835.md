@@ -1,7 +1,7 @@
 ---
 title: "Haris Ishaq"
 description: "Haris Ishaq, University of Victoria, Canada. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 40 by activity, 558 by citations). 87 publications, h-index 31, 4,753 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/haris-ishaq-a5047835/"
 layout: "researcher"
 lead: "University of Victoria, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Haris Ishaq",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/haris-ishaq-a5047835/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/haris-ishaq-a5047835/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Victoria"

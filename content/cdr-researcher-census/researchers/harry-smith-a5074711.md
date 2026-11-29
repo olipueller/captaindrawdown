@@ -1,7 +1,7 @@
 ---
 title: "Harry Smith"
 description: "Harry Smith, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 147 by activity, 82 by citations). 14 publications, h-index 4, 277 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/harry-smith-a5074711/"
 layout: "researcher"
 lead: "University of East Anglia, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Harry Smith",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/harry-smith-a5074711/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/harry-smith-a5074711/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of East Anglia"

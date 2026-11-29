@@ -1,7 +1,7 @@
 ---
 title: "Marwan M. Abduljawad"
 description: "Marwan M. Abduljawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 55 by citations). 31 publications, h-index 13, 1,197 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/marwan-m-abduljawad-a5080925/"
 layout: "researcher"
 lead: "King Abdulaziz City for Science and Technology, Saudi Arabia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Marwan M. Abduljawad",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/marwan-m-abduljawad-a5080925/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/marwan-m-abduljawad-a5080925/",
   "affiliation": {
     "@type": "Organization",
     "name": "King Abdulaziz City for Science and Technology"

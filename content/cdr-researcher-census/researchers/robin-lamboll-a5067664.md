@@ -1,7 +1,7 @@
 ---
 title: "Robin Lamboll"
 description: "Robin Lamboll, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 56 by citations). 109 publications, h-index 30, 6,719 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/robin-lamboll-a5067664/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robin Lamboll",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robin-lamboll-a5067664/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robin-lamboll-a5067664/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

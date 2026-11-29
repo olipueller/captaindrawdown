@@ -1,7 +1,7 @@
 ---
 title: "Elin Svensson"
 description: "Elin Svensson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 48 by activity, 238 by citations; Europe rank 35 by activity, 132 by citations). 78 publications, h-index 16, 714 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/elin-svensson-a5078271/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Elin Svensson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/elin-svensson-a5078271/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/elin-svensson-a5078271/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chalmers University of Technology"

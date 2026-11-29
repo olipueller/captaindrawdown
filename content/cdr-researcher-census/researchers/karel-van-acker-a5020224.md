@@ -1,7 +1,7 @@
 ---
 title: "Karel Van Acker"
 description: "Karel Van Acker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 677 by citations; Europe rank 13 by activity, 164 by citations). 276 publications, h-index 47, 9,020 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/karel-van-acker-a5020224/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Karel Van Acker",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/karel-van-acker-a5020224/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/karel-van-acker-a5020224/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

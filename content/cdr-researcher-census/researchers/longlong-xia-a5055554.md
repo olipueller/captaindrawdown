@@ -1,7 +1,7 @@
 ---
 title: "Longlong Xia"
 description: "Longlong Xia, State Key Laboratory of Soil and Sustainable Agriculture, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 78 by activity, 97 by citations; Europe rank 30 by activity, 29 by citations). 119 publications, h-index 42, 7,739 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/longlong-xia-a5055554/"
 layout: "researcher"
 lead: "State Key Laboratory of Soil and Sustainable Agriculture, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Longlong Xia",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/longlong-xia-a5055554/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/longlong-xia-a5055554/",
   "affiliation": {
     "@type": "Organization",
     "name": "State Key Laboratory of Soil and Sustainable Agriculture"

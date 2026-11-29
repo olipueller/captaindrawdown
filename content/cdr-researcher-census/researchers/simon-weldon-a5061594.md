@@ -1,7 +1,7 @@
 ---
 title: "Simon Weldon"
 description: "Simon Weldon, Norwegian Institute of Bioeconomy Research, Norway. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 9 by citations; Europe rank 6 by citations). 44 publications, h-index 14, 874 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/simon-weldon-a5061594/"
 layout: "researcher"
 lead: "Norwegian Institute of Bioeconomy Research, Norway"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Simon Weldon",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/simon-weldon-a5061594/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/simon-weldon-a5061594/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian Institute of Bioeconomy Research"

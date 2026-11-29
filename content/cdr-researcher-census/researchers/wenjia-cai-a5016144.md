@@ -1,7 +1,7 @@
 ---
 title: "Wenjia Cai"
 description: "Wenjia Cai, Tsinghua University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 191 by activity, 51 by citations). 254 publications, h-index 60, 25,417 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/wenjia-cai-a5016144/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wenjia Cai",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wenjia-cai-a5016144/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wenjia-cai-a5016144/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tsinghua University"

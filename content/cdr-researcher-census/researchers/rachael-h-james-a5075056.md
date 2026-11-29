@@ -1,7 +1,7 @@
 ---
 title: "Rachael H. James"
 description: "Rachael H. James, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 39 by activity, 21 by citations; Europe rank 25 by activity, 16 by citations), Mineralization (worldwide rank 95 by activity, 92 by citations; Europe rank 21 by activity, 33 by citations). 219 publications, h-index 58, 10,313 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/rachael-h-james-a5075056/"
 layout: "researcher"
 lead: "University of Southampton, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Rachael H. James",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/rachael-h-james-a5075056/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/rachael-h-james-a5075056/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Southampton"

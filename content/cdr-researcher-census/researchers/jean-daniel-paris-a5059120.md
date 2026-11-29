@@ -1,7 +1,7 @@
 ---
 title: "Jean-Daniel Paris"
 description: "Jean-Daniel Paris, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 197 publications, h-index 35, 3,465 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jean-daniel-paris-a5059120/"
 layout: "researcher"
 lead: "Centre National de la Recherche Scientifique, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jean-Daniel Paris",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jean-daniel-paris-a5059120/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jean-daniel-paris-a5059120/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre National de la Recherche Scientifique"

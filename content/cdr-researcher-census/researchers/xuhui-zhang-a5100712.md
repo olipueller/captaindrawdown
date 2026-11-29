@@ -1,7 +1,7 @@
 ---
 title: "Xuhui Zhang"
 description: "Xuhui Zhang, University of Electronic Science and Technology of China, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 68 by activity, 127 by citations). 165 publications, h-index 32, 3,371 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xuhui-zhang-a5100712/"
 layout: "researcher"
 lead: "University of Electronic Science and Technology of China, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Xuhui Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xuhui-zhang-a5100712/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xuhui-zhang-a5100712/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Electronic Science and Technology of China"

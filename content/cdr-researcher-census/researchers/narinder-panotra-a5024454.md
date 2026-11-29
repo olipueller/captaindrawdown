@@ -1,7 +1,7 @@
 ---
 title: "Narinder Panotra"
 description: "Narinder Panotra, Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, India. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 41 by activity, 4218 by citations). 113 publications, h-index 9, 454 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/narinder-panotra-a5024454/"
 layout: "researcher"
 lead: "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, India"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Narinder Panotra",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/narinder-panotra-a5024454/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/narinder-panotra-a5024454/",
   "affiliation": {
     "@type": "Organization",
     "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu"

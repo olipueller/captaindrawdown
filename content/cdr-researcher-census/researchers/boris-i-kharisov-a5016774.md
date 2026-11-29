@@ -1,7 +1,7 @@
 ---
 title: "Boris I. Kharisov"
 description: "Boris I. Kharisov, Universidad Autónoma de Nuevo León, Mexico. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 29 by citations). 465 publications, h-index 45, 8,600 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/boris-i-kharisov-a5016774/"
 layout: "researcher"
 lead: "Universidad Autónoma de Nuevo León, Mexico"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Boris I. Kharisov",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/boris-i-kharisov-a5016774/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/boris-i-kharisov-a5016774/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad Aut\u00f3noma de Nuevo Le\u00f3n"

@@ -1,7 +1,7 @@
 ---
 title: "David P. Keller"
 description: "David P. Keller, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 8 by activity, 48 by citations; Europe rank 4 by activity, 21 by citations). 140 publications, h-index 26, 2,633 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/david-p-keller-a5068205/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David P. Keller",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-p-keller-a5068205/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-p-keller-a5068205/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

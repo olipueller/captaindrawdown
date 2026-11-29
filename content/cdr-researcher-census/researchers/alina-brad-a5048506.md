@@ -1,7 +1,7 @@
 ---
 title: "Alina Brad"
 description: "Alina Brad, University of Vienna, Austria. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 64 by activity, 137 by citations; Europe rank 43 by activity, 100 by citations). 42 publications, h-index 12, 547 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alina-brad-a5048506/"
 layout: "researcher"
 lead: "University of Vienna, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alina Brad",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alina-brad-a5048506/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alina-brad-a5048506/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Vienna"

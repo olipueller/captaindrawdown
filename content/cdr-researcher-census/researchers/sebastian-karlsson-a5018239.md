@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Karlsson"
 description: "Sebastian Karlsson, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 73 by activity, 275 by citations). 12 publications, h-index 5, 97 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sebastian Karlsson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chalmers University of Technology"

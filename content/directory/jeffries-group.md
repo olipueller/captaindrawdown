@@ -7,7 +7,7 @@ url: "/directory/jeffries-group/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Jeffries Group: biochar as a side business, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://jeffries.com.au/"
 company_linkedin: "https://www.linkedin.com/company/jeffries/"
 company_country: "Australia"
@@ -35,7 +35,7 @@ company_country: "Australia"
 
 ## About
 
-Jeffries Group is a South Australian family business, founded in 1842, that turns green organics from most of metropolitan Adelaide's council kerbside collections and from commercial sources into compost, soil and mulch at its site in Wingfield. It also runs a biochar plant using Pyrocal pyrolysis technology that converts oversize woody material into biochar. The biochar goes into its certified organic CulChar fertiliser, and the company has a biochar project registered with Puro.earth since 2022.
+Jeffries Group is a South Australian family business, founded in 1842, that turns green organics from most of metropolitan Adelaide's council kerbside collections and from commercial sources into compost, soil and mulch at its site in Wingfield. It also runs a biochar plant using Pyrocal pyrolysis technology that converts oversize woody material into biochar. The biochar goes into its certified organic CulChar fertilizer, and the company has a biochar project registered with Puro.earth since 2022.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/jeffries-group.png" alt="Homepage of Jeffries Group" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

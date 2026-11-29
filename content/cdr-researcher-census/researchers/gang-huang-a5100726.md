@@ -1,7 +1,7 @@
 ---
 title: "Gang Huang"
 description: "Gang Huang, Hunan University of Science and Technology, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 69 by activity, 253 by citations). 609 publications, h-index 61, 15,264 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/gang-huang-a5100726/"
 layout: "researcher"
 lead: "Hunan University of Science and Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gang Huang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gang-huang-a5100726/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gang-huang-a5100726/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hunan University of Science and Technology"

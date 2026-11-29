@@ -1,7 +1,7 @@
 ---
 title: "G.P. Dvoichenkova"
 description: "G.P. Dvoichenkova, Russian Academy of Sciences, Russia. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1227 by citations). 18 publications, h-index 2, 42 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gp-dvoichenkova-a5011476/"
 layout: "researcher"
 lead: "Russian Academy of Sciences, Russia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "G.P. Dvoichenkova",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gp-dvoichenkova-a5011476/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gp-dvoichenkova-a5011476/",
   "affiliation": {
     "@type": "Organization",
     "name": "Russian Academy of Sciences"

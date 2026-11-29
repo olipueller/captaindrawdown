@@ -1,7 +1,7 @@
 ---
 title: "Patricia Thornley"
 description: "Patricia Thornley, Aston University, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 277 by activity, 9 by citations; Europe rank 160 by activity, 8 by citations). 179 publications, h-index 33, 4,210 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/patricia-thornley-a5023099/"
 layout: "researcher"
 lead: "Aston University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Patricia Thornley",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/patricia-thornley-a5023099/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/patricia-thornley-a5023099/",
   "affiliation": {
     "@type": "Organization",
     "name": "Aston University"

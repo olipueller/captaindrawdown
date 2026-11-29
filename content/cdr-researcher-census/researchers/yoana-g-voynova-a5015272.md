@@ -1,7 +1,7 @@
 ---
 title: "Yoana G. Voynova"
 description: "Yoana G. Voynova, Helmholtz-Zentrum Hereon, Germany. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 84 publications, h-index 15, 536 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yoana-g-voynova-a5015272/"
 layout: "researcher"
 lead: "Helmholtz-Zentrum Hereon, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yoana G. Voynova",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yoana-g-voynova-a5015272/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yoana-g-voynova-a5015272/",
   "affiliation": {
     "@type": "Organization",
     "name": "Helmholtz-Zentrum Hereon"

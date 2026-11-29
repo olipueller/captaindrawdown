@@ -1,7 +1,7 @@
 ---
 title: "Ajay Gambhir"
 description: "Ajay Gambhir, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 460 by activity, 80 by citations). 184 publications, h-index 47, 9,637 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ajay-gambhir-a5060273/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ajay Gambhir",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ajay-gambhir-a5060273/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ajay-gambhir-a5060273/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

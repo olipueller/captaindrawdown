@@ -1,7 +1,7 @@
 ---
 title: "Magnus Rydén"
 description: "Magnus Rydén, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 56 by activity, 278 by citations; Europe rank 40 by activity, 152 by citations). 147 publications, h-index 46, 6,394 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/magnus-ryden-a5041687/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Magnus Ryd\u00e9n",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/magnus-ryden-a5041687/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/magnus-ryden-a5041687/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chalmers University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Tom Terlouw"
 description: "Tom Terlouw, PSI, Switzerland. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 26 by citations; Europe rank 21 by citations), DAC (worldwide rank 308 by activity, 77 by citations; Europe rank 72 by activity, 24 by citations). 52 publications, h-index 16, 3,198 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tom-terlouw-a5036170/"
 layout: "researcher"
 lead: "PSI, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tom Terlouw",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tom-terlouw-a5036170/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tom-terlouw-a5036170/",
   "affiliation": {
     "@type": "Organization",
     "name": "PSI"

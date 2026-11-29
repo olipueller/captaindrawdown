@@ -1,7 +1,7 @@
 ---
 title: "Dániel Koncz‐Horváth"
 description: "Dániel Koncz‐Horváth, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 56 by citations; Europe rank 17 by citations). 53 publications, h-index 10, 434 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/"
 layout: "researcher"
 lead: "University of Miskolc, Hungary"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "D\u00e1niel Koncz\u2010Horv\u00e1th",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-konczhorvath-a5070239/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Miskolc"

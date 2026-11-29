@@ -7,7 +7,9 @@ pathway_name: "Biochar"
 hideMeta: true
 ---
 
-{{< chart "pathways/biochar-works-per-year" >}}
+{{< chart "pathways/biochar-over-time" >}}
+
+<p class="cd-links cd-behind">The history behind each line: <a href="/cdr-researcher-census/pathways/biochar/">papers per year and by kind</a> · <a href="/data/researchers/biochar/">the researchers and their top lists</a> · <a href="/directory/history/">founding years and status of the companies</a></p>
 
 <ul class="cd-keys">
 <li><b>475 works</b> appeared in 2025, 3.7 times the 129 of 2020. <a href="#chart-biochar-works-per-year">chart →</a></li>
@@ -46,10 +48,10 @@ hideMeta: true
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/es9031419" rel="noopener">Dynamic Molecular Structure of Plant Biomass-Derived Black Carbon (Biochar)</a></span><span class="v"><b>3,591</b> citations</span><span class="m">Marco Keiluweit … Markus Kleber (4 authors) · 2010 · Environmental Science &amp; Technology</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/ncomms1053" rel="noopener">Sustainable biochar to mitigate global climate change</a></span><span class="v"><b>3,201</b> citations</span><span class="m">Dominic Woolf … Stephen Joseph (5 authors) · 2010 · Nature Communications</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/ncomms1053" rel="noopener">Sustainable biochar to mitigate global climate change</a></span><span class="v"><b>3,201</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/dominic-woolf-a5010625/">Dominic Woolf</a> … <a href="/cdr-researcher-census/researchers/stephen-joseph-a5112737/">Stephen Joseph</a> (5 authors) · 2010 · Nature Communications</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.4324/9780203762264" rel="noopener">Biochar for Environmental Management: Science, Technology and Implementation</a></span><span class="v"><b>3,115</b> citations</span><span class="m">Lehmann, Johannes · 2015 · Routledge eBooks</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/s0065-2113(10)05002-9" rel="noopener">A Review of Biochar and Its Use and Function in Soil</a></span><span class="v"><b>2,711</b> citations</span><span class="m">Saran Sohi … Roland Bol (4 authors) · 2010 · Advances in agronomy</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12266" rel="noopener">Biochar stability in soil: meta‐analysis of decomposition and priming effects</a></span><span class="v"><b>1,502</b> citations</span><span class="m">Jinyang Wang, Zhengqin Xiong, Yakov Kuzyakov · 2015 · GCB Bioenergy</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/s0065-2113(10)05002-9" rel="noopener">A Review of Biochar and Its Use and Function in Soil</a></span><span class="v"><b>2,711</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/saran-sohi-a5082861/">Saran Sohi</a> … Roland Bol (4 authors) · 2010 · Advances in agronomy</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12266" rel="noopener">Biochar stability in soil: meta‐analysis of decomposition and priming effects</a></span><span class="v"><b>1,502</b> citations</span><span class="m">Jinyang Wang, Zhengqin Xiong, <a href="/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/">Yakov Kuzyakov</a> · 2015 · GCB Bioenergy</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=biochar">Search all 3,087 works →</a> · <a href="/papers/start-here/#biochar">Ten works to start with →</a></p>

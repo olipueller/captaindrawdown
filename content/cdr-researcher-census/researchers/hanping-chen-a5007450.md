@@ -1,7 +1,7 @@
 ---
 title: "Hanping Chen"
 description: "Hanping Chen, Huazhong University of Science and Technology, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 165 by activity, 44 by citations). 652 publications, h-index 99, 42,198 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hanping-chen-a5007450/"
 layout: "researcher"
 lead: "Huazhong University of Science and Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hanping Chen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hanping-chen-a5007450/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hanping-chen-a5007450/",
   "affiliation": {
     "@type": "Organization",
     "name": "Huazhong University of Science and Technology"

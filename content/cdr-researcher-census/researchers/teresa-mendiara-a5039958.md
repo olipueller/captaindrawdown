@@ -1,7 +1,7 @@
 ---
 title: "Teresa Mendiara"
 description: "Teresa Mendiara, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 45 by activity, 257 by citations; Europe rank 32 by activity, 140 by citations). 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/teresa-mendiara-a5039958/"
 layout: "researcher"
 lead: "Instituto de Carboquímica, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Teresa Mendiara",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/teresa-mendiara-a5039958/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/teresa-mendiara-a5039958/",
   "affiliation": {
     "@type": "Organization",
     "name": "Instituto de Carboqu\u00edmica"

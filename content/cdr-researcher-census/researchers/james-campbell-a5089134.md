@@ -1,7 +1,7 @@
 ---
 title: "James Campbell"
 description: "James Campbell, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 103 by activity, 35 by citations; Europe rank 48 by activity, 13 by citations), Mineralization (worldwide rank 214 by activity, 56 by citations; Europe rank 49 by activity, 17 by citations), Enhanced Weathering (worldwide rank 144 by activity, 58 by citations; Europe rank 72 by activity, 40 by citations). 56 publications, h-index 10, 717 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/james-campbell-a5089134/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "James Campbell",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/james-campbell-a5089134/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/james-campbell-a5089134/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

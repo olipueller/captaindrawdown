@@ -1,7 +1,7 @@
 ---
 title: "Jesse Daystar"
 description: "Jesse Daystar, Cotton (United States), United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 87 by activity, 941 by citations). 57 publications, h-index 20, 1,746 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jesse-daystar-a5063721/"
 layout: "researcher"
 lead: "Cotton (United States), United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jesse Daystar",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jesse-daystar-a5063721/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jesse-daystar-a5063721/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cotton (United States)"

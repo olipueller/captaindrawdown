@@ -1,7 +1,7 @@
 ---
 title: "Myles Allen"
 description: "Myles Allen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 153 by activity, 31 by citations; Europe rank 94 by activity, 25 by citations). 422 publications, h-index 99, 45,307 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/myles-allen-a5090929/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Myles Allen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/myles-allen-a5090929/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/myles-allen-a5090929/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

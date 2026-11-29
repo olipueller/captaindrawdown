@@ -1,7 +1,7 @@
 ---
 title: "Sophie Chlela"
 description: "Sophie Chlela, Centre de Mathématiques Appliquées - CMA, France. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 7 by activity, 723 by citations; Europe rank 5 by activity, 341 by citations). 25 publications, h-index 5, 53 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sophie-chlela-a5010115/"
 layout: "researcher"
 lead: "Centre de Mathématiques Appliquées - CMA, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sophie Chlela",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sophie-chlela-a5010115/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sophie-chlela-a5010115/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre de Math\u00e9matiques Appliqu\u00e9es - CMA"

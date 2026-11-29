@@ -1,7 +1,7 @@
 ---
 title: "Henry Hausmann"
 description: "Henry Hausmann, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 22 by activity, 25 by citations). 5 publications, h-index 1, 65 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/henry-hausmann-a5020125/"
 layout: "researcher"
 lead: "University of Maryland, College Park, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Henry Hausmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/henry-hausmann-a5020125/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/henry-hausmann-a5020125/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Maryland, College Park"

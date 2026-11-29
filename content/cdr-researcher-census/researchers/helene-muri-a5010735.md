@@ -1,7 +1,7 @@
 ---
 title: "Helene Muri"
 description: "Helene Muri, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 103 by activity, 24 by citations; Europe rank 48 by activity, 9 by citations). 124 publications, h-index 36, 4,452 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/helene-muri-a5010735/"
 layout: "researcher"
 lead: "Norwegian University of Science and Technology, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Helene Muri",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/helene-muri-a5010735/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/helene-muri-a5010735/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian University of Science and Technology"

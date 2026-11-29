@@ -1,7 +1,7 @@
 ---
 title: "Quin R. S. Miller"
 description: "Quin R. S. Miller, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 26 by activity, 56 by citations). 131 publications, h-index 28, 2,732 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Quin R. S. Miller",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/",
   "affiliation": {
     "@type": "Organization",
     "name": "Pacific Northwest National Laboratory"

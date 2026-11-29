@@ -1,7 +1,7 @@
 ---
 title: "David Chiaramonti"
 description: "David Chiaramonti, Politecnico di Torino, Italy. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 25 by activity, 368 by citations; Europe rank 15 by activity, 62 by citations). 311 publications, h-index 49, 8,392 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-chiaramonti-a5071729/"
 layout: "researcher"
 lead: "Politecnico di Torino, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David Chiaramonti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-chiaramonti-a5071729/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-chiaramonti-a5071729/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Torino"

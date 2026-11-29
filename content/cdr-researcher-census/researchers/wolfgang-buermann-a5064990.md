@@ -1,7 +1,7 @@
 ---
 title: "Wolfgang Buermann"
 description: "Wolfgang Buermann, University of Augsburg, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 62 by citations; Europe rank 43 by citations). 142 publications, h-index 48, 11,525 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/wolfgang-buermann-a5064990/"
 layout: "researcher"
 lead: "University of Augsburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wolfgang Buermann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wolfgang-buermann-a5064990/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wolfgang-buermann-a5064990/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Augsburg"

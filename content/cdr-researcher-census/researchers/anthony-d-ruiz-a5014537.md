@@ -1,7 +1,7 @@
 ---
 title: "Anthony D. Ruiz"
 description: "Anthony D. Ruiz, University of California, Riverside, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 74 by citations). 1 publications, h-index 1 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/anthony-d-ruiz-a5014537/"
 layout: "researcher"
 lead: "University of California, Riverside, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Anthony D. Ruiz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/anthony-d-ruiz-a5014537/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/anthony-d-ruiz-a5014537/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Riverside"

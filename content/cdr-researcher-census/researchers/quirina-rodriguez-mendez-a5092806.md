@@ -1,7 +1,7 @@
 ---
 title: "Quirina Rodriguez Mendez"
 description: "Quirina Rodriguez Mendez, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 37 by activity, 185 by citations; Europe rank 25 by activity, 133 by citations). 15 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/"
 layout: "researcher"
 lead: "Leibniz Association, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Quirina Rodriguez Mendez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/",
   "affiliation": {
     "@type": "Organization",
     "name": "Leibniz Association"

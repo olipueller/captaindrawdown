@@ -1,7 +1,7 @@
 ---
 title: "X.J. Zhang"
 description: "X.J. Zhang, Zhejiang University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 187 by activity, 52 by citations). 25 publications, h-index 16, 670 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/xj-zhang-a5076391/"
 layout: "researcher"
 lead: "Zhejiang University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "X.J. Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/xj-zhang-a5076391/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/xj-zhang-a5076391/",
   "affiliation": {
     "@type": "Organization",
     "name": "Zhejiang University"

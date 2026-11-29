@@ -1,7 +1,7 @@
 ---
 title: "Ingrid Smet"
 description: "Ingrid Smet, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 45 by activity, 649 by citations; Europe rank 27 by activity, 256 by citations). 32 publications, h-index 8, 269 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ingrid-smet-a5101641/"
 layout: "researcher"
 lead: "Carbon Drawdown Initiative, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ingrid Smet",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ingrid-smet-a5101641/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ingrid-smet-a5101641/",
   "affiliation": {
     "@type": "Organization",
     "name": "Carbon Drawdown Initiative"

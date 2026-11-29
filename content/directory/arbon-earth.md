@@ -2,7 +2,7 @@
 title: "Arbon Earth"
 layout: "single"
 type: "directory"
-description: "Cultivates macroalgae on floating bamboo OceanPods/OceanBaskets offshore, then sinks the biomass to >1,000 m deep seabed for centuries-to-millennia carbon storage."
+description: "Grows macroalgae and sinks it in bamboo baskets to the deep seabed, selling ONCRA-certified carbon removal from projects in Kenya and Indonesia."
 url: "/directory/arbon-earth/"
 pathway: "Ocean CDR"
 liveliness: "Active"
@@ -32,7 +32,7 @@ company_country: "Sweden"
 
 ## About
 
-Arbon Earth is a marine-based Carbon Dioxide Removal (CDR) company that removes CO₂ from the atmosphere by cultivating and sequestering macroalgae in the deep ocean. OceanPods are built from bamboo and macroalgae and deployed offshore where the algae absorb CO₂ as they grow, and once fully grown, the biomass is lowered to the deep seabed. The sequestered CO₂ is verified and certified by a third party (ONCRA).
+Arbon Earth is a Gothenburg, Sweden company that grows macroalgae near the coast, places the mature biomass in bamboo baskets (OceanBaskets) and lowers them to the deep seabed, where the carbon is stored for centuries to millennia. It runs projects in Kenya and Indonesia and sells removal certified under the ONCRA standard to companies, with the law firm WERKS as a named customer. In September 2026 it received regulatory approval in Indonesia for deep-sea marine carbon removal, and in November 2026 it signed four agreements there with authorities and a local fishing community.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/arbon-earth.png" alt="Homepage of Arbon Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -1,7 +1,7 @@
 ---
 title: "Mario Ditaranto"
 description: "Mario Ditaranto, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 89 by activity, 679 by citations). 79 publications, h-index 26, 2,062 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mario-ditaranto-a5047661/"
 layout: "researcher"
 lead: "SINTEF Energy Research, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mario Ditaranto",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mario-ditaranto-a5047661/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mario-ditaranto-a5047661/",
   "affiliation": {
     "@type": "Organization",
     "name": "SINTEF Energy Research"

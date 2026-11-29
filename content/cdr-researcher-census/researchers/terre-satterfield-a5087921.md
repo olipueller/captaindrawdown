@@ -1,7 +1,7 @@
 ---
 title: "Terre Satterfield"
 description: "Terre Satterfield, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 46 by activity, 6 by citations), Mineralization (worldwide rank 41 by activity, 127 by citations). 231 publications, h-index 51, 14,868 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/terre-satterfield-a5087921/"
 layout: "researcher"
 lead: "University of British Columbia, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Terre Satterfield",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/terre-satterfield-a5087921/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/terre-satterfield-a5087921/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of British Columbia"

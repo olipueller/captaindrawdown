@@ -1,7 +1,7 @@
 ---
 title: "Yolanda Peña Méndez"
 description: "Yolanda Peña Méndez, Universidad Autónoma de Nuevo León, Mexico. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 29 by citations). 52 publications, h-index 14, 1,368 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yolanda-pena-mendez-a5101605/"
 layout: "researcher"
 lead: "Universidad Autónoma de Nuevo León, Mexico"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yolanda Pe\u00f1a M\u00e9ndez",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yolanda-pena-mendez-a5101605/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yolanda-pena-mendez-a5101605/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad Aut\u00f3noma de Nuevo Le\u00f3n"

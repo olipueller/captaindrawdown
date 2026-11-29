@@ -1,7 +1,7 @@
 ---
 title: "Tim Jesper Suhrhoff"
 description: "Tim Jesper Suhrhoff, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 8 by activity, 24 by citations). 66 publications, h-index 14, 1,108 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tim Jesper Suhrhoff",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

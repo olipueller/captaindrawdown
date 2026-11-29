@@ -1,7 +1,7 @@
 ---
 title: "Adam Hawkes"
 description: "Adam Hawkes, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 460 by activity, 86 by citations). 270 publications, h-index 60, 17,856 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/adam-hawkes-a5052354/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Adam Hawkes",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/adam-hawkes-a5052354/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/adam-hawkes-a5052354/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

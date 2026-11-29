@@ -47,7 +47,7 @@ CREW Carbon is a US-based CDR startup founded in 2022 by Joachim Katchinoff and 
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 2 projects · 526 tCO₂ issued · 166 retired · first issued 2025-04-30 &nbsp;[↗](https://to.isometric.com/prj_1K3S0527T1S0KYXT)
+- 2 projects · 526 t CO2 issued · 166 retired · first issued 2025-04-30 &nbsp;[↗](https://to.isometric.com/prj_1K3S0527T1S0KYXT)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

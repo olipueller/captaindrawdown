@@ -1,7 +1,7 @@
 ---
 title: "André Bardow"
 description: "André Bardow, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 56 by activity, 8 by citations; Europe rank 11 by activity, 1 by citations), Mineralization (worldwide rank 262 by activity, 10 by citations; Europe rank 62 by activity, 2 by citations). 889 publications, h-index 71, 26,344 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/andre-bardow-a5054788/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Andr\u00e9 Bardow",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/andre-bardow-a5054788/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/andre-bardow-a5054788/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

@@ -1,7 +1,7 @@
 ---
 title: "Maridee Weber"
 description: "Maridee Weber, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 85 by citations). 18 publications, h-index 6, 297 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/maridee-weber-a5034531/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maridee Weber",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maridee-weber-a5034531/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maridee-weber-a5034531/",
   "affiliation": {
     "@type": "Organization",
     "name": "Pacific Northwest National Laboratory"

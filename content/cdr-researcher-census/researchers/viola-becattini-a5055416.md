@@ -1,7 +1,7 @@
 ---
 title: "Viola Becattini"
 description: "Viola Becattini, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 375 by activity, 36 by citations; Europe rank 209 by activity, 18 by citations), Mineralization (worldwide rank 72 by citations; Europe rank 25 by citations), DAC (Europe rank 188 by activity, 48 by citations). 56 publications, h-index 19, 2,153 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/viola-becattini-a5055416/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Viola Becattini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/viola-becattini-a5055416/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/viola-becattini-a5055416/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

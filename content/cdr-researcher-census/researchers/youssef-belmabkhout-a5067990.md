@@ -1,7 +1,7 @@
 ---
 title: "Youssef Belmabkhout"
 description: "Youssef Belmabkhout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 78 by activity, 149 by citations). 336 publications, h-index 80, 25,008 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/"
 layout: "researcher"
 lead: "Université Mohammed VI Polytechnique, Morocco"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Youssef Belmabkhout",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/youssef-belmabkhout-a5067990/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e9 Mohammed VI Polytechnique"

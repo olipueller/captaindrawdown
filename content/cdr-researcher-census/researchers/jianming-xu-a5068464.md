@@ -1,7 +1,7 @@
 ---
 title: "Jianming Xu"
 description: "Jianming Xu, Zhejiang University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 282 by activity, 99 by citations). 812 publications, h-index 106, 45,124 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jianming-xu-a5068464/"
 layout: "researcher"
 lead: "Zhejiang University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jianming Xu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jianming-xu-a5068464/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jianming-xu-a5068464/",
   "affiliation": {
     "@type": "Organization",
     "name": "Zhejiang University"

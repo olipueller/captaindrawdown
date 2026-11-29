@@ -1,7 +1,7 @@
 ---
 title: "Bingyao Ge"
 description: "Bingyao Ge, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 144 by activity, 34 by citations). 10 publications, h-index 9 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/bingyao-ge-a5024012/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Bingyao Ge",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/bingyao-ge-a5024012/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bingyao-ge-a5024012/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

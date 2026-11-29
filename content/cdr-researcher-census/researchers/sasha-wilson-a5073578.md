@@ -1,7 +1,7 @@
 ---
 title: "Sasha Wilson"
 description: "Sasha Wilson, University of Alberta, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 2 by activity, 8 by citations). 175 publications, h-index 37, 4,470 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/sasha-wilson-a5073578/"
 layout: "researcher"
 lead: "University of Alberta, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sasha Wilson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sasha-wilson-a5073578/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sasha-wilson-a5073578/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Alberta"

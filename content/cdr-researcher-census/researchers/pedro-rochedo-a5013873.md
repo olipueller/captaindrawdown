@@ -1,7 +1,7 @@
 ---
 title: "Pedro Rochedo"
 description: "Pedro Rochedo, Khalifa University of Science and Technology, United Arab Emirates. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 40 by activity, 490 by citations). 127 publications, h-index 35, 4,327 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/pedro-rochedo-a5013873/"
 layout: "researcher"
 lead: "Khalifa University of Science and Technology, United Arab Emirates"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pedro Rochedo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pedro-rochedo-a5013873/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pedro-rochedo-a5013873/",
   "affiliation": {
     "@type": "Organization",
     "name": "Khalifa University of Science and Technology"

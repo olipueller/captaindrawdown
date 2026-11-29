@@ -1,7 +1,7 @@
 ---
 title: "Ronny Pini"
 description: "Ronny Pini, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 33 by activity, 272 by citations; Europe rank 8 by activity, 98 by citations). 221 publications, h-index 38, 5,885 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ronny-pini-a5039896/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ronny Pini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ronny-pini-a5039896/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ronny-pini-a5039896/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

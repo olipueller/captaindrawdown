@@ -1,7 +1,7 @@
 ---
 title: "P.V. Aravind"
 description: "P.V. Aravind, University of Groningen, Netherlands. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 120 by activity, 48 by citations). 205 publications, h-index 38, 5,631 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/pv-aravind-a5103248/"
 layout: "researcher"
 lead: "University of Groningen, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "P.V. Aravind",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pv-aravind-a5103248/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pv-aravind-a5103248/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Groningen"

@@ -1,7 +1,7 @@
 ---
 title: "Guido Raos"
 description: "Guido Raos, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 38 by activity, 521 by citations; Europe rank 20 by activity, 191 by citations). 160 publications, h-index 33, 4,207 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/guido-raos-a5052105/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Guido Raos",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/guido-raos-a5052105/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/guido-raos-a5052105/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

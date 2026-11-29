@@ -1,7 +1,7 @@
 ---
 title: "Jens Friis Lund"
 description: "Jens Friis Lund, University of Copenhagen, Denmark. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 173 by activity, 11 by citations; Europe rank 104 by activity, 10 by citations). 179 publications, h-index 38, 4,810 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jens-friis-lund-a5005629/"
 layout: "researcher"
 lead: "University of Copenhagen, Denmark"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jens Friis Lund",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jens-friis-lund-a5005629/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jens-friis-lund-a5005629/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Copenhagen"

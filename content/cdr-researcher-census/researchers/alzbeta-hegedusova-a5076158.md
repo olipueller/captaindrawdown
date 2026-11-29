@@ -1,7 +1,7 @@
 ---
 title: "Alžbeta Hegedűsová"
 description: "Alžbeta Hegedűsová, Slovak University of Agriculture in Nitra, Slovakia. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 43 by citations). 84 publications, h-index 15, 984 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/alzbeta-hegedusova-a5076158/"
 layout: "researcher"
 lead: "Slovak University of Agriculture in Nitra, Slovakia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Al\u017ebeta Heged\u0171sov\u00e1",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alzbeta-hegedusova-a5076158/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alzbeta-hegedusova-a5076158/",
   "affiliation": {
     "@type": "Organization",
     "name": "Slovak University of Agriculture in Nitra"

@@ -1,7 +1,7 @@
 ---
 title: "Letizia Cretarola"
 description: "Letizia Cretarola, Politecnico di Milano, Italy. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 87 by activity, 1060 by citations). 7 publications, h-index 2 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/letizia-cretarola-a5115779/"
 layout: "researcher"
 lead: "Politecnico di Milano, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Letizia Cretarola",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/letizia-cretarola-a5115779/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/letizia-cretarola-a5115779/",
   "affiliation": {
     "@type": "Organization",
     "name": "Politecnico di Milano"

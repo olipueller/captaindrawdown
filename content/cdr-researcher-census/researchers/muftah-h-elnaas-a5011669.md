@@ -1,7 +1,7 @@
 ---
 title: "Muftah H. El‐Naas"
 description: "Muftah H. El‐Naas, Qatar University, Qatar. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1507 by activity, 69 by citations). 201 publications, h-index 53, 11,356 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/"
 layout: "researcher"
 lead: "Qatar University, Qatar"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Muftah H. El\u2010Naas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/muftah-h-elnaas-a5011669/",
   "affiliation": {
     "@type": "Organization",
     "name": "Qatar University"

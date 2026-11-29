@@ -1,7 +1,7 @@
 ---
 title: "Robert W. Brown"
 description: "Robert W. Brown, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 44 by activity, 1209 by citations; Europe rank 22 by activity, 241 by citations). 39 publications, h-index 18, 1,336 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/robert-w-brown-a5003791/"
 layout: "researcher"
 lead: "Bangor University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robert W. Brown",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robert-w-brown-a5003791/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robert-w-brown-a5003791/",
   "affiliation": {
     "@type": "Organization",
     "name": "Bangor University"

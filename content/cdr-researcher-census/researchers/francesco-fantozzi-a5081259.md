@@ -1,7 +1,7 @@
 ---
 title: "Francesco Fantozzi"
 description: "Francesco Fantozzi, University of Perugia, Italy. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 71 by citations; Europe rank 19 by citations). 267 publications, h-index 47, 6,744 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/"
 layout: "researcher"
 lead: "University of Perugia, Italy"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Francesco Fantozzi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Perugia"

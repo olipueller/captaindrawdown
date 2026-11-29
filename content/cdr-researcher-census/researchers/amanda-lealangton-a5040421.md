@@ -1,7 +1,7 @@
 ---
 title: "Amanda Lea‐Langton"
 description: "Amanda Lea‐Langton, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 458 by activity, 26 by citations; Europe rank 249 by activity, 14 by citations). 98 publications, h-index 29, 4,378 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/amanda-lealangton-a5040421/"
 layout: "researcher"
 lead: "University of Manchester, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Amanda Lea\u2010Langton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/amanda-lealangton-a5040421/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/amanda-lealangton-a5040421/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Manchester"

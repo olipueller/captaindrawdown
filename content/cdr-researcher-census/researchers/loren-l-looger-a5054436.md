@@ -1,7 +1,7 @@
 ---
 title: "Loren L. Looger"
 description: "Loren L. Looger. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations). 280 publications, h-index 83, 38,607 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/loren-l-looger-a5054436/"
 layout: "researcher"
 lead: ""
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Loren L. Looger",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/loren-l-looger-a5054436/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/loren-l-looger-a5054436/",
   "sameAs": [
     "https://orcid.org/0000-0002-7531-1757",
     "https://openalex.org/A5054436322"

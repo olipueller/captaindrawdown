@@ -1,7 +1,7 @@
 ---
 title: "Aaron Ferderer"
 description: "Aaron Ferderer, Institute for Marine and Antarctic Studies. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 176 by activity, 41 by citations). 19 publications, h-index 7, 383 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/aaron-ferderer-a5058513/"
 layout: "researcher"
 lead: "Institute for Marine and Antarctic Studies"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Aaron Ferderer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/aaron-ferderer-a5058513/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/aaron-ferderer-a5058513/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institute for Marine and Antarctic Studies"

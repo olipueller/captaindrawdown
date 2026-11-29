@@ -1,7 +1,7 @@
 ---
 title: "Dermot O’Hare"
 description: "Dermot O’Hare, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 145 by activity, 41 by citations; Europe rank 30 by activity, 15 by citations). 1,069 publications, h-index 84, 35,163 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/dermot-ohare-a5067218/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Dermot O\u2019Hare",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/dermot-ohare-a5067218/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/dermot-ohare-a5067218/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

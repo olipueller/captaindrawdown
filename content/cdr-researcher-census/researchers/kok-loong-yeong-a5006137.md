@@ -1,7 +1,7 @@
 ---
 title: "Kok Loong Yeong"
 description: "Kok Loong Yeong, Leverhulme Centre for Climate Change Mitigation, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 523 by activity, 41 by citations; Europe rank 205 by activity, 31 by citations). 23 publications, h-index 10, 656 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/"
 layout: "researcher"
 lead: "Leverhulme Centre for Climate Change Mitigation, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kok Loong Yeong",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/",
   "affiliation": {
     "@type": "Organization",
     "name": "Leverhulme Centre for Climate Change Mitigation"

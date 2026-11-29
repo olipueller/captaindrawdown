@@ -1,7 +1,7 @@
 ---
 title: "Stephen Stokreef"
 description: "Stephen Stokreef, Queen's University, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 241 by activity, 94 by citations). 3 publications, h-index 1, 91 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/stephen-stokreef-a5088588/"
 layout: "researcher"
 lead: "Queen's University, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Stephen Stokreef",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/stephen-stokreef-a5088588/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/stephen-stokreef-a5088588/",
   "affiliation": {
     "@type": "Organization",
     "name": "Queen's University"

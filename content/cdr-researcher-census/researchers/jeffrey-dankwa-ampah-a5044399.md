@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey Dankwa Ampah"
 description: "Jeffrey Dankwa Ampah, Tianjin University, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 9 by activity, 41 by citations). 105 publications, h-index 33, 3,192 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/"
 layout: "researcher"
 lead: "Tianjin University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jeffrey Dankwa Ampah",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tianjin University"

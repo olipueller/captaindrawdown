@@ -1,7 +1,7 @@
 ---
 title: "Yan Yang"
 description: "Yan Yang, Beijing Forestry University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 358 by activity, 60 by citations). 124 publications, h-index 36, 4,907 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yan-yang-a5101582/"
 layout: "researcher"
 lead: "Beijing Forestry University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yan Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yan-yang-a5101582/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yan-yang-a5101582/",
   "affiliation": {
     "@type": "Organization",
     "name": "Beijing Forestry University"

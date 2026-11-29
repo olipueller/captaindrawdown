@@ -1,7 +1,7 @@
 ---
 title: "Matthew C. Long"
 description: "Matthew C. Long, [C]Worthy, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 25 by activity, 36 by citations). 225 publications, h-index 50, 15,060 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/matthew-c-long-a5055580/"
 layout: "researcher"
 lead: "[C]Worthy, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthew C. Long",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthew-c-long-a5055580/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthew-c-long-a5055580/",
   "affiliation": {
     "@type": "Organization",
     "name": "[C]Worthy"

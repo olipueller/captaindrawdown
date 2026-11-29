@@ -1,7 +1,7 @@
 ---
 title: "Daniel C. McCorkle"
 description: "Daniel C. McCorkle, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 39 by activity, 326 by citations). 150 publications, h-index 38, 5,730 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/"
 layout: "researcher"
 lead: "Woods Hole Oceanographic Institution, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel C. McCorkle",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-c-mccorkle-a5110912/",
   "affiliation": {
     "@type": "Organization",
     "name": "Woods Hole Oceanographic Institution"

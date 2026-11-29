@@ -1,7 +1,7 @@
 ---
 title: "Kate Dooley"
 description: "Kate Dooley, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 181 by activity, 42 by citations). 66 publications, h-index 20, 1,820 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/kate-dooley-a5035650/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Kate Dooley",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/kate-dooley-a5035650/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/kate-dooley-a5035650/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Melbourne"

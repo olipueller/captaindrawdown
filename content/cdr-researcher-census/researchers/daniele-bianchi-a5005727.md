@@ -1,7 +1,7 @@
 ---
 title: "Daniele Bianchi"
 description: "Daniele Bianchi, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 88 by activity, 259 by citations). 159 publications, h-index 42, 6,800 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/daniele-bianchi-a5005727/"
 layout: "researcher"
 lead: "University of California, Los Angeles, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniele Bianchi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniele-bianchi-a5005727/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniele-bianchi-a5005727/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Los Angeles"

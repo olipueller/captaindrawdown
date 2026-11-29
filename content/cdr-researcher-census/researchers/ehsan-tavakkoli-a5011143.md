@@ -1,7 +1,7 @@
 ---
 title: "Ehsan Tavakkoli"
 description: "Ehsan Tavakkoli, The University of Adelaide, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 321 by activity, 67 by citations). 101 publications, h-index 34, 5,322 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/"
 layout: "researcher"
 lead: "The University of Adelaide, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ehsan Tavakkoli",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Adelaide"

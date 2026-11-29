@@ -7,7 +7,9 @@ pathway_name: "DAC"
 hideMeta: true
 ---
 
-{{< chart "pathways/dac-works-per-year" >}}
+{{< chart "pathways/dac-over-time" >}}
+
+<p class="cd-links cd-behind">The history behind each line: <a href="/cdr-researcher-census/pathways/dac/">papers per year and by kind</a> · <a href="/data/researchers/dac/">the researchers and their top lists</a> · <a href="/directory/history/">founding years and status of the companies</a></p>
 
 <ul class="cd-keys">
 <li><b>481 works</b> appeared in 2025, 5.8 times the 83 of 2020. <a href="#chart-dac-works-per-year">chart →</a></li>
@@ -45,11 +47,11 @@ hideMeta: true
 <summary><h2 id="papers">Most cited works <span class="cd-n">of 2,455</span></h2></summary>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m">Eloy S. Sanz-Pérez … Christopher W. Jones (4 authors) · 2016 · Chemical Reviews</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/eloy-s-sanz-perez-a5015931/">Eloy S. Sanz-Pérez</a> … <a href="/cdr-researcher-census/researchers/christopher-w-jones-a5052807/">Christopher W. Jones</a> (4 authors) · 2016 · Chemical Reviews</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1016/j.joule.2018.05.006" rel="noopener">A Process for Capturing CO2 from the Atmosphere</a></span><span class="v"><b>2,133</b> citations</span><span class="m">David W. Keith … Kenton Heidel (4 authors) · 2018 · Joule</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/ja300034j" rel="noopener">Capture of Carbon Dioxide from Air and Flue Gas in the Alkylamine-Appended Metal–Organic Framework mmen-Mg 2 (dobpdc)</a></span><span class="v"><b>1,414</b> citations</span><span class="m">Thomas M. McDonald … Jeffrey R. Long (6 authors) · 2012 · Journal of the American Chemical Society</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/j.jclepro.2019.03.086" rel="noopener">Techno-economic assessment of CO2 direct air capture plants</a></span><span class="v"><b>1,380</b> citations</span><span class="m">Mahdi Fasihi, Olga Efimova, Christian Breyer · 2019 · Journal of Cleaner Production</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>852</b> citations</span><span class="m">Noah McQueen … Jennifer Wilcox (6 authors) · 2021 · Progress in Energy</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/j.jclepro.2019.03.086" rel="noopener">Techno-economic assessment of CO2 direct air capture plants</a></span><span class="v"><b>1,380</b> citations</span><span class="m">Mahdi Fasihi, Olga Efimova, <a href="/cdr-researcher-census/researchers/christian-breyer-a5078913/">Christian Breyer</a> · 2019 · Journal of Cleaner Production</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>852</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a> … <a href="/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/">Jennifer Wilcox</a> (6 authors) · 2021 · Progress in Energy</span></li>
 </ol>
 
 <p class="cd-more"><a href="/papers/?pathway=dac">Search all 2,455 works →</a> · <a href="/papers/start-here/#dac">Ten works to start with →</a></p>

@@ -1,7 +1,7 @@
 ---
 title: "David Danaci"
 description: "David Danaci, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 43 by activity, 106 by citations). 60 publications, h-index 19, 1,539 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/david-danaci-a5012589/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David Danaci",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-danaci-a5012589/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-danaci-a5012589/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

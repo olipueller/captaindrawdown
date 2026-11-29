@@ -1,7 +1,7 @@
 ---
 title: "Moritz Baumann"
 description: "Moritz Baumann, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (Europe rank 71 by activity, 50 by citations). 43 publications, h-index 7, 293 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/moritz-baumann-a5008826/"
 layout: "researcher"
 lead: "GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Moritz Baumann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/moritz-baumann-a5008826/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/moritz-baumann-a5008826/",
   "affiliation": {
     "@type": "Organization",
     "name": "GEOMAR Helmholtz Centre for Ocean Research Kiel"

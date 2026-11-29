@@ -1,7 +1,7 @@
 ---
 title: "Hancheng Dai"
 description: "Hancheng Dai, Peking University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 411 by activity, 75 by citations). 156 publications, h-index 57, 10,303 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hancheng-dai-a5076104/"
 layout: "researcher"
 lead: "Peking University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hancheng Dai",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hancheng-dai-a5076104/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hancheng-dai-a5076104/",
   "affiliation": {
     "@type": "Organization",
     "name": "Peking University"

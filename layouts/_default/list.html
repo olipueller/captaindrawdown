@@ -20,21 +20,7 @@
 {{- if not .IsHome }}{{ partial "cite-box.html" . }}{{ end }}
 {{- end }}
 
-{{- $pages := union .RegularPages .Sections }}
-{{- /* A page of data that only has children by its address (/data/ with its table pages and top lists) does not
-       list them as cards under its content: its own table leads to them (layout pass 2026-11-29). */}}
-{{- if .Param "hideChildren" }}{{ $pages = first 0 $pages }}{{ end }}
-
-{{- if .IsHome }}
-{{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
-{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
-{{- /* The home stream holds what its heading names: CDR Week, release notes, essays (hand-written posts).
-       The retired daily formats stay in the archive under /posts/ (consistency review 2026-11-29, 1.1). */}}
-{{- $pages = where $pages "Params.hand_written" "in" (slice "true" true) | union (where $pages "Params.tags" "intersect" (slice "cdr-week" "Announcement" "announcement")) }}
-{{- $pages = sort $pages "Date" "desc" }}
-{{- end }}
-
-{{- $paginator := .Paginate $pages }}
+{{- $paginator := partial "list-paginator.html" . }}
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
 {{- partial "home_info.html" . }}

@@ -1,7 +1,7 @@
 ---
 title: "Christopher T. Reinhard"
 description: "Christopher T. Reinhard, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 3 by activity, 4 by citations). 246 publications, h-index 59, 15,527 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/"
 layout: "researcher"
 lead: "Georgia Institute of Technology, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christopher T. Reinhard",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/",
   "affiliation": {
     "@type": "Organization",
     "name": "Georgia Institute of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Tyler Rohr"
 description: "Tyler Rohr, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 94 by activity, 604 by citations). 62 publications, h-index 13, 594 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tyler-rohr-a5064208/"
 layout: "researcher"
 lead: "Commonwealth Scientific and Industrial Research Organisation, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tyler Rohr",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tyler-rohr-a5064208/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tyler-rohr-a5064208/",
   "affiliation": {
     "@type": "Organization",
     "name": "Commonwealth Scientific and Industrial Research Organisation"

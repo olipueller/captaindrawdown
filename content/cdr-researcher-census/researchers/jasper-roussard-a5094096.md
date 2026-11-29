@@ -1,7 +1,7 @@
 ---
 title: "Jasper Roussard"
 description: "Jasper Roussard, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 56 by activity, 348 by citations; Europe rank 33 by activity, 151 by citations). 13 publications, h-index 3 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jasper-roussard-a5094096/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jasper Roussard",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jasper-roussard-a5094096/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jasper-roussard-a5094096/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

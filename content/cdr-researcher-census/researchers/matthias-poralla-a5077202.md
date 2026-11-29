@@ -1,7 +1,7 @@
 ---
 title: "Matthias Poralla"
 description: "Matthias Poralla, Perspectives Climate Research gGmbH. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 174 by activity, 77 by citations). 17 publications, h-index 5 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/matthias-poralla-a5077202/"
 layout: "researcher"
 lead: "Perspectives Climate Research gGmbH"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Matthias Poralla",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/matthias-poralla-a5077202/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/matthias-poralla-a5077202/",
   "affiliation": {
     "@type": "Organization",
     "name": "Perspectives Climate Research gGmbH"

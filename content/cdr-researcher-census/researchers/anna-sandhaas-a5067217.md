@@ -1,7 +1,7 @@
 ---
 title: "Anna Sandhaas"
 description: "Anna Sandhaas, Offenburg University of Applied Sciences, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 70 by activity, 2181 by citations; Europe rank 27 by activity, 444 by citations). 22 publications, h-index 3, 43 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/anna-sandhaas-a5067217/"
 layout: "researcher"
 lead: "Offenburg University of Applied Sciences, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Anna Sandhaas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/anna-sandhaas-a5067217/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/anna-sandhaas-a5067217/",
   "affiliation": {
     "@type": "Organization",
     "name": "Offenburg University of Applied Sciences"

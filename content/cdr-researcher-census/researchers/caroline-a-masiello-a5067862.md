@@ -1,7 +1,7 @@
 ---
 title: "Caroline A. Masiello"
 description: "Caroline A. Masiello, Rice University, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1012 by activity, 26 by citations). 202 publications, h-index 51, 19,344 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/"
 layout: "researcher"
 lead: "Rice University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Caroline A. Masiello",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/",
   "affiliation": {
     "@type": "Organization",
     "name": "Rice University"

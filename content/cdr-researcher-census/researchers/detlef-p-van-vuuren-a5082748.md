@@ -1,7 +1,7 @@
 ---
 title: "Detlef P. van Vuuren"
 description: "Detlef P. van Vuuren, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 149 by activity, 56 by citations; Europe rank 98 by activity, 31 by citations), CDR in general (worldwide rank 99 by activity, 211 by citations). 998 publications, h-index 150, 137,361 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/"
 layout: "researcher"
 lead: "Netherlands Environmental Assessment Agency, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Detlef P. van Vuuren",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/",
   "affiliation": {
     "@type": "Organization",
     "name": "Netherlands Environmental Assessment Agency"

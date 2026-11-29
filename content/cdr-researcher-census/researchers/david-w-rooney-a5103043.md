@@ -1,7 +1,7 @@
 ---
 title: "David W. Rooney"
 description: "David W. Rooney, Queen's University Belfast, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1180 by activity, 27 by citations; Europe rank 258 by activity, 8 by citations). 354 publications, h-index 95, 36,912 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-w-rooney-a5103043/"
 layout: "researcher"
 lead: "Queen's University Belfast, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David W. Rooney",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-w-rooney-a5103043/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-w-rooney-a5103043/",
   "affiliation": {
     "@type": "Organization",
     "name": "Queen's University Belfast"

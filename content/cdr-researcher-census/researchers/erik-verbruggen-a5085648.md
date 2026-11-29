@@ -1,7 +1,7 @@
 ---
 title: "Erik Verbruggen"
 description: "Erik Verbruggen, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 187 by activity, 48 by citations; Europe rank 89 by activity, 34 by citations). 181 publications, h-index 48, 9,647 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/erik-verbruggen-a5085648/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Erik Verbruggen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/erik-verbruggen-a5085648/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/erik-verbruggen-a5085648/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

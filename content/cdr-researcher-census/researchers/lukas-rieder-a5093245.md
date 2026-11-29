@@ -1,7 +1,7 @@
 ---
 title: "Lukas Rieder"
 description: "Lukas Rieder, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 51 by activity, 191 by citations; Europe rank 31 by activity, 98 by citations). 19 publications"
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lukas-rieder-a5093245/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lukas Rieder",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lukas-rieder-a5093245/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lukas-rieder-a5093245/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

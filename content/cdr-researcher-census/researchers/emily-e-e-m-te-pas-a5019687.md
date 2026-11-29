@@ -1,7 +1,7 @@
 ---
 title: "Emily E. E. M. te Pas"
 description: "Emily E. E. M. te Pas, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 86 by activity, 121 by citations; Europe rank 48 by activity, 72 by citations). 8 publications, h-index 3 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/emily-e-e-m-te-pas-a5019687/"
 layout: "researcher"
 lead: "Wageningen University & Research, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Emily E. E. M. te Pas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/emily-e-e-m-te-pas-a5019687/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/emily-e-e-m-te-pas-a5019687/",
   "affiliation": {
     "@type": "Organization",
     "name": "Wageningen University & Research"

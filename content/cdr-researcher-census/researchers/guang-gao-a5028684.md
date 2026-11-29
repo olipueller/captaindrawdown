@@ -1,7 +1,7 @@
 ---
 title: "Guang Gao"
 description: "Guang Gao, State Key Laboratory of Marine Environmental Science, China. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 679 by activity, 53 by citations). 119 publications, h-index 38, 4,923 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/guang-gao-a5028684/"
 layout: "researcher"
 lead: "State Key Laboratory of Marine Environmental Science, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Guang Gao",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/guang-gao-a5028684/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/guang-gao-a5028684/",
   "affiliation": {
     "@type": "Organization",
     "name": "State Key Laboratory of Marine Environmental Science"

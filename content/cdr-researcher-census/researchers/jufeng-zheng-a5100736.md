@@ -1,7 +1,7 @@
 ---
 title: "Jufeng Zheng"
 description: "Jufeng Zheng, Nanjing Agricultural University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 11 by activity, 113 by citations). 136 publications, h-index 49, 8,347 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jufeng-zheng-a5100736/"
 layout: "researcher"
 lead: "Nanjing Agricultural University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jufeng Zheng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jufeng-zheng-a5100736/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jufeng-zheng-a5100736/",
   "affiliation": {
     "@type": "Organization",
     "name": "Nanjing Agricultural University"

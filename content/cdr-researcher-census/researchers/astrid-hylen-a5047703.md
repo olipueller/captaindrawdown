@@ -1,7 +1,7 @@
 ---
 title: "Astrid Hylén"
 description: "Astrid Hylén, CEREGE, France. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 81 by activity, 259 by citations; Europe rank 37 by activity, 90 by citations). 63 publications, h-index 13, 533 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/astrid-hylen-a5047703/"
 layout: "researcher"
 lead: "CEREGE, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Astrid Hyl\u00e9n",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/astrid-hylen-a5047703/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/astrid-hylen-a5047703/",
   "affiliation": {
     "@type": "Organization",
     "name": "CEREGE"

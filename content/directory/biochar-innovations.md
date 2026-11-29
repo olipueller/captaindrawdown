@@ -31,7 +31,7 @@ aliases: ["/directory/biochar-innovations-limited/"]
 
 ## About
 
-Biochar Innovations is a company founded in 2022 with its registered office in Halifax, England. It has developed ReCharge, a granulated, nitrogen-free fertiliser for arable farming. The fertiliser is made from biochar of pyrolysed wheat straw and other biogenic ingredients, and is meant to replace autumn top dressing so that the biochar's carbon stays in the soil. The product holds UK patent GB2638451 and was developed with Innovate UK support and the University of Edinburgh's School of Geosciences, with field trials on winter wheat in 2024; the company seeks partners to license it.
+Biochar Innovations is a company founded in 2022 with its registered office in Halifax, England. It has developed ReCharge, a granulated, nitrogen-free fertilizer for arable farming. The fertilizer is made from biochar of pyrolysed wheat straw and other biogenic ingredients, and is meant to replace autumn top dressing so that the biochar's carbon stays in the soil. The product holds UK patent GB2638451 and was developed with Innovate UK support and the University of Edinburgh's School of Geosciences, with field trials on winter wheat in 2024; the company seeks partners to license it.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/biochar-innovations.png" alt="Homepage of Biochar Innovations" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

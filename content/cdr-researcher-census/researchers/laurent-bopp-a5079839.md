@@ -1,7 +1,7 @@
 ---
 title: "Laurent Bopp"
 description: "Laurent Bopp, IPSL, France. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 70 by activity, 52 by citations; Europe rank 34 by activity, 24 by citations). 653 publications, h-index 116, 80,641 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/laurent-bopp-a5079839/"
 layout: "researcher"
 lead: "IPSL, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Laurent Bopp",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/laurent-bopp-a5079839/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/laurent-bopp-a5079839/",
   "affiliation": {
     "@type": "Organization",
     "name": "IPSL"

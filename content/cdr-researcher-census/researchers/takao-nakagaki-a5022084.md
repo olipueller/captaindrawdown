@@ -1,7 +1,7 @@
 ---
 title: "Takao Nakagaki"
 description: "Takao Nakagaki, Waseda University, Japan. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 89 by activity, 677 by citations). 131 publications, h-index 19, 944 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/takao-nakagaki-a5022084/"
 layout: "researcher"
 lead: "Waseda University, Japan"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Takao Nakagaki",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/takao-nakagaki-a5022084/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/takao-nakagaki-a5022084/",
   "affiliation": {
     "@type": "Organization",
     "name": "Waseda University"

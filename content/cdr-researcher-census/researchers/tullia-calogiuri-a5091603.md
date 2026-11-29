@@ -1,7 +1,7 @@
 ---
 title: "Tullia Calogiuri"
 description: "Tullia Calogiuri, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 32 by activity, 240 by citations; Europe rank 21 by activity, 116 by citations). 28 publications, h-index 5, 134 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/"
 layout: "researcher"
 lead: "Wageningen University & Research, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tullia Calogiuri",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/",
   "affiliation": {
     "@type": "Organization",
     "name": "Wageningen University & Research"

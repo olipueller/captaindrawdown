@@ -16,7 +16,7 @@ company_country: "Brazil"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar applied to soil counts as durable carbon removal here. The charcoal burned in steelmaking, the bio-oil and the eucalyptus forestry do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-29</span> <span class="why">Rests on a public mention on 2026-09-29 (&quot;Aperam BioEnergia - Puro.earth&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/aperam-bioenergia/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2026-11-30 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://aperambioenergia.com.br/en/biochar/" target="_blank" rel="noopener">aperambioenergia.com.br/en/biochar <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aperam-bioenergia-ltda./" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

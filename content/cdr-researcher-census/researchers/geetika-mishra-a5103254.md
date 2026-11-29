@@ -1,7 +1,7 @@
 ---
 title: "Geetika Mishra"
 description: "Geetika Mishra, Drexel University, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 50 by citations). 38 publications, h-index 18, 1,902 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/geetika-mishra-a5103254/"
 layout: "researcher"
 lead: "Drexel University, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Geetika Mishra",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/geetika-mishra-a5103254/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/geetika-mishra-a5103254/",
   "affiliation": {
     "@type": "Organization",
     "name": "Drexel University"

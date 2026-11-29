@@ -1,7 +1,7 @@
 ---
 title: "Francesco Primo Vaccari"
 description: "Francesco Primo Vaccari, National Research Council, Italy. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 47 by activity, 65 by citations). 130 publications, h-index 44, 13,909 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/francesco-primo-vaccari-a5010574/"
 layout: "researcher"
 lead: "National Research Council, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Francesco Primo Vaccari",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/francesco-primo-vaccari-a5010574/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/francesco-primo-vaccari-a5010574/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Research Council"

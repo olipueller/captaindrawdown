@@ -1,7 +1,7 @@
 ---
 title: "Robert A. Rioux"
 description: "Robert A. Rioux, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 35 by activity, 591 by citations). h-index 2 (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/robert-a-rioux-a5065762/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robert A. Rioux",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robert-a-rioux-a5065762/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robert-a-rioux-a5065762/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

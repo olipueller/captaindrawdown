@@ -1,7 +1,7 @@
 ---
 title: "Richard L. Axelbaum"
 description: "Richard L. Axelbaum, Washington University in St. Louis, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 48 by activity, 941 by citations). 212 publications, h-index 33, 4,254 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/"
 layout: "researcher"
 lead: "Washington University in St. Louis, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Richard L. Axelbaum",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/",
   "affiliation": {
     "@type": "Organization",
     "name": "Washington University in St. Louis"

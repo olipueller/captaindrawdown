@@ -1,7 +1,7 @@
 ---
 title: "Saran Sohi"
 description: "Saran Sohi, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 89 by activity, 669 by citations; Europe rank 33 by activity, 143 by citations). 155 publications, h-index 55, 14,724 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/saran-sohi-a5082861/"
 layout: "researcher"
 lead: "University of Edinburgh, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Saran Sohi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/saran-sohi-a5082861/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/saran-sohi-a5082861/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Edinburgh"

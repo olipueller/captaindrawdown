@@ -1,7 +1,7 @@
 ---
 title: "Fengchao Sun"
 description: "Fengchao Sun, Yale School of the Environment, United States. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 59 by activity, 255 by citations)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/fengchao-sun-a5138922/"
 layout: "researcher"
 lead: "Yale School of the Environment, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Fengchao Sun",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/fengchao-sun-a5138922/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/fengchao-sun-a5138922/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale School of the Environment"

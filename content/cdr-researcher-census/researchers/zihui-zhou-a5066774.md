@@ -1,7 +1,7 @@
 ---
 title: "Zihui Zhou"
 description: "Zihui Zhou, Tsinghua University, China. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 99 by activity, 26 by citations). 19 publications, h-index 10, 1,350 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zihui-zhou-a5066774/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zihui Zhou",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zihui-zhou-a5066774/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zihui-zhou-a5066774/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tsinghua University"

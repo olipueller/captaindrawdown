@@ -4,6 +4,7 @@
 {{- $r := site.Data.release }}
 {{- $m := site.Data.pathway_matrix }}
 {{- $companies := len (where site.RegularPages "Type" "directory") }}
+{{- $closed := len (where (where site.RegularPages "Type" "directory") "Params.closed" "true") }}
 {{- $profiles := len (where site.RegularPages "Params.layout" "researcher") }}
 {{- $posts := len (where site.RegularPages "Section" "posts") }}
 {{- $rows := slice }}{{ with $m }}{{ $rows = .rows }}{{ end }}
@@ -28,7 +29,7 @@
         {{- range $rows }}
         <li><a href="{{ .url_companies }}">{{ .directory_label }} companies</a><small>{{ if .companies }}{{ lang.FormatNumber 0 .companies }} suppliers{{ if .enabling }}, {{ lang.FormatNumber 0 .enabling }} enabling{{ end }}{{ else }}{{ lang.FormatNumber 0 .enabling }} enabling{{ end }}</small></li>
         {{- end }}
-        <li><span>Company pages</span><small>{{ lang.FormatNumber 0 $companies }}, reached from the directory</small></li>
+        <li><span>Company pages</span><small>{{ lang.FormatNumber 0 (sub $companies $closed) }} listed and {{ lang.FormatNumber 0 $closed }} closed, reached from the directory</small></li>
         <li><a href="/directory/history/">Industry history</a><small>founding years, structure</small></li>
         {{- with site.GetPage "/directory/closed" }}
         <li><a href="{{ .RelPermalink }}">Closed companies</a><small>documented ends, with source</small></li>

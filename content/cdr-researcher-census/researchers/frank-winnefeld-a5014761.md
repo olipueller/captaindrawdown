@@ -1,7 +1,7 @@
 ---
 title: "Frank Winnefeld"
 description: "Frank Winnefeld, Empa, Switzerland. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 241 by activity, 14 by citations; Europe rank 55 by activity, 6 by citations). 260 publications, h-index 77, 25,592 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/frank-winnefeld-a5014761/"
 layout: "researcher"
 lead: "Empa, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Frank Winnefeld",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/frank-winnefeld-a5014761/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/frank-winnefeld-a5014761/",
   "affiliation": {
     "@type": "Organization",
     "name": "Empa"

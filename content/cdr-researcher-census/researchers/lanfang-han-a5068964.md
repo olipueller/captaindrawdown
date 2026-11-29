@@ -1,7 +1,7 @@
 ---
 title: "Lanfang Han"
 description: "Lanfang Han, Guangdong University of Technology, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 87 by activity, 66 by citations). 121 publications, h-index 50, 7,047 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lanfang-han-a5068964/"
 layout: "researcher"
 lead: "Guangdong University of Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lanfang Han",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lanfang-han-a5068964/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lanfang-han-a5068964/",
   "affiliation": {
     "@type": "Organization",
     "name": "Guangdong University of Technology"

@@ -1,7 +1,7 @@
 ---
 title: "Amrita Bhaumik"
 description: "Amrita Bhaumik, Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 81 by activity, 521 by citations; Europe rank 37 by activity, 191 by citations). 16 publications, h-index 4, 43 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/"
 layout: "researcher"
 lead: "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Amrita Bhaumik",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/",
   "affiliation": {
     "@type": "Organization",
     "name": "Alfred-Wegener-Institut Helmholtz-Zentrum f\u00fcr Polar- und Meeresforschung"

@@ -1,7 +1,7 @@
 ---
 title: "Christian Breyer"
 description: "Christian Breyer, Lappeenranta-Lahti University of Technology, Finland. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 42 by activity, 78 by citations). 579 publications, h-index 98, 32,083 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/christian-breyer-a5078913/"
 layout: "researcher"
 lead: "Lappeenranta-Lahti University of Technology, Finland"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Christian Breyer",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/christian-breyer-a5078913/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/christian-breyer-a5078913/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lappeenranta-Lahti University of Technology"

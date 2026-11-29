@@ -1,7 +1,7 @@
 ---
 title: "Nils Matzner"
 description: "Nils Matzner, Technical University of Munich, Germany. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 72 by activity, 678 by citations; Europe rank 49 by activity, 321 by citations). 45 publications, h-index 5, 88 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nils-matzner-a5063403/"
 layout: "researcher"
 lead: "Technical University of Munich, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nils Matzner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nils-matzner-a5063403/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nils-matzner-a5063403/",
   "affiliation": {
     "@type": "Organization",
     "name": "Technical University of Munich"

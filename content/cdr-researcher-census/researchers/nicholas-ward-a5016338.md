@@ -1,7 +1,7 @@
 ---
 title: "Nicholas Ward"
 description: "Nicholas Ward, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 43 by activity, 306 by citations). h-index 36, 5,621 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nicholas-ward-a5016338/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nicholas Ward",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nicholas-ward-a5016338/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nicholas-ward-a5016338/",
   "affiliation": {
     "@type": "Organization",
     "name": "Pacific Northwest National Laboratory"

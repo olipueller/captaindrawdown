@@ -1,7 +1,7 @@
 ---
 title: "Hesam Ostovari"
 description: "Hesam Ostovari, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 262 by activity, 10 by citations; Europe rank 62 by activity, 2 by citations). 18 publications, h-index 8, 533 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hesam-ostovari-a5078071/"
 layout: "researcher"
 lead: "RWTH Aachen University, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hesam Ostovari",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hesam-ostovari-a5078071/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hesam-ostovari-a5078071/",
   "affiliation": {
     "@type": "Organization",
     "name": "RWTH Aachen University"

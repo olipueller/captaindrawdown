@@ -1,7 +1,7 @@
 ---
 title: "Zhiyu Wei"
 description: "Zhiyu Wei, China-EU Institute for Clean and Renewable Energy, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 71 by citations). 3 publications, h-index 3, 481 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zhiyu-wei-a5014773/"
 layout: "researcher"
 lead: "China-EU Institute for Clean and Renewable Energy, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhiyu Wei",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhiyu-wei-a5014773/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhiyu-wei-a5014773/",
   "affiliation": {
     "@type": "Organization",
     "name": "China-EU Institute for Clean and Renewable Energy"

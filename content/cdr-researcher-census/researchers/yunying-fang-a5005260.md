@@ -1,7 +1,7 @@
 ---
 title: "Yunying Fang"
 description: "Yunying Fang, Griffith University, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 45 by activity, 46 by citations). 154 publications, h-index 43, 5,702 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yunying-fang-a5005260/"
 layout: "researcher"
 lead: "Griffith University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yunying Fang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yunying-fang-a5005260/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yunying-fang-a5005260/",
   "affiliation": {
     "@type": "Organization",
     "name": "Griffith University"

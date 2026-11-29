@@ -1,7 +1,7 @@
 ---
 title: "Ralf Steffens"
 description: "Ralf Steffens, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 62 by activity, 649 by citations; Europe rank 36 by activity, 256 by citations). 23 publications, h-index 3, 22 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ralf-steffens-a5036254/"
 layout: "researcher"
 lead: "Carbon Drawdown Initiative, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ralf Steffens",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ralf-steffens-a5036254/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ralf-steffens-a5036254/",
   "affiliation": {
     "@type": "Organization",
     "name": "Carbon Drawdown Initiative"

@@ -1,7 +1,7 @@
 ---
 title: "Michael D. Tyka"
 description: "Michael D. Tyka, Google (United States), United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 5 by activity, 22 by citations). 48 publications, h-index 23, 6,043 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/michael-d-tyka-a5073201/"
 layout: "researcher"
 lead: "Google (United States), United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Michael D. Tyka",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/michael-d-tyka-a5073201/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/michael-d-tyka-a5073201/",
   "affiliation": {
     "@type": "Organization",
     "name": "Google (United States)"

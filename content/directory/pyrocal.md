@@ -34,7 +34,7 @@ company_country: "Australia"
 
 ## About
 
-Pyrocal is an Australian company with an R&D facility in Toowoomba, Queensland. It builds Continuous Carbonisation Technology (CCT) systems that turn biosolids and biomass into biochar and recovered energy for utilities, councils and other waste producers, and it also handles biochar carbon credits. With Downer and the City of Logan it runs a plant that carbonises sewage biosolids into biochar and energy. Two biochar projects under its name, including one at Wellcamp, are registered with Puro.earth.
+Pyrocal is an Australian company with an R&D facility in Toowoomba, Queensland. It builds Continuous Carbonisation Technology (CCT) systems that turn biosolids and biomass into biochar and recovered energy for utilities, councils and other waste producers, and it also handles biochar carbon credits. With Downer and the City of Logan it runs a plant that carbonizes sewage biosolids into biochar and energy. Two biochar projects under its name, including one at Wellcamp, are registered with Puro.earth.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pyrocal.png" alt="Homepage of Pyrocal" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

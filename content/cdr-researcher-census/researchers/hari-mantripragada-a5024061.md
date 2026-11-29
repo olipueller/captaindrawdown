@@ -1,7 +1,7 @@
 ---
 title: "Hari Mantripragada"
 description: "Hari Mantripragada, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 70 by activity, 430 by citations). 28 publications, h-index 14, 1,158 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/hari-mantripragada-a5024061/"
 layout: "researcher"
 lead: "National Energy Technology Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hari Mantripragada",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hari-mantripragada-a5024061/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hari-mantripragada-a5024061/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Energy Technology Laboratory"

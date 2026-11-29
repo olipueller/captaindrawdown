@@ -46,7 +46,7 @@ Terradot was founded in 2022 at Stanford and runs scaled ERW operations in Brazi
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Rock Weathering · 204 tCO₂ issued · 23 retired · first issued 2026-03-17 &nbsp;[↗](https://to.isometric.com/prj_1K10D531D1S0DEV9)
+- 1 project · Rock Weathering · 204 t CO2 issued · 23 retired · first issued 2026-03-17 &nbsp;[↗](https://to.isometric.com/prj_1K10D531D1S0DEV9)
 
 **Puro.earth**
 - 1 project · Enhanced Rock Weathering, 2022 · crediting period 2023-05-10 → 2028-05-09 (active)

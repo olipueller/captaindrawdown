@@ -1,7 +1,7 @@
 ---
 title: "Noah McQueen"
 description: "Noah McQueen, Heirloom Carbon Technologies, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 177 by activity, 3 by citations). 27 publications, h-index 13, 2,679 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/noah-mcqueen-a5036880/"
 layout: "researcher"
 lead: "Heirloom Carbon Technologies, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Noah McQueen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/noah-mcqueen-a5036880/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/noah-mcqueen-a5036880/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heirloom Carbon Technologies"

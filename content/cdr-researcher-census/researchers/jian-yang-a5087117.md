@@ -1,7 +1,7 @@
 ---
 title: "Jian Yang"
 description: "Jian Yang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 1338 by activity, 95 by citations). 1,050 publications, h-index 74, 23,620 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/jian-yang-a5087117/"
 layout: "researcher"
 lead: "Shanghai Jiao Tong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jian Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jian-yang-a5087117/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jian-yang-a5087117/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Jiao Tong University"

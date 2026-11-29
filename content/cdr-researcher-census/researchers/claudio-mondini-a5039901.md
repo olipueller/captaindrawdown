@@ -1,7 +1,7 @@
 ---
 title: "Claudio Mondini"
 description: "Claudio Mondini, CREA Research Centre for Viticulture and Enology, Italy. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 43 by activity, 84 by citations). 111 publications, h-index 40, 5,661 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/claudio-mondini-a5039901/"
 layout: "researcher"
 lead: "CREA Research Centre for Viticulture and Enology, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Claudio Mondini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/claudio-mondini-a5039901/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/claudio-mondini-a5039901/",
   "affiliation": {
     "@type": "Organization",
     "name": "CREA Research Centre for Viticulture and Enology"

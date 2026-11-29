@@ -44,7 +44,7 @@ Graphyte, based in Pine Bluff, Arkansas, removes carbon with a process it calls 
 Projects that carbon-credit registries list under this company's name:
 
 **Isometric**
-- 1 project · Biomass Burial · 16,605 tCO₂ issued · 10,824 retired · first issued 2024-11-07 &nbsp;[↗](https://to.isometric.com/prj_1J4P33N6W1S0RKE2)
+- 1 project · Biomass Burial · 16,605 t CO2 issued · 10,824 retired · first issued 2024-11-07 &nbsp;[↗](https://to.isometric.com/prj_1J4P33N6W1S0RKE2)
 
 <small>Data from <a href="https://registry.puro.earth/" rel="noopener">Puro.earth</a> and <a href="https://carbonplan.org/research/offsets-db" rel="noopener">CarbonPlan OffsetsDB</a> (Verra, Gold Standard, ACR, CAR, ART, Cercarbono, Isometric). The Puro.earth list is read every month; the OffsetsDB figures are its snapshot of 1 June 2026, since CarbonPlan has paused its updates. A date is the first issuance of a project, not its latest.</small>
 

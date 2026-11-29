@@ -1,7 +1,7 @@
 ---
 title: "Francesco Cherubini"
 description: "Francesco Cherubini, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 9 by citations; Europe rank 6 by citations), BECCS (worldwide rank 193 by activity, 55 by citations; Europe rank 117 by activity, 30 by citations). 216 publications, h-index 67, 17,441 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/francesco-cherubini-a5074207/"
 layout: "researcher"
 lead: "Norwegian University of Science and Technology, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Francesco Cherubini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/francesco-cherubini-a5074207/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/francesco-cherubini-a5074207/",
   "affiliation": {
     "@type": "Organization",
     "name": "Norwegian University of Science and Technology"

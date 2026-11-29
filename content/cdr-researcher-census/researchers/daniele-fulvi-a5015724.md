@@ -1,7 +1,7 @@
 ---
 title: "Daniele Fulvi"
 description: "Daniele Fulvi, ARC Centre of Excellence in Synthetic Biology, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 81 by activity, 665 by citations). 33 publications, h-index 4, 43 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/daniele-fulvi-a5015724/"
 layout: "researcher"
 lead: "ARC Centre of Excellence in Synthetic Biology, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniele Fulvi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniele-fulvi-a5015724/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniele-fulvi-a5015724/",
   "affiliation": {
     "@type": "Organization",
     "name": "ARC Centre of Excellence in Synthetic Biology"

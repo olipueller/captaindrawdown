@@ -1,7 +1,7 @@
 ---
 title: "Mark Workman"
 description: "Mark Workman, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 34 by activity, 100 by citations; Europe rank 23 by activity, 75 by citations). 56 publications, h-index 21, 1,570 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mark-workman-a5041613/"
 layout: "researcher"
 lead: "Imperial College London, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mark Workman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mark-workman-a5041613/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mark-workman-a5041613/",
   "affiliation": {
     "@type": "Organization",
     "name": "Imperial College London"

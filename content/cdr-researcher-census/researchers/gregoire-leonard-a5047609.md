@@ -1,7 +1,7 @@
 ---
 title: "Grégoire Léonard"
 description: "Grégoire Léonard, University of Liège, Belgium. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 44 by activity, 293 by citations). 204 publications, h-index 13, 738 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gregoire-leonard-a5047609/"
 layout: "researcher"
 lead: "University of Liège, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gr\u00e9goire L\u00e9onard",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gregoire-leonard-a5047609/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gregoire-leonard-a5047609/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Li\u00e8ge"

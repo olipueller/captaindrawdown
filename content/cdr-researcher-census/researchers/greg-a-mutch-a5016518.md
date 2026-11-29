@@ -1,7 +1,7 @@
 ---
 title: "Greg A. Mutch"
 description: "Greg A. Mutch, Newcastle University, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 30 by citations; Europe rank 10 by citations). 60 publications, h-index 12, 1,215 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/greg-a-mutch-a5016518/"
 layout: "researcher"
 lead: "Newcastle University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Greg A. Mutch",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/greg-a-mutch-a5016518/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/greg-a-mutch-a5016518/",
   "affiliation": {
     "@type": "Organization",
     "name": "Newcastle University"

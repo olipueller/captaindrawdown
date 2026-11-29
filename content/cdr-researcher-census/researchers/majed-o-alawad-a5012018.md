@@ -1,7 +1,7 @@
 ---
 title: "Majed O. Alawad"
 description: "Majed O. Alawad, King Abdulaziz City for Science and Technology, Saudi Arabia. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 55 by citations). 42 publications, h-index 18, 1,338 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/majed-o-alawad-a5012018/"
 layout: "researcher"
 lead: "King Abdulaziz City for Science and Technology, Saudi Arabia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Majed O. Alawad",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/majed-o-alawad-a5012018/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/majed-o-alawad-a5012018/",
   "affiliation": {
     "@type": "Organization",
     "name": "King Abdulaziz City for Science and Technology"

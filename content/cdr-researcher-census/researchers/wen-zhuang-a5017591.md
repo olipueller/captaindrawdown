@@ -1,7 +1,7 @@
 ---
 title: "Wen Zhuang"
 description: "Wen Zhuang, Shandong University, China. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 66 by activity, 224 by citations). 49 publications, h-index 21, 1,882 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/wen-zhuang-a5017591/"
 layout: "researcher"
 lead: "Shandong University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wen Zhuang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wen-zhuang-a5017591/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wen-zhuang-a5017591/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shandong University"

@@ -1,7 +1,7 @@
 ---
 title: "Tom Van Gerven"
 description: "Tom Van Gerven, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 20 by activity, 559 by citations; Europe rank 5 by activity, 129 by citations). 470 publications, h-index 70, 20,063 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/tom-van-gerven-a5030147/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Tom Van Gerven",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/tom-van-gerven-a5030147/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/tom-van-gerven-a5030147/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

@@ -1,7 +1,7 @@
 ---
 title: "Neil R. Edwards"
 description: "Neil R. Edwards, The Open University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 305 by activity, 31 by citations; Europe rank 122 by activity, 23 by citations). 190 publications, h-index 51, 10,612 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/neil-r-edwards-a5032958/"
 layout: "researcher"
 lead: "The Open University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Neil R. Edwards",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/neil-r-edwards-a5032958/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/neil-r-edwards-a5032958/",
   "affiliation": {
     "@type": "Organization",
     "name": "The Open University"

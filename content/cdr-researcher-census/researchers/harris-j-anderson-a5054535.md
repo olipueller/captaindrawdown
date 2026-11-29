@@ -1,7 +1,7 @@
 ---
 title: "Harris J Anderson"
 description: "Harris J Anderson, Commonwealth Scientific and Industrial Research Organisation, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 72 by activity, 548 by citations). 38 publications, h-index 6, 119 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/harris-j-anderson-a5054535/"
 layout: "researcher"
 lead: "Commonwealth Scientific and Industrial Research Organisation, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Harris J Anderson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/harris-j-anderson-a5054535/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/harris-j-anderson-a5054535/",
   "affiliation": {
     "@type": "Organization",
     "name": "Commonwealth Scientific and Industrial Research Organisation"

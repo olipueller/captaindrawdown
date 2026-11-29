@@ -1,7 +1,7 @@
 ---
 title: "Fabrice Pernet"
 description: "Fabrice Pernet, Ifremer Centre de Bretagne, France. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 44 by activity, 752 by citations; Europe rank 23 by activity, 265 by citations). 197 publications, h-index 46, 5,248 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/fabrice-pernet-a5076989/"
 layout: "researcher"
 lead: "Ifremer Centre de Bretagne, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Fabrice Pernet",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/fabrice-pernet-a5076989/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/fabrice-pernet-a5076989/",
   "affiliation": {
     "@type": "Organization",
     "name": "Ifremer Centre de Bretagne"

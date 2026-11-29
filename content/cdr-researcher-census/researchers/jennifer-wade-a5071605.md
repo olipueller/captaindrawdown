@@ -1,7 +1,7 @@
 ---
 title: "Jennifer Wade"
 description: "Jennifer Wade, Northern Arizona University, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 36 by activity, 640 by citations). 19 publications, h-index 7, 364 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jennifer-wade-a5071605/"
 layout: "researcher"
 lead: "Northern Arizona University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jennifer Wade",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jennifer-wade-a5071605/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jennifer-wade-a5071605/",
   "affiliation": {
     "@type": "Organization",
     "name": "Northern Arizona University"

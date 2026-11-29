@@ -1,7 +1,7 @@
 ---
 title: "Wenwen Xie"
 description: "Wenwen Xie, Karlsruher Institut für Technologie, Germany. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 70 by citations; Europe rank 23 by citations). 14 publications, h-index 9, 647 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/wenwen-xie-a5039100/"
 layout: "researcher"
 lead: "Karlsruher Institut für Technologie, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wenwen Xie",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wenwen-xie-a5039100/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wenwen-xie-a5039100/",
   "affiliation": {
     "@type": "Organization",
     "name": "Karlsruher Institut f\u00fcr Technologie"

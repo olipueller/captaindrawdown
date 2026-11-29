@@ -1,7 +1,7 @@
 ---
 title: "Martin Röck"
 description: "Martin Röck, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 5 by activity, 136 by citations; Europe rank 1 by activity, 49 by citations). 102 publications, h-index 26, 3,902 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/martin-rock-a5022578/"
 layout: "researcher"
 lead: "KU Leuven, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Martin R\u00f6ck",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/martin-rock-a5022578/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/martin-rock-a5022578/",
   "affiliation": {
     "@type": "Organization",
     "name": "KU Leuven"

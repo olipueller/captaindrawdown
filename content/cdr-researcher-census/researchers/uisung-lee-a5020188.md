@@ -1,7 +1,7 @@
 ---
 title: "Uisung Lee"
 description: "Uisung Lee, Argonne National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 60 by citations). 86 publications, h-index 34, 3,782 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/uisung-lee-a5020188/"
 layout: "researcher"
 lead: "Argonne National Laboratory, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Uisung Lee",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/uisung-lee-a5020188/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/uisung-lee-a5020188/",
   "affiliation": {
     "@type": "Organization",
     "name": "Argonne National Laboratory"

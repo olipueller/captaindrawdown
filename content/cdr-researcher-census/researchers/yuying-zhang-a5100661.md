@@ -1,7 +1,7 @@
 ---
 title: "Yuying Zhang"
 description: "Yuying Zhang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 48 by activity, 47 by citations). 83 publications, h-index 31, 3,732 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/yuying-zhang-a5100661/"
 layout: "researcher"
 lead: "Hong Kong University of Science and Technology, Hong Kong"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yuying Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yuying-zhang-a5100661/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yuying-zhang-a5100661/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hong Kong University of Science and Technology"

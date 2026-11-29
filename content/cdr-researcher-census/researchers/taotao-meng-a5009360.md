@@ -1,7 +1,7 @@
 ---
 title: "Taotao Meng"
 description: "Taotao Meng, University of Maryland, College Park, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 32 by citations). 35 publications, h-index 18, 1,651 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/taotao-meng-a5009360/"
 layout: "researcher"
 lead: "University of Maryland, College Park, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Taotao Meng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/taotao-meng-a5009360/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/taotao-meng-a5009360/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Maryland, College Park"

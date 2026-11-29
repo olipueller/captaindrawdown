@@ -1,7 +1,7 @@
 ---
 title: "Harun Niron"
 description: "Harun Niron, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 6 by activity, 81 by citations; Europe rank 4 by activity, 56 by citations), Mineralization (Europe rank 23 by activity, 154 by citations). 50 publications, h-index 9, 374 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/harun-niron-a5045276/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Harun Niron",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/harun-niron-a5045276/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/harun-niron-a5045276/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

@@ -1,7 +1,7 @@
 ---
 title: "Jining Zhang"
 description: "Jining Zhang, Shanghai Academy of Agricultural Sciences, China. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 56 by activity, 941 by citations). 90 publications, h-index 22, 2,418 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jining-zhang-a5051152/"
 layout: "researcher"
 lead: "Shanghai Academy of Agricultural Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jining Zhang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jining-zhang-a5051152/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jining-zhang-a5051152/",
   "affiliation": {
     "@type": "Organization",
     "name": "Shanghai Academy of Agricultural Sciences"

@@ -1,7 +1,7 @@
 ---
 title: "Baljeet Singh"
 description: "Baljeet Singh, University of Helsinki, Finland. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 35 by activity, 133 by citations). 34 publications, h-index 18, 1,719 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/baljeet-singh-a5027576/"
 layout: "researcher"
 lead: "University of Helsinki, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Baljeet Singh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/baljeet-singh-a5027576/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/baljeet-singh-a5027576/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Helsinki"

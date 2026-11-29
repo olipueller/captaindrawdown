@@ -1,7 +1,7 @@
 ---
 title: "Jiaoyue Wang"
 description: "Jiaoyue Wang, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 89 by activity, 198 by citations). 57 publications, h-index 23, 2,105 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jiaoyue-wang-a5021372/"
 layout: "researcher"
 lead: "Chinese Academy of Sciences, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jiaoyue Wang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jiaoyue-wang-a5021372/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jiaoyue-wang-a5021372/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chinese Academy of Sciences"

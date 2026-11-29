@@ -1,7 +1,7 @@
 ---
 title: "Manu Lahtinen"
 description: "Manu Lahtinen, University of Jyväskylä, Finland. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1434 by activity, 91 by citations; Europe rank 292 by activity, 28 by citations). 620 publications, h-index 40, 6,843 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/manu-lahtinen-a5001914/"
 layout: "researcher"
 lead: "University of Jyväskylä, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Manu Lahtinen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/manu-lahtinen-a5001914/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/manu-lahtinen-a5001914/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Jyv\u00e4skyl\u00e4"

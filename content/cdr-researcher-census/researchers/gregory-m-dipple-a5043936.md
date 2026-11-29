@@ -1,7 +1,7 @@
 ---
 title: "Gregory M. Dipple"
 description: "Gregory M. Dipple, University of British Columbia, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 81 by citations). 208 publications, h-index 51, 8,947 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/"
 layout: "researcher"
 lead: "University of British Columbia, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gregory M. Dipple",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of British Columbia"

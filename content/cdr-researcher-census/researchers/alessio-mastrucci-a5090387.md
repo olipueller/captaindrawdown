@@ -1,7 +1,7 @@
 ---
 title: "Alessio Mastrucci"
 description: "Alessio Mastrucci, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 11 by activity, 162 by citations; Europe rank 4 by activity, 64 by citations). 125 publications, h-index 33, 4,114 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/"
 layout: "researcher"
 lead: "International Institute for Applied Systems Analysis, Austria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Alessio Mastrucci",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/",
   "affiliation": {
     "@type": "Organization",
     "name": "International Institute for Applied Systems Analysis"

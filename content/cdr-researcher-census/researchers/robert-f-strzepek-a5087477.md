@@ -1,7 +1,7 @@
 ---
 title: "Robert F. Strzepek"
 description: "Robert F. Strzepek, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 58 by activity, 65 by citations). 85 publications, h-index 36, 7,133 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Robert F. Strzepek",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"

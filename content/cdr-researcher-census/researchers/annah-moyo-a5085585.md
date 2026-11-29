@@ -1,7 +1,7 @@
 ---
 title: "Annah Moyo"
 description: "Annah Moyo, University of Alberta, Canada. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1094 by citations). 26 publications, h-index 5, 117 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/annah-moyo-a5085585/"
 layout: "researcher"
 lead: "University of Alberta, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Annah Moyo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/annah-moyo-a5085585/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/annah-moyo-a5085585/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Alberta"

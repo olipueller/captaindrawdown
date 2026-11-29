@@ -1,7 +1,7 @@
 ---
 title: "Wim Carton"
 description: "Wim Carton, Lund University, Sweden. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 113 by activity, 9 by citations; Europe rank 72 by activity, 8 by citations). 69 publications, h-index 23, 2,917 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/wim-carton-a5059900/"
 layout: "researcher"
 lead: "Lund University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Wim Carton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/wim-carton-a5059900/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/wim-carton-a5059900/",
   "affiliation": {
     "@type": "Organization",
     "name": "Lund University"

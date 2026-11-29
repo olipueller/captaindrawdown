@@ -1,7 +1,7 @@
 ---
 title: "Benjamin S. Twining"
 description: "Benjamin S. Twining, Bigelow Laboratory for Ocean Sciences, United States. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 77 by activity, 87 by citations). 196 publications, h-index 50, 8,986 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/"
 layout: "researcher"
 lead: "Bigelow Laboratory for Ocean Sciences, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjamin S. Twining",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjamin-s-twining-a5088517/",
   "affiliation": {
     "@type": "Organization",
     "name": "Bigelow Laboratory for Ocean Sciences"

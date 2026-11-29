@@ -1,7 +1,7 @@
 ---
 title: "Janice A. Steckel"
 description: "Janice A. Steckel, National Energy Technology Laboratory, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 31 by activity, 403 by citations). 84 publications, h-index 19, 2,813 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/janice-a-steckel-a5088747/"
 layout: "researcher"
 lead: "National Energy Technology Laboratory, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Janice A. Steckel",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/janice-a-steckel-a5088747/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/janice-a-steckel-a5088747/",
   "affiliation": {
     "@type": "Organization",
     "name": "National Energy Technology Laboratory"

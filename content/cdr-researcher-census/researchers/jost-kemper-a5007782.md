@@ -1,7 +1,7 @@
 ---
 title: "Jost Kemper"
 description: "Jost Kemper, Christian-Albrechts-Universität zu Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 90 by activity, 996 by citations; Europe rank 41 by activity, 364 by citations). 17 publications, h-index 9, 230 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jost-kemper-a5007782/"
 layout: "researcher"
 lead: "Christian-Albrechts-Universität zu Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jost Kemper",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jost-kemper-a5007782/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jost-kemper-a5007782/",
   "affiliation": {
     "@type": "Organization",
     "name": "Christian-Albrechts-Universit\u00e4t zu Kiel"

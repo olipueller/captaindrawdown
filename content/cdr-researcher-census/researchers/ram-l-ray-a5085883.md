@@ -1,7 +1,7 @@
 ---
 title: "Ram L. Ray"
 description: "Ram L. Ray, Prairie View A&M University, United States. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 92 by activity, 406 by citations). 214 publications, h-index 32, 6,299 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ram-l-ray-a5085883/"
 layout: "researcher"
 lead: "Prairie View A&M University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ram L. Ray",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ram-l-ray-a5085883/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ram-l-ray-a5085883/",
   "affiliation": {
     "@type": "Organization",
     "name": "Prairie View A&M University"

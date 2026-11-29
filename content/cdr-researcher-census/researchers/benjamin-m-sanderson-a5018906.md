@@ -1,7 +1,7 @@
 ---
 title: "Benjamin M. Sanderson"
 description: "Benjamin M. Sanderson, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 105 by activity, 40 by citations; Europe rank 70 by activity, 33 by citations). 174 publications, h-index 51, 18,406 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/"
 layout: "researcher"
 lead: "CICERO Center for International Climate Research, Norway"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Benjamin M. Sanderson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/",
   "affiliation": {
     "@type": "Organization",
     "name": "CICERO Center for International Climate Research"

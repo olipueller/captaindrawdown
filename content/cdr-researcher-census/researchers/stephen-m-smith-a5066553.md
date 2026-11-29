@@ -1,7 +1,7 @@
 ---
 title: "Stephen M. Smith"
 description: "Stephen M. Smith, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 29 by activity, 8 by citations; Europe rank 20 by activity, 7 by citations). 575 publications, h-index 156, 213,994 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/stephen-m-smith-a5066553/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Stephen M. Smith",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/stephen-m-smith-a5066553/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/stephen-m-smith-a5066553/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

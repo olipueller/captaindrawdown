@@ -1,7 +1,7 @@
 ---
 title: "Sebastian Haas"
 description: "Sebastian Haas. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 4 publications, h-index 3, 60 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sebastian-haas-a5031323/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sebastian Haas",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sebastian-haas-a5031323/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sebastian-haas-a5031323/",
   "sameAs": "https://openalex.org/A5031323295"
 }
 </script>

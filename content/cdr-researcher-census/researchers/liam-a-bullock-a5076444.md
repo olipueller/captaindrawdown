@@ -1,7 +1,7 @@
 ---
 title: "Liam A. Bullock"
 description: "Liam A. Bullock, Instituto Geológico y Minero de España, Spain. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 5 by activity, 24 by citations; Europe rank 2 by activity, 11 by citations), Enhanced Weathering (worldwide rank 48 by activity, 126 by citations; Europe rank 29 by activity, 75 by citations). 57 publications, h-index 16, 676 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/liam-a-bullock-a5076444/"
 layout: "researcher"
 lead: "Instituto Geológico y Minero de España, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Liam A. Bullock",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/liam-a-bullock-a5076444/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/liam-a-bullock-a5076444/",
   "affiliation": {
     "@type": "Organization",
     "name": "Instituto Geol\u00f3gico y Minero de Espa\u00f1a"

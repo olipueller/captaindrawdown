@@ -1,7 +1,7 @@
 ---
 title: "Leah K. Clayton"
 description: "Leah K. Clayton, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 2 by activity, 136 by citations). 14 publications, h-index 6, 197 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/leah-k-clayton-a5040720/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Leah K. Clayton",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/leah-k-clayton-a5040720/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/leah-k-clayton-a5040720/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

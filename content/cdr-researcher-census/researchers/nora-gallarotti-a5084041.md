@@ -1,7 +1,7 @@
 ---
 title: "Nora Gallarotti"
 description: "Nora Gallarotti, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (Europe rank 29 by citations). 15 publications, h-index 5, 182 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nora-gallarotti-a5084041/"
 layout: "researcher"
 lead: "ETH Zurich, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nora Gallarotti",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nora-gallarotti-a5084041/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nora-gallarotti-a5084041/",
   "affiliation": {
     "@type": "Organization",
     "name": "ETH Zurich"

@@ -1,7 +1,7 @@
 ---
 title: "Chao Jin"
 description: "Chao Jin, Tianjin University, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 40 by activity, 139 by citations). 146 publications, h-index 39, 5,505 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/chao-jin-a5101961/"
 layout: "researcher"
 lead: "Tianjin University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chao Jin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chao-jin-a5101961/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chao-jin-a5101961/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tianjin University"

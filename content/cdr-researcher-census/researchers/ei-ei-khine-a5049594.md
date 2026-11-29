@@ -1,7 +1,7 @@
 ---
 title: "Ei Ei Khine"
 description: "Ei Ei Khine, Yangon Technological University, Myanmar. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 56 by citations). 7 publications, h-index 4, 144 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/ei-ei-khine-a5049594/"
 layout: "researcher"
 lead: "Yangon Technological University, Myanmar"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ei Ei Khine",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ei-ei-khine-a5049594/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ei-ei-khine-a5049594/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yangon Technological University"

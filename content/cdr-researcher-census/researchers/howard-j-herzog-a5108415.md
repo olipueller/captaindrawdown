@@ -1,7 +1,7 @@
 ---
 title: "Howard J. Herzog"
 description: "Howard J. Herzog, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 14 by citations). 268 publications, h-index 45, 15,952 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/howard-j-herzog-a5108415/"
 layout: "researcher"
 lead: "Massachusetts Institute of Technology, United States"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Howard J. Herzog",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/howard-j-herzog-a5108415/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/howard-j-herzog-a5108415/",
   "affiliation": {
     "@type": "Organization",
     "name": "Massachusetts Institute of Technology"

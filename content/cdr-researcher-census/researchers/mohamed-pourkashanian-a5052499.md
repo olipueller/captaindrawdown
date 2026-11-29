@@ -1,7 +1,7 @@
 ---
 title: "Mohamed Pourkashanian"
 description: "Mohamed Pourkashanian, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 4 by activity, 36 by citations; Europe rank 3 by activity, 18 by citations), DAC (worldwide rank 96 by citations; Europe rank 30 by citations). 624 publications, h-index 73, 21,588 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/"
 layout: "researcher"
 lead: "University of Sheffield, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mohamed Pourkashanian",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Sheffield"

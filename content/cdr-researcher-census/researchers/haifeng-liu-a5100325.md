@@ -1,7 +1,7 @@
 ---
 title: "Haifeng Liu"
 description: "Haifeng Liu, Tianjin University, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 30 by activity, 139 by citations). 547 publications, h-index 68, 16,774 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/haifeng-liu-a5100325/"
 layout: "researcher"
 lead: "Tianjin University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Haifeng Liu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/haifeng-liu-a5100325/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/haifeng-liu-a5100325/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tianjin University"

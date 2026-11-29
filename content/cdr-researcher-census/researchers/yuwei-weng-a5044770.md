@@ -1,7 +1,7 @@
 ---
 title: "Yuwei Weng"
 description: "Yuwei Weng, Tsinghua University, China. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 458 by activity, 52 by citations). 9 publications, h-index 7, 546 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/yuwei-weng-a5044770/"
 layout: "researcher"
 lead: "Tsinghua University, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Yuwei Weng",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/yuwei-weng-a5044770/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/yuwei-weng-a5044770/",
   "affiliation": {
     "@type": "Organization",
     "name": "Tsinghua University"

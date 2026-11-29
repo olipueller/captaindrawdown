@@ -1,7 +1,7 @@
 ---
 title: "Daniela Basso"
 description: "Daniela Basso, University of Milano-Bicocca, Italy. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 12 by activity, 134 by citations; Europe rank 6 by activity, 58 by citations). 350 publications, h-index 32, 3,677 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/daniela-basso-a5026560/"
 layout: "researcher"
 lead: "University of Milano-Bicocca, Italy"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniela Basso",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniela-basso-a5026560/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniela-basso-a5026560/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Milano-Bicocca"

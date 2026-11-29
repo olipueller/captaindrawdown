@@ -1,7 +1,7 @@
 ---
 title: "Gábor Karacs"
 description: "Gábor Karacs, University of Miskolc, Hungary. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 56 by citations; Europe rank 17 by citations). 29 publications, h-index 9, 313 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/gabor-karacs-a5007663/"
 layout: "researcher"
 lead: "University of Miskolc, Hungary"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "G\u00e1bor Karacs",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gabor-karacs-a5007663/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gabor-karacs-a5007663/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Miskolc"

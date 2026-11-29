@@ -1,7 +1,7 @@
 ---
 title: "Maria-Elena Vorrath"
 description: "Maria-Elena Vorrath, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 62 by activity, 1784 by citations; Europe rank 24 by activity, 362 by citations), Enhanced Weathering (worldwide rank 58 by activity, 394 by citations; Europe rank 34 by activity, 168 by citations). 64 publications, h-index 13, 467 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/"
 layout: "researcher"
 lead: "Universität Hamburg, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Maria-Elena Vorrath",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universit\u00e4t Hamburg"

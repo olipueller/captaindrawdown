@@ -1,7 +1,7 @@
 ---
 title: "Claudia Kammann"
 description: "Claudia Kammann, Hochschule Geisenheim University, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 7 by activity, 8 by citations; Europe rank 5 by activity, 3 by citations). 188 publications, h-index 56, 16,379 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/claudia-kammann-a5061014/"
 layout: "researcher"
 lead: "Hochschule Geisenheim University, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Claudia Kammann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/claudia-kammann-a5061014/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/claudia-kammann-a5061014/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hochschule Geisenheim University"

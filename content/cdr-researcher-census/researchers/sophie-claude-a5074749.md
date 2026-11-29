@@ -1,7 +1,7 @@
 ---
 title: "Sophie Claude"
 description: "Sophie Claude, LMDC, France. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 4 by citations; Europe rank 2 by citations). 22 publications, h-index 7, 286 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/sophie-claude-a5074749/"
 layout: "researcher"
 lead: "LMDC, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Sophie Claude",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/sophie-claude-a5074749/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/sophie-claude-a5074749/",
   "affiliation": {
     "@type": "Organization",
     "name": "LMDC"

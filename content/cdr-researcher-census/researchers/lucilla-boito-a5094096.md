@@ -1,7 +1,7 @@
 ---
 title: "Lucilla Boito"
 description: "Lucilla Boito, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 14 by activity, 179 by citations; Europe rank 8 by activity, 93 by citations). 30 publications, h-index 5, 101 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lucilla-boito-a5094096/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lucilla Boito",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lucilla-boito-a5094096/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lucilla-boito-a5094096/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

@@ -1,7 +1,7 @@
 ---
 title: "Pim Vercoulen"
 description: "Pim Vercoulen, Cambridge Econometrics (United Kingdom), United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 92 by citations). 21 publications, h-index 6, 1,297 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/pim-vercoulen-a5031214/"
 layout: "researcher"
 lead: "Cambridge Econometrics (United Kingdom), United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pim Vercoulen",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pim-vercoulen-a5031214/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pim-vercoulen-a5031214/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cambridge Econometrics (United Kingdom)"

@@ -1,7 +1,7 @@
 ---
 title: "Javier Arístegui"
 description: "Javier Arístegui, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 42 by activity, 31 by citations; Europe rank 22 by activity, 10 by citations). 307 publications, h-index 60, 12,318 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/javier-aristegui-a5091003/"
 layout: "researcher"
 lead: "Universidad de Las Palmas de Gran Canaria, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Javier Ar\u00edstegui",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/javier-aristegui-a5091003/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/javier-aristegui-a5091003/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad de Las Palmas de Gran Canaria"

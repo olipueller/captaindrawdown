@@ -1,7 +1,7 @@
 ---
 title: "Nick Pidgeon"
 description: "Nick Pidgeon, Cardiff University, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 60 by activity, 19 by citations; Europe rank 35 by activity, 14 by citations). 291 publications, h-index 83, 28,835 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/nick-pidgeon-a5053365/"
 layout: "researcher"
 lead: "Cardiff University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nick Pidgeon",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nick-pidgeon-a5053365/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nick-pidgeon-a5053365/",
   "affiliation": {
     "@type": "Organization",
     "name": "Cardiff University"

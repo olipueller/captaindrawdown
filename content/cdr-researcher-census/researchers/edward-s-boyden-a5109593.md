@@ -1,7 +1,7 @@
 ---
 title: "Edward S. Boyden"
 description: "Edward S. Boyden. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations). 507 publications, h-index 104, 50,940 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/edward-s-boyden-a5109593/"
 layout: "researcher"
 lead: ""
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Edward S. Boyden",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/edward-s-boyden-a5109593/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/edward-s-boyden-a5109593/",
   "sameAs": "https://openalex.org/A5109593948"
 }
 </script>

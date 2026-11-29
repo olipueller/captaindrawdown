@@ -1,7 +1,7 @@
 ---
 title: "Filip J. R. Meysman"
 description: "Filip J. R. Meysman, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 32 by activity, 90 by citations; Europe rank 17 by activity, 40 by citations). 420 publications, h-index 66, 15,082 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Filip J. R. Meysman",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

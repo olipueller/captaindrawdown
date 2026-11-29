@@ -1,7 +1,7 @@
 ---
 title: "Aidong Yang"
 description: "Aidong Yang, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 39 by activity, 129 by citations; Europe rank 9 by activity, 41 by citations). 216 publications, h-index 42, 6,192 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/aidong-yang-a5067371/"
 layout: "researcher"
 lead: "University of Oxford, United Kingdom"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Aidong Yang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/aidong-yang-a5067371/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/aidong-yang-a5067371/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Oxford"

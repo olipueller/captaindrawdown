@@ -1,7 +1,7 @@
 ---
 title: "Clair Gough"
 description: "Clair Gough, University of Manchester, United Kingdom. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 136 by activity, 8 by citations; Europe rank 93 by activity, 7 by citations). 110 publications, h-index 31, 4,178 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/clair-gough-a5052404/"
 layout: "researcher"
 lead: "University of Manchester, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Clair Gough",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/clair-gough-a5052404/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/clair-gough-a5052404/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Manchester"

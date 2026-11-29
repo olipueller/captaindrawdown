@@ -1,7 +1,7 @@
 ---
 title: "Brendan Ledwig"
 description: "Brendan Ledwig, Christian-Albrechts-Universität zu Kiel, Germany. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 95 by citations; Europe rank 41 by citations). 4 publications, h-index 3, 195 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/brendan-ledwig-a5083366/"
 layout: "researcher"
 lead: "Christian-Albrechts-Universität zu Kiel, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Brendan Ledwig",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/brendan-ledwig-a5083366/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/brendan-ledwig-a5083366/",
   "affiliation": {
     "@type": "Organization",
     "name": "Christian-Albrechts-Universit\u00e4t zu Kiel"

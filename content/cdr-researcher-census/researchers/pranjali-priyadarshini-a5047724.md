@@ -1,7 +1,7 @@
 ---
 title: "Pranjali Priyadarshini"
 description: "Pranjali Priyadarshini, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 369 by activity, 36 by citations). 15 publications, h-index 14, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/pranjali-priyadarshini-a5047724/"
 layout: "researcher"
 lead: "Nanyang Technological University, Singapore"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pranjali Priyadarshini",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pranjali-priyadarshini-a5047724/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pranjali-priyadarshini-a5047724/",
   "affiliation": {
     "@type": "Organization",
     "name": "Nanyang Technological University"

@@ -1,7 +1,7 @@
 ---
 title: "Hailong Li"
 description: "Hailong Li, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 27 by activity, 406 by citations; Europe rank 20 by activity, 211 by citations). 457 publications, h-index 75, 21,306 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/hailong-li-a5100440/"
 layout: "researcher"
 lead: "Mälardalen University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Hailong Li",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/hailong-li-a5100440/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/hailong-li-a5100440/",
   "affiliation": {
     "@type": "Organization",
     "name": "M\u00e4lardalen University"

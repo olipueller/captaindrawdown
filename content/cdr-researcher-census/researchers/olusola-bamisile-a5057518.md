@@ -1,7 +1,7 @@
 ---
 title: "Olusola Bamisile"
 description: "Olusola Bamisile, Chengdu University of Technology, China. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 61 by activity, 104 by citations). 211 publications, h-index 46, 5,850 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/olusola-bamisile-a5057518/"
 layout: "researcher"
 lead: "Chengdu University of Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Olusola Bamisile",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/olusola-bamisile-a5057518/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/olusola-bamisile-a5057518/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chengdu University of Technology"

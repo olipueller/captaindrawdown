@@ -1,7 +1,7 @@
 ---
 title: "Lauri Kujanpää"
 description: "Lauri Kujanpää, VTT Technical Research Centre of Finland, Finland. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 94 by activity, 1002 by citations). 30 publications, h-index 10, 302 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/"
 layout: "researcher"
 lead: "VTT Technical Research Centre of Finland, Finland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lauri Kujanp\u00e4\u00e4",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/",
   "affiliation": {
     "@type": "Organization",
     "name": "VTT Technical Research Centre of Finland"

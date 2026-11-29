@@ -1,7 +1,7 @@
 ---
 title: "Ronny Blust"
 description: "Ronny Blust, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 383 by activity, 82 by citations; Europe rank 154 by activity, 34 by citations). 365 publications, h-index 83, 20,310 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/ronny-blust-a5080111/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Ronny Blust",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/ronny-blust-a5080111/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/ronny-blust-a5080111/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

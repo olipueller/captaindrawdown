@@ -1,7 +1,7 @@
 ---
 title: "A. V. Gabrashitova"
 description: "A. V. Gabrashitova. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 1227 by citations)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/"
 layout: "researcher"
 lead: ""
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "A. V. Gabrashitova",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/a-v-gabrashitova-a5158473/",
   "sameAs": "https://openalex.org/A5158473589"
 }
 </script>

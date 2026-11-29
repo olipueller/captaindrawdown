@@ -1,7 +1,7 @@
 ---
 title: "Pedro Mora"
 description: "Pedro Mora, Universidad Politécnica de Madrid, Spain. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 28 by activity, 186 by citations). 33 publications, h-index 11, 767 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/pedro-mora-a5108759/"
 layout: "researcher"
 lead: "Universidad Politécnica de Madrid, Spain"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pedro Mora",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pedro-mora-a5108759/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pedro-mora-a5108759/",
   "affiliation": {
     "@type": "Organization",
     "name": "Universidad Polit\u00e9cnica de Madrid"

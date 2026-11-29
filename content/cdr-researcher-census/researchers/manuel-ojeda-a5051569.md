@@ -1,7 +1,7 @@
 ---
 title: "Manuel Ojeda"
 description: "Manuel Ojeda, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (Europe rank 314 by activity, 45 by citations). 112 publications, h-index 48, 8,688 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/manuel-ojeda-a5051569/"
 layout: "researcher"
 lead: "Heriot-Watt University, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Manuel Ojeda",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/manuel-ojeda-a5051569/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/manuel-ojeda-a5051569/",
   "affiliation": {
     "@type": "Organization",
     "name": "Heriot-Watt University"

@@ -1,7 +1,7 @@
 ---
 title: "Zhenlin Li"
 description: "Zhenlin Li, Hong Kong Polytechnic University, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 241 by activity, 39 by citations). 104 publications, h-index 29, 2,580 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/zhenlin-li-a5101755/"
 layout: "researcher"
 lead: "Hong Kong Polytechnic University, China"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zhenlin Li",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zhenlin-li-a5101755/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zhenlin-li-a5101755/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hong Kong Polytechnic University"

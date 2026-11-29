@@ -1,7 +1,7 @@
 ---
 title: "Liangbing Hu"
 description: "Liangbing Hu, Yale University, United States. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 32 by citations). 635 publications, h-index 192, 126,911 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/liangbing-hu-a5088625/"
 layout: "researcher"
 lead: "Yale University, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Liangbing Hu",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/liangbing-hu-a5088625/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/liangbing-hu-a5088625/",
   "affiliation": {
     "@type": "Organization",
     "name": "Yale University"

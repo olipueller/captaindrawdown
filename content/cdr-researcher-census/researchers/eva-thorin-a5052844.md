@@ -1,7 +1,7 @@
 ---
 title: "Eva Thorin"
 description: "Eva Thorin, Mälardalen University, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 47 by activity, 412 by citations; Europe rank 34 by activity, 217 by citations). 227 publications, h-index 36, 4,711 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/eva-thorin-a5052844/"
 layout: "researcher"
 lead: "Mälardalen University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Eva Thorin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/eva-thorin-a5052844/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/eva-thorin-a5052844/",
   "affiliation": {
     "@type": "Organization",
     "name": "M\u00e4lardalen University"

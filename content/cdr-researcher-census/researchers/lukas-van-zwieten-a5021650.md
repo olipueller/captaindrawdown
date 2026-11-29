@@ -1,7 +1,7 @@
 ---
 title: "Lukas Van Zwieten"
 description: "Lukas Van Zwieten, New South Wales Department of Primary Industries, Australia. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 23 by activity, 9 by citations). 308 publications, h-index 75, 28,226 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/"
 layout: "researcher"
 lead: "New South Wales Department of Primary Industries, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lukas Van Zwieten",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/",
   "affiliation": {
     "@type": "Organization",
     "name": "New South Wales Department of Primary Industries"

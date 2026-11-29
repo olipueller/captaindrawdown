@@ -1,7 +1,7 @@
 ---
 title: "Chinmoy Baroi"
 description: "Chinmoy Baroi, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 98 by activity, 3635 by citations). 44 publications, h-index 13, 961 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/chinmoy-baroi-a5040576/"
 layout: "researcher"
 lead: "University of Illinois Urbana-Champaign, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Chinmoy Baroi",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/chinmoy-baroi-a5040576/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/chinmoy-baroi-a5040576/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Illinois Urbana-Champaign"

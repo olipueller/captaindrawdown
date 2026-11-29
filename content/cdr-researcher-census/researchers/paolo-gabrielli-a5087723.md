@@ -1,7 +1,7 @@
 ---
 title: "Paolo Gabrielli"
 description: "Paolo Gabrielli, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 458 by activity, 36 by citations), Mineralization (worldwide rank 72 by citations). 239 publications, h-index 35, 3,677 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/"
 layout: "researcher"
 lead: "Carnegie Institution for Science, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Paolo Gabrielli",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/",
   "affiliation": {
     "@type": "Organization",
     "name": "Carnegie Institution for Science"

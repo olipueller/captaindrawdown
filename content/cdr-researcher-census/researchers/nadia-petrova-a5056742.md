@@ -1,7 +1,7 @@
 ---
 title: "Nadia Petrova"
 description: "Nadia Petrova, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 45 by activity, 43 by citations). 95 publications, h-index 15, 971 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/nadia-petrova-a5056742/"
 layout: "researcher"
 lead: "Bulgarian Academy of Sciences, Bulgaria"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Nadia Petrova",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/nadia-petrova-a5056742/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/nadia-petrova-a5056742/",
   "affiliation": {
     "@type": "Organization",
     "name": "Bulgarian Academy of Sciences"

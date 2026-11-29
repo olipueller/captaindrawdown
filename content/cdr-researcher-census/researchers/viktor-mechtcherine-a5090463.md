@@ -1,7 +1,7 @@
 ---
 title: "Viktor Mechtcherine"
 description: "Viktor Mechtcherine, Institute for Integrated Management of Material Fluxes and of Resources, Germany. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 252 by activity, 79 by citations; Europe rank 69 by activity, 21 by citations). 610 publications, h-index 91, 28,249 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/viktor-mechtcherine-a5090463/"
 layout: "researcher"
 lead: "Institute for Integrated Management of Material Fluxes and of Resources, Germany"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Viktor Mechtcherine",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/viktor-mechtcherine-a5090463/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/viktor-mechtcherine-a5090463/",
   "affiliation": {
     "@type": "Organization",
     "name": "Institute for Integrated Management of Material Fluxes and of Resources"

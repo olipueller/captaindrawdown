@@ -1,7 +1,7 @@
 ---
 title: "David Jassby"
 description: "David Jassby, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 40 by activity, 9 by citations), Ocean CDR (worldwide rank 124 by activity, 67 by citations). 163 publications, h-index 50, 8,048 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-jassby-a5039178/"
 layout: "researcher"
 lead: "University of California, Los Angeles, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David Jassby",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-jassby-a5039178/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-jassby-a5039178/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of California, Los Angeles"

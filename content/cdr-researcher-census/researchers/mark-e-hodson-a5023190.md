@@ -1,7 +1,7 @@
 ---
 title: "Mark E. Hodson"
 description: "Mark E. Hodson, University of York, United Kingdom. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 78 by citations). 278 publications, h-index 54, 10,732 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/mark-e-hodson-a5023190/"
 layout: "researcher"
 lead: "University of York, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mark E. Hodson",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mark-e-hodson-a5023190/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mark-e-hodson-a5023190/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of York"

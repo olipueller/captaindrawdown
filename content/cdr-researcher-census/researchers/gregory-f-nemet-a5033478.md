@@ -1,7 +1,7 @@
 ---
 title: "Gregory F. Nemet"
 description: "Gregory F. Nemet, University of Wisconsin–Madison, United States. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 18 by activity, 38 by citations). 197 publications, h-index 44, 12,250 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/"
 layout: "researcher"
 lead: "University of Wisconsin–Madison, United States"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Gregory F. Nemet",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/gregory-f-nemet-a5033478/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Wisconsin\u2013Madison"

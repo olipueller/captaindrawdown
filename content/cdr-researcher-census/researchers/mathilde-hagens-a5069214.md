@@ -1,7 +1,7 @@
 ---
 title: "Mathilde Hagens"
 description: "Mathilde Hagens, Wageningen University & Research, Netherlands. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 11 by activity, 28 by citations; Europe rank 7 by activity, 21 by citations). 98 publications, h-index 19, 1,705 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/mathilde-hagens-a5069214/"
 layout: "researcher"
 lead: "Wageningen University & Research, Netherlands"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Mathilde Hagens",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/mathilde-hagens-a5069214/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/mathilde-hagens-a5069214/",
   "affiliation": {
     "@type": "Organization",
     "name": "Wageningen University & Research"

@@ -1,7 +1,7 @@
 ---
 title: "Lorie Hamelin"
 description: "Lorie Hamelin, INSA Toulouse, France. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 26 by citations; Europe rank 12 by citations). 173 publications, h-index 33, 4,241 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/lorie-hamelin-a5085714/"
 layout: "researcher"
 lead: "INSA Toulouse, France"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lorie Hamelin",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lorie-hamelin-a5085714/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lorie-hamelin-a5085714/",
   "affiliation": {
     "@type": "Organization",
     "name": "INSA Toulouse"

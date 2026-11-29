@@ -1,7 +1,7 @@
 ---
 title: "Julio Friedmann"
 description: "Julio Friedmann, Carbon Direct, Canada. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 22 by citations). 35 publications, h-index 10, 611 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/julio-friedmann-a5085135/"
 layout: "researcher"
 lead: "Carbon Direct, Canada"
@@ -16,7 +16,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Julio Friedmann",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/julio-friedmann-a5085135/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/julio-friedmann-a5085135/",
   "affiliation": {
     "@type": "Organization",
     "name": "Carbon Direct"

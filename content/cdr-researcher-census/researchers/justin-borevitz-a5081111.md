@@ -1,7 +1,7 @@
 ---
 title: "Justin Borevitz"
 description: "Justin Borevitz, Australian National University, Australia. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 236 by activity, 86 by citations). 188 publications, h-index 60, 17,470 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/justin-borevitz-a5081111/"
 layout: "researcher"
 lead: "Australian National University, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Justin Borevitz",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/justin-borevitz-a5081111/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/justin-borevitz-a5081111/",
   "affiliation": {
     "@type": "Organization",
     "name": "Australian National University"

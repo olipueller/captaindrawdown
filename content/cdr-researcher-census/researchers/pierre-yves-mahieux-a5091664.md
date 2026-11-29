@@ -1,7 +1,7 @@
 ---
 title: "Pierre-Yves Mahieux"
 description: "Pierre-Yves Mahieux, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.2): Mineralization (Europe rank 46 by activity, 75 by citations). 56 publications, h-index 17, 1,238 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/pierre-yves-mahieux-a5091664/"
 layout: "researcher"
 lead: "Centre National de la Recherche Scientifique, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Pierre-Yves Mahieux",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/pierre-yves-mahieux-a5091664/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/pierre-yves-mahieux-a5091664/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre National de la Recherche Scientifique"

@@ -1,7 +1,7 @@
 ---
 title: "Daniel C.W. Tsang"
 description: "Daniel C.W. Tsang, Hong Kong University of Science and Technology, Hong Kong. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 4 by activity, 15 by citations). 913 publications, h-index 162, 90,120 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/"
 layout: "researcher"
 lead: "Hong Kong University of Science and Technology, Hong Kong"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Daniel C.W. Tsang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/daniel-cw-tsang-a5076771/",
   "affiliation": {
     "@type": "Organization",
     "name": "Hong Kong University of Science and Technology"

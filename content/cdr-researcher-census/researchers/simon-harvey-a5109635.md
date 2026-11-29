@@ -1,7 +1,7 @@
 ---
 title: "Simon Harvey"
 description: "Simon Harvey, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 9 by activity, 127 by citations; Europe rank 7 by activity, 78 by citations). 218 publications, h-index 32, 2,913 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/simon-harvey-a5109635/"
 layout: "researcher"
 lead: "Chalmers University of Technology, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Simon Harvey",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/simon-harvey-a5109635/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/simon-harvey-a5109635/",
   "affiliation": {
     "@type": "Organization",
     "name": "Chalmers University of Technology"

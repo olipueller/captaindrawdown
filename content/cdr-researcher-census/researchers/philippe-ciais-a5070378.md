@@ -1,7 +1,7 @@
 ---
 title: "Philippe Ciais"
 description: "Philippe Ciais, Laboratoire des Sciences du Climat et de l'Environnement, France. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 2 by activity, 6 by citations; Europe rank 1 by activity, 5 by citations), Enhanced Weathering (worldwide rank 489 by activity, 52 by citations; Europe rank 194 by activity, 35 by citations), CDR in general (worldwide rank 56 by citations). h-index 242, 281,583 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/philippe-ciais-a5070378/"
 layout: "researcher"
 lead: "Laboratoire des Sciences du Climat et de l'Environnement, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Philippe Ciais",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/philippe-ciais-a5070378/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/philippe-ciais-a5070378/",
   "affiliation": {
     "@type": "Organization",
     "name": "Laboratoire des Sciences du Climat et de l'Environnement"

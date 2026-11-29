@@ -26,7 +26,7 @@ aliases: ["/directory/carbon8-systems-limited/"]
 
 ## About
 
-Carbon8 Systems is a UK company, spun out of the University of Greenwich in 2006, that developed Accelerated Carbonation Technology (ACT). The process captures CO2 from flue gas and binds it as carbonate into industrial residues to make aggregates and fertiliser. Clients at cement and energy-from-waste plants included Vicat, Hanson and AVR. The company entered administration on 12 November 2025, and the same technology is used by O.C.O Technology, which runs three factories in the UK and sells carbon mineralisation removal credits used in Euroclear's net zero strategy.
+Carbon8 Systems is a UK company, spun out of the University of Greenwich in 2006, that developed Accelerated Carbonation Technology (ACT). The process captures CO2 from flue gas and binds it as carbonate into industrial residues to make aggregates and fertilizer. Clients at cement and energy-from-waste plants included Vicat, Hanson and AVR. The company entered administration on 12 November 2025, and the same technology is used by O.C.O Technology, which runs three factories in the UK and sells carbon mineralization removal credits used in Euroclear's net zero strategy.
 
 
 

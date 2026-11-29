@@ -1,7 +1,7 @@
 ---
 title: "Lionel Rinquet"
 description: "Lionel Rinquet, HES-SO Genève, Switzerland. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 85 by citations; Europe rank 15 by citations). 19 publications, h-index 2, 29 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:48+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/lionel-rinquet-a5040008/"
 layout: "researcher"
 lead: "HES-SO Genève, Switzerland"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Lionel Rinquet",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/lionel-rinquet-a5040008/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/lionel-rinquet-a5040008/",
   "affiliation": {
     "@type": "Organization",
     "name": "HES-SO Gen\u00e8ve"

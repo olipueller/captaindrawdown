@@ -1,7 +1,7 @@
 ---
 title: "Roland Séférian"
 description: "Roland Séférian, Centre National de Recherches Météorologiques, France. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 66 by activity, 486 by citations; Europe rank 45 by activity, 242 by citations). 316 publications, h-index 74, 36,764 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/roland-seferian-a5019912/"
 layout: "researcher"
 lead: "Centre National de Recherches Météorologiques, France"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Roland S\u00e9f\u00e9rian",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/roland-seferian-a5019912/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/roland-seferian-a5019912/",
   "affiliation": {
     "@type": "Organization",
     "name": "Centre National de Recherches M\u00e9t\u00e9orologiques"

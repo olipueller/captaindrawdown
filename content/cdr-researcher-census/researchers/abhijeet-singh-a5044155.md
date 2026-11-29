@@ -1,7 +1,7 @@
 ---
 title: "Abhijeet Singh"
 description: "Abhijeet Singh, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 55 by activity, 383 by citations; Europe rank 32 by activity, 165 by citations). 44 publications, h-index 14, 724 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/abhijeet-singh-a5044155/"
 layout: "researcher"
 lead: "Uppsala University, Sweden"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Abhijeet Singh",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/abhijeet-singh-a5044155/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/abhijeet-singh-a5044155/",
   "affiliation": {
     "@type": "Organization",
     "name": "Uppsala University"

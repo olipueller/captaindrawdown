@@ -1,7 +1,7 @@
 ---
 title: "Zebedee Nicholls"
 description: "Zebedee Nicholls, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 186 by activity, 50 by citations). 164 publications, h-index 34, 18,678 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/zebedee-nicholls-a5049205/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Zebedee Nicholls",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/zebedee-nicholls-a5049205/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/zebedee-nicholls-a5049205/",
   "affiliation": {
     "@type": "Organization",
     "name": "The University of Melbourne"

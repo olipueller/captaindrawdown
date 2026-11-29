@@ -1,7 +1,7 @@
 ---
 title: "David Reiner"
 description: "David Reiner, University of Cambridge, United Kingdom. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 1434 by activity, 24 by citations; Europe rank 292 by activity, 6 by citations), CDR in general (worldwide rank 92 by activity, 134 by citations). 271 publications, h-index 42, 11,697 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/david-reiner-a5085217/"
 layout: "researcher"
 lead: "University of Cambridge, United Kingdom"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "David Reiner",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/david-reiner-a5085217/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/david-reiner-a5085217/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Cambridge"

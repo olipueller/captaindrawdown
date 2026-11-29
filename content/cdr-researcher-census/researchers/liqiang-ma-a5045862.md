@@ -1,7 +1,7 @@
 ---
 title: "Liqiang Ma"
 description: "Liqiang Ma, China University of Mining and Technology, China. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 54 by activity, 978 by citations). 317 publications, h-index 36, 4,446 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/liqiang-ma-a5045862/"
 layout: "researcher"
 lead: "China University of Mining and Technology, China"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Liqiang Ma",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/liqiang-ma-a5045862/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/liqiang-ma-a5045862/",
   "affiliation": {
     "@type": "Organization",
     "name": "China University of Mining and Technology"

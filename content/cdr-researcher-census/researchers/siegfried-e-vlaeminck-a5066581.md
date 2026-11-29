@@ -1,7 +1,7 @@
 ---
 title: "Siegfried E. Vlaeminck"
 description: "Siegfried E. Vlaeminck, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.2): Enhanced Weathering (worldwide rank 34 by activity, 233 by citations; Europe rank 22 by activity, 113 by citations). 357 publications, h-index 59, 11,932 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/siegfried-e-vlaeminck-a5066581/"
 layout: "researcher"
 lead: "University of Antwerp, Belgium"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Siegfried E. Vlaeminck",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/siegfried-e-vlaeminck-a5066581/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/siegfried-e-vlaeminck-a5066581/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Antwerp"

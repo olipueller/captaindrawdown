@@ -1,7 +1,7 @@
 ---
 title: "Scott X. Chang"
 description: "Scott X. Chang, University of Alberta, Canada. CDR Researcher Census top lists (2026-12.2): Biochar (worldwide rank 343 by activity, 86 by citations). 653 publications, h-index 99, 37,475 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:46+00:00
+date: 2026-11-29T07:13:10+00:00
 url: "/cdr-researcher-census/researchers/scott-x-chang-a5086611/"
 layout: "researcher"
 lead: "University of Alberta, Canada"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Scott X. Chang",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/scott-x-chang-a5086611/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/scott-x-chang-a5086611/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Alberta"

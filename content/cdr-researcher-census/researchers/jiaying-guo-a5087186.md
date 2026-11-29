@@ -1,7 +1,7 @@
 ---
 title: "Jiaying Guo"
 description: "Jiaying Guo, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.2): Ocean CDR (worldwide rank 177 by activity, 99 by citations). 14 publications, h-index 6, 253 citations (OpenAlex, all fields)."
-date: 2026-11-29T06:46:47+00:00
+date: 2026-11-29T07:13:11+00:00
 url: "/cdr-researcher-census/researchers/jiaying-guo-a5087186/"
 layout: "researcher"
 lead: "University of Tasmania, Australia"
@@ -15,7 +15,7 @@ robots: "index, follow"
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Jiaying Guo",
-  "url": "https://www.captaindrawdown.com/cdr-researcher-census/researchers/jiaying-guo-a5087186/",
+  "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/jiaying-guo-a5087186/",
   "affiliation": {
     "@type": "Organization",
     "name": "University of Tasmania"
