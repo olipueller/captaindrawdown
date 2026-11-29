@@ -2,7 +2,7 @@
 title: "Top 99 researchers in Ocean CDR"
 description: "The most active and the most cited researchers in Ocean CDR since 2021, worldwide and in Europe."
 heading: "Top researchers"
-subnav: "/data/researchers/"
+subnav: "/cdr-researcher-census/researchers/"
 url: "/data/researchers/ocean-cdr/"
 hideMeta: true
 ShowToc: false

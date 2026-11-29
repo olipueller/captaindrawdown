@@ -15,17 +15,19 @@
 {{- $pa := dict "name" "Papers" "url" "/papers/" }}
 {{- $da := dict "name" "Data" "url" "/data/" }}
 {{- if and (hasPrefix $rel "/pathways/") (ne $rel "/pathways/") }}{{ $trail = slice $pw }}
-{{- else if hasPrefix $rel "/cdr-researcher-census/researchers/" }}{{ $trail = slice $re (dict "name" "Top researchers" "url" "/data/researchers/") }}
+{{- else if eq $rel "/cdr-researcher-census/researchers/" }}{{ $trail = slice $re }}
+{{- else if hasPrefix $rel "/cdr-researcher-census/researchers/" }}{{ $trail = slice $re (dict "name" "Top researchers" "url" "/cdr-researcher-census/researchers/") }}
 {{- else if and (hasPrefix $rel "/cdr-researcher-census/") (ne $rel "/cdr-researcher-census/") }}{{ $trail = slice $re }}
-{{- else if eq $rel "/data/researchers/" }}{{ $menu = "/cdr-researcher-census/" }}{{ $trail = slice $re }}
-{{- else if hasPrefix $rel "/data/researchers/" }}{{ $menu = "/cdr-researcher-census/" }}{{ $trail = slice $re }}
-{{- else if hasPrefix $rel "/data/companies/" }}{{ $menu = "/directory/" }}{{ $trail = slice $co }}
-{{- else if hasPrefix $rel "/data/papers/" }}{{ $menu = "/papers/" }}{{ $trail = slice $pa }}
+{{- else if eq $rel "/data/researchers/" }}{{ $trail = slice $da }}
+{{- else if hasPrefix $rel "/data/researchers/" }}{{ $menu = "/cdr-researcher-census/" }}{{ $trail = slice $re (dict "name" "Top researchers" "url" "/cdr-researcher-census/researchers/") }}
+{{- else if hasPrefix $rel "/data/companies/" }}{{ $trail = slice $da }}
+{{- else if hasPrefix $rel "/data/papers/" }}{{ $trail = slice $da }}
 {{- else if and (hasPrefix $rel "/directory/closed/") (ne $rel "/directory/closed/") }}{{ $trail = slice $co (dict "name" "Closed companies" "url" "/directory/closed/") }}
 {{- else if and (hasPrefix $rel "/directory/") (ne $rel "/directory/") }}{{ $trail = slice $co }}
 {{- else if and (hasPrefix $rel "/papers/") (ne $rel "/papers/") }}{{ $trail = slice $pa }}
-{{- else if and (hasPrefix $rel "/data/") (ne $rel "/data/") (ne $rel "/data/shops/") }}{{ $trail = slice $da }}
+{{- else if and (hasPrefix $rel "/data/") (ne $rel "/data/") }}{{ $trail = slice $da }}
 {{- else if hasPrefix $rel "/api/" }}{{ $menu = "/data/" }}{{ $trail = slice $da }}
+{{- else if or (eq $rel "/essays/") (eq $rel "/archive/") }}{{ $menu = "/posts/" }}{{ $trail = slice (dict "name" "CDR Week and notes" "url" "/posts/") }}
 {{- else if and (eq .Section "posts") .IsPage }}{{ $trail = slice (dict "name" "CDR Week and notes" "url" "/posts/") }}
 {{- end }}
 {{- return (dict "menu" $menu "trail" $trail) }}

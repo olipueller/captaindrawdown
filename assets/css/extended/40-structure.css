@@ -125,3 +125,86 @@ p.cd-tilekey .k--p { background: linear-gradient(90deg, var(--pathway-dac), var(
 .cd-bird .cd-doors { grid-template-columns: repeat(2, minmax(0, 1fr)); margin: var(--space-5) 0 0; }
 .cd-bird figure.cdc.cdc--map:not(.cdc--full) .cdc-plot { height: 250px; }
 @media (max-width: 640px) { .cd-bird .cd-doors { grid-template-columns: minmax(0, 1fr); } }
+
+/* ── Entry pages, part 2 (2026-11-29): one build for every menu entry. Sentence, key figures, one overview
+      picture (.cd-bird), doors, then the content. The pieces below are the overview pictures that are not charts. ── */
+.cd-birdh, .post-content p.cd-birdh { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); margin: 0 0 var(--space-3); max-width: none; }
+.cd-birdh .cd-fine, .post-content p.cd-birdh .cd-fine { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: 12.5px; margin: 0; }
+.post-content p.cd-birdnote { margin: var(--space-3) 0 0; font-size: 12.5px; line-height: 18px; max-width: 70ch; }
+.cd-bird--entry { margin-bottom: var(--space-6); }
+.cd-bird--entry .cd-bird-b > figure.cdc { margin: 0; }
+
+/* researchers per pathway, shops per price: rows of name, bar, number */
+.cd-pwbars, .cd-prices, .post-content ul.cd-pwbars, .post-content ul.cd-prices { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-family: var(--font-sans); }
+.post-content ul.cd-pwbars li, .post-content ul.cd-prices li { margin: 0; max-width: none; }
+.cd-pwbars a, .post-content ul.cd-pwbars li a { display: grid; grid-template-columns: 176px minmax(0, 1fr) 136px; align-items: center; gap: var(--space-3); padding: 5px 0; color: var(--ink); text-decoration: none; box-shadow: none; border-top: 1px solid var(--line); }
+.cd-pwbars li:first-child a { border-top: 0; }
+.cd-pwbars .nm { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 20px; font-weight: 600; min-width: 0; }
+.cd-pwbars .bar, .cd-prices .bar { display: flex; height: 12px; background: var(--surface-2); border-radius: 2px; overflow: hidden; }
+.cd-pwbars .bar i { display: block; width: var(--w, 0%); background: var(--c, var(--petrol)); }
+.cd-pwbars .n { text-align: right; font-size: 13px; line-height: 18px; color: var(--ink-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cd-pwbars .n b { color: var(--ink); font-size: 14.5px; }
+.cd-pwbars .n small { font-size: 12px; margin-left: 4px; }
+.cd-pwbars a:hover .nm { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.cd-pricebird { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5) var(--space-7); margin: 0 0 var(--space-5); align-items: start; }
+.cd-prices li { display: grid; grid-template-columns: 168px minmax(0, 1fr) 104px; align-items: center; gap: var(--space-3); padding: 5px 0; border-top: 1px solid var(--line); }
+.cd-prices li:first-child { border-top: 0; }
+.cd-prices .nm { font-size: 14px; line-height: 19px; font-weight: 600; min-width: 0; }
+.cd-prices .nm a, .post-content ul.cd-prices .nm a { color: var(--ink); text-decoration: none; box-shadow: none; }
+.cd-prices .nm a:hover { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.cd-prices .nm small { display: block; font-weight: 400; font-size: 12px; line-height: 16px; color: var(--ink-muted); }
+.cd-prices .bar i { display: block; background: var(--c, var(--petrol)); }
+.cd-prices .bar i.r { opacity: .35; }
+.cd-prices .n { text-align: right; font-size: 14px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 1000px) { .cd-pricebird { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .cd-pwbars a, .post-content ul.cd-pwbars li a { grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--space-3); }
+  .cd-pwbars .bar { grid-column: 1 / -1; grid-row: 2; height: 8px; }
+  .cd-prices li { grid-template-columns: minmax(0, 1fr) auto; gap: 2px var(--space-3); }
+  .cd-prices .bar { grid-column: 1 / -1; grid-row: 2; height: 8px; }
+}
+
+/* doors in sets other than four: the eight pathways (a door carries the colour of its pathway), six on /data/ */
+.cd-doors--pw, .post-content .cd-doors--pw { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cd-doors--pw .cd-door, .post-content .cd-doors--pw a.cd-door { border-top: 2px solid var(--c, var(--ink)); }
+.cd-doors--pw .cd-door .t { color: var(--ink); }
+.cd-doors--six, .post-content .cd-doors--six { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .cd-doors--pw, .post-content .cd-doors--pw { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .cd-doors--pw, .post-content .cd-doors--pw, .cd-doors--six, .post-content .cd-doors--six { grid-template-columns: minmax(0, 1fr); } }
+
+/* /data/: the column that joins the four tables */
+.post-content table.cd-datasets td.join { white-space: nowrap; font-size: 13px; color: var(--ink-muted); }
+.post-content table.cd-datasets td.join code { font-size: 12.5px; }
+.post-content code.cd-key { background: var(--petrol-tint); color: var(--petrol); font-weight: 600; }
+@media (max-width: 760px) { .post-content table.cd-datasets td.join { grid-column: 1 / -1; white-space: normal; } }
+
+/* /posts/: the newest issue as the overview picture */
+.cd-latest { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; margin-bottom: var(--space-4); }
+.cd-latest-t { font-size: 26px; line-height: 32px; margin: 0 0 var(--space-3); text-wrap: balance; }
+.cd-latest-t a { color: var(--ink); text-decoration: none; }
+.cd-latest-t a:hover { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.cd-latest-s { font-family: var(--font-serif); font-size: 16px; line-height: 25px; color: var(--ink); margin: 0 0 var(--space-4); max-width: 60ch; }
+.cd-latest-go { margin: 0; }
+.cd-latest-img { display: block; }
+.cd-latest-img img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-md); }
+@media (max-width: 1000px) { .cd-latest { grid-template-columns: minmax(0, 1fr); } .cd-latest .cd-bird-b { order: -1; } .cd-latest-t { font-size: 22px; line-height: 28px; } }
+
+/* lists of articles behind a door of /posts/ (essays, archive): one line per article, by month */
+.cd-postlist { max-width: var(--width-read); font-family: var(--font-sans); }
+.cd-postlist section { margin: 0 0 var(--space-5); }
+.cd-postlist h2 { font-size: 15px; line-height: 22px; margin: 0 0 var(--space-2); padding-top: 10px; border-top: 1px solid var(--ink); }
+.cd-postlist h2 .n { font-weight: 400; color: var(--ink-muted); font-variant-numeric: tabular-nums; margin-left: 4px; }
+.cd-postlist ul { list-style: none; margin: 0; padding: 0; }
+.cd-postlist li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: var(--space-3); padding: 3px 0; font-size: 14.5px; line-height: 21px; }
+.cd-postlist time { color: var(--ink-muted); font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cd-postlist a { color: var(--ink); text-decoration: none; }
+.cd-postlist a:hover { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+
+/* jump marks of a long page of comparisons; the overview of the paper database above its list */
+.cd-jump { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 0 0 var(--space-5); font-family: var(--font-sans); font-size: 14px; line-height: 22px; }
+.cd-jump a { color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); }
+.cd-jump a:hover { text-decoration-color: currentColor; }
+.cd-ps-landing { margin: var(--space-5) 0 0; }
+.cd-ps-landing figure.cdc { margin: 0 0 var(--space-4); }
+h2.cd-ps-h { margin-top: var(--space-5); }
+.cd-ps > .cd-figs { margin-bottom: var(--space-4); }

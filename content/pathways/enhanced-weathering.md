@@ -82,7 +82,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on enhanced rock weathering"><a class="cd-door" href="/data/researchers/enhanced-weathering/"><span class="t">All 1,983 researchers, ranked <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: most active, most cited, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=enhanced-weathering"><span class="t">Search the 682 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on enhanced rock weathering"><a class="cd-door" href="/data/researchers/enhanced-weathering/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 1,983 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=enhanced-weathering"><span class="t">Search the 682 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 

@@ -183,7 +183,7 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
 [[menu.main]]
   identifier = "shops"
   name = "Shops"
-  url = "/data/shops/"
+  url = "/shops/"
   weight = 30
 
 [[menu.main]]

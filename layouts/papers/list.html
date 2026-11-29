@@ -12,6 +12,18 @@
 {{- with $m }}{{ range .rows }}
 {{ partial "pathway-filter.html" (dict "row" . "kind" "papers" "hidden" true) }}
 {{- end }}{{ end }}
+{{- /* Entry page of the Papers database (structure of 2026-11-29): the key figures, the search field as part of the
+       head (who comes here wants to search), then the bird's-eye view (works per year and pathway) and the doors.
+       Overview and doors give way to the list as soon as the visitor searches or filters (paper-search.js). */}}
+{{- $e := site.Data.papers_entry }}{{ $rel := site.Data.release }}
+<ul class="cd-figs" aria-label="Key figures">
+  {{- with $e }}
+  <li><span><b>{{ lang.FormatNumber 0 .total }}</b> counted works since {{ .year_from }}</span></li>
+  {{- with $rel }}{{ with .headline.papers }}<li><span><b>{{ lang.FormatNumber 0 .since_2021 }}</b> since 2021</span></li>{{ end }}{{ end }}
+  <li><a href="/papers/?evidence=measured-in-the-field-or-a-plant"><b>{{ lang.FormatNumber 0 .field }}</b> measured in the field or a plant</a></li>
+  <li><span><b>{{ lang.FormatNumber 0 .venues }}</b> journals and sources</span></li>
+  {{- end }}
+</ul>
 <section class="cd-ps" id="cd-ps" data-base="/data/papers/">
   <form class="cd-ps-form" role="search" aria-label="Search the papers" onsubmit="return false">
     <div class="cd-ps-top">
@@ -29,6 +41,16 @@
       <button type="button" class="cd-ps-btn" id="ps-reset" hidden>Reset</button>
     </div>
   </form>
+  <div class="cd-ps-landing" id="ps-landing">
+    {{ partial "chart-figure.html" (dict "name" "pathways/all-works-per-year") }}
+    {{ partial "doors.html" (dict "label" "The paper database" "items" (slice
+      (dict "title" "Search all papers" "n" (cond (ne $e nil) (lang.FormatNumber 0 $e.total) "") "url" "#results" "text" "The list below, most cited first: type a title, an author or a journal above, or filter by pathway, year, kind and evidence.")
+      (dict "title" "Most cited" "url" "/papers/most-cited/" "text" "The 25 most cited works of each pathway, as OpenAlex counts citations.")
+      (dict "title" "Landmarks" "url" "/papers/landmarks/" "text" "The most cited work of each year and pathway since 2010, as a timeline.")
+      (dict "title" "Start here" "url" "/papers/start-here/" "text" "Ten works per pathway to begin with: the most cited reviews and one key work per year.")
+      (dict "title" "Paper files" "url" "/data/papers/" "text" "Every counted work as one CSV or JSON file, with the fields described."))) }}
+  </div>
+  <h2 class="cd-h cd-ps-h" id="results">All papers</h2>
   <div class="cd-ps-status" aria-live="polite"><span id="ps-count">Loading the papers …</span><span class="acts"><button type="button" class="cd-ps-link" id="ps-csv" hidden>Download this list as CSV</button><button type="button" class="cd-ps-link" id="ps-copy" hidden>Copy link to this view</button></span></div>
   <ol class="cd-ps-list" id="ps-list"></ol>
   <p class="cd-ps-more"><button type="button" class="cd-ps-btn" id="ps-more" hidden>Show more</button></p>

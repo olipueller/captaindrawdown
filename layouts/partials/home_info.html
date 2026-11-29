@@ -22,7 +22,7 @@
     {{- range (slice (dict "k" "companies" "n" .headline.companies.published "l" "companies" "u" "/directory/")
                      (dict "k" "researchers" "n" .headline.researchers.total "l" "researchers" "u" "/cdr-researcher-census/")
                      (dict "k" "papers" "n" .headline.researchers.papers_total "l" "papers since 2021" "u" "/papers/")
-                     (dict "k" "shops" "n" .headline.shops.count "l" "shops" "u" "/data/shops/")) }}
+                     (dict "k" "shops" "n" .headline.shops.count "l" "shops" "u" "/shops/")) }}
     {{- $it := index $d .k }}
     <li><a href="{{ .u }}"><b>{{ lang.FormatNumber 0 .n }}</b> {{ .l }}</a>{{ with $it }}{{ if .delta }} <a class="d" href="#cd-delta-method" title="Change since the release before{{ if .method }}: a change of method{{ end }}">{{ .text }}{{ if .method }}*{{ end }}</a>{{ end }}{{ end }}</li>
     {{- end }}
@@ -40,11 +40,11 @@
   <div class="cd-qgrid">
     <a class="cd-qcard" href="/pathways/"><b>What are the pathways?</b><span>Eight ways to take carbon out of the air, each with its research, researchers, companies and papers on one page.</span><em>Pathways</em></a>
     <a class="cd-qcard" href="/pathways/compare/"><b>How fast is the research growing?</b><span>{{ range $i, $p := $fast }}{{ if $i }} and {{ lower $p.label }}{{ else }}{{ $p.label }}{{ end }} {{ $p.growth }}{{ end }}{{ with $m }} between {{ .base_year }} and {{ .year_to }}{{ end }}.</span><em>Compare the pathways</em></a>
-    <a class="cd-qcard" href="/data/researchers/"><b>Who are the leading researchers?</b><span>The most active and the most cited per pathway, {{ lang.FormatNumber 0 $profiles }} profiles.</span><em>Top researchers</em></a>
+    <a class="cd-qcard" href="/cdr-researcher-census/researchers/"><b>Who are the leading researchers?</b><span>The most active and the most cited per pathway, {{ lang.FormatNumber 0 $profiles }} profiles.</span><em>Top researchers</em></a>
     <a class="cd-qcard" href="/cdr-researcher-census/"><b>Where is the research done?</b><span>{{ with $r }}{{ lang.FormatNumber 0 .headline.researchers.total }} researchers in {{ .headline.researchers.countries }} countries and {{ lang.FormatNumber 0 .headline.researchers.institutions }} institutions.{{ end }}</span><em>Researcher census</em></a>
     <a class="cd-qcard" href="/papers/"><b>What has been published?</b><span>{{ with $m }}{{ lang.FormatNumber 0 .totals.works }} works since {{ .year_from }} to search by title, author and journal; the most cited and ten to start with per pathway.{{ end }}</span><em>Papers</em></a>
     <a class="cd-qcard" href="/directory/"><b>Which companies are active?</b><span>{{ with $m }}{{ lang.FormatNumber 0 .totals.companies }} suppliers and {{ lang.FormatNumber 0 .totals.enabling }} enabling companies{{ with .totals.company_countries }} in {{ . }} countries{{ end }}, each checked for signs of life.{{ end }}</span><em>Company directory</em></a>
-    <a class="cd-qcard" href="/data/shops/"><b>Where can I buy removal?</b><span>{{ with $r }}{{ .headline.shops.count }} shops with a live checkout, with the price per tonne and the certifier.{{ end }}</span><em>Shops</em></a>
+    <a class="cd-qcard" href="/shops/"><b>Where can I buy removal?</b><span>{{ with $r }}{{ .headline.shops.count }} shops with a live checkout, with the price per tonne and the certifier.{{ end }}</span><em>Shops</em></a>
     <a class="cd-qcard" href="/data/"><b>Can I use the data?</b><span>CSV, JSON, API and MCP server. Open licences, a DOI per release.</span><em>Data and API</em></a>
   </div>
   {{- /* Hero band: present only when static/images/hero.jpg exists (scripts/set-hero.py <variant>, Dirk's choice) */ -}}

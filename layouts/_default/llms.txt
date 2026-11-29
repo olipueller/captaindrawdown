@@ -20,7 +20,8 @@
 - [Papers](/data/papers/) — counted works per year and the works of the listed researchers by title, CC BY 4.0.
 - [Paper search](/papers/) — every counted work since 2010 with title, year, kind, venue, authors, pathways, citations and DOI; the rows are static JSON per pathway under /data/papers/ (meta.json names the files and the column order). No abstracts. Fixed views: [most cited](/papers/most-cited/), [landmarks](/papers/landmarks/), [start here](/papers/start-here/).
 - [Pathways](/pathways/) — one page per pathway (/pathways/{slug}/): papers, researchers and companies over the years, then research and industry side by side, with the way into each database filtered to the pathway. [Compare the pathways](/pathways/compare/).
-- [Shops](/data/shops/) — the shops with price per tonne, certifier, delivery time and rating, CC BY 4.0.
+- [Shops](/shops/) — the shops with price per tonne, certifier, delivery time and rating; the files are under /data/shops/, CC BY 4.0.
+- [Top researchers](/cdr-researcher-census/researchers/) — the way into the top lists: one page per pathway under /data/researchers/{slug}/.
 - [JSON API](/api/) — static read-only endpoints under /api/v1/, always the newest release; fetch index.json first (endpoints with one-line descriptions), then stats.json, companies.json, companies/{slug}.json, countries.json, pathways.json, researchers/by-country.json, researchers/by-pathway.json, researchers/top/{pathway}.json, shops.json, companies-closed.json or openapi.json. Every response carries version, as_of, license and cite_as.
 - [MCP server](/api/#mcp) — `pip install captain-drawdown-mcp` gives Claude Code, Cursor and ChatGPT the same data as tools, read live from the API.
 - [Data changelog](/data/changelog/) — release notes and corrections.

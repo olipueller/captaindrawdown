@@ -8,7 +8,7 @@
         "hidden" true writes it hidden: the paper search holds one per pathway and shows the chosen one.
 */ -}}
 {{- $r := .row }}{{ $kind := .kind }}
-{{- $all := cond (eq $kind "companies") "/directory/" (cond (eq $kind "researchers") "/data/researchers/" "/papers/") }}
+{{- $all := cond (eq $kind "companies") "/directory/" (cond (eq $kind "researchers") "/cdr-researcher-census/researchers/" "/papers/") }}
 {{- $what := cond (eq $kind "companies") "companies" (cond (eq $kind "researchers") "top lists" "papers") }}
 <nav class="cd-pwfilter" style="--c: var(--pathway-{{ $r.token }})" aria-label="Pathway filter" data-pathway="{{ $r.hub_slug }}"{{ if .hidden }} hidden{{ end }}>
   <span class="lbl">Pathway</span>

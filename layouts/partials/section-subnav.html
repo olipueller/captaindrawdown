@@ -11,19 +11,25 @@
     (dict "name" "Directory" "url" "/directory/")
     (dict "name" "Industry history" "url" "/directory/history/")
     (dict "name" "Closed companies" "url" "/directory/closed/")
-    (dict "name" "Data and API" "url" "/data/companies/")))
+    (dict "name" "Data and API" "url" "/data/companies/" "link" true)))
   (dict "label" "Researchers" "items" (slice
     (dict "name" "Census" "url" "/cdr-researcher-census/")
-    (dict "name" "Top researchers" "url" "/data/researchers/")
-    (dict "name" "Lookup" "url" "/cdr-researcher-census/lookup/")
+    (dict "name" "Top researchers" "url" "/cdr-researcher-census/researchers/")
+    (dict "name" "Look up a researcher" "url" "/cdr-researcher-census/lookup/")
     (dict "name" "Collaboration atlas" "url" "/cdr-researcher-census/collaboration/")
-    (dict "name" "Method" "url" "/cdr-researcher-census/method/")))
+    (dict "name" "How this is counted" "url" "/cdr-researcher-census/method/")))
   (dict "label" "Papers" "items" (slice
-    (dict "name" "Search" "url" "/papers/")
+    (dict "name" "Search all papers" "url" "/papers/")
     (dict "name" "Most cited" "url" "/papers/most-cited/")
     (dict "name" "Landmarks" "url" "/papers/landmarks/")
     (dict "name" "Start here" "url" "/papers/start-here/")
     (dict "name" "Paper files" "url" "/data/papers/" "link" true)))
+  (dict "label" "CDR Week" "items" (slice
+    (dict "name" "Latest" "url" "/posts/")
+    (dict "name" "All issues of CDR Week" "url" "/tags/cdr-week/" "link" true)
+    (dict "name" "Release notes" "url" "/tags/announcement/" "link" true)
+    (dict "name" "Essays" "url" "/essays/")
+    (dict "name" "Archive before November 2026" "url" "/archive/")))
 }}
 {{- /* A page of the database with a pathway chosen names its entry in front matter `subnav`. */ -}}
 {{- $rel := .Params.subnav | default .RelPermalink }}

@@ -5,31 +5,37 @@ url: "/cdr-researcher-census/"
 ---
 
 <ul class="cd-figs" aria-label="Key figures">
-<li><a href="/data/researchers/"><b>22,866</b> researchers since 2021</a></li>
-<li><a href="/papers/"><b>7,198</b> papers they wrote</a></li>
+<li><span><b>22,866</b> researchers since 2021</span></li>
 <li><span><b>5,016</b> institutions</span></li>
 <li><a href="#countries"><b>125</b> countries</a></li>
 <li><a href="#countries"><b>5,390</b> based in Europe</a></li>
+<li><a href="/cdr-researcher-census/researchers/"><b>1,274</b> on a top list, with a profile</a></li>
 </ul>
+
+<div class="cd-bird cd-bird--entry">
+<div class="cd-bird-a">
+<p class="cd-birdh" id="pathways">Researchers by pathway</p>
+<ul class="cd-pwbars">
+<li style="--c: var(--pathway-biochar); --w: 100%"><a href="/data/researchers/biochar/" title="Top researchers on Biochar"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Biochar</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>8,398</b> <small>7,816 mainly</small></span></a></li>
+<li style="--c: var(--pathway-dac); --w: 75%"><a href="/data/researchers/dac/" title="Top researchers on DAC"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>DAC</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>6,329</b> <small>6,104 mainly</small></span></a></li>
+<li style="--c: var(--pathway-ocean); --w: 29%"><a href="/data/researchers/ocean-cdr/" title="Top researchers on Ocean CDR"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Ocean CDR</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,453</b> <small>2,183 mainly</small></span></a></li>
+<li style="--c: var(--pathway-beccs); --w: 29%"><a href="/data/researchers/beccs/" title="Top researchers on BECCS"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>BECCS</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,433</b> <small>2,003 mainly</small></span></a></li>
+<li style="--c: var(--pathway-cross-cutting); --w: 27%"><a href="/data/researchers/cross-cutting-cdr/" title="Top researchers on CDR in general"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>CDR in general</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,256</b> <small>1,817 mainly</small></span></a></li>
+<li style="--c: var(--pathway-erw); --w: 24%"><a href="/data/researchers/enhanced-weathering/" title="Top researchers on Enhanced Weathering"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Enhanced Weathering</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>1,983</b> <small>1,769 mainly</small></span></a></li>
+<li style="--c: var(--pathway-mineralization); --w: 23%"><a href="/data/researchers/mineralization/" title="Top researchers on Mineralization"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Mineralization</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>1,927</b> <small>988 mainly</small></span></a></li>
+<li style="--c: var(--pathway-biomass-burial); --w: 4%"><a href="/data/researchers/biomass-burial/" title="Top researchers on Biomass Burial"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Biomass Burial</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>327</b> <small>186 mainly</small></span></a></li>
+</ul>
+<p class="cd-fine cd-birdnote">The bar and the first number count everyone with a counted work on the pathway since 2021; someone on two pathways counts for both. The second number places each researcher once, under the pathway with most of their works. A row leads to the top researchers of the pathway.</p>
+<nav class="cd-doors" aria-label="Where to go from here"><a class="cd-door" href="/cdr-researcher-census/researchers/"><span class="t">Top researchers <span class="n">32 lists</span> <span class="go" aria-hidden="true">→</span></span><span class="d">The most active and the most cited researchers of each pathway, worldwide and in Europe: 32 lists, 1,274 people, each with a profile.</span></a><a class="cd-door" href="/cdr-researcher-census/lookup/"><span class="t">Look up a researcher <span class="n">1,274</span> <span class="go" aria-hidden="true">→</span></span><span class="d">Type a name and find the profile: institution, ranks and every counted work.</span></a><a class="cd-door" href="/cdr-researcher-census/collaboration/"><span class="t">Collaboration atlas <span class="go" aria-hidden="true">→</span></span><span class="d">Who writes with whom: countries, pathways and research communities as a network.</span></a><a class="cd-door" href="/cdr-researcher-census/method/"><span class="t">How this is counted <span class="go" aria-hidden="true">→</span></span><span class="d">What counts as a work and as a researcher, how every paper is read, and what the census misses.</span></a></nav>
+</div>
+<div class="cd-bird-b">
 
 {{< chart "census-researchers-world" >}}
 
-## Research per pathway {#pathways}
+</div>
+</div>
 
-{{< chart "pathways/all-works-per-year" >}}
-
-| Pathway | Researchers with a work on it | Mainly on it | Top lists |
-|---|---:|---:|---|
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--biochar" aria-hidden="true"></span>Biochar</span> | 8,398 | 7,816 | [Most active](/data/researchers/biochar/) · [Most cited](/data/researchers/biochar/#most-cited-worldwide-top-100) · [Europe](/data/researchers/biochar/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span> | 6,329 | 6,104 | [Most active](/data/researchers/dac/) · [Most cited](/data/researchers/dac/#most-cited-worldwide-top-100) · [Europe](/data/researchers/dac/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--ocean-cdr" aria-hidden="true"></span>Ocean CDR</span> | 2,453 | 2,183 | [Most active](/data/researchers/ocean-cdr/) · [Most cited](/data/researchers/ocean-cdr/#most-cited-worldwide-top-100) · [Europe](/data/researchers/ocean-cdr/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--beccs" aria-hidden="true"></span>BECCS</span> | 2,433 | 2,003 | [Most active](/data/researchers/beccs/) · [Most cited](/data/researchers/beccs/#most-cited-worldwide-top-100) · [Europe](/data/researchers/beccs/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span> | 2,256 | 1,817 | [Most active](/data/researchers/cross-cutting-cdr/) · [Most cited](/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100) · [Europe](/data/researchers/cross-cutting-cdr/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--enhanced-weathering" aria-hidden="true"></span>Enhanced Weathering</span> | 1,983 | 1,769 | [Most active](/data/researchers/enhanced-weathering/) · [Most cited](/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100) · [Europe](/data/researchers/enhanced-weathering/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--mineralization" aria-hidden="true"></span>Mineralization</span> | 1,927 | 988 | [Most active](/data/researchers/mineralization/) · [Most cited](/data/researchers/mineralization/#most-cited-worldwide-top-100) · [Europe](/data/researchers/mineralization/#most-active-europe-top-50) |
-| <span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass Burial</span> | 327 | 186 | [Most active](/data/researchers/biomass-burial/) · [Most cited](/data/researchers/biomass-burial/#most-cited-worldwide-top-100) · [Europe](/data/researchers/biomass-burial/#most-active-europe-top-50) |
-
-The first number counts everyone with a counted work on the pathway since 2021 (the number of the home page and of the top lists; someone with works on two pathways counts for both). The second places each researcher once, under the pathway with most of their works; it sums to the total. Both count everyone who has published since 2021, including the many who wrote one paper and moved on. The chart shows who is at work now: the researchers with a counted work on each pathway in the last complete year; a researcher who works on two pathways counts in both bars.
+## Active researchers per pathway {#active}
 
 {{< chart "census-active-by-pathway" >}}
 
@@ -113,7 +119,7 @@ For scale: [Lück et al. (2025)](https://doi.org/10.1038/s41467-025-56166-9) map
 <details class="cd-more">
 <summary>Papers per year as a table</summary>
 
-Papers and preprints with carbon removal as their subject, by publication year. 2026 runs to 28 Nov; it and 2025 still gain papers, because indexing lags behind publication. Per pathway and back to 2010: [research by pathway](/pathways/compare/).
+Papers and preprints with carbon removal as their subject, by publication year. 2026 runs to 28 Nov; it and 2025 still gain papers, because indexing lags behind publication. Per pathway and back to 2010: the [pathway pages](/pathways/).
 
 | Year | Papers |
 |---|---:|

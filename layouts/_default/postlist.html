@@ -1,0 +1,33 @@
+{{- define "main" }}
+{{- /*
+  A plain list of articles behind a door of /posts/ (structure of 2026-11-29): the essays (front matter
+  `postlist: essays`) or the archive of the daily formats that ended on 4 November 2026 (`postlist: archive`),
+  one line per article, grouped by month. No word of an article is changed; the list only names date and title.
+*/ -}}
+{{- $all := where site.RegularPages "Section" "posts" }}
+{{- $issues := where $all "Params.tags" "intersect" (slice "cdr-week") }}
+{{- $notes := where $all "Params.tags" "intersect" (slice "Announcement" "announcement") }}
+{{- $essays := where $all "Params.hand_written" "in" (slice "true" true) | complement $issues $notes }}
+{{- $pages := $essays }}
+{{- if eq .Params.postlist "archive" }}{{ $pages = $all | complement $issues $notes $essays }}{{ end }}
+{{ partial "page-head.html" (dict "page" .) }}
+<ul class="cd-figs" aria-label="Key figures">
+  <li><span><b>{{ lang.FormatNumber 0 (len $pages) }}</b> articles</span></li>
+  {{- with index (sort $pages "Date" "asc") 0 }}<li><span><b>{{ .Date.Format "Jan 2006" }}</b> the first</span></li>{{ end }}
+  {{- with index (sort $pages "Date" "desc") 0 }}<li><span><b>{{ .Date.Format "Jan 2006" }}</b> the newest</span></li>{{ end }}
+  <li><a href="/posts/">CDR Week and notes <span aria-hidden="true">→</span></a></li>
+</ul>
+{{- with .Content }}<div class="post-content">{{ . }}</div>{{ end }}
+<div class="cd-postlist" data-pagefind-ignore="all">
+  {{- range (sort $pages "Date" "desc").GroupByDate "January 2006" }}
+  <section>
+    <h2>{{ .Key }} <span class="n">{{ len .Pages }}</span></h2>
+    <ul>
+      {{- range .Pages }}
+      <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{- end }}

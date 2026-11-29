@@ -82,7 +82,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on biochar carbon removal"><a class="cd-door" href="/data/researchers/biochar/"><span class="t">All 8,398 researchers, ranked <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: most active, most cited, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=biochar"><span class="t">Search the 3,087 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on biochar carbon removal"><a class="cd-door" href="/data/researchers/biochar/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 8,398 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=biochar"><span class="t">Search the 3,087 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 

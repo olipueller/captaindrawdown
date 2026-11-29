@@ -13,8 +13,9 @@
 
 {{- /* Content width: data pages are wide (--width-data), reading pages narrow (--width-read).
        A page can force it with `wide: true` / `wide: false` in its front matter. */ -}}
-{{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" "pathways" "papers" }}
-{{- $wide := or (in $dataSections .Section) (and .IsHome true) (eq .Kind "404") }}
+{{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" "pathways" "papers" "shops" }}
+{{- /* /posts/ is the entry page of "CDR Week": its overview and doors use the data width, the rows keep the reading width */ -}}
+{{- $wide := or (in $dataSections .Section) (and .IsHome true) (eq .Kind "404") (and (eq .Kind "section") (eq .Section "posts")) }}
 {{- with .Params.wide }}{{ $wide = . }}{{ end }}
 {{- /* One frame for every page (layout pass 2026-11-29): header, footer and the left edge of the content are
        always as wide as a data page; a reading page only shortens its measure (assets/css/extended/layout.css). */ -}}
@@ -25,7 +26,7 @@
 {{- /* Interactive charts (shortcode "chart"): the component is loaded only on pages that hold one, and it
        fetches the chart library itself when a chart comes near the viewport. It sits in the head because the
        theme caches the footer per page kind, so a per-page test there answers for another page. */ -}}
-{{- if or (.HasShortcode "chart") (.HasShortcode "chart-image") .IsHome }}
+{{- if or (.HasShortcode "chart") (.HasShortcode "chart-image") .IsHome (eq .RelPermalink "/papers/") }}
 {{- with resources.Get "js/cd-chart.js" | fingerprint }}
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
 {{- end }}

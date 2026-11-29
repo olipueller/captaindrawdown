@@ -19,6 +19,12 @@
    "growth": "×5.8",
    "growth_factor": 5.8,
    "researchers": 6329,
+   "toplists": {
+    "active": 100,
+    "active_europe": 50,
+    "cited": 99,
+    "cited_europe": 50
+   },
    "companies": 85,
    "enabling": 27,
    "shops": 4,
@@ -31,7 +37,7 @@
    "url_researchers": "/data/researchers/dac/",
    "url_companies": "/directory/dac/",
    "url_enabling": "/directory/dac/?role=enabling",
-   "url_shops": "/data/shops/?pathway=DAC",
+   "url_shops": "/shops/?pathway=DAC",
    "spark": {
     "line": "M4.0 23.8 L12.3 23.1 L20.5 23.2 L28.8 22.7 L37.1 23.0 L45.3 22.9 L53.6 22.9 L61.9 22.5 L70.1 22.4 L78.4 21.1 L86.7 20.5 L94.9 19.7 L103.2 16.2 L111.5 12.1 L119.7 5.6 L128.0 4.0",
     "area": "M4.0 23.8 L12.3 23.1 L20.5 23.2 L28.8 22.7 L37.1 23.0 L45.3 22.9 L53.6 22.9 L61.9 22.5 L70.1 22.4 L78.4 21.1 L86.7 20.5 L94.9 19.7 L103.2 16.2 L111.5 12.1 L119.7 5.6 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -55,6 +61,12 @@
    "growth": "×3.7",
    "growth_factor": 3.7,
    "researchers": 8398,
+   "toplists": {
+    "active": 99,
+    "active_europe": 47,
+    "cited": 99,
+    "cited_europe": 49
+   },
    "companies": 357,
    "enabling": 64,
    "shops": 3,
@@ -67,7 +79,7 @@
    "url_researchers": "/data/researchers/biochar/",
    "url_companies": "/directory/biochar/",
    "url_enabling": "/directory/biochar/?role=enabling",
-   "url_shops": "/data/shops/?pathway=Biochar",
+   "url_shops": "/shops/?pathway=Biochar",
    "spark": {
     "line": "M4.0 22.3 L12.3 21.9 L20.5 20.6 L28.8 20.6 L37.1 19.4 L45.3 19.4 L53.6 19.4 L61.9 19.5 L70.1 18.9 L78.4 18.4 L86.7 18.6 L94.9 16.9 L103.2 17.0 L111.5 14.1 L119.7 9.3 L128.0 4.0",
     "area": "M4.0 22.3 L12.3 21.9 L20.5 20.6 L28.8 20.6 L37.1 19.4 L45.3 19.4 L53.6 19.4 L61.9 19.5 L70.1 18.9 L78.4 18.4 L86.7 18.6 L94.9 16.9 L103.2 17.0 L111.5 14.1 L119.7 9.3 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -91,6 +103,12 @@
    "growth": "×14.2",
    "growth_factor": 14.2,
    "researchers": 2453,
+   "toplists": {
+    "active": 99,
+    "active_europe": 47,
+    "cited": 100,
+    "cited_europe": 50
+   },
    "companies": 26,
    "enabling": 9,
    "shops": 0,
@@ -103,7 +121,7 @@
    "url_researchers": "/data/researchers/ocean-cdr/",
    "url_companies": "/directory/ocean-cdr/",
    "url_enabling": "/directory/ocean-cdr/?role=enabling",
-   "url_shops": "/data/shops/?pathway=Ocean%20CDR",
+   "url_shops": "/shops/?pathway=Ocean%20CDR",
    "spark": {
     "line": "M4.0 23.2 L12.3 23.5 L20.5 23.3 L28.8 22.7 L37.1 23.6 L45.3 23.2 L53.6 23.5 L61.9 22.8 L70.1 22.4 L78.4 22.7 L86.7 22.6 L94.9 21.4 L103.2 17.2 L111.5 13.2 L119.7 10.1 L128.0 4.0",
     "area": "M4.0 23.2 L12.3 23.5 L20.5 23.3 L28.8 22.7 L37.1 23.6 L45.3 23.2 L53.6 23.5 L61.9 22.8 L70.1 22.4 L78.4 22.7 L86.7 22.6 L94.9 21.4 L103.2 17.2 L111.5 13.2 L119.7 10.1 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -127,6 +145,12 @@
    "growth": "×1.5",
    "growth_factor": 1.5,
    "researchers": 2433,
+   "toplists": {
+    "active": 98,
+    "active_europe": 49,
+    "cited": 99,
+    "cited_europe": 50
+   },
    "companies": 76,
    "enabling": 11,
    "shops": 0,
@@ -139,7 +163,7 @@
    "url_researchers": "/data/researchers/beccs/",
    "url_companies": "/directory/beccs/",
    "url_enabling": "/directory/beccs/?role=enabling",
-   "url_shops": "/data/shops/?pathway=BECCS",
+   "url_shops": "/shops/?pathway=BECCS",
    "spark": {
     "line": "M4.0 22.5 L12.3 21.5 L20.5 21.9 L28.8 21.3 L37.1 20.8 L45.3 20.1 L53.6 20.9 L61.9 15.6 L70.1 14.9 L78.4 12.1 L86.7 10.3 L94.9 7.6 L103.2 8.3 L111.5 11.3 L119.7 5.6 L128.0 4.0",
     "area": "M4.0 22.5 L12.3 21.5 L20.5 21.9 L28.8 21.3 L37.1 20.8 L45.3 20.1 L53.6 20.9 L61.9 15.6 L70.1 14.9 L78.4 12.1 L86.7 10.3 L94.9 7.6 L103.2 8.3 L111.5 11.3 L119.7 5.6 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -163,6 +187,12 @@
    "growth": "×8.9",
    "growth_factor": 8.9,
    "researchers": 1983,
+   "toplists": {
+    "active": 97,
+    "active_europe": 50,
+    "cited": 100,
+    "cited_europe": 50
+   },
    "companies": 35,
    "enabling": 8,
    "shops": 2,
@@ -175,7 +205,7 @@
    "url_researchers": "/data/researchers/enhanced-weathering/",
    "url_companies": "/directory/enhanced-weathering/",
    "url_enabling": "/directory/enhanced-weathering/?role=enabling",
-   "url_shops": "/data/shops/?pathway=Enhanced%20Weathering",
+   "url_shops": "/shops/?pathway=Enhanced%20Weathering",
    "spark": {
     "line": "M4.0 23.5 L12.3 23.5 L20.5 22.7 L28.8 23.6 L37.1 23.2 L45.3 23.2 L53.6 23.6 L61.9 22.5 L70.1 22.9 L78.4 22.3 L86.7 21.7 L94.9 19.5 L103.2 17.2 L111.5 16.1 L119.7 12.2 L128.0 4.0",
     "area": "M4.0 23.5 L12.3 23.5 L20.5 22.7 L28.8 23.6 L37.1 23.2 L45.3 23.2 L53.6 23.6 L61.9 22.5 L70.1 22.9 L78.4 22.3 L86.7 21.7 L94.9 19.5 L103.2 17.2 L111.5 16.1 L119.7 12.2 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -199,6 +229,12 @@
    "growth": "×5.9",
    "growth_factor": 5.9,
    "researchers": 1927,
+   "toplists": {
+    "active": 98,
+    "active_europe": 49,
+    "cited": 100,
+    "cited_europe": 50
+   },
    "companies": 34,
    "enabling": 0,
    "shops": 0,
@@ -211,7 +247,7 @@
    "url_researchers": "/data/researchers/mineralization/",
    "url_companies": "/directory/mineralization/",
    "url_enabling": "/directory/mineralization/?role=enabling",
-   "url_shops": "/data/shops/?pathway=Mineralization",
+   "url_shops": "/shops/?pathway=Mineralization",
    "spark": {
     "line": "M4.0 23.2 L12.3 22.4 L20.5 21.8 L28.8 21.8 L37.1 20.8 L45.3 22.6 L53.6 21.4 L61.9 21.0 L70.1 20.4 L78.4 20.8 L86.7 20.6 L94.9 16.8 L103.2 15.6 L111.5 9.2 L119.7 8.2 L128.0 4.0",
     "area": "M4.0 23.2 L12.3 22.4 L20.5 21.8 L28.8 21.8 L37.1 20.8 L45.3 22.6 L53.6 21.4 L61.9 21.0 L70.1 20.4 L78.4 20.8 L86.7 20.6 L94.9 16.8 L103.2 15.6 L111.5 9.2 L119.7 8.2 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -235,6 +271,12 @@
    "growth": "0 → 22",
    "growth_factor": 0,
    "researchers": 327,
+   "toplists": {
+    "active": 25,
+    "active_europe": 10,
+    "cited": 100,
+    "cited_europe": 48
+   },
    "companies": 31,
    "enabling": 1,
    "shops": 3,
@@ -247,7 +289,7 @@
    "url_researchers": "/data/researchers/biomass-burial/",
    "url_companies": "/directory/biomass-burial/",
    "url_enabling": "/directory/biomass-burial/?role=enabling",
-   "url_shops": "/data/shops/?pathway=Biomass%20Burial",
+   "url_shops": "/shops/?pathway=Biomass%20Burial",
    "spark": {
     "line": "M4.0 22.2 L12.3 23.1 L20.5 23.1 L28.8 23.1 L37.1 24.0 L45.3 24.0 L53.6 24.0 L61.9 23.1 L70.1 22.2 L78.4 23.1 L86.7 24.0 L94.9 20.4 L103.2 18.5 L111.5 17.6 L119.7 12.2 L128.0 4.0",
     "area": "M4.0 22.2 L12.3 23.1 L20.5 23.1 L28.8 23.1 L37.1 24.0 L45.3 24.0 L53.6 24.0 L61.9 23.1 L70.1 22.2 L78.4 23.1 L86.7 24.0 L94.9 20.4 L103.2 18.5 L111.5 17.6 L119.7 12.2 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -271,6 +313,12 @@
    "growth": "×2.9",
    "growth_factor": 2.9,
    "researchers": 2256,
+   "toplists": {
+    "active": 100,
+    "active_europe": 49,
+    "cited": 99,
+    "cited_europe": 42
+   },
    "companies": 0,
    "enabling": 139,
    "shops": 2,
@@ -283,7 +331,7 @@
    "url_researchers": "/data/researchers/cross-cutting-cdr/",
    "url_companies": "/directory/cdr-in-general/",
    "url_enabling": "/directory/cdr-in-general/",
-   "url_shops": "/data/shops/?pathway=Several%20pathways",
+   "url_shops": "/shops/?pathway=Several%20pathways",
    "spark": {
     "line": "M4.0 23.4 L12.3 23.6 L20.5 22.8 L28.8 22.5 L37.1 22.8 L45.3 22.5 L53.6 22.4 L61.9 21.1 L70.1 18.9 L78.4 18.5 L86.7 17.0 L94.9 14.9 L103.2 12.9 L111.5 12.4 L119.7 7.4 L128.0 4.0",
     "area": "M4.0 23.4 L12.3 23.6 L20.5 22.8 L28.8 22.5 L37.1 22.8 L45.3 22.5 L53.6 22.4 L61.9 21.1 L70.1 18.9 L78.4 18.5 L86.7 17.0 L94.9 14.9 L103.2 12.9 L111.5 12.4 L119.7 7.4 L128.0 4.0 L128.0 27 L4.0 27 Z",
@@ -302,7 +350,7 @@
   "url_papers": "/papers/",
   "url_researchers": "/cdr-researcher-census/",
   "url_companies": "/directory/",
-  "url_shops": "/data/shops/",
+  "url_shops": "/shops/",
   "companies": 644,
   "enabling": 259,
   "url_enabling": "/directory/?role=enabling",

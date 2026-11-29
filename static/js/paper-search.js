@@ -145,6 +145,10 @@
     if (!el.more.hidden) el.more.textContent = "Show " + Math.min(PAGE, total - shown) + " more of " + fmt(total - shown);
     el.csv.hidden = !total; el.copy.hidden = false;
     el.reset.hidden = !(filtered() || state.pathway || state.sort !== "cited");
+    // the bird's-eye view of the entry page (chart and doors) gives way to the list once the visitor searches,
+    // filters, sorts or arrives with a pathway chosen
+    var land = document.getElementById("ps-landing");
+    if (land) land.hidden = !el.reset.hidden;
     tabs();
   }
 

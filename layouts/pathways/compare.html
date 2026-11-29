@@ -3,6 +3,18 @@
        /cdr-researcher-census/pathways/). A page under Pathways, written by scripts/generate-pathway-pages.py. */ -}}
 <article class="post-single">
   {{ partial "page-head.html" (dict "page" . "class" "post-header") }}
+  {{- /* Entry build of 2026-11-29: key figures, the jump marks to the six comparisons, then the first comparison. */}}
+  {{- with site.Data.pathway_matrix }}
+  <ul class="cd-figs" aria-label="Key figures">
+    <li><a href="/pathways/"><b>{{ len .rows }}</b> pathways</a></li>
+    <li><a href="{{ .totals.url_papers }}"><b>{{ lang.FormatNumber 0 .totals.works }}</b> works since {{ .year_from }}</a></li>
+    <li><a href="{{ .totals.url_researchers }}"><b>{{ lang.FormatNumber 0 .totals.researchers }}</b> researchers since 2021</a></li>
+    <li><span><b>6</b> comparisons</span></li>
+  </ul>
+  {{- end }}
+  <nav class="cd-jump" aria-label="The comparisons on this page">
+    <a href="#works-per-year">Works per year</a><a href="#table">The pathways in numbers</a><a href="#growth-in-five-years">Growth</a><a href="#researchers">Researchers</a><a href="#kind-of-work">Kind of work</a><a href="#evidence-on-the-removal">Evidence</a><a href="#funders">Funders</a>
+  </nav>
   <div class="post-content">
     {{ .Content }}
   </div>

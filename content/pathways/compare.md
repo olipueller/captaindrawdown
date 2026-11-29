@@ -6,6 +6,14 @@ aliases: ["/cdr-researcher-census/pathways/"]
 layout: "compare"
 ---
 
+## DAC and Biochar lead: 481 and 475 works in 2025 {#works-per-year}
+
+{{< chart "pathways/all-works-per-year" >}}
+
+CDR in general follows with 189 works.
+
+## The eight pathways in numbers {#table}
+
 | Pathway | Works since 2010 | Works 2025 | Factor 2020 to 2025 | Researchers 2025 |
 |---|---:|---:|---:|---:|
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--dac" aria-hidden="true"></span>DAC</span>](/pathways/dac/) | 2,455 | 481 | ×5.8 | 1,912 |
@@ -18,12 +26,6 @@ layout: "compare"
 | [<span class="cd-pwchip"><span class="cd-pw cd-pw--biomass-burial" aria-hidden="true"></span>Biomass burial</span>](/pathways/biomass-burial/) | 93 | 22 | 0 → 22 | 88 |
 
 <p class="cd-tablenote">From the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: a work counts for a pathway when that pathway is its subject. The series start in 2010; 2026 runs up to 28 Nov. How the columns are counted: <a href="/cdr-researcher-census/method/#work">works</a>, <a href="/cdr-researcher-census/method/#growth-factor">growth factor</a>, <a href="/cdr-researcher-census/method/#active-researcher">researchers of a year</a>.</p>
-
-## DAC and Biochar lead: 481 and 475 works in 2025 {#works-per-year}
-
-{{< chart "pathways/all-works-per-year" >}}
-
-CDR in general follows with 189 works.
 
 ## Ocean CDR grew fastest: ×14.2 from 2020 to 2025 {#growth-in-five-years}
 

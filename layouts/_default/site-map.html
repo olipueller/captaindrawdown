@@ -40,26 +40,27 @@
       <h2>Researchers <span>{{ lang.FormatNumber 0 (add $profiles (add (len $rows) 5)) }} pages</span></h2>
       <ul>
         <li><a href="/cdr-researcher-census/">Researcher census</a><small>countries, sectors, pathways</small></li>
-        <li><a href="/data/researchers/">Top researchers per pathway</a><small>overview and downloads</small></li>
+        <li><a href="/cdr-researcher-census/researchers/">Top researchers</a><small>choose a pathway</small></li>
         {{- range $rows }}
         <li><a href="{{ .url_researchers }}">Top researchers: {{ .census_name }}</a><small>of {{ lang.FormatNumber 0 .researchers }}</small></li>
         {{- end }}
-        <li><a href="/cdr-researcher-census/lookup/">Researcher lookup</a><small>search by name</small></li>
+        <li><a href="/cdr-researcher-census/lookup/">Look up a researcher</a><small>search by name</small></li>
         <li><span>Researcher profiles</span><small>{{ lang.FormatNumber 0 $profiles }}, reached from the top lists</small></li>
         <li><a href="/cdr-researcher-census/collaboration/">Collaboration atlas</a><small>who publishes with whom</small></li>
-        <li><a href="/cdr-researcher-census/method/">Method</a><small>which works count</small></li>
+        <li><a href="/cdr-researcher-census/method/">How this is counted</a><small>which works and researchers count</small></li>
       </ul>
     </section>
     <section>
       <h2>Shops and data</h2>
       <ul>
-        <li><a href="/data/shops/">Shops</a><small>{{ with $r }}{{ .headline.shops.count }} with a live checkout{{ end }}</small></li>
+        <li><a href="/shops/">Shops</a><small>{{ with $r }}{{ .headline.shops.count }} with a live checkout{{ end }}</small></li>
+        <li><a href="/data/shops/">Shop data</a><small>CSV, JSON</small></li>
         <li><a href="/data/">Data</a><small>one dataset in four tables, licence, citation</small></li>
         <li><a href="/data/companies/">Company data</a><small>CSV, JSON</small></li>
         <li><a href="/data/researchers/">Researcher data</a><small>CSV, JSON</small></li>
         <li><a href="/data/papers/">Paper data</a><small>CSV, JSON</small></li>
         {{- with site.GetPage "/papers" }}
-        <li><a href="/papers/">Paper search</a><small>{{ with site.Data.pathway_matrix }}{{ lang.FormatNumber 0 .totals.works }} works since {{ .year_from }}{{ end }}</small></li>
+        <li><a href="/papers/">Search all papers</a><small>{{ with site.Data.pathway_matrix }}{{ lang.FormatNumber 0 .totals.works }} works since {{ .year_from }}{{ end }}</small></li>
         <li><a href="/papers/most-cited/">Most cited works</a><small>25 per pathway</small></li>
         <li><a href="/papers/landmarks/">Landmarks</a><small>the most cited work of each year</small></li>
         <li><a href="/papers/start-here/">Start here</a><small>ten works per pathway</small></li>
@@ -73,6 +74,8 @@
       <h2>Read <span>{{ lang.FormatNumber 0 $posts }} posts</span></h2>
       <ul>
         <li><a href="/posts/">CDR Week and notes</a><small>weekly summary, release notes, essays</small></li>
+        <li><a href="/essays/">Essays</a><small>longer pieces written from the data</small></li>
+        <li><a href="/archive/">Archive before November 2026</a><small>the daily formats, one line per article</small></li>
         <li><a href="/index.xml">RSS feed</a><small>the newest 100</small></li>
         <li><a href="/search/">Search</a><small>every page</small></li>
       </ul>

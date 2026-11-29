@@ -13,7 +13,7 @@
 {{- if eq $rel "/data/" }}{{ $asof = true }}{{ $cite = slice "companies" "researchers" "shops" }}
 {{- else if eq $rel "/data/changelog/" }}
 {{- else if hasPrefix $rel "/data/companies/" }}{{ $asof = true }}{{ $cite = slice "companies" }}
-{{- else if hasPrefix $rel "/data/shops/" }}{{ $asof = true }}{{ $cite = slice "shops" }}
+{{- else if or (hasPrefix $rel "/data/shops/") (eq $rel "/shops/") }}{{ $asof = true }}{{ $cite = slice "shops" }}
 {{- else if hasPrefix $rel "/data/" }}{{ $asof = true }}{{ $cite = slice "researchers" }}
 {{- else if hasPrefix $rel "/cdr-researcher-census/researchers/" }}{{ $asof = .IsPage }}
 {{- else if eq $rel "/cdr-researcher-census/lookup/" }}{{ $asof = true }}

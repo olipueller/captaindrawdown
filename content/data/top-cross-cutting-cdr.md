@@ -2,7 +2,7 @@
 title: "Top 100 researchers on CDR in general"
 description: "The most active and the most cited researchers on CDR in general since 2021, worldwide and in Europe."
 heading: "Top researchers"
-subnav: "/data/researchers/"
+subnav: "/cdr-researcher-census/researchers/"
 url: "/data/researchers/cross-cutting-cdr/"
 aliases: ["/data/researchers/general-cdr/", "/data/researchers/cdr-in-general/"]
 hideMeta: true

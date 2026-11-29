@@ -1,0 +1,11 @@
+{{- define "main" }}
+{{- /* /shops/, the entry page of the menu item Shops (structure of 2026-11-29): the head, then the page written by
+       scripts/lib/data_pages.render_shops_entry (key figures, the prices at a glance, the doors, the table). */ -}}
+{{ partial "page-head.html" (dict "page" .) }}
+{{- if .Content }}
+<div class="post-content">
+  {{ .Content }}
+</div>
+{{ partial "cite-box.html" . }}
+{{- end }}
+{{- end }}
