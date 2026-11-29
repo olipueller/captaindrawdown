@@ -57,13 +57,10 @@ TOWING is a Nagoya University spinout founded in February 2020 that develops and
 
 ### News that name the company
 
-- **2026-08-16:** Towing: TOWING Co., Ltd. and SCG Cement have partnered to produce microbially enriched biochar in ... ([source](https://www.linkedin.com/company/towing-co-ltd/#post-d08c11d37a8b))
-- **2026-08-16:** Towing: Some updates regarding TOWING's recent initiatives! 1. Collaboration with Suntory (Tea and ... ([source](https://www.linkedin.com/company/towing-co-ltd/#post-6b2ec4a8d076))
-- **2026-08-08:** Towing: At Suntory, we believe innovation can help create a more sustainable future. Today, we’re ... ([source](https://www.linkedin.com/company/towing-co-ltd/#post-065881eac92b))
-- **2026-08-08:** Towing: 農林水産省「みどり加速化GXプラン」の事例としてTOWINGが紹介されました。 TOWING has been featured as a case study in the ... ([source](https://www.linkedin.com/company/towing-co-ltd/#post-22b6ed456bd8))
-- **2026-08-06:** TOWING Unveils Japan’s Largest Production Facility to Convert 10,000 Tonnes of Livestock Biomass ... ([source](https://biochartoday.com/news/towing-unveils-japans-largest-production-facility-to-convert-10000-tonnes-of-livestock-biomass-into-biochar/))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-06:</strong> Utilising the underutilised: TOWING opens largest Japan production site with 10,000-tonne biochar ... (<a href="https://www.agnavigator.com/Article/2026/08/05/utilising-the-underutilised-towing-opens-largest-japan-production-site-with-10000-tonne-biochar-facility/" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-08-16:** Some updates regarding TOWING's recent initiatives! 1. Collaboration with Suntory (Tea and ... ([LinkedIn page](https://www.linkedin.com/company/towing-co-ltd/))
+- **2026-08-16:** TOWING Co., Ltd. and SCG Cement have partnered to produce microbially enriched biochar in ... ([LinkedIn page](https://www.linkedin.com/company/towing-co-ltd/))
+- **2026-08-08:** 農林水産省「みどり加速化GXプラン」の事例としてTOWINGが紹介されました。 TOWING has been featured as a case study in the ... ([LinkedIn page](https://www.linkedin.com/company/towing-co-ltd/))
+- **2026-08-08:** At Suntory, we believe innovation can help create a more sustainable future. Today, we’re ... ([LinkedIn page](https://www.linkedin.com/company/towing-co-ltd/))
 
 </div>
 </div>

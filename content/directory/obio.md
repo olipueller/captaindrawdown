@@ -5,16 +5,16 @@ type: "directory"
 description: "Operates an industrial-scale pyrolysis plant at Rudshøgda, Norway, producing biochar from locally-sourced PEFC-certified wood chips, with residual heat feeding a district heating system."
 url: "/directory/obio/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "OBIO: biochar company, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.obio.no/"
 company_linkedin: "https://www.linkedin.com/company/obio-norge/"
 company_country: "Norway"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-05</span> <span class="why">Rests on a public mention on 2026-10-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.obio.no/" target="_blank" rel="noopener">obio.no <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/obio-norge/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -50,6 +50,7 @@ OBIO AS is a Norwegian biochar company that built and operates the first industr
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.obio.no/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Merged with a duplicate entry: Oplandske Bioenergi (OBIO)
@@ -62,8 +63,7 @@ OBIO AS is a Norwegian biochar company that built and operates the first industr
 
 ### News that name the company
 
-- **2026-10-05:** OBIO: Det er svært positivt å se at både Bondeorganisasjonene og Statsforvaltere i 5 fylker velger ... ([source](https://www.linkedin.com/company/obio-norge/#post-e6d176589867))
-- **2026-09-03:** Oplandske Bioenergi (OBIO): Det er svært positivt å se at både Bondeorganisasjonene og ... ([source](https://www.linkedin.com/company/obio-norge/#post-79e1921bbc30))
+- **2026-09-03:** Det er svært positivt å se at både Bondeorganisasjonene og Statsforva ([LinkedIn page](https://www.linkedin.com/company/obio-norge/))
 
 </div>
 </div>

@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made by Robinson Carbon is relevant as carbon removal. The company's main business of lumber wholesale, manufacturing and distribution is not carbon removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05 (&quot;Robinson Carbon To Build New $16.3M Biochar Facility In Louisiana&quot;).</span> <a href="https://carbonherald.com/robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.roblumco.com/" target="_blank" rel="noopener">roblumco.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/roblumco/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -62,9 +62,9 @@ Robinson Lumber Company is a family-owned hardwood and softwood lumber wholesale
 
 ### News that name the company
 
-- **2026-11-05:** Robinson Carbon To Build New $16.3M Biochar Facility In Louisiana ([source](https://carbonherald.com/robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana/))
 - **2026-11-05:** New Orleans company, Robinson Carbon, to invest $16M in biochar facility in central ... ([source](https://www.nola.com/news/business/new-orleans-company-robinson-carbon-to-invest-16m-in-biochar-facility-in-central-louisiana/article_127295cb-02d1-4119-a23c-d1452bc820f1.html))
-- **2026-10-13:** Robinson Lumber: Robinson Carbon produced its first batch of #biochar last week at our Silver ... ([source](https://www.linkedin.com/company/roblumco/#post-90d95d476026))
+- **2026-11-05:** Robinson Carbon To Build New $16.3M Biochar Facility In Louisiana ([source](https://carbonherald.com/robinson-carbon-to-build-new-16-3m-biochar-facility-in-louisiana/))
+- **2026-07-24:** Robinson Carbon produced its first batch of #biochar last week at our Silver Creek ([LinkedIn page](https://www.linkedin.com/company/robinson-lumber-company-inc-/))
 
 </div>
 </div>

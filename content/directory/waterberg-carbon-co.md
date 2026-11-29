@@ -2,12 +2,12 @@
 title: "Waterberg Carbon Co"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of biomass into biochar for soil application and carbon removal credits, with MRV via Cula Technologies."
+description: "South African biochar producer working with Cula Technologies on measurement and verification for biochar carbon removal credits."
 url: "/directory/waterberg-carbon-co/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Waterberg Carbon Co: biochar company, South Africa | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_linkedin: "https://www.linkedin.com/company/waterberg-carbon-co/"
 company_country: "South Africa"
 ---
@@ -30,7 +30,7 @@ company_country: "South Africa"
 
 ## About
 
-Waterberg Carbon Co is a small South African biochar venture that produces biochar for carbon removal credits. In October 2025 it announced a partnership with Cula Technologies, a biochar MRV platform, signaling intent to issue biochar carbon removal credits. The company has a LinkedIn presence but no standalone website; scale and operational maturity remain unclear.
+Waterberg Carbon Co is a South African company that produces biochar and plans to sell carbon removal credits from it. In October 2025 it announced a partnership with Cula Technologies, a biochar measurement and verification platform, to prepare the issuance of biochar removal credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/waterberg-carbon-co.png" alt="Homepage of Waterberg Carbon Co" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

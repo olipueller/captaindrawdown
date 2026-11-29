@@ -5,16 +5,16 @@ type: "directory"
 description: "Electrochemical direct air capture integrated with water electrolysis, using mineral (limestone-derived) sorbents to co-produce captured CO2 (for geological storage) and carbon-negative hydrogen."
 url: "/directory/parallel-carbon/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Parallel Carbon: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.parallelcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/parallel-carbon/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-10</span> <span class="why">Rests on a public mention on 2026-10-10.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.parallelcarbon.com/" target="_blank" rel="noopener">parallelcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/parallel-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Parallel Carbon is a Manchester, UK-based company founded in 2021 that develops 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Electrochemical ([source](https://www.parallelcarbon.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://www.parallelcarbon.com/))
@@ -57,7 +58,7 @@ Parallel Carbon is a Manchester, UK-based company founded in 2021 that develops 
 
 ### News that name the company
 
-- **2026-08-07:** Parallel Carbon: Great to see Tencent supporting innovative UK startups tackling global challenges ([source](https://www.linkedin.com/company/parallel-carbon/#post-390eda6afae8))
+- **2026-08-07:** Great to see Tencent supporting innovative UK startups tackling global challenges ([LinkedIn page](https://www.linkedin.com/company/parallel-carbon/))
 
 </div>
 </div>

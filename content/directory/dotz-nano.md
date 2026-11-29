@@ -14,7 +14,7 @@ company_country: "Israel"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-11</span> <span class="why">Rests on a public mention on 2026-10-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-11</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-11 (&quot;🚨 From lab to commercial reality. We just signed a 2-year supply agreement with Soletair …&quot;).</span> <a href="https://www.linkedin.com/company/dotznano/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://dotz.tech/" target="_blank" rel="noopener">dotz.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/dotznano/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Israel"
 
 ## About
 
-Dotz Nano (ASX: DTZ) is an Israeli-Australian nanomaterials and specialty chemistry company with two main product lines: DotzShield (in-product tagging for oil & gas corrosion monitoring) and DotzEarth (nano-porous and polymer-based solid sorbents for DAC and point-source carbon capture). They supply sorbent material to DAC developers — including a 2025 MoU with CarbonCapture Inc. — rather than operating capture plants themselves.
+Dotz Nano (ASX: DTZ) is an Israeli-Australian nanomaterials and specialty chemistry company with two main product lines: DotzShield (in-product tagging for oil & gas corrosion monitoring) and DotzEarth (nano-porous and polymer-based solid sorbents for DAC and point-source carbon capture). They supply sorbent material to DAC developers, including a 2025 MoU with CarbonCapture Inc., rather than operating capture plants themselves.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/dotz-nano.png" alt="Homepage of Dotz Nano" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,9 +58,9 @@ Dotz Nano (ASX: DTZ) is an Israeli-Australian nanomaterials and specialty chemis
 
 ### News that name the company
 
-- **2026-10-11:** Dotz Nano: From lab to commercial reality. We just signed a 2-year supply agreement with ... ([source](https://www.linkedin.com/company/dotznano/#post-e54861e20334))
+- **2026-10-11:** From lab to commercial reality. We just signed a 2-year supply agreement with Soletair ([LinkedIn page](https://www.linkedin.com/company/dotznano/))
 - **2026-09-15:** In A New DAC Partnership, Dotz Nano To Provide Sorbent Tech To Soletair Power ([source](https://carbonherald.com/in-a-new-dac-partnership-dotz-nano-to-provide-sorbent-tech-to-soletair-power/))
-- **2026-09-05:** Dotz Nano: A big week for Dotz Energy. Three milestones that move our decarbonisation and ... ([source](https://www.linkedin.com/company/dotznano/#post-e77bcbb0e8c4))
+- **2026-09-05:** A big week for Dotz Energy. Three milestones that move our decarbonisation and energy-s ([LinkedIn page](https://www.linkedin.com/company/dotznano/))
 - **2026-05-22:** Dotz Nano Appoints Nati Harpaz As New CEO ([source](https://carbonherald.com/dotz-nano-appoints-nati-harpaz-as-new-ceo/))
 - **2026-04-28:** Production Scale-Up For Co2 Capture Sorbent - Dotz Nano Limited (ASX:DTZ) - Listcorp ([source](https://www.listcorp.com/asx/dtz/dotz-nano-limited/news/production-scale-up-for-co2-capture-sorbent-3344711.html))
 

@@ -2,19 +2,21 @@
 title: "CarbonBlue"
 layout: "single"
 type: "directory"
-description: "Pumps water (sea, brackish, fresh, waste) through a fluidized-bed reactor where dissolved CO2 reacts with calcium hydroxide to precipitate calcium carbonate; decarbonated water is returned to absorb more atmospheric CO2."
+description: "Makes lime by an electrified process from slag and other waste, and pilots CO2 removal from water at an Israeli desalination plant."
 url: "/directory/carbonblue/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "CarbonBlue: ocean CDR company, Israel | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonblue.cc/"
 company_linkedin: "https://www.linkedin.com/company/carbonblue-cc/"
 company_country: "Israel"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-08</span> <span class="why">Rests on a public mention on 2026-11-08 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the capture of CO2 from water streams, as in the Midway pilot, counts as carbon removal here. EcoLime lime production for steel, paper, PCC and construction cuts emissions but removes no carbon from the air.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-02</span> <span class="why">Rests on a public mention on 2026-10-02 (&quot;CarbonBlue And CTRL-S To Carry On SeaO2’s Legacy&quot;) and 1 more dated sign.</span> <a href="https://carbonherald.com/carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbonblue.cc/" target="_blank" rel="noopener">carbonblue.cc <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonblue-cc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -24,7 +26,7 @@ company_country: "Israel"
   <tr><th>Method</th><td>Direct ocean removal</td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Direct ocean removal.</strong> Strips CO2 from seawater, mostly by electrochemistry, so the water takes up CO2 from the air again.</p></details>
 
@@ -33,7 +35,7 @@ company_country: "Israel"
 
 ## About
 
-CarbonBlue is an Israeli climate-tech startup founded in 2022 by Dr. Dan Deviri and Iddo Tsur that develops water-based CO2 removal hardware integrated into industrial water streams such as desalination plants. In mid-2025 it launched 'Midway,' a pilot at the Ma'agan Michael brackish-water desalination facility projected to scale from 40 to 400 tons CO2/yr. The company raised a $10M seed round in 2024.
+CarbonBlue is an Israeli company founded in 2022 by Dr. Dan Deviri and Iddo Tsur that develops EcoLime, a patented, fully electrified process that uses electrochemistry at ambient temperature to make hydrated lime from calcium-bearing materials such as steel slag, construction and demolition waste and low-grade limestone. It offers EcoLime to steel, precipitated calcium carbonate, pulp and paper and construction materials producers, and presents low-carbon lime as a key input for scaling carbon removal. In 2025 it launched Midway, a pilot that removes CO2 from water at the Ma'agan Michael brackish-water desalination plant. In October 2026 CarbonBlue and CTRL-S announced that they would carry on the work of the ocean carbon removal company SeaO2.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonblue.png" alt="Homepage of CarbonBlue" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,7 +59,7 @@ CarbonBlue is an Israeli climate-tech startup founded in 2022 by Dr. Dan Deviri 
 
 ### News that name the company
 
-- **2026-11-02:** CarbonBlue: A new chapter for SeaO2 , and for me personally. After an intense period, I'm very ... ([source](https://www.linkedin.com/company/carbonblue-cc/#post-68291396bd61))
+- **2026-10-03:** A new chapter for SeaO2 , and for me personally. After an intense period, I'm very happy ([LinkedIn page](https://www.linkedin.com/company/carbonblue-cc/))
 - **2026-10-02:** CarbonBlue And CTRL-S To Carry On SeaO2’s Legacy ([source](https://carbonherald.com/carbonblue-and-ctrl-s-to-carry-on-seao2s-legacy/))
 
 </div>

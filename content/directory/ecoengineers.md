@@ -60,8 +60,8 @@ EcoEngineers is a US consulting, auditing and advisory firm founded in 2009 that
 
 ### News that name the company
 
-- **2026-09-03:** EcoEngineers: We’re proud to share that EcoEngineers, an LRQA company, has been named a qualified ... ([source](https://www.linkedin.com/company/ecoengineers/#post-c84a55bcd980))
-- **2026-09-03:** EcoEngineers: As an approved auditor under the Ammonia Energy Association ’s Ammonia Certification ... ([source](https://www.linkedin.com/company/ecoengineers/#post-8c4fa8764daa))
+- **2026-09-03:** As an approved auditor under the Ammonia Energy Association ’s Ammonia Certification S ([LinkedIn page](https://www.linkedin.com/company/ecoengineers/))
+- **2026-08-27:** We’re proud to share that EcoEngineers, an LRQA company, has been named a qualified ([LinkedIn page](https://www.linkedin.com/company/ecoengineers/))
 
 </div>
 </div>

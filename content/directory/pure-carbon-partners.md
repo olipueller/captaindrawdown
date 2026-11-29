@@ -7,13 +7,15 @@ url: "/directory/pure-carbon-partners/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Pure Carbon Partners: carbon removal services across pathways, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.purecarbon.partners/"
 company_linkedin: "https://www.linkedin.com/company/pure-carbon-partners/"
 company_country: "Denmark"
 aliases: ["/directory/pure-carbon-partners-pcp/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its commercial work for carbon removal, biochar and CO2 storage projects counts as enabling removal. Its work for biogas, biofuels, SAF and Power-to-X e-fuel projects does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.purecarbon.partners/" target="_blank" rel="noopener">purecarbon.partners <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pure-carbon-partners/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ aliases: ["/directory/pure-carbon-partners-pcp/"]
 
 ## About
 
-Pure Carbon Partners ApS is a commercial development consultancy based in Aarhus, Denmark, that works with cleantech founders and project developers in the Nordics and the EU. It identifies buyers, industrial partners and pilot sites, negotiates offtake terms and prepares the commercial case for investors, lenders and grant bodies. Its markets include CCS, pyrolysis and carbon removal, where it helps sell stored CO2, biochar and carbon removal credits. It also serves biogas, biofuels, SAF and Power-to-X e-fuel projects, and it does not remove CO2 itself.
+Pure Carbon Partners ApS is a commercial development consultancy in Aarhus, Denmark, that works with cleantech founders and project developers in the Nordics and the EU. It finds buyers, industrial partners and pilot sites, works out prices and offtake terms, and prepares the commercial case for investors, lenders and grant bodies. For carbon capture, pyrolysis and hydrothermal liquefaction projects it helps sell stored CO2, biochar, biocrude and carbon removal credits. It also works for biogas, biofuels, SAF and Power-to-X e-fuel projects.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pure-carbon-partners.png" alt="Homepage of Pure Carbon Partners" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

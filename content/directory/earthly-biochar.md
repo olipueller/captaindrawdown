@@ -2,19 +2,19 @@
 title: "Earthly Biochar"
 layout: "single"
 type: "directory"
-description: "Small-scale pyrolysis of waste wood into biochar plus manufacture of smokeless top-lit-updraft kilns for on-site biochar production."
+description: "UK producer of biochar from waste wood that also builds smokeless kilns for gardeners and land managers to make their own char."
 url: "/directory/earthly-biochar/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Earthly Biochar: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.earthlybiochar.com"
 company_linkedin: "https://www.linkedin.com/company/earthlybiochar/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-07</span> <span class="why">Rests on a public mention on 2026-05-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.earthlybiochar.com" target="_blank" rel="noopener">earthlybiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/earthlybiochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Earthly Biochar is a small UK biochar producer founded in 2018 that sells EBC-certified biochar made from waste wood and manufactures purpose-built smokeless top-lit-updraft kilns for gardeners and land managers. A sister entity, Earthly Biochar Industries Ltd (2023), targets business customers and plans a larger UK pyrolysis facility. Both Companies House entities remain Active with filings through 2024.
+Earthly Biochar is a UK company that has made and sold biochar since 2018. It sells EBC-certified biochar made from waste wood as a soil amendment for gardeners and growers. It also builds smokeless top-lit-updraft kilns that let gardeners and land managers make their own biochar, ships them internationally, and offers training.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/earthly-biochar.png" alt="Homepage of Earthly Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +44,7 @@ Earthly Biochar is a small UK biochar producer founded in 2018 that sells EBC-ce
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.earthlybiochar.com))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.earthlybiochar.com/en-us))

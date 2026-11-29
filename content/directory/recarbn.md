@@ -2,20 +2,17 @@
 title: "ReCarbn"
 layout: "single"
 type: "directory"
-description: "Solid-sorbent direct air capture using a patent-pending circulating filtration and sorbent cycle designed to reduce energy consumption and cycle time."
+description: "Dutch University of Twente spin-out that developed solid-sorbent direct air capture technology until Skytree acquired it in December 2024."
 url: "/directory/recarbn/"
 closed: "true"
-seo_title: "ReCarbn: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://recarbn.eu/"
-company_linkedin: "https://www.linkedin.com/company/recarbneu/"
+seo_title: "ReCarbn (closed): former direct air capture company, Netherlands | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "Netherlands"
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to the directory record and Skytree's announcement, ReCarbn was acquired by Skytree in December 2024 and no longer operates as a standalone company; its website now presents Skytree. (<a href="https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> Acquired by Skytree in December 2024; ReCarbn no longer operates as a company of its own, and its address presents Skytree. (<a href="https://skytree.tech/en-en/news/skytree-acquires-direct-air-capture-startup-recarbn" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://recarbn.eu/" target="_blank" rel="noopener">recarbn.eu <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/recarbneu/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
@@ -28,7 +25,7 @@ company_country: "Netherlands"
 
 ## About
 
-ReCarbn was a Dutch direct air capture startup spun out of the University of Twente in 2022, developing circulating solid-sorbent DAC technology focused on filtration and sorbent circulation. In December 2024, it was acquired by Amsterdam-based Skytree, which absorbed ReCarbn's IP and moved all three co-founders into Skytree leadership roles, so it no longer operates as a standalone company.
+ReCarbn was a Dutch direct air capture startup spun out of the University of Twente in 2022. It developed a solid-sorbent capture process built around circulating filtration and sorbent cycling. In December 2024 it was acquired by Amsterdam-based Skytree, which took over its intellectual property and its founders. Its web address now leads to Skytree, which builds modular DAC machines for carbon removal projects and for CO2 users such as greenhouses and drink carbonation.
 
 
 

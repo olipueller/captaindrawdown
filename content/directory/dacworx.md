@@ -2,19 +2,21 @@
 title: "DACworx"
 layout: "single"
 type: "directory"
-description: "Develops solid-sorbent DAC with a two-zone cold/hot shuttle process that transports amine sorbent between filter and regenerator to minimize thermal regeneration energy."
+description: "Vienna-based developer of solid-sorbent direct air capture that separates adsorption and desorption into distinct zones and licenses the technology to others."
 url: "/directory/dacworx/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "DACworx: direct air capture company, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://dacworx.eu/"
 company_linkedin: "https://www.linkedin.com/company/dacworx/"
 company_country: "Austria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The captured CO2 counts as removal only where partners store it permanently. CO2 that partners turn into fuels such as SAF is released again and is not durable removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://dacworx.eu/" target="_blank" rel="noopener">dacworx.eu <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/dacworx/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,8 @@ company_country: "Austria"
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/daclab/">DACLAB</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
 
@@ -32,7 +35,7 @@ company_country: "Austria"
 
 ## About
 
-DACworx is an Austrian direct air capture technology developer that co-designed the Austrian Pilot Unit 1 (APU1), a container-sized DAC pilot plant commissioned in 2025. The company develops modular DAC technology focused on low energy consumption through a two-zone sorbent process, with the pilot designed to capture 50 tons of CO₂ annually at under 2,000 kWh per ton.
+DACworx Engineering GmbH is a Vienna-based company that develops direct air capture technology and offers it to project developers, operators and fuel producers through licences and partnerships. Its process captures CO2 on a solid adsorbent and releases it in a separate zone, with most of the heat demand meant to come from waste heat below 100°C. The company runs a DAC pilot unit in Vienna and aims to supply commercial DAC farms of several thousand tons per year by 2030.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/dacworx.png" alt="Homepage of DACworx" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +50,7 @@ DACworx is an Austrian direct air capture technology developer that co-designed 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Solid sorbent ([source](https://dacworx.eu/))
 - **2026-04-19:** Merged with a duplicate entry: DACworx Engineering
 - **2026-04-18:** Classified as DAC, supplier ([source](https://dacworx.eu/))
@@ -57,10 +61,8 @@ DACworx is an Austrian direct air capture technology developer that co-designed 
 
 ### News that name the company
 
-- **2026-11-16:** DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon ... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
-- **2026-11-13:** DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
-- **2026-08-10:** DACworx Engineering: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b68bdbc18fe2))
-- **2026-08-03:** DACworx: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-1bbafa726523))
+- **2026-08-03:** Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon. ... ([LinkedIn page](https://www.linkedin.com/company/dacworx-engineering-gmbh/))
+- **2026-08-03:** Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a ... ([LinkedIn page](https://www.linkedin.com/company/dacworx-engineering-gmbh/))
 
 </div>
 </div>

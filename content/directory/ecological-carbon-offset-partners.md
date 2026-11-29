@@ -7,16 +7,16 @@ url: "/directory/ecological-carbon-offset-partners/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Ecological Carbon Offset Partners: biomass burial as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.epcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ep-carbon/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Carbon Yards, the storage of woody biomass in engineered chambers, counts as durable carbon removal here. The REDD+ work is avoided emissions rather than removal, and the reforestation projects and consulting services are not durable storage.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Carbon Yards, the storage of woody biomass in engineered chambers, counts as durable carbon removal here. The REDD+ work is avoided emissions, and the reforestation projects and consulting services are not durable storage.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a public mention on 2026-10-29.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-19</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-08-19 (&quot;Congratulations to the Carbon Yards HCO2 Mississippi project, developed by EP Carbon …&quot;).</span> <a href="https://www.linkedin.com/company/ecopartners-carbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.epcarbon.com/" target="_blank" rel="noopener">epcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ep-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-EP Carbon (Ecological Carbon Offset Partners LLC) is a carbon project developer based in Minneapolis, with offices in Bogotá, Medellín and Ushuaia. It runs the Drawn Carbon platform for two Verra projects: an afforestation and reforestation project (VCS 5500) and an avoided deforestation project (VCS 5501). It also provides design and audit support for other forest carbon projects. Its Carbon Yards product stores low-value woody biomass in engineered, monitored aboveground chambers kept warm, saline and low in oxygen to slow decay, and its Carbon Yards HCO2 Mississippi project completed the Puro.earth preliminary assessment in July 2026, according to its website. Macquarie Group is an investor in the company.
+EP Carbon (Ecological Carbon Offset Partners LLC) is a carbon project developer based in Minneapolis, with offices in Bogotá, Medellín and Ushuaia. It runs the Drawn Carbon platform for two Verra projects, an afforestation and reforestation project (VCS 5500) and an avoided deforestation project (VCS 5501), and offers design and audit support for other forest carbon projects. Its Carbon Yards product stores low-value woody biomass in engineered, monitored aboveground chambers kept warm, saline and low in oxygen to slow decay, and its Carbon Yards HCO2 Mississippi project completed the Puro.earth preliminary assessment in July 2026. Macquarie Group is an investor in the company.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ecological-carbon-offset-partners.png" alt="Homepage of Ecological Carbon Offset Partners" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -62,9 +62,9 @@ EP Carbon (Ecological Carbon Offset Partners LLC) is a carbon project developer 
 
 ### News that name the company
 
-- **2026-10-29:** Ecological Carbon Offset Partners: The carbon removal market showed up in force at the Puro.earth ... ([source](https://www.linkedin.com/company/ep-carbon/#post-108532950bcf))
-- **2026-08-29:** Ecological Carbon Offset Partners: We are proud to announce our Carbon Yards project has ... ([source](https://www.linkedin.com/company/ecopartners-carbon/#post-61e79152beeb))
-- **2026-08-29:** Ecological Carbon Offset Partners: Congratulations to the Carbon Yards HCO2 Mississippi project ... ([source](https://www.linkedin.com/company/ecopartners-carbon/#post-8d10ab4095f6))
+- **2026-09-29:** The carbon removal market showed up in force at the Puro.earth CD ([LinkedIn page](https://www.linkedin.com/company/ep-carbon/))
+- **2026-08-29:** Congratulations to the Carbon Yards HCO2 Mississippi project, dev ([LinkedIn page](https://www.linkedin.com/company/ecopartners-carbon/))
+- **2026-07-31:** We are proud to announce our Carbon Yards project has successfu ([LinkedIn page](https://www.linkedin.com/company/ecopartners-carbon/))
 
 </div>
 </div>

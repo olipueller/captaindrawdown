@@ -2,12 +2,12 @@
 title: "Ctrl-S"
 layout: "single"
 type: "directory"
-description: "Buys intellectual property, experimental data and engineering know-how from DAC startups that are in trouble or shutting down, then licenses that knowledge to organizations that can develop and deploy it; it does not remove CO2 itself."
+description: "Buys intellectual property and engineering data from struggling direct air capture startups and licenses it to other developers."
 url: "/directory/ctrl-s/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Ctrl-S: direct air capture services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
@@ -25,7 +25,7 @@ company_country: "United States"
 
 ## About
 
-CTRL-S (Climate Tech Rescue, License, & Scale) is an early-stage US platform founded by Jason Hochman, co-founder and former executive director of the Direct Air Capture Coalition. It aims to keep knowledge from failed direct air capture companies from being lost by archiving it and licensing it to other developers. It started with DAC and plans to cover other climate technologies later.
+CTRL-S (Climate Tech Rescue, License, & Scale) is a US platform founded by Jason Hochman, co-founder and former executive director of the Direct Air Capture Coalition. It buys intellectual property, experimental data and engineering know-how from direct air capture startups that are in difficulty or closing down. It then licenses that knowledge to other developers so it can still be used to build capture plants.
 
 
 

@@ -2,12 +2,12 @@
 title: "Gaia Refinery"
 layout: "single"
 type: "directory"
-description: "Hybrid Bio-DAC system that uses biogenic acetic acid (derived from processing biomass waste like wood chips and crop residues) to regenerate a liquid DAC sorbent at low energy, capturing CO2 from both the atmosphere and biogenic streams."
+description: "Develops a liquid direct air capture platform that releases CO2 with an ethanol-driven bio-electrochemical process and licenses it to partners."
 url: "/directory/gaia-refinery/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Gaia Refinery: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.gaiarefinery.com/"
 company_linkedin: "https://www.linkedin.com/company/gaia-refinery/"
 company_country: "Canada"
@@ -33,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-Gaia Refinery is a Halifax-based carbon removal startup founded in 2020 by Dr. Tammy Cai (CTO) and Genny Shaw (CEO). Its Bio-DAC plug-in technology combines liquid direct air capture with biomass conversion, using acetic acid produced from bio-industrial waste streams to regenerate the DAC sorbent, reducing energy demand versus conventional DAC. The company targets bio-industrial customers like pulp and paper, ethanol, and forestry for drop-in carbon removal integration.
+Gaia Refinery is a Canadian company, founded by Genny Shaw and Dr. Qinhong (Tammy) Cai, that is developing a liquid direct air capture platform. Air passes through a capture solution at ambient temperature. A bio-electrochemical process driven by ethanol, without combustion, then releases a concentrated CO2 stream for permanent underground storage and regenerates the solution. The company licenses the modular platform to partners such as fuel producers, bio-industrial operators and geological storage operators, who provide the site and the storage.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/gaia-refinery.png" alt="Homepage of Gaia Refinery" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

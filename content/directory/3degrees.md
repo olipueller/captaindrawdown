@@ -7,20 +7,21 @@ url: "/directory/3degrees/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "3Degrees: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://3degreesinc.com/"
 company_linkedin: "https://www.linkedin.com/company/3degrees/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-24</span> <span class="why">Rests on a public mention on 2026-10-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the sourcing and sale of durable carbon removal credits from other suppliers counts here. Its consulting, energy attribute certificates, renewable natural gas, clean fuel credits and other carbon credits are not durable removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-19</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-19 (&quot;Tackling hard-to-abate upstream emissions requires a new approach to value chain …&quot;).</span> <a href="https://www.linkedin.com/company/3degrees/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://3degreesinc.com/" target="_blank" rel="noopener">3degreesinc.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/3degrees/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering, Mineralization</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
@@ -34,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-3Degrees is a US climate consultancy and environmental commodities firm that helps companies set climate targets, measure emissions and buy energy attribute certificates, carbon credits, renewable thermal certificates and clean fuel credits, with market access in more than 100 countries according to its website. It also advises on renewable natural gas and power purchase agreements and runs an online marketplace called 3Degrees Meridian. Carbon removal is one of its service lines, and in August 2026 PayPal announced it was expanding its net zero strategy with a 3Degrees carbon removal portfolio. Four projects linked to the company are listed with the Climate Action Reserve.
+3Degrees is a US climate consultancy and environmental commodities firm that helps companies set climate targets, measure emissions and buy energy attribute certificates, carbon credits, renewable thermal certificates and clean fuel credits, with market access in more than 100 countries. It also advises on renewable natural gas and power purchase agreements and runs an online marketplace called 3Degrees Meridian. Carbon removal is one of its service lines, and in August 2026 PayPal and 3Degrees announced a partnership to direct corporate capital into a 3Degrees portfolio of high-durability carbon removal. Four projects linked to the company are listed with the Climate Action Reserve.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/3degrees.png" alt="Homepage of 3Degrees" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -68,10 +69,10 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-08-19:** 3Degrees: Tackling hard-to-abate upstream emissions requires a new approach to value chain ... ([source](https://www.linkedin.com/company/3degrees/#post-532adc5273d7))
-- **2026-08-04:** PayPal Expands Its Net Zero Strategy With 3Degrees' Carbon Removal Portfolio ([source](https://carboncredits.com/paypal-expands-its-net-zero-strategy-with-3degrees-carbon-removal-portfolio/))
+- **2026-08-19:** Tackling hard-to-abate upstream emissions requires a new approach to value chain ... ([LinkedIn page](https://www.linkedin.com/company/3degrees/))
 - **2026-08-04:** PayPal and 3Degrees Partner to Direct Corporate Capital Into High-Durability Carbon Removal ... ([source](https://biochartoday.com/news/paypal-and-3degrees-partner-to-direct-corporate-capital-into-high-durability-carbon-removal-projects/))
-- **2026-07-29:** 3Degrees: We're pleased to announce a new partnership with 3Degrees to provide biomethane to ... ([source](https://www.linkedin.com/company/3degrees/#post-e2cbdc51d0c7))
+- **2026-08-04:** PayPal Expands Its Net Zero Strategy With 3Degrees' Carbon Removal Portfolio ([source](https://carboncredits.com/paypal-expands-its-net-zero-strategy-with-3degrees-carbon-removal-portfolio/))
+- **2026-07-29:** We're pleased to announce a new partnership with 3Degrees to provide biomethane to ... ([LinkedIn page](https://www.linkedin.com/company/3degrees/))
 - **2026-06-25:** The biochar ecosystem (infographic) / Insights / 3Degrees ([source](https://3degreesinc.com/insights/biochar-ecosystem/))
 
 </div>

@@ -2,12 +2,12 @@
 title: "Carbon Unbound"
 layout: "single"
 type: "directory"
-description: "Conference and events organizer hosting annual carbon removal industry summits in Europe and the US, plus buyer workshops and showcase content."
+description: "Organises carbon removal industry summits in London and North America, with buyer workshops, matchmaking and a library of market reports."
 url: "/directory/carbon-unbound/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Unbound: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonunboundeurope.com/"
 company_country: "United Kingdom"
 ---
@@ -30,7 +30,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbon Unbound is a CDR-focused events organization that runs the Carbon Unbound Europe and Carbon Unbound USA summits, bringing together business leaders, investors, buyers and policymakers in the carbon removal industry. They also run Buyers' Workshop series and industry showcases. Their main business is convening the CDR ecosystem, not removing carbon themselves.
+Carbon Unbound is a UK-based organiser of conferences for the carbon removal industry, bringing together buyers, suppliers, investors and policymakers. It runs the Carbon Unbound Europe summit in London and Carbon Unbound North America, which merges its former East and West Coast events and holds its next edition in Vancouver on 23–24 March 2027. The summits include buyers' workshops, closed-door deal rooms and one-to-one matchmaking. The company also runs an online network with a library of reports, insights and webinars, including a Buyer Intelligence Report, and plans its next Europe summit in London for the fourth quarter of 2027.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-unbound.png" alt="Homepage of Carbon Unbound" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,10 +61,10 @@ Carbon Unbound is a CDR-focused events organization that runs the Carbon Unbound
 - **2026-10-19:** Pricing & Tickets // Carbon Unbound Europe 2026 ([source](https://www.carbonunbound.com/events/europe/pricing))
 - **2026-10-17:** Next week, Isometric is headed to Carbon Unbound Europe. On the main stage, Lukas May will join ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7516814285952446464/))
 - **2026-09-14:** Carbon Unbound Merges Its West Coast & East Coast Events Into One Flagship North American ... ([source](https://carbonherald.com/carbon-unbound-merges-its-west-coast-east-coast-events-into-one-flagship-north-american-summit/))
-- **2026-09-06:** Rewind.earth: We are excited to be attending Carbon Unbound East Coast in NYC next week! Meet ... ([source](https://www.linkedin.com/company/rewindearth/#post-89bfab280b61))
-- **2026-05-29:** Rainbow Standard: Our team was in New York for @(Carbon Unbound)(urn:li:organization:87408149). ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7466035628409819136/))
+- **2026-09-06:** We are excited to be attending Carbon Unbound East Coast in NYC next week! Meet Jessic (found in the feed of Rewind.earth) ([LinkedIn page](https://www.linkedin.com/company/rewindearth/))
+- **2026-05-16:** The Carbon Business Council team heads to New York next week for Carbon Unbound East Coast. We ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7461079211177365504/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-05-16:</strong> The Carbon Business Council team heads to New York next week for Carbon Unbound East Coast. We ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7461079211177365504/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-15:</strong> The most important questions in carbon markets are on the agenda at Carbon Unbound East Coast next ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7460984850229972992/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Isometric will be at Carbon Unbound East Coast. Here's where you can find the team. On ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7458506946460127232/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-05-15:</strong> The most important questions in carbon markets are on the agenda at Carbon Unbound East Coast next ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7460984850229972992/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Isometric will be at Carbon Unbound East Coast. Here's where you can find the team. On ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7458506946460127232/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

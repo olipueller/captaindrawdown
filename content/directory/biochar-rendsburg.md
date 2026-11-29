@@ -2,18 +2,18 @@
 title: "Biochar Rendsburg"
 layout: "single"
 type: "directory"
-description: "Runs a Carbo-FORCE pyrolysis plant fed with woodchips that makes biochar and heat/energy, on the AWR waste-management site in Borgstedt."
+description: "Makes biochar and energy from woodchips in a Carbo-FORCE pyrolysis plant on the AWR waste-management site in Borgstedt near Rendsburg."
 url: "/directory/biochar-rendsburg/"
 pathway: "Biochar"
-liveliness: "Suspect"
+liveliness: "Likely dead"
 seo_title: "Biochar Rendsburg: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://biochar-rd.de/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-01-24</span> <span class="why">Has a registry entry of 2026-01-24, but its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://biochar-rd.de/" target="_blank" rel="noopener">biochar-rd.de <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -27,7 +27,7 @@ company_country: "Germany"
 
 ## About
 
-Biochar Rendsburg GmbH (HRB 21733 KI, Kiel) was registered in May 2020 in Borgstedt near Rendsburg, Schleswig-Holstein. Its registered purpose is to build and run a Carbo-FORCE pyrolysis plant, generate energy, and make and sell biochar and biochar products. Biochar-Zero lists the plant at medium capacity (200–2,000 t). Icon-Carbon has sold some of its biochar.
+Biochar Rendsburg GmbH makes biochar in a Carbo-FORCE pyrolysis plant in Borgstedt near Rendsburg, Schleswig-Holstein, Germany. Founded in 2020, the company turns woodchips into biochar and energy on the AWR waste-management site. Icon-Carbon has sold part of its biochar.
 
 
 
@@ -35,6 +35,7 @@ Biochar Rendsburg GmbH (HRB 21733 KI, Kiel) was registered in May 2020 in Borgst
 
 ### The entry
 
+- **2026-11-29:** Status: Suspect → Likely dead. No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28)
 - **2026-11-28:** LinkedIn link removed: it led to the page of a biochar directory; the size class read from it is removed with it
 - **2026-11-28:** Method set to Biochar production ([source](https://biochar-rd.de/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))

@@ -14,7 +14,7 @@ company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-22</span> <span class="why">Rests on a public mention on 2026-11-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 (&quot;Remova Carbon Systems selected by Government of Canada to supply durable carbon removal …&quot;).</span> <a href="https://www.manilatimes.net/2026/11/19/tmt-newswire/globenewswire/remova-carbon-systems-selected-by-government-of-canada-to-supply-durable-carbon-removal-credits/2474363" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.remova.earth/" target="_blank" rel="noopener">remova.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/remova-carbon-systems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,10 +59,10 @@ Remova Carbon Systems Ltd. is a Calgary-based Canadian carbon dioxide removal de
 
 ### News that name the company
 
-- **2026-11-22:** Mangrove Systems: Big news for two of our Canadian carbon removers! Svante and Remova Carbon ... ([source](https://www.linkedin.com/company/mangrovesystems/#post-33a2ebaafaba))
+- **2026-11-22:** Big news for two of our Canadian carbon removers! Svante and Remova Carbon ... (found in the feed of Mangrove Systems) ([LinkedIn page](https://www.linkedin.com/company/mangrovesystems/))
 - **2026-11-19:** Remova Carbon Systems selected by Government of Canada to supply durable carbon removal credits / ... ([source](https://www.manilatimes.net/2026/11/19/tmt-newswire/globenewswire/remova-carbon-systems-selected-by-government-of-canada-to-supply-durable-carbon-removal-credits/2474363))
-- **2026-10-04:** Remova: Today we’re announcing that Frontier has raised an additional $915M for carbon removal ... ([source](https://www.linkedin.com/company/remova-carbon-systems/#post-e06a045ec830))
-- **2026-08-03:** Remova: We want to sincerely congratulate the team at Frontier for the hard work and foresight they’ ([source](https://www.linkedin.com/company/remova-carbon-systems/#post-98e9d1dfa5de))
+- **2026-08-03:** We want to sincerely congratulate the team at Frontier for the hard work and foresight they’ ([LinkedIn page](https://www.linkedin.com/company/remova-carbon-systems/))
+- **2026-07-27:** Today we’re announcing that Frontier has raised an additional $915M for carbon removal ... ([LinkedIn page](https://www.linkedin.com/company/remova-carbon-systems/))
 
 </div>
 </div>

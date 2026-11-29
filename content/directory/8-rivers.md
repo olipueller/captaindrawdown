@@ -5,9 +5,9 @@ type: "directory"
 description: "8 Rivers develops Calcite, a calcium-looping direct air capture technology, alongside fossil power and hydrogen processes with carbon capture."
 url: "/directory/8-rivers/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "8 Rivers: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://8rivers.com/"
 company_linkedin: "https://www.linkedin.com/company/8-rivers-capital/"
 company_country: "United States"
@@ -17,7 +17,7 @@ aliases: ["/directory/8-riverscalcite/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Calcite direct air capture technology counts as carbon removal here. The Allam-Fetvedt Cycle and 8RH2 hydrogen process capture and store fossil CO2 and are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-20</span> <span class="why">Rests on a public mention on 2026-08-20.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://8rivers.com/" target="_blank" rel="noopener">8rivers.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/8-rivers-capital/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -51,6 +51,7 @@ aliases: ["/directory/8-riverscalcite/"]
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Name changed from "8 Rivers/Calcite" to "8 Rivers"
 - **2026-11-28:** Method set to Mineral looping ([source](https://8rivers.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -64,7 +65,7 @@ aliases: ["/directory/8-riverscalcite/"]
 
 ### News that name the company
 
-- **2026-08-20:** 8 Rivers/Calcite: Today, 8 Rivers is proud to announce Rolling Cedar. In joint development ... ([source](https://www.linkedin.com/company/8-rivers-capital/#post-53dc8138f308))
+- **2026-08-20:** Today, 8 Rivers is proud to announce Rolling Cedar. In joint development wit ([LinkedIn page](https://www.linkedin.com/company/8-rivers-capital/))
 
 </div>
 </div>

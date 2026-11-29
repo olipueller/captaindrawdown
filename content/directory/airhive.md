@@ -2,19 +2,21 @@
 title: "Airhive"
 layout: "single"
 type: "directory"
-description: "Fluidised-bed DAC using a mineral sorbent and an electric calciner with proprietary heat recovery to lower capture costs."
+description: "Captures CO2 from the air with fluidised beds, a mineral sorbent and an electric calciner, and sells removal credits and CO2 for industrial use."
 url: "/directory/airhive/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Airhive: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.airhive.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonnet-limited/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-21</span> <span class="why">Rests on a post dated 2026-10-21 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 that is stored permanently and sold as removal credits counts as carbon removal. CO2 supplied for drink carbonation or as aviation fuel feedstock is released again and does not count.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-21</span> <span class="why">Rests on a post dated 2026-10-21 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.airhive.earth/" target="_blank" rel="noopener">airhive.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonnet-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "United Kingdom"
   <tr><th>Method</th><td>Mineral looping</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Mineral looping.</strong> Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energy-efficient and rapidly scalable technology to capture carbon from the atmosphere. The company is now capturing CO2 from the atmosphere with its system in Alberta, Canada, using a novel DAC method based on fluidised beds combined with heat recovery to dramatically lower costs. Commercial pilots include a 1,000 t/y unit being integrated with a Coca-Cola Europacific Partners bottling plant.
+Airhive is a UK direct air capture company that binds CO2 from the air on a rock-derived mineral sorbent in fluidised beds and releases it in an electric calciner with heat recovery. It runs a 60-tonne pilot plant, Project Tenet, in Teesside and operated a 1,000-tonne demonstration plant at the Deep Sky Alpha site in Alberta, Canada, in 2024 and 2025. It sells removal credits certified by Isometric, sells captured CO2 for beverage carbonation and sustainable aviation fuel feedstock, licenses its systems, and acquired the Dutch DAC company Carbyon in July 2026. It plans a 1,000 t/y unit at a Coca-Cola Europacific Partners bottling plant for 2027-2028, a 10,000-tonne plant of its own in Alberta for 2028, and co-develops the UnionDAC plant in Teesside with Progressive Energy and Mission Zero Technologies for 2030.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/airhive.png" alt="Homepage of Airhive" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,13 +59,13 @@ Airhive, founded in 2022, is a UK-based DAC company developing a low-cost, energ
 
 ### News that name the company
 
-- **2026-10-11:** Airhive: Read all about it! We're working with Australian Carbon Vault to develop a multi-purpose ... ([source](https://www.linkedin.com/company/carbonnet-limited/#post-0ce409cee57f))
-- **2026-10-01:** Carbyon: Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European ... ([source](https://www.linkedin.com/company/carbyon/#post-2c042cfc38ac))
+- **2026-10-11:** Read all about it! We're working with Australian Carbon Vault to develop a multi-purpose ... ([LinkedIn page](https://www.linkedin.com/company/carbonnet-limited/))
 - **2026-09-07:** Airhive And ACV To Build Australia’s First DACCS Hub With Over $7M Govt Funding ([source](https://carbonherald.com/airhive-and-acv-to-build-australias-first-daccs-hub-with-over-7m-govt-funding/))
-- **2026-09-05:** Airhive: We’re joining Progressive Energy and Mission Zero Technologies to form UnionDAC - a ... ([source](https://www.linkedin.com/company/carbonnet-limited/#post-d2dee555d4ee))
-- **2026-08-29:** Airhive: It’s great to see UnionDAC get off the ground! Our three-company consortium is a new ... ([source](https://www.linkedin.com/company/carbonnet-limited/#post-2face63614e3))
+- **2026-08-29:** It’s great to see UnionDAC get off the ground! Our three-company consortium is a new mode ([LinkedIn page](https://www.linkedin.com/company/carbonnet-limited/))
+- **2026-08-27:** Mission Zero, Airhive And Progressive Energy Partner On Major UK DAC Proj (found in the feed of Mission Zero Technologies) ([LinkedIn page](https://www.linkedin.com/company/mission-zero/))
+- **2026-08-21:** Following our acquisition of Carbyon (blog link in comments), we were excited to bring ... ([LinkedIn page](https://www.linkedin.com/company/carbonnet-limited/))
 
-<details class="cd-older-news"><summary>Older news (7)</summary><ul><li><strong>2026-08-29:</strong> Airhive: Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been ... (<a href="https://www.linkedin.com/company/carbonnet-limited/#post-ac68b7f0ced4" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-27:</strong> Mission Zero Technologies: Mission Zero, Airhive And Progressive Energy Partner On Major UK DAC ... (<a href="https://www.linkedin.com/company/mission-zero/#post-a791c567416b" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-21:</strong> Airhive: Following our acquisition of Carbyon (blog link in comments), we were excited to bring ... (<a href="https://www.linkedin.com/company/carbonnet-limited/#post-4ca21ef4abf7" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-15:</strong> Airhive acquires Carbyon, creating a European leader in low-cost direct air capture technology ... (<a href="https://www.carbyon.com/news/airhive-acquires-carbyon" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-15:</strong> London's Airhive acquires Dutch carbon capture competitor Carbyon (<a href="https://ioplus.nl/en/posts/londons-airhive-acquires-dutch-carbon-capture-competitor-carbyon" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-14:</strong> Airhive Acquires Carbyon to Forge European Direct Air Capture Powerhouse (<a href="https://carbonherald.com/airhive-acquires-carbyon-to-forge-european-direct-air-capture-powerhouse/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-11:</strong> Mission Zero, Airhive, Progressive Energy To Build World-Class DAC Plant In The UK (<a href="https://carbonherald.com/mission-zero-airhive-progressive-energy-to-build-world-class-dac-plant-in-the-uk/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (7)</summary><ul><li><strong>2026-07-24:</strong> Welcome to the Airhive team, Carbyon ! Building DAC at commercial scale has never been ... (<a href="https://www.linkedin.com/company/carbonnet-limited/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-24:</strong> We’re joining Progressive Energy and Mission Zero Technologies to form UnionDAC - a ... (<a href="https://www.linkedin.com/company/carbonnet-limited/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> Today marks a significant step for Carbyon: Airhive has acquired Carbyon. Two European ... (found in the feed of Carbyon) (<a href="https://www.linkedin.com/company/carbyon/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-15:</strong> London's Airhive acquires Dutch carbon capture competitor Carbyon (<a href="https://ioplus.nl/en/posts/londons-airhive-acquires-dutch-carbon-capture-competitor-carbyon" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-15:</strong> Airhive acquires Carbyon, creating a European leader in low-cost direct air capture technology ... (<a href="https://www.carbyon.com/news/airhive-acquires-carbyon" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-14:</strong> Airhive Acquires Carbyon to Forge European Direct Air Capture Powerhouse (<a href="https://carbonherald.com/airhive-acquires-carbyon-to-forge-european-direct-air-capture-powerhouse/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-11:</strong> Mission Zero, Airhive, Progressive Energy To Build World-Class DAC Plant In The UK (<a href="https://carbonherald.com/mission-zero-airhive-progressive-energy-to-build-world-class-dac-plant-in-the-uk/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

@@ -2,19 +2,19 @@
 title: "Enable Earth"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes corn crop residues (stalks, leaves, cobs) from local farmers into biochar that is blended with compost and distributed locally."
+description: "Runs a pyrolysis plant in Chiang Rai, Thailand that turns corn residues into biochar for carbon removal and helps others develop biochar projects."
 url: "/directory/enable-earth/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Enable Earth: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://enableearth.eco/"
 company_linkedin: "https://www.linkedin.com/company/enable-earth/"
 company_country: "Thailand"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-07 (&quot;New Post: Enable Earth Establishes Industrial Biochar Operations in Thailand to Transform …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/enable-earth/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://enableearth.eco/" target="_blank" rel="noopener">enableearth.eco <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/enable-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Thailand"
 
 ## About
 
-Enable Earth is a biochar project developer based in Wiang Pa Pao District, Chiang Rai Province, Thailand. It converts corn crop residues — otherwise openly burned and contributing to PM2.5 pollution — into biochar via pyrolysis, mixes it with compost, and distributes it to local farmers. The project has passed Puro.earth's Preliminary Assessment and is listed as a future supplier.
+Enable Earth is a biochar developer in northern Thailand that turns crop residues into biochar by pyrolysis. Its first plant, in Wiang Pa Pao District, Chiang Rai, has run since February 2026 on corn residues that would otherwise be burned in the open, and is designed to sequester about 1,300 tonnes of CO2e per year. The company has a biochar project with the Isometric registry. It also helps other organisations plan and certify biochar projects and supplies biochar for farming, land restoration and construction materials.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/enable-earth.png" alt="Homepage of Enable Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -64,10 +64,10 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-07:** Enable Earth: New Post: Enable Earth Establishes Industrial Biochar Operations in Thailand to ... ([source](https://www.linkedin.com/company/enable-earth/#post-45dd63ec268c))
-- **2026-09-07:** Enable Earth: 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth ... ([source](https://www.linkedin.com/company/enable-earth/#post-6867f5fe40ad))
+- **2026-09-07:** New Post: Enable Earth Establishes Industrial Biochar Operations in Thailand to Transf ([LinkedIn page](https://www.linkedin.com/company/enable-earth/))
+- **2026-08-23:** 80 tonnes of corn stalks that did not have to end in open burning. Enable Earth work ([LinkedIn page](https://www.linkedin.com/company/enable-earth/))
 - **2026-08-17:** Enable Earth Establishes Industrial Biochar Operations in Thailand to Transform Agricultural Waste ... ([source](https://biochartoday.com/news/enable-earth-establishes-industrial-biochar-operations-in-thailand-to-transform-agricultural-waste-into-verifiable-carbon-removal/))
-- **2026-08-01:** Enable Earth: Scaling climate solutions starts with proving they work in the field. One of the ... ([source](https://www.linkedin.com/company/enable-earth/#post-5af9cea037ed))
+- **2026-08-01:** Scaling climate solutions starts with proving they work in the field. One of the ways ([LinkedIn page](https://www.linkedin.com/company/enable-earth/))
 
 </div>
 </div>

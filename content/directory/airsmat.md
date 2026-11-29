@@ -14,7 +14,7 @@ company_country: "Nigeria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23 (&quot;VP Capital Invests In Nigeria-Based Biochar Carbon Removal By AirSmat&quot;).</span> <a href="https://carbonherald.com/vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://airsmat.com" target="_blank" rel="noopener">airsmat.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airsmat/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,10 +59,10 @@ AirSmat is a Lagos-based climate-tech company that produces biochar from agricul
 
 ### News that name the company
 
-- **2026-11-26:** AIRSMAT: Agriculture can be part of the climate solution. Through BROWNTM, we're connecting ... ([source](https://www.linkedin.com/company/airsmat/#post-7816354c0add))
-- **2026-11-23:** AirSmat Secures Carbon Removal Purchase Agreement from VP Capital to Scale Biochar Fertilizer ... ([source](https://biochartoday.com/news/airsmat-secures-carbon-removal-purchase-agreement-from-vp-capital-to-scale-biochar-fertilizer-production-in-nigeria/))
-- **2026-11-23:** How Nigerian Biochar Startup AirSmat Turns Farm Waste Into Carbon Removal / Impactful ... ([source](https://impactful.ninja/how-nigerian-biochar-startup-airsmat-turns-farm-waste-carbon-removal/))
+- **2026-11-26:** Agriculture can be part of the climate solution. Through BROWNTM, we're connecting ... ([LinkedIn page](https://www.linkedin.com/company/airsmat/))
 - **2026-11-23:** VP Capital Invests In Nigeria-Based Biochar Carbon Removal By AirSmat ([source](https://carbonherald.com/vp-capital-invests-in-nigeria-based-biochar-carbon-removal-by-airsmat/))
+- **2026-11-23:** How Nigerian Biochar Startup AirSmat Turns Farm Waste Into Carbon Removal / Impactful ... ([source](https://impactful.ninja/how-nigerian-biochar-startup-airsmat-turns-farm-waste-carbon-removal/))
+- **2026-11-23:** AirSmat Secures Carbon Removal Purchase Agreement from VP Capital to Scale Biochar Fertilizer ... ([source](https://biochartoday.com/news/airsmat-secures-carbon-removal-purchase-agreement-from-vp-capital-to-scale-biochar-fertilizer-production-in-nigeria/))
 - **2026-11-21:** Deal reported between VP Capital and AirSmat Limited ([source](https://brandmirrorng.com/2026/11/20/airsmat-secures-landmark-international-biochar-carbon-removal-credit-purchase-from-vp-capital))
 
 </div>

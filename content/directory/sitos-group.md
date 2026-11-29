@@ -2,12 +2,12 @@
 title: "Sitos Group"
 layout: "single"
 type: "directory"
-description: "Slow-pyrolysis biochar production using agricultural residues (almond shells, vineyard waste) for soil application and CDR credits."
+description: "Sitos Group makes biochar from almond shells and other farm residues by slow pyrolysis in California and sells the char and carbon removal credits."
 url: "/directory/sitos-group/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Sitos Group: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.sitos.earth/"
 company_linkedin: "https://www.linkedin.com/company/sitos-group/"
 company_country: "United States"
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Sitos Group is a California-based biochar producer that uses slow pyrolysis to convert agricultural and municipal organic waste (almond shells, vineyard residues) into durable biochar for soil amendment and carbon dioxide removal. After running a pilot facility at ReGen Monterey from 2023-2025, the company is building a $9M commercial slow-pyrolysis plant in Delano, CA in partnership with Treehouse California Almonds, targeted for operation by end of 2025.
+Sitos Group is a California company that makes biochar by slow pyrolysis of agricultural by-products such as almond shells, along with wood and other biomass, and sells the biochar as a soil amendment together with carbon removal credits. After a pilot facility at ReGen Monterey, it built a commercial slow-pyrolysis plant in Delano, California, in partnership with Treehouse California Almonds, and the plant converts almond shells into biochar. The company has a biochar project registered with Isometric.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sitos-group.png" alt="Homepage of Sitos Group" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -66,11 +66,10 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-19:** Sitos Group: A major milestone for the Sitos–Treehouse biochar project! The Sitos–Treehouse ... ([source](https://www.linkedin.com/company/sitos-group/#post-05d668f9f921))
+- **2026-11-19:** A major milestone for the Sitos–Treehouse biochar project! The Sitos–Treehouse ... ([LinkedIn page](https://www.linkedin.com/company/sitos-group/))
 - **2026-10-20:** Treehouse California Almonds Partners with Sitos Group to Launch State-of-the-Art Slow Pyrolysis ... ([source](https://perishablenews.com/produce/treehouse-california-almonds-partners-with-sitos-group-to-launch-state-of-the-art-slow-pyrolysis-biochar-facility/))
-- **2026-10-19:** Sitos Group: Almond shells are being converted into biochar at a new commercial facility in ... ([source](https://www.linkedin.com/company/sitos-group/#post-758e6a72039c))
-- **2026-09-05:** US Biochar Coalition (USBC): Commercial-scale biochar production at Sitos Group is almost here! ([source](https://www.linkedin.com/company/u-s-biochar-coalition/#post-df68429b7d0f))
-- **2026-08-21:** Sitos Group: Commercial-scale biochar production at Sitos Group is almost here! After more ... ([source](https://www.linkedin.com/company/sitos-group/#post-df68429b7d0f))
+- **2026-10-19:** Almond shells are being converted into biochar at a new commercial facility in Delano, ([LinkedIn page](https://www.linkedin.com/company/sitos-group/))
+- **2026-08-21:** Commercial-scale biochar production at Sitos Group is almost here! After more than ([LinkedIn page](https://www.linkedin.com/company/sitos-group/))
 
 </div>
 </div>

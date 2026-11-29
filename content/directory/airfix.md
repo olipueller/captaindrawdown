@@ -2,19 +2,19 @@
 title: "Airfix"
 layout: "single"
 type: "directory"
-description: "Airfix develops and finances BECCS/BiCRS projects, structuring biogenic CO2 capture, transport and offshore geological storage along the full value chain."
+description: "Airfix develops, finances and advises BECCS projects in Europe and sells the resulting carbon removal certificates."
 url: "/directory/airfix/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Airfix: BECCS division, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.airfixcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/airfixcarbon/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-05</span> <span class="why">Rests on a public mention on 2026-09-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-05</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-05 (&quot;🏁 Switzerland&#x27;s first commercial BECCS chain hits operation! 🇨🇭 Switzerland’s Climate and …&quot;).</span> <a href="https://www.linkedin.com/company/airfixcarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.airfixcarbon.com/" target="_blank" rel="noopener">airfixcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airfixcarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Switzerland"
 
 ## About
 
-Airfix is a Swiss subsidiary of climate consultancy South Pole, backed by the Migros Pioneer Fund, dedicated to scaling the European BECCS/BiCRS market. Its flagship project with CO2 Energie AG near Zurich will capture biogenic CO2 from a biogas plant and ship it to INEOS's Greensand storage site in Denmark, expected operational in Q2 2026.
+Airfix is a Zurich-based subsidiary of South Pole, supported by the Migros Pioneer Fund, that develops and finances bioenergy with carbon capture and storage (BECCS) projects in Europe. It advises biogenic CO2 emitters on capture, transport, storage, certification and sales, and sells certified BECCS removal certificates to buyers. Its project with CO2 Energie AG near Zurich captures biogenic CO2 from a biogas plant for storage at the Greensand site in Denmark, and the chain went into commercial operation in 2026. E.ON and CKW have used its advisory services, and it runs the Carbon Rhine Route (CO2RR) project.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/airfix.png" alt="Homepage of Airfix" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -56,13 +56,10 @@ Airfix is a Swiss subsidiary of climate consultancy South Pole, backed by the Mi
 
 ### News that name the company
 
-- **2026-09-05:** Regionalwerke AG Baden: Switzerland’s BECCS industry has officially gone commercial. Airfix ... ([source](https://www.linkedin.com/company/regionalwerke-ag-baden/#post-74f636e824fe))
-- **2026-09-05:** Airfix: Switzerland's first commercial BECCS chain hits operation! Switzerland’s Climate and ... ([source](https://www.linkedin.com/company/airfixcarbon/#post-0bf4c9b0cd1d))
-- **2026-08-29:** Airfix: Ein entscheidender Meilenstein für unser BECCS-Projekt: Die gesamte Prozesskette ... ([source](https://www.linkedin.com/company/airfixcarbon/#post-56fde9ec2186))
-- **2026-08-29:** Airfix: Während sich die Schweiz weiterhin auf Effizienzsteigerung, den Ausbau erneuerbarer ... ([source](https://www.linkedin.com/company/airfixcarbon/#post-f90888ae1bc6))
-- **2026-07-31:** Airfix: On Monday, Airfix participated in the CCUS Stakeholder Dialogue in Sion, hosted by EPFL . ... ([source](https://www.linkedin.com/company/airfixcarbon/#post-c4f39ea48e69))
-
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-24:</strong> Airfix: Another step forward in cross-border BECCS On Tuesday, Airfix visited the Greensand ... (<a href="https://www.linkedin.com/company/airfixcarbon/#post-0f96af7d54c8" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-24:</strong> Airfix: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des projets ... (<a href="https://www.linkedin.com/company/airfixcarbon/#post-2455e62043c8" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-09-05:** Switzerland's first commercial BECCS chain hits operation! Switzerland’s Climate and ... ([LinkedIn page](https://www.linkedin.com/company/airfixcarbon/))
+- **2026-09-05:** Switzerland’s BECCS industry has officially gone commercial. Airfix , (found in the feed of Regionalwerke AG Baden) ([LinkedIn page](https://www.linkedin.com/company/regionalwerke-ag-baden/))
+- **2026-07-31:** On Monday, Airfix participated in the CCUS Stakeholder Dialogue in Sion, hosted by EPFL . ... ([LinkedIn page](https://www.linkedin.com/company/airfixcarbon/))
+- **2026-07-24:** Another step forward in cross-border BECCS On Tuesday, Airfix visited the Greensand ... ([LinkedIn page](https://www.linkedin.com/company/airfixcarbon/))
 
 </div>
 </div>

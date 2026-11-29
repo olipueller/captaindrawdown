@@ -15,7 +15,7 @@ aliases: ["/directory/carboncapture-inc/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-11</span> <span class="why">Rests on a registry entry of 2026-03-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-11</span> <span class="why">Rests on dated evidence of 2026-03-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carboncapture.com/" target="_blank" rel="noopener">carboncapture.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-capture-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ aliases: ["/directory/carboncapture-inc/"]
 
 ## About
 
-CarbonCapture Inc. is a Los Angeles-based direct air capture technology company developing modular solid-sorbent DAC systems. After pausing its U.S. Project Bison in Wyoming and losing DOE DAC Hub funding in October 2025, it redirected focus to Canada via its subsidiary True North Carbon, achieving "First Capture" at Project Tamarack at Deep Sky Alpha in Innisfail, Alberta on October 22, 2025 — designed to remove up to 2,000 tonnes CO2/year.
+CarbonCapture Inc. is a Los Angeles-based direct air capture technology company developing modular solid-sorbent DAC systems. After pausing its U.S. Project Bison in Wyoming and losing DOE DAC Hub funding in October 2025, it redirected focus to Canada via its subsidiary True North Carbon, achieving "First Capture" at Project Tamarack at Deep Sky Alpha in Innisfail, Alberta on October 22, 2025, designed to remove up to 2,000 tonnes CO2/year.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carboncapture.png" alt="Homepage of CarbonCapture" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

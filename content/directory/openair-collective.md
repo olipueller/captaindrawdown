@@ -2,12 +2,12 @@
 title: "OpenAir Collective"
 layout: "single"
 type: "directory"
-description: "Volunteer nonprofit network running CDR policy advocacy, student innovation competitions, educational webinars, and the CDR.ai LLM knowledge platform — not a physical CO2 remover."
+description: "Volunteer network that runs carbon removal policy campaigns, webinars, a student challenge and the CDRai knowledge model through member-led projects."
 url: "/directory/openair-collective/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "OpenAir Collective: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://openaircollective.cc/"
 company_linkedin: "https://www.linkedin.com/company/openair-collective/"
 company_country: "United States"
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-OpenAir Collective is a distributed global volunteer network advancing carbon dioxide removal through collaborative R&D, citizen science, policy advocacy, and educational initiatives. They run the annual Carbon Removal Challenge (a global student CDR competition), monthly "This is CDR" webinars, and the CDR.ai knowledge platform. They are a CDR ecosystem/advocacy organization, not a physical removal supplier.
+OpenAir Collective is a volunteer-led global network that advances carbon removal through projects proposed and run by its members, covering research and development, citizen science, policy advocacy and business development. Its policy work includes a proposed Luxembourg Negative Emissions Tariff and campaigns for carbon removal bills in Massachusetts, California and New York. It hosts the weekly This Is CDR webinar series, organised a 2023 Carbon Removal Challenge for students, and curates CDRai, a large language model for carbon dioxide removal. Member projects also include Epiphyte, an open-source miniature direct air capture machine, and the Carbon Gardener citizen science initiative.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/openair-collective.png" alt="Homepage of OpenAir Collective" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

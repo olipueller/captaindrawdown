@@ -2,19 +2,19 @@
 title: "Offstream"
 layout: "single"
 type: "directory"
-description: "Software + services platform providing LCAs, dMRV, and certification workflow tooling for biochar and other CDR project developers across registries (Puro.earth, Isometric, Verra) and U.S. tax credit (45Q) compliance."
+description: "Offstream provides software and expert support for life-cycle assessment, credit certification and dMRV to carbon removal project developers."
 url: "/directory/offstream/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Offstream: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.useoffstream.com/"
 company_linkedin: "https://www.linkedin.com/company/useoffstream/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a public mention on 2026-11-27.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-26 (&quot;Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal …&quot;).</span> <a href="https://www.linkedin.com/company/useoffstream/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.useoffstream.com/" target="_blank" rel="noopener">useoffstream.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/useoffstream/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Offstream is a U.S.-based software and services platform that helps carbon removal project developers — primarily in biochar — manage carbon credit certification, life-cycle assessments, dMRV, and regulatory compliance across standards like Puro.earth and Isometric. Founded in 2023 by Varsha Ramesh Walsh and Zach Janicki, the company is registry-agnostic and explicitly avoids brokering, positioning itself as compliance infrastructure for the CDR market. It does not physically remove CO2 itself.
+Offstream is a U.S. software and services company that helps carbon removal project developers design, certify and monitor their projects. Its platform combines life-cycle assessment modelling, preparation of project documents and registry submissions, and digital monitoring, reporting and verification (dMRV). It supports voluntary market standards as well as U.S. tax credit rules such as 45Q and 45Z. It serves developers in biochar, BiCRS, BECCS and direct air capture, and counts Ground Up and CarbonZero.ECO among its clients.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/offstream.png" alt="Homepage of Offstream" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -67,8 +67,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-27:** Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal ... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
-- **2026-08-29:** Offstream: If you're building a carbon removal project, this is the most useful 5-minute read ... ([source](https://www.linkedin.com/company/useoffstream/#post-7b7bbc606008))
+- **2026-10-26:** Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal cred ([LinkedIn page](https://www.linkedin.com/company/useoffstream/))
+- **2026-08-29:** If you're building a carbon removal project, this is the most useful 5-minute read we've ([LinkedIn page](https://www.linkedin.com/company/useoffstream/))
 
 </div>
 </div>

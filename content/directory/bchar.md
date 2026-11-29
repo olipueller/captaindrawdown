@@ -5,16 +5,16 @@ type: "directory"
 description: "Develops turn-key, automated industrial-scale pyrolysis systems with integrated MRV software that convert agricultural waste (e.g. coconut husks) into biochar for carbon removal."
 url: "/directory/bchar/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "BCHAR: biochar equipment and inputs, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bchar.earth/"
 company_linkedin: "https://www.linkedin.com/company/bchar/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-03</span> <span class="why">Rests on a registry entry of 2026-03-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://bchar.earth/" target="_blank" rel="noopener">bchar.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bchar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -44,6 +44,7 @@ BCHAR AG was founded in 2023 and is headquartered in Zürich, Switzerland. The c
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28:** Method set to Pyrolysis equipment ([source](https://bchar.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))

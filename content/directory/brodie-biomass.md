@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a public mention on 2026-11-04.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-04 (&quot;#Woodtek has just completed a major upgrade to Bibi, our C1000 pyrolysis unit. First, a …&quot;).</span> <a href="https://www.linkedin.com/company/brodiebiomass/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.brodiebiomass.co.uk/" target="_blank" rel="noopener">brodiebiomass.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/brodiebiomass/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,10 +60,10 @@ Brodie Biomass is a biochar production arm of Brodie Farms, a family-owned Surre
 
 ### News that name the company
 
-- **2026-11-04:** Brodie Biomass: #Woodtek has just completed a major upgrade to Bibi, our C1000 pyrolysis unit. ... ([source](https://www.linkedin.com/company/brodiebiomass/#post-348e5b37b061))
-- **2026-10-05:** Brodie Biomass: We are delighted to confirm that our European Biochar Certificate (EBC) ... ([source](https://www.linkedin.com/company/brodiebiomass/#post-afb99000a5ce))
-- **2026-08-30:** Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility ... ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
-- **2026-08-29:** Brodie Biomass: Like many others, we are sure, it has been an incredibly busy few months and there ... ([source](https://www.linkedin.com/company/brodiebiomass/#post-fbb821afd66f))
+- **2026-11-04:** #Woodtek has just completed a major upgrade to Bibi, our C1000 pyrolysis unit. First ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
+- **2026-10-05:** We are delighted to confirm that our European Biochar Certificate (EBC) certificatio ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
+- **2026-08-30:** Proud to have supported Brodie Biomass along this journey, from early feasibility assessm (found in the feed of Accend AS) ([LinkedIn page](https://www.linkedin.com/company/accend-conusulting/))
+- **2026-08-29:** Like many others, we are sure, it has been an incredibly busy few months and there i ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
 - **2026-06-29:** I'm not 100% sure. I suspect Brodie Biomass (who operate the same technology) produces more ... ([source](https://bsky.app/profile/danwrench.bsky.social/post/3mpg36pwxuc22))
 
 </div>

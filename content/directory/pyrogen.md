@@ -2,12 +2,12 @@
 title: "Pyrogen"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes invasive/waste biomass into biochar and blends it into patented concrete mix designs for construction products, permanently sequestering carbon in the built environment."
+description: "Makes concrete blocks, hollow pots and pavers with biochar in Nairobi, storing the carbon in buildings for their lifetime."
 url: "/directory/pyrogen/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Pyrogen: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.pyrogen.energy/"
 company_linkedin: "https://www.linkedin.com/company/pyrogen-energy/"
 company_country: "Kenya"
@@ -20,7 +20,6 @@ company_country: "Kenya"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar in materials</td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Kenya"
 
 ## About
 
-Pyrogen is a Kenya-based biochar-concrete carbon removal startup founded in 2022 and headquartered in Gilgil. It produces biochar from invasive and waste biomass and incorporates it into patented low-carbon concrete mix designs for construction products, and is developing a commercial pilot plant in Baringo County targeting ~3,000 tonnes CO2 sequestration per year at full capacity.
+Pyrogen makes biochar-enhanced concrete hollow blocks, hollow pots and cabro pavers at its facility in Nairobi's Industrial Area, Kenya, which opened in 2025. It blends biochar made from waste and residual biomass into concrete mix designs and holds a Kenyan utility model (KE/U/2024/2668) for biochar as a concrete admixture. Its carbon removal is registered under the Rainbow Standard. It works with Habitat for Humanity and CGAP (World Bank) on structural-grade biochar concrete for affordable housing and takes part in a green mortgage programme with HFC and Habitat for Humanity Kenya.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pyrogen.png" alt="Homepage of Pyrogen" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -5,9 +5,9 @@ type: "directory"
 description: "Erguvan runs ECM Terminal, a trading platform for carbon credits and renewable energy certificates, and Azalt, a sustainability reporting tool."
 url: "/directory/erguvan/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Erguvan: carbon removal services across pathways, Turkey | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.erguvan.co/"
 company_linkedin: "https://www.linkedin.com/company/erguvan/"
 company_country: "Turkey"
@@ -17,7 +17,7 @@ aliases: ["/directory/ecm-environmental-commodities-marketplace/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the brokering of durable carbon removal credits, such as Puro.earth credits, relates to carbon removal. Trading in avoidance credits, renewable energy certificates and emission allowances, and the Azalt reporting software, are not carbon removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-21</span> <span class="why">Rests on a public mention on 2026-08-21.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.erguvan.co/" target="_blank" rel="noopener">erguvan.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/erguvan/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -50,6 +50,7 @@ Erguvan is a Turkey-based software company that builds infrastructure for enviro
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Name changed from "ECM / Environmental Commodities Marketplace" to "Erguvan"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.erguvan.co/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
@@ -65,7 +66,7 @@ Erguvan is a Turkey-based software company that builds infrastructure for enviro
 
 ### News that name the company
 
-- **2026-08-21:** ECM / Environmental Commodities Marketplace: EUA dropped to EUR 66.65 on March 20, an 11-month ... ([source](https://www.linkedin.com/company/erguvan/#post-783e7a863991))
+- **2026-08-21:** EUA dropped to EUR 66.65 on March 20, an 11-month low ([LinkedIn page](https://www.linkedin.com/company/erguvan/))
 
 </div>
 </div>

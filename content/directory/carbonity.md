@@ -5,16 +5,16 @@ type: "directory"
 description: "Joint venture that turns sawmill residues into EBC-certified biochar at a plant in Port-Cartier, Québec, and sells carbon removal credits."
 url: "/directory/carbonity/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbonity: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonity.ca/"
 company_linkedin: "https://www.linkedin.com/company/carbonity/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-12</span> <span class="why">Rests on a public mention on 2026-10-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbonity.ca/" target="_blank" rel="noopener">carbonity.ca <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonity/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-Carbonity (Carbonité) is a joint venture of Airex Energy, Groupe Rémabec and SUEZ that runs a biochar plant in Port-Cartier, Québec. It is the largest biochar plant in North America, according to its website. The plant turns residues from the neighbouring sawmill into biochar with Airex Energy's CarbonFX pyrolysis technology and is to reach 30,000 tonnes of biochar per year. The biochar is certified to the EBC standard and sold for agriculture and urban uses, and the company sells certified carbon credits on the voluntary market, with Microsoft named as a buyer of 36,000 credits.
+Carbonity (Carbonité) is a joint venture of Airex Energy, Groupe Rémabec and SUEZ that runs a biochar plant in Port-Cartier, Québec. The plant turns residues from the neighbouring sawmill into biochar with Airex Energy's CarbonFX pyrolysis technology. The biochar is certified to the EBC standard and sold for agriculture, horticulture and urban uses. The company sells certified carbon credits on the voluntary market, with Microsoft named as a buyer of 36,000 credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonity.png" alt="Homepage of Carbonity" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,6 +45,7 @@ Carbonity (Carbonité) is a joint venture of Airex Energy, Groupe Rémabec and S
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://carbonity.ca/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://airex-energy.com/inauguration-of-carbonity-canadas-largest-biochar-plant-a-concrete-solution-for-soil-regeneration-and-carbon-sequestration/))

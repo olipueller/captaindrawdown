@@ -2,12 +2,12 @@
 title: "Robinson Carbon"
 layout: "single"
 type: "directory"
-description: "Industrial pyrolysis of wood residues into biochar at a planned facility at England Airpark, Alexandria, Louisiana."
+description: "Makes biochar from wood residues by pyrolysis as the carbon products arm of Louisiana's Robinson Lumber Company."
 url: "/directory/robinson-carbon/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Robinson Carbon: biochar division, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_linkedin: "https://www.linkedin.com/company/robinsoncarbon/"
 company_country: "United States"
 ---
@@ -29,7 +29,7 @@ company_country: "United States"
 
 ## About
 
-Robinson Carbon is an industrial biochar maker based in New Orleans. It is the carbon products arm of Robinson Lumber Company, a family-owned wood products business founded in 1893. It announced a $16.3M biochar manufacturing facility in Rapides Parish, Louisiana, which is expected to create 42 jobs.
+Robinson Carbon is a biochar maker based in New Orleans, Louisiana, that turns wood residues into biochar by pyrolysis. It is the carbon products arm of Robinson Lumber Company, a family-owned wood products business founded in 1893.
 
 
 

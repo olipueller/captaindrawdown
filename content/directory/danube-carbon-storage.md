@@ -2,19 +2,19 @@
 title: "Danube Carbon Storage"
 layout: "single"
 type: "directory"
-description: "Full-chain BECCS project capturing biogenic CO2 from Pannonia Bio's fermentation/anaerobic digestion processes and injecting it into an onshore saline aquifer in the Pannonian Basin."
+description: "Develops a project in Hungary to capture biogenic CO2 from the Pannonia Bio biorefinery and store it underground."
 url: "/directory/danube-carbon-storage/"
 pathway: "BECCS"
 liveliness: "Suspect"
 seo_title: "Danube Carbon Storage: BECCS company, Hungary | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://danubecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/danube-carbon/"
 company_country: "Hungary"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-05-09</span> <span class="why">Has a public mention on 2026-05-09, but its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-05-09</span> <span class="why">Has a public mention on 2026-05-09 (&quot;Danube Carbon Storage joins the Negative Emissions Platform&quot;), but its website returns not found (2026-11-28).</span> <a href="https://www.negative-emissions.org/updates/danube-carbon-storage-joins-the-negative-emissions-platform" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://danubecarbon.com/" target="_blank" rel="noopener">danubecarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/danube-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Hungary"
 
 ## About
 
-Danube Carbon Storage is a Budapest-based project developer formed to create large-scale onshore geological carbon sequestration capacity, backed by ClonBio Group (owner of Pannonia Bio) and EMOV Limited. The Danube Removals Project, owned by Danube CCS Ventures Kft., will sequester ~500,000 tonnes/year of biogenic CO2 from the Pannonia Bio biorefinery to generate CRCF-compliant voluntary-market removal certificates. Captured CO2 will be compressed and sent via a 10-15 km pipeline to three nearby injection wells, with a CCS exploration license granted in June 2024.
+Danube Carbon Storage is a Budapest-based company developing the Danube Removals Project, which is intended to capture biogenic CO2 from the Pannonia Bio biorefinery and store it in onshore geological formations in Hungary. The company is backed by ClonBio Group, the owner of Pannonia Bio, and by EMOV Limited. It holds a CCS exploration licence granted in June 2024, and in May 2026 it joined the Negative Emissions Platform.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/danube-carbon-storage.png" alt="Homepage of Danube Carbon Storage" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

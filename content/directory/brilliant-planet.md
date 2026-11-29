@@ -5,18 +5,15 @@ type: "directory"
 description: "Former UK company that grew marine microalgae in Moroccan desert ponds, dried the biomass and buried it in engineered landfills."
 url: "/directory/brilliant-planet/"
 closed: "true"
-seo_title: "Brilliant Planet: biomass burial company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://www.brilliantplanet.com"
-company_linkedin: "https://www.linkedin.com/company/brilliantplanet/"
+seo_title: "Brilliant Planet (closed): former biomass burial company, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United Kingdom"
 aliases: ["/directory/brilliant-planet-inactive/"]
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to the directory record, Brilliant Planet reported no new funding or construction milestones after 2023, its domain later showed unrelated content, and a 2025 Below280 assessment described its work in the past tense. (<a href="https://below280.com/project/independent-assessment-of-the-brilliant-planet-microalgae-carbon-capture-facility-in-morocco/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> No funding or construction milestone was reported after 2023, the domain later showed unrelated content, and a 2025 assessment by Below280 describes the work in the past tense. (<a href="https://below280.com/project/independent-assessment-of-the-brilliant-planet-microalgae-carbon-capture-facility-in-morocco/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.brilliantplanet.com" target="_blank" rel="noopener">brilliantplanet.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/brilliantplanet/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
@@ -30,7 +27,7 @@ aliases: ["/directory/brilliant-planet-inactive/"]
 
 ## About
 
-Brilliant Planet was a London-based company, founded in 2013, that grew marine microalgae in open-air seawater raceway ponds on Morocco's coastal desert. It spray-dried the biomass and buried it in engineered dry landfills, intending storage for more than 1,000 years. It raised a $12M Series A from Union Square Ventures and Toyota Ventures in 2022 and sold 1,500 tonnes of removal to Block through Watershed in 2023. The company is no longer active.
+Brilliant Planet was a London-based company, founded in 2013, that grew marine microalgae in open-air seawater raceway ponds on Morocco's coastal desert. It spray-dried the biomass and buried it in engineered dry landfills, aiming for storage of more than 1,000 years. It raised a $12M Series A from Union Square Ventures and Toyota Ventures in 2022 and sold 1,500 tonnes of removal to Block through Watershed in 2023. The company is no longer active.
 
 
 

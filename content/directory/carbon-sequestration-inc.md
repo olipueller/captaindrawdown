@@ -2,12 +2,12 @@
 title: "Carbon Sequestration Inc"
 layout: "single"
 type: "directory"
-description: "Buries woody biomass waste in engineered low-permeability clay vaults (Lissie Formation) sealed with thick clay caps, with embedded NDIR gas-monitoring systems for MRV."
+description: "Buries woody biomass waste in sealed clay vaults in Texas and sells Puro.earth removal certificates for the stored carbon."
 url: "/directory/carbon-sequestration-inc/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Carbon Sequestration Inc: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonsequestration-inc.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-sequestration-inc/"
 company_country: "United States"
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Carbon Sequestration Inc. (CSI) is a Houston, Texas-based CDR supplier founded by CEO Christopher Knop that buries woody biomass waste in engineered underground clay vaults at sites in East Texas (notably Hardin County) to sequester carbon long-term. The company has completed a pilot credit sale of 1,100 tCO₂ at $126/ton and operates under Puro.earth's Terrestrial Storage of Biomass (TSB) methodology, with gas-monitoring systems installed in vault caps for MRV. CSI also references biochar as a secondary pathway.
+Carbon Sequestration Inc. (CSI) is a Houston, Texas company that buries woody debris such as forest and timber residues in engineered underground vaults dug into the low-permeability clays of the Lissie Formation. Each vault is sealed with a 6 to 12 foot compacted clay cap, and gas sensors embedded in the cap measure CO2 and methane every quarter. Its operations were approved by Puro.earth in 2022 under the Terrestrial Storage of Biomass methodology, and the company issues CO2 removal certificates (CORCs) from its CSI-Hardin project.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-sequestration-inc.png" alt="Homepage of Carbon Sequestration Inc" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

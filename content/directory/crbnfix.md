@@ -2,17 +2,19 @@
 title: "crbnfix"
 layout: "single"
 type: "directory"
-description: "Converts bamboo and agricultural residues into biochar, biocarbon, activated carbon and bio-liquids with a proprietary thermochemical process."
+description: "Converts bamboo and farm residues into biochar for soil, plus metallurgical biocarbon, activated carbon and bio-liquids for agriculture."
 url: "/directory/crbnfix/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "crbnfix: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://crbnfix.com/"
 company_linkedin: "https://www.linkedin.com/company/crbnfix/"
 company_country: "India"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar placed in soil counts as durable carbon removal here. The metallurgical biocarbon is burned, and the activated carbon and the bio-liquids for fertilizer formulations do not store carbon durably.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-18</span> <span class="why">Rests on a post dated 2026-08-18 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://crbnfix.com/" target="_blank" rel="noopener">crbnfix.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/crbnfix/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -23,7 +25,7 @@ company_country: "India"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "India"
 
 ## About
 
-CRBNFIX is an India-based company that converts bamboo and agricultural residues into carbon materials with a proprietary thermochemical process it calls Fluxolysis. Its products include biochar grades for soil amendments and growing media, a biocarbon for metallurgical and industrial use, activated carbon for filtration, and bamboo-derived bio-liquids for agricultural formulations. The company describes measurement and MRV work aimed at durable carbon removal credits from biochar placed in soil.
+CRBNFIX is an India-based company that converts bamboo and agricultural residues into carbon materials with a proprietary thermochemical process it calls Fluxolysis. It offers biochar grades for soil amendments and growing media, a biocarbon for metallurgical and industrial use, activated carbon for filtration, and bamboo-derived bio-liquids for agricultural formulations. It is setting up measurement and MRV work aimed at durable carbon removal credits from biochar placed in soil.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/crbnfix.png" alt="Homepage of crbnfix" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

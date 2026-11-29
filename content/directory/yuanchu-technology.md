@@ -2,16 +2,18 @@
 title: "Yuanchu Technology"
 layout: "single"
 type: "directory"
-description: "Reacts CO2 (from flue gas or air) with calcium-rich industrial solid wastes and silicate ores via a chemical-looping/ammonia-mediated carbonation process to produce stable CaCO3 particles."
+description: "Turns CO2 from flue gas or from the air into stable calcium carbonate using calcium-rich industrial wastes and silicate ores."
 url: "/directory/yuanchu-technology/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Yuanchu Technology: mineralization company, China | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "http://www.yuanchutech.cn/en/"
 company_country: "China"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only direct air mineralization, which binds atmospheric CO2 as carbonate, counts as durable carbon removal. Mineralizing CO2 from industrial flue gas stores mostly fossil CO2 and is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-14</span> <span class="why">Rests on a post dated 2026-08-14 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="http://www.yuanchutech.cn/en/" target="_blank" rel="noopener">yuanchutech.cn/en <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +24,7 @@ company_country: "China"
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Mineral carbonation process</td></tr>
   <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Mineral carbonation process.</strong> Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</p></details>
 
@@ -31,7 +33,7 @@ company_country: "China"
 
 ## About
 
-Yuanchu Technology (原初科技) is a Beijing-based startup founded in 2014 that develops CO2 mineralization technology, reacting captured CO2 with calcium from industrial solid waste (steel slag, carbide slag) and silicate ores to produce stable calcium carbonate. The company also pursues direct air mineralization (DAM) for permanent atmospheric CO2 removal and was selected as a 2025 Shell New Energy Challenge global top-12 finalist.
+Yuanchu Technology (原初科技) is a Beijing company, founded in 2014, that develops CO2 mineralization. Its process reacts CO2 with calcium from industrial solid wastes such as steel slag and carbide slag, and from silicate ores, to form stable calcium carbonate. It applies the process to CO2 from industrial flue gas and also develops direct air mineralization, which binds CO2 taken from the atmosphere. The company was selected as one of 12 global finalists of the 2025 Shell New Energy Challenge.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/yuanchu-technology.png" alt="Homepage of Yuanchu Technology" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

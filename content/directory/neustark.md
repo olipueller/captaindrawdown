@@ -2,19 +2,19 @@
 title: "Neustark"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO2 from biogas plants and injects it into demolished concrete aggregate, permanently binding it via accelerated mineralization."
+description: "Captures biogenic CO2 from biogas plants and binds it permanently in demolished concrete, slags and incinerator ash through accelerated mineralization."
 url: "/directory/neustark/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Neustark: mineralization company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.neustark.com"
 company_linkedin: "https://www.linkedin.com/company/neustark/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-09-10 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.neustark.com" target="_blank" rel="noopener">neustark.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/neustark/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Switzerland"
 
 ## About
 
-Neustark is a Swiss climate-tech company founded in 2019 (ETH Zurich spin-off), headquartered in Bern, that permanently stores biogenic CO2 in demolished concrete and other mineral waste through accelerated mineralization. As of 2025 it operates roughly 38 capture-and-storage sites across seven European countries and has raised ~$71M, with a Puro.earth certification partnership beginning issuance in 2026.
+Neustark is a Bern-based company that captures biogenic CO2 at biogas plants and wastewater facilities, liquefies it and injects it into demolished concrete, slags and incinerator bottom ash at nearby recycling sites, where it mineralizes into limestone. Its mineralization unit, the CarbonBox, is added to the partners' existing recycling process, and the carbonated aggregate is then used for roads and recycled concrete. Neustark runs 47 capture and storage sites across Europe and sells the resulting removal credits to companies. It has nine projects registered with Puro.earth under the Carbonated Materials method and issued its first CORCs there in November 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/neustark.png" alt="Homepage of Neustark" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -64,13 +64,10 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-06:** Bordet: Congratulations to Puro.earth supplier Neustark on its first CORC issuance. neustark has ... ([source](https://www.linkedin.com/company/puro-co2-removal-marketplace/#post-4fe8899f13fd))
-- **2026-11-06:** Neustark: What does it take for a tonne of carbon removal ( #CDR ) to become a credit a buyer can ... ([source](https://www.linkedin.com/company/neustark/#post-bdb9a2bc3f58))
-- **2026-11-05:** #carbonremoval #cdr #corcs #mineralization #builtenvironment #purostandard #neustark / ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7524108474306269185/))
-- **2026-09-09:** Neustark: Most companies buying #carbonremoval from neustark today are large organizations ... ([source](https://www.linkedin.com/company/neustark/#post-44de944dc9c8))
-- **2026-08-16:** 350solutions: Why was Puro.earth 's COO at a neustark facility this month? Benno Fuchs recently ... ([source](https://www.linkedin.com/company/350solutions/#post-2ff9aa11ae02))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-03:</strong> #carbonremoval #cdr #neustark #vvbs #certification | Puro.earth (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7490028785803722752/" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-11-06:** What does it take for a tonne of carbon removal ( #CDR ) to become a credit a buyer can ... ([LinkedIn page](https://www.linkedin.com/company/neustark/))
+- **2026-11-06:** Congratulations to Puro.earth supplier Neustark on its first CORC issuance. neustark has ... (found in the feed of Bordet) ([LinkedIn page](https://www.linkedin.com/company/puro-co2-removal-marketplace/))
+- **2026-09-09:** Most companies buying #carbonremoval from neustark today are large organizations ... ([LinkedIn page](https://www.linkedin.com/company/neustark/))
+- **2026-08-16:** Why was Puro.earth 's COO at a neustark facility this month? Benno Fuchs recently join (found in the feed of 350solutions) ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
 
 </div>
 </div>

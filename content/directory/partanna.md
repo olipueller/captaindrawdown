@@ -2,17 +2,19 @@
 title: "Partanna"
 layout: "single"
 type: "directory"
-description: "Produces a carbon-negative Portland-cement alternative using magnesium compounds from desalination brine and steel slag, curing at ambient temperature so the binder mineralizes CO₂ throughout the building's lifecycle."
+description: "Makes a clinker-free cement alternative from brine and steel slag whose binder absorbs CO2 from the air, and sells avoidance and removal credits."
 url: "/directory/partanna/"
 pathway: "Mineralization"
 liveliness: "No recent evidence"
 seo_title: "Partanna: mineralization company, Bahamas | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://partanna.com/"
 company_linkedin: "https://www.linkedin.com/company/partannaglobal/"
 company_country: "Bahamas"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 taken up from the air and bound as carbonate in the binder counts as durable removal. The credits for clinker emissions avoided by replacing Portland cement are avoidance, not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://partanna.com/" target="_blank" rel="noopener">partanna.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/partannaglobal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -23,7 +25,7 @@ company_country: "Bahamas"
   <tr><th>Method</th><td>CO2 in concrete and building materials</td></tr>
   <tr><th>Country</th><td>Bahamas</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>CO2 in concrete and building materials.</strong> Binds CO2 as carbonate in concrete, aggregates or other building products.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "Bahamas"
 
 ## About
 
-Partanna Global is a Bahamian advanced materials company co-founded by former NBA player Rick Fox that produces a carbon-negative cement alternative made from magnesium compounds derived from desalination brine and recycled ingredients such as steel slag. The product cures at ambient temperature, avoiding clinkering, and absorbs CO₂ over the building's life, generating Verra-certified carbon credits under the VM0043 methodology. The company is scaling internationally with a manufacturing facility in Abu Dhabi (ADIO partnership) and a 2025 MoU with Exeed Industries in the UAE.
+Partanna is a Bahamian company that makes a cement alternative from desalination brine, steel slag and other recycled materials, blended and cured at room temperature without clinker, in a process where the binder takes up CO2 from the air and binds it chemically. It supplies pavers, masonry, tiles and ready-mix concrete, including a concrete home for the Government of The Bahamas and pavers made from Saudi brine for Red Sea Global. Verra registered its project 'Using direct air capture to manufacture carbon negative concrete' under the VM0043 methodology in November 2024, and the company sells both avoidance and removal credits. Its Abu Dhabi subsidiary Partanna Oasis signed a memorandum of understanding with Exeed Industries in the UAE in May 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/partanna.png" alt="Homepage of Partanna" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,12 +2,12 @@
 title: "Carbon Hill"
 layout: "single"
 type: "directory"
-description: "Runs a proprietary pyrolysis system at Caebardd farm that turns waste biomass into biochar, which is certified as CORC 100+ removals on Puro.earth."
+description: "Makes biochar from waste biomass at Caebardd farm in mid-Wales and sells carbon removal credits certified on Puro.earth."
 url: "/directory/carbon-hill/"
 pathway: "Biochar"
 liveliness: "Likely dead"
 seo_title: "Carbon Hill: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonhill.co.uk"
 company_country: "United Kingdom"
 ---
@@ -21,13 +21,14 @@ company_country: "United Kingdom"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/woodtek/">Woodtek</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
 ## About
 
-Carbon Hill is a biochar producer owned by the Jones family at Caebardd farm near Welshpool in mid-Wales. It is a sister company of Woodtek Engineering, which makes wood chip dryers. Carbon Hill sells biochar carbon removal credits through Puro.earth, with Accend AS listed as the supplier, and it is a 50/50 partner with Shropshire Council in Biodynamic Carbon Ltd, a joint venture set up to expand biochar capacity.
+Carbon Hill is a biochar producer owned by the Jones family at Caebardd farm near Welshpool in mid-Wales. It turns waste biomass into biochar in pyrolysis units built by its sister company Woodtek Engineering, and it sells biochar carbon removal credits certified on Puro.earth. With Shropshire Council it is a 50/50 partner in Biodynamic Carbon Ltd, a joint venture set up to expand biochar capacity.
 
 
 ## Registry Memberships

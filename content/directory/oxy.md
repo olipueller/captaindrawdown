@@ -2,12 +2,12 @@
 title: "Oxy"
 layout: "single"
 type: "directory"
-description: "Oxy is a U.S. oil and gas producer building the STRATOS direct air capture plant in Texas through its 1PointFive subsidiary."
+description: "Oxy is a U.S. oil and gas producer building the STRATOS direct air capture plant in the Permian Basin through its 1PointFive subsidiary."
 url: "/directory/oxy/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Oxy: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oxy.com/"
 company_linkedin: "https://www.linkedin.com/company/oxy/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 captured from the air at STRATOS and stored permanently underground counts as durable carbon removal. Oil and gas production and CO2 injected for enhanced oil recovery do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-01</span> <span class="why">Rests on a registry entry of 2026-03-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.oxy.com/" target="_blank" rel="noopener">oxy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/oxy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-Occidental Petroleum (Oxy) is a U.S. oil and gas producer with operations in the United States, the Middle East and North Africa. It uses large-scale CO2 storage in its enhanced oil recovery programs. Through its development company 1PointFive, which owns Carbon Engineering, Oxy is building STRATOS, a liquid-solvent direct air capture plant in the Permian Basin in Texas that is under construction according to its website.
+Occidental Petroleum (Oxy) is a U.S. oil and gas producer with operations in the United States, the Middle East and North Africa. It injects CO2 underground in its enhanced oil recovery programs. Through its development company 1PointFive, which owns Carbon Engineering, Oxy is building STRATOS, a liquid-solvent direct air capture plant in the Permian Basin in Texas.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/oxy.png" alt="Homepage of Oxy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +47,7 @@ Occidental Petroleum (Oxy) is a U.S. oil and gas producer with operations in the
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Liquid solvent ([source](https://www.oxy.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://www.ogj.com/energy-transition/news/55361290/oxys-1pointfive-expects-stratos-dac-plant-online-in-second-quarter-2026))

@@ -2,25 +2,24 @@
 title: "BioCarb Solution"
 layout: "single"
 type: "directory"
-description: "Aggregates biogenic CO2 captured at Danish biogas upgrading plants, ships it to offshore depleted oil/gas fields in the North Sea for permanent geological storage, and sells Puro.earth-certified BECCS removal credits."
+description: "Collects biogenic CO2 from Danish biogas plants, has it stored underground at Project Greensand and sells Puro Earth certified removal credits."
 url: "/directory/biocarb-solution/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "BioCarb Solution: BECCS company, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://biocarb.dk/"
 company_linkedin: "https://www.linkedin.com/company/biocarb-solution/"
 company_country: "Denmark"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-09</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-09 (&quot;Det er ingen hemmelighed at vi over det seneste halvandet år aktivt har søgt efter en …&quot;).</span> <a href="https://www.linkedin.com/company/biocarb-solution/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://biocarb.dk/" target="_blank" rel="noopener">biocarb.dk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biocarb-solution/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Biogas and biomethane with CCS</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Denmark"
 
 ## About
 
-BioCarb Solution is a Danish BECCS aggregator that collects biogenic CO2 from Danish biogas plants, handles logistics via Hirtshals Harbour, and delivers it for permanent offshore geological storage under Puro.earth certification. It is wholly owned by Danish Bio Commodities (DBC), a biogas-focused investment/consulting firm, and sells the resulting CDR credits to corporate buyers.
+BioCarb Solution, based in Silkeborg, Denmark, collects biogenic CO2 captured and liquefied at Danish biogas plants and arranges its transport to Project Greensand, where it is stored deep underground together with INEOS. Puro Earth certifies the participating biogas plants and issues the carbon removal credits. The company sells these BECCS removals to companies offsetting their residual emissions.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/biocarb-solution.png" alt="Homepage of BioCarb Solution" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,8 +57,8 @@ BioCarb Solution is a Danish BECCS aggregator that collects biogenic CO2 from Da
 
 ### News that name the company
 
-- **2026-11-24:** BioCarb Solution: New ownership – more possibilities and more capital to scale! We are excited to ... ([source](https://www.linkedin.com/company/biocarb-solution/#post-1839a22f5746))
-- **2026-08-09:** BioCarb Solution: Det er ingen hemmelighed at vi over det seneste halvandet år aktivt har søgt ... ([source](https://www.linkedin.com/company/biocarb-solution/#post-3da1dcf2548f))
+- **2026-08-09:** Det er ingen hemmelighed at vi over det seneste halvandet år aktivt har søgt efter ([LinkedIn page](https://www.linkedin.com/company/biocarb-solution/))
+- **2026-07-26:** New ownership – more possibilities and more capital to scale! We are excited to sh ([LinkedIn page](https://www.linkedin.com/company/biocarb-solution/))
 
 </div>
 </div>

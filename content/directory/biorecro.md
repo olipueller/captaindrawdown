@@ -2,19 +2,19 @@
 title: "Biorecro"
 layout: "single"
 type: "directory"
-description: "Project developer that integrates carbon capture and geological storage into existing biomass/bioenergy industrial facilities to produce BECCS carbon removal credits."
+description: "Stockholm project developer that adds carbon capture and storage to existing biomass plants and sells removal credits from BECCS facilities."
 url: "/directory/biorecro/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Biorecro: BECCS company, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.biorecro.com/"
 company_linkedin: "https://www.linkedin.com/company/biorecro/"
 company_country: "Sweden"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-06</span> <span class="why">Rests on a public mention on 2026-09-06 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-18</span> <span class="why">Rests on a dated post on its website of 2025-12-18 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.biorecro.com/" target="_blank" rel="noopener">biorecro.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biorecro/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,6 +23,7 @@ company_country: "Sweden"
   <tr><th>Method</th><td>Project developer</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/gevo-north-dakota/">Gevo North Dakota</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Project developer.</strong> Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</p></details>
@@ -32,7 +33,7 @@ company_country: "Sweden"
 
 ## About
 
-Biorecro is a Stockholm-based BECCS project developer that integrates carbon capture into existing biomass power, CHP, pulp & paper, and district heating facilities. Recent 2025 milestones include a $26M carbon removal collaboration with Gevo, BECCS deployment partnerships in Denmark (Carbon Clean, Sønderborg Varme, Thisted Varmeforsyning), and a Richardton, ND facility delivering Puro.earth-certified CDR credits.
+Biorecro is a Stockholm-based project developer that adds carbon capture and geological storage to existing industrial plants burning or fermenting biomass, such as pulp and paper mills, combined heat and power plants, and ethanol and biogas plants. Under a $26 million long-term collaboration with Gevo announced in September 2025, it sells Puro.earth-certified removal credits from Gevo's BECCS facility in Richardton, North Dakota, which has stored about 165,000 tonnes of CO2 per year since 2022. In Denmark it partners with Carbon Clean, Sønderborg Varme, Thisted Varmeforsyning, Carbon Connect and SEC to deploy BECCS at district heating plants.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/biorecro.png" alt="Homepage of Biorecro" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -59,8 +60,7 @@ Biorecro is a Stockholm-based BECCS project developer that integrates carbon cap
 
 ### News that name the company
 
-- **2026-09-06:** Biorecro AB: Richardton BECCS: Operational. Permanent. Proven. Since 2022, the Richardton ... ([source](https://www.linkedin.com/company/biorecro-ab/#post-ff03a4cb488d))
-- **2026-09-06:** Biorecro: Richardton BECCS: Operational. Permanent. Proven. Since 2022, the Richardton ... ([source](https://www.linkedin.com/company/biorecro/#post-ff03a4cb488d))
+- **2026-07-25:** Richardton BECCS: Operational. Permanent. Proven. Since 2022, the Richardton BECCS ... ([LinkedIn page](https://www.linkedin.com/company/biorecro-ab/))
 
 </div>
 </div>

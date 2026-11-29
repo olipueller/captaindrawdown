@@ -66,13 +66,13 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-10:** Carba: Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's ... ([source](https://www.linkedin.com/company/carbainc/#post-e128652c81e3))
 - **2026-11-01:** Deal reported between U.S. Bank and Carba ([source](https://carbonherald.com/u-s-bank-makes-its-first-cdr-investment-backing-carbas-biochar-approach))
+- **2026-10-10:** Great news to share for the Carba team! Carba earned the largest allocation in Milkywire's ... ([LinkedIn page](https://www.linkedin.com/company/carbainc/))
 - **2026-09-12:** As I understand it, Carba sold the biochar based CORCs to U.S. Bank for less than $100/tonne of CO2 ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mvdarhk2j22n))
-- **2026-09-07:** Carba Inaugurates Molten Salt Reactor in Minnesota to Boost Biochar Efficiency and Yields ... ([source](https://biochartoday.com/news/carba-inaugurates-molten-salt-reactor-in-minnesota-to-boost-biochar-efficiency-and-yields/))
 - **2026-09-07:** U.S. Bank Makes Its First CDR Investment, Backing Carba’s Biochar Approach ([source](https://carbonherald.com/u-s-bank-makes-its-first-cdr-investment-backing-carbas-biochar-approach/))
+- **2026-09-07:** Carba Inaugurates Molten Salt Reactor in Minnesota to Boost Biochar Efficiency and Yields ... ([source](https://biochartoday.com/news/carba-inaugurates-molten-salt-reactor-in-minnesota-to-boost-biochar-efficiency-and-yields/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-09-05:</strong> Carba: Carba is excited to share a carbon removal first with U.S. Bank . We are transforming urban ... (<a href="https://www.linkedin.com/company/carbainc/#post-e22be91dfa15" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-05:</strong> Carbon Removal Alliance: Carba is excited to share a carbon removal first with U.S. Bank . We are ... (<a href="https://www.linkedin.com/company/carbon-removal-alliance/#post-e22be91dfa15" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-09-05:</strong> Carba is excited to share a carbon removal first with U.S. Bank . We are tr (found in the feed of Carbon Removal Alliance) (<a href="https://www.linkedin.com/company/carbon-removal-alliance/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

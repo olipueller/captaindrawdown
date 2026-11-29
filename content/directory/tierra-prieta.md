@@ -65,10 +65,10 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-04:** Tierra Prieta: The Latin America Carbon Removal Investment Roadmap is live. ... ([source](https://www.linkedin.com/company/tierra-prieta/#post-d7a836388d82))
-- **2026-09-04:** Tierra Prieta: Proud to share that Tierra Prieta is featured in the 2026 cCarbon CDR Compass ... ([source](https://www.linkedin.com/company/tierra-prieta/#post-b4a4991d26ff))
-- **2026-08-03:** Tierra Prieta: Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business ... ([source](https://www.linkedin.com/company/tierra-prieta/#post-49a6e25d0f32))
-- **2026-07-27:** Tierra Prieta: Really appreciate the International Biochar Initiative for featuring Tierra Prieta ! ([source](https://www.linkedin.com/company/tierra-prieta/#post-2cd3168ea3d5))
+- **2026-09-04:** Proud to share that Tierra Prieta is featured in the 2026 cCarbon CDR Compass Report ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
+- **2026-09-04:** The Latin America Carbon Removal Investment Roadmap is live. https://lnkd.in/eTHYBP ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
+- **2026-07-27:** Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business Council ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
+- **2026-07-27:** Really appreciate the International Biochar Initiative for featuring Tierra Prieta ! ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
 
 </div>
 </div>

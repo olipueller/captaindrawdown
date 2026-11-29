@@ -16,7 +16,7 @@ company_country: "India"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Varhad's biochar, applied to farmland as a carbon sink and credited through C-sink registries, counts as carbon removal; its gasification and pyrolysis technology for bio-methanol, SAF, renewable diesel and other fuels does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-24 (&quot;Biochar is officially recognized under India’s Fertiliser (Control) Order—and Gramkalyan …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/the-varhad-group/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://varhad.in/" target="_blank" rel="noopener">varhad.in <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/the-varhad-group/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -69,8 +69,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-24:** Varhad: Biochar is officially recognized under India’s Fertiliser (Control) Order, and Gramkalyan ... ([source](https://www.linkedin.com/company/the-varhad-group/#post-3322631ea617))
-- **2026-08-20:** Varhad: Varhad is thrilled to announce a major IP milestone! The Patent Office, Government of ... ([source](https://www.linkedin.com/company/the-varhad-group/#post-ae7c110a9934))
+- **2026-11-24:** Biochar is officially recognized under India’s Fertiliser (Control) Order, and Gramkalyan ... ([LinkedIn page](https://www.linkedin.com/company/the-varhad-group/))
+- **2026-08-20:** Varhad is thrilled to announce a major IP milestone! The Patent Office, Government of ... ([LinkedIn page](https://www.linkedin.com/company/the-varhad-group/))
 
 </div>
 </div>

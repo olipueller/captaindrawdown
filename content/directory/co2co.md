@@ -2,12 +2,12 @@
 title: "CO2CO"
 layout: "single"
 type: "directory"
-description: "Grows microalgae in outdoor ponds and converts the biomass via two-step carbonisation (HTC/pyrolysis) into biochar for soil amendment, afforestation, construction aggregate, and a microalgal bio-bitumen road material."
+description: "Grows microalgae in outdoor ponds and carbonises the biomass into char for soil, construction aggregate and a bio-bitumen road material."
 url: "/directory/co2co/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "CO2CO: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.co2co.earth/"
 company_linkedin: "https://www.linkedin.com/company/co2co-ltd/"
 company_country: "United Kingdom"
@@ -20,7 +20,6 @@ company_country: "United Kingdom"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Hydrothermal carbonization</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-CO2CO is a 2021 Imperial College London startup focused on atmospheric carbon dioxide removal, using thermal transformation of biological waste material to decarbonise the transport, construction, and energy industry sectors. The company grows microalgae in large outdoor ponds and processes the algal biomass to biochar using a two-step carbonisation system. It is also leading development of a microalgal-based biohybrid bitumen (MAB-bitumen) with Innovate UK, Tarmac, Nanolyse Technologies, Imperial College London, and the University of Sheffield.
+CO2CO is an early-stage UK start-up that grows microalgae in outdoor ponds and turns the algal biomass into char in a two-step carbonisation process. Its process draws on hydrothermal carbonisation (hydrochar) and pyrolysis. The company plans to sell the char first to agriculture as a soil amendment, and it names afforestation and construction aggregate as further uses. It is also developing a microalgae-based bio-bitumen for roads with Innovate UK, Tarmac, Nanolyse Technologies, Imperial College London and the University of Sheffield.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/co2co.png" alt="Homepage of CO2CO" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -31,7 +31,7 @@ company_country: "Canada"
 
 ## About
 
-Scotia BioChar Inc. is a Bedford, Nova Scotia-based pre-commercial biochar producer co-founded by Liz and Francis MacKenzie, aiming to convert waste wood biomass — including trees downed by Hurricane Fiona — into biochar for mine reclamation, soil remediation, agriculture, and construction applications. In October 2024 it signed an exclusive master services agreement with BluSky Carbon to procure Vulcan pyrolysis equipment and consulting services for an Eastern Canada facility, with ~CA$3.6M in capital committed to date.
+Scotia BioChar Inc. is a Bedford, Nova Scotia-based pre-commercial biochar producer co-founded by Liz and Francis MacKenzie, aiming to convert waste wood biomass, including trees downed by Hurricane Fiona, into biochar for mine reclamation, soil remediation, agriculture, and construction applications. In October 2024 it signed an exclusive master services agreement with BluSky Carbon to procure Vulcan pyrolysis equipment and consulting services for an Eastern Canada facility, with ~CA$3.6M in capital committed to date.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/scotia-biochar.png" alt="Homepage of Scotia BioChar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

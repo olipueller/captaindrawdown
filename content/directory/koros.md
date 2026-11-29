@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolysis of local agricultural biomass into biochar for soil biofertilizer blends and biochar-enhanced cement/metallurgical materials, deployed in rural Philippine communities."
 url: "/directory/koros/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Koros: biochar company, Philippines | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://koros.earth/"
 company_linkedin: "https://www.linkedin.com/company/koros-biochar/"
 company_country: "Philippines"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-26</span> <span class="why">Rests on a public mention on 2026-07-26.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://koros.earth/" target="_blank" rel="noopener">koros.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/koros-biochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Koros is a Philippines-based biochar venture, spun out of Freya (a Spanish-Filip
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://koros.earth/))
 - **2026-11-28:** Method set to Biochar production ([source](https://koros.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -59,7 +60,7 @@ Koros is a Philippines-based biochar venture, spun out of Freya (a Spanish-Filip
 
 ### News that name the company
 
-- **2026-07-26:** Koros: On November 28th, Koros reached a key R&D milestone by formalizing a research and ... ([source](https://www.linkedin.com/company/koros-biochar/#post-d6c24a9c700b))
+- **2026-07-26:** On November 28th, Koros reached a key R&D milestone by formalizing a research and develop ([LinkedIn page](https://www.linkedin.com/company/koros-biochar/))
 
 </div>
 </div>

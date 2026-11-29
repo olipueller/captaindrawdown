@@ -5,16 +5,16 @@ type: "directory"
 description: "Accend is a Norway-based CDR consultancy and project developer providing ISO-compliant LCA services, Puro.earth CORC certification support, and credit brokerage for biochar and bio-based construction producers."
 url: "/directory/accend/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Accend: biochar services, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.accend.earth/"
 company_linkedin: "https://www.linkedin.com/company/accend-conusulting/"
 company_country: "Norway"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a public mention on 2026-08-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.accend.earth/" target="_blank" rel="noopener">accend.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Services and field building ([source](https://www.accend.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Merged with a duplicate entry: Accend AS
@@ -60,7 +61,7 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 
 ### News that name the company
 
-- **2026-08-30:** Accend AS: Proud to have supported Brodie Biomass along this journey, from early feasibility ... ([source](https://www.linkedin.com/company/accend-conusulting/#post-2b823706ecf9))
+- **2026-08-30:** Proud to have supported Brodie Biomass along this journey, from early feasibility assessm ([LinkedIn page](https://www.linkedin.com/company/accend-conusulting/))
 
 </div>
 </div>

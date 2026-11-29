@@ -2,12 +2,12 @@
 title: "Uisa"
 layout: "single"
 type: "directory"
-description: "Plans to capture biogenic CO2 from ethanol fermentation at its Nova Olímpia biorefinery and inject it into the nearby Parecis Sedimentary Basin for geological storage."
+description: "Brazilian sugarcane and corn biorefinery developing capture and underground storage of fermentation CO2 from its Nova Olímpia ethanol plant."
 url: "/directory/uisa/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Uisa: BECCS as a side business, Brazil | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://wp.uisa.com.br/en/"
 company_linkedin: "https://www.linkedin.com/company/uisa/"
 company_country: "Brazil"
@@ -15,13 +15,14 @@ aliases: ["/directory/usinas-itamarati/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the fermentation CO2 that is captured and stored underground in the Parecis Basin would count as durable removal. Sugar, ethanol, electricity and yeast production is not removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a public mention on 2026-11-03 (&quot;Uisa BECCS project — 260k t/yr · beccs&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/usinas-itamarati-s-a" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://wp.uisa.com.br/en/" target="_blank" rel="noopener">wp.uisa.com.br/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/uisa/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -34,7 +35,7 @@ aliases: ["/directory/usinas-itamarati/"]
 
 ## About
 
-Uisa is a large Brazilian integrated sugarcane and corn biorefinery based in Nova Olímpia, Mato Grosso, producing sugar, ethanol, renewable electricity and yeast. The company announced plans in 2023 to add BECCS at its Nova Olímpia corn-to-ethanol plant, targeting up to 200,000 carbon credits per year via CO2 injection into the Parecis Basin, though public progress on the project has been limited compared to peer FS Agrisolutions.
+Uisa is a Brazilian sugarcane and corn biorefinery in Nova Olímpia, Mato Grosso, that produces sugar, ethanol, renewable electricity and yeast. It is developing a BECCS project to capture the biogenic CO2 from ethanol fermentation at its Nova Olímpia corn ethanol plant and inject it into the Parecis Basin for geological storage. The project is not yet in operation.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/uisa.png" alt="Homepage of Uisa" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,19 +2,21 @@
 title: "ÖkoMAXX Energiewerke"
 layout: "single"
 type: "directory"
-description: "Operates a Syncraft biomass gasification CHP plant that generates renewable electricity and district heat from forest residues while producing biochar as a carbon-sink byproduct."
+description: "Runs a Syncraft wood gasification plant in Austria that makes electricity and district heat and produces biochar as a co-product."
 url: "/directory/okomaxx-energiewerke/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "ÖkoMAXX Energiewerke: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "http://www.purenergy.at/"
 company_country: "Austria"
 aliases: ["/directory/ökomaxx-energiewerke/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06-26</span> <span class="why">Rests on a public mention on 2026-06-26.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar that is stored durably counts as carbon removal here. The electricity and heat from burning the wood gas do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="http://www.purenergy.at/" target="_blank" rel="noopener">purenergy.at <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
 
 <table class="company-facts cd-cfacts">
@@ -31,7 +33,7 @@ aliases: ["/directory/ökomaxx-energiewerke/"]
 
 ## About
 
-ÖkoMAXX Energiewerke GmbH is a small Austrian energy utility headquartered in Gänserndorf, wholly owned by PurEnergy Holding GmbH. Its core business is producing green electricity and district heating from biomass via a Syncraft gasification power plant, with biochar generated as a byproduct and registered under the Global Biochar C-Sink Standard (GCSP1127). Its primary business is electricity/heat supply, not CDR.
+ÖkoMAXX Energiewerke GmbH is an Austrian energy company based in Gänserndorf and owned by PurEnergy Holding GmbH. It runs a Syncraft wood gasification power plant that makes green electricity and district heat from biomass. The plant also produces biochar, which is registered under the Global Biochar C-Sink Standard as GCSP1127.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/okomaxx-energiewerke.png" alt="Homepage of ÖkoMAXX Energiewerke" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -43,6 +45,7 @@ aliases: ["/directory/ökomaxx-energiewerke/"]
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Biochar as a co-product ([source](http://www.purenergy.at/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://cleantechnica.com/2025/05/12/syncraft-opens-clean-power-plant-that-provides-electricity-heat-cdr/))

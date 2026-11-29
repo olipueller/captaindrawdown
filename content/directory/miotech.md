@@ -2,19 +2,19 @@
 title: "MioTech"
 layout: "single"
 type: "directory"
-description: "MioTech is a Hong Kong ESG software company whose carbon asset team develops biochar removal projects in China, including a facility in Nanjing."
+description: "MioTech is a Hong Kong ESG data and software company that also develops biochar removal projects in China, including a facility in Nanjing."
 url: "/directory/miotech/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "MioTech: biochar as a side business, Hong Kong | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.miotech.com/"
 company_linkedin: "https://www.linkedin.com/company/miotech/"
 company_country: "Hong Kong"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar project development, such as the Nian'da facility in Nanjing, counts as durable carbon removal. MioTech's main business of ESG data, software and consulting is not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar project development, such as the Nian'da facility in Nanjing, counts as durable carbon removal. MioTech's main business of ESG data, software, consulting and AI is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.miotech.com/" target="_blank" rel="noopener">miotech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/miotech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +22,6 @@ company_country: "Hong Kong"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering, Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Hong Kong</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "Hong Kong"
 
 ## About
 
-MioTech is a sustainability data and software company founded in Hong Kong in 2017 and operating from Hong Kong and Shanghai. It offers ESG and carbon management platforms, supply chain tools, consulting and AI applications to companies and financial institutions. Its carbon asset team develops biochar carbon removal projects, made by pyrolysing agricultural waste and applying the biochar to farmland. Its Nian'da Biochar Facility in Nanjing issued 330 CORCs under the Puro Standard in its first crediting period in May 2025, the first Chinese project to do so.
+MioTech is a sustainability data and software company founded in Hong Kong in 2017 that operates from Hong Kong and Shanghai. It offers ESG and carbon management platforms, supply chain tools, consulting, data and AI applications to companies and financial institutions. It also develops biochar carbon removal projects in China, where agricultural waste is pyrolysed and the biochar is applied to farmland. Its Nian'da Biochar Facility in Nanjing issued 330 CORCs under the Puro Standard in May 2025, the first Chinese project to do so.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/miotech.png" alt="Homepage of MioTech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

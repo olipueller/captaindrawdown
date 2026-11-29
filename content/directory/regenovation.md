@@ -7,12 +7,14 @@ url: "/directory/regenovation/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Regenovation: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://regenovation.net/"
 company_country: "United Kingdom"
 aliases: ["/directory/regenovation-ltd/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from the pyrolysis step counts as durable carbon removal. The electricity, biomethane and fertilizer from anaerobic digestion do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://regenovation.net/" target="_blank" rel="noopener">regenovation.net <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +24,7 @@ aliases: ["/directory/regenovation-ltd/"]
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -31,7 +33,7 @@ aliases: ["/directory/regenovation-ltd/"]
 
 ## About
 
-Regenovation Ltd (Regen) is a London-based company that develops micro-factories combining pyrolysis and anaerobic digestion to turn biomass waste such as manures, coconuts and invasive plants into biochar, fertilizer and renewable energy (electricity and biomethane). It works with pyrolysis and anaerobic digestion technology providers in England and Wales and focuses first on Small Island Developing States. According to its website, a delegation of Barbados government leaders toured these partner facilities with the company in June 2026. The website sets a goal of at least ten projects in the Caribbean and similar locations by 2035, starting with plants on Barbados.
+Regenovation Ltd (Regen) is a London-based company that develops micro-factories combining pyrolysis and anaerobic digestion. The plants turn biomass waste such as manures, coconuts and invasive plants into biochar, fertilizer, electricity and biomethane. It works with pyrolysis and anaerobic digestion technology providers in England and Wales and focuses first on Small Island Developing States, where a delegation of Barbados government leaders toured these partner facilities with the company in June 2026. It aims for at least ten projects in the Caribbean and similar locations by 2035, starting with plants on Barbados.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/regenovation.png" alt="Homepage of Regenovation" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

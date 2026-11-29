@@ -33,19 +33,19 @@ _The census and the company directory share eight pathways: DAC, BECCS, enhanced
 
 ## Companies and staff per country
 
-One dot per country with at least three pure-play CDR companies: the number of companies headquartered there against the sum of their estimated headcounts (from public company information). Both axes are logarithmic, so countries with thousands of CDR employees share the chart with countries of a few dozen. Countries above the cloud have few but large operators; countries below it have many small startups and no anchor company. No company is named here, and no country with fewer than three companies appears, so no single company's headcount can be read off a dot.
+One dot per country with at least three companies whose core business is carbon removal: the number of companies headquartered there against the sum of their estimated headcounts (from public company information). Both axes are logarithmic, so countries with thousands of CDR employees share the chart with countries of a few dozen. Countries above the cloud have few but large operators; countries below it have many small startups and no anchor company. No company is named here, and no country with fewer than three companies appears, so no single company's headcount can be read off a dot.
 
 {{< chart "history-country-scatter" >}}
 
 ## Companies and staff per pathway
 
-The same picture with one dot per pathway, on linear axes: how many pure-play companies pursue the approach against their combined headcount. Biochar sits far to the right, many small companies; DAC sits high with few companies, because a plant is an engineering programme of hundreds of people. A pathway in the lower left is early or capital-light, not necessarily failing.
+The same picture with one dot per pathway, on linear axes: how many companies with removal as their core business pursue the approach against their combined headcount. Biochar sits far to the right, many small companies; DAC sits high with few companies, because a plant is an engineering programme of hundreds of people. A pathway in the lower left is early or capital-light, not necessarily failing.
 
 {{< chart "history-pathway-scatter" >}}
 
 ## Founding year and headcount, one dot per company
 
-Each dot is one pure-play CDR company, founding year against estimated headcount on a log scale, coloured by pathway, with a density underlay that shows where the crowd sits and the percentile lines of the founding years. The centre of mass is small and young: most of the industry is fewer than 25 people and founded after 2020. The few companies with 100 and more people carry most of the operational capacity. The dots carry no names.
+Each dot is one company whose core business is carbon removal, founding year against estimated headcount on a log scale, coloured by pathway, with a density underlay that shows where the crowd sits. The centre of mass is small and young: most of the industry is fewer than 25 people and founded after 2020. The few companies with 100 and more people carry most of the operational capacity. The dots carry no names.
 
 ![Founding year and headcount per company](/charts/history-fte-growth.png)
 
@@ -65,7 +65,7 @@ The founding-year bars again, split by how big each company is today. The older 
 
 _Note on the striped bars: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
 
-## Liveliness by size
+## Status by size
 
 Share of the status tiers within each size class. A company is Active with a dated sign of activity from the last 12 months (a registry entry, news, a dated post on its website, an open role); without one it stands under No recent evidence, which says nothing against it. Suspect and Likely dead need a website that no longer answers or is parked ([the rule](/data/companies/#status)).
 
@@ -83,12 +83,12 @@ The charts above track companies; this section tracks people, the researchers be
 
 ![Researchers publishing per year by pathway since 2010](/charts/pathways/all-researchers-per-year.png)
 
-**All pathways combined.** 237 researchers published a counted work in 2010, 1,576 in 2020 and 6,832 in 2025. Of the 20,764 who published one between 2010 and 2025, 13,932 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 23,192 researchers, everyone with a counted work since 2021. 6,781 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,353 researchers in the charts published only before 2021 and are not listed.
+**All pathways combined.** 234 researchers published a counted work in 2010, 1,564 in 2020 and 6,715 in 2025. Of the 20,479 who published one between 2010 and 2025, 13,764 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 23,192 researchers, everyone with a counted work since 2021. 6,735 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,348 researchers in the charts published only before 2021 and are not listed.
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 
-**By pathway.** The same view, one pathway at a time, is on each pathway page: [CDR in general](/pathways/cdr-in-general/#flow) · [DAC](/pathways/dac/#flow) · [BECCS](/pathways/beccs/#flow) · [Biochar](/pathways/biochar/#flow) · [Enhanced Weathering](/pathways/enhanced-weathering/#flow) · [Ocean CDR](/pathways/ocean-cdr/#flow) · [Mineralization](/pathways/mineralization/#flow) · [Biomass Burial](/pathways/biomass-burial/#flow). A researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 23 % (BECCS) to 45 % (enhanced weathering).
+**By pathway.** The same view, one pathway at a time, is on each pathway page: [CDR in general](/pathways/cdr-in-general/#flow) · [DAC](/pathways/dac/#flow) · [BECCS](/pathways/beccs/#flow) · [Biochar](/pathways/biochar/#flow) · [Enhanced Weathering](/pathways/enhanced-weathering/#flow) · [Ocean CDR](/pathways/ocean-cdr/#flow) · [Mineralization](/pathways/mineralization/#flow) · [Biomass Burial](/pathways/biomass-burial/#flow). A researcher who works on two pathways appears in both. The share of a pathway's researchers since 2010 who published in 2025 runs from 23 % (BECCS) to 46 % (enhanced weathering).
 
 ---
 
-> **Sources.** Every chart on this page is computed from my [CDR Company Directory](/directory/), the 921 published companies across 8 pathways, as of 2026-11-29; the page is redrawn every month. I maintain the directory from public signals (company websites, WHOIS, news, registries, the CDR Researcher Census); numbers are estimates and the classification is automated. Public company information and other staff signals for the EU SME size classes (per-company headcounts are not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.
+> **Sources.** Every chart on this page is computed from my [CDR Company Directory](/directory/), the 903 published companies across 8 pathways, as of 2026-11-29; the page is redrawn every month. I maintain the directory from public signals (company websites, WHOIS, news, registries, the CDR Researcher Census); numbers are estimates and the classification is automated. Public company information and other staff signals for the EU SME size classes (per-company headcounts are not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.

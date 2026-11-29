@@ -56,10 +56,9 @@ Carbonaide is a Finnish VTT spin-out (founded 2022) that has developed an ex-sit
 
 ### News that name the company
 
-- **2026-11-23:** Vantaan Energia: Carbonaide bags significant funding from EIC Accelerator EIC just announced up ... ([source](https://www.linkedin.com/company/vantaan-energia-oy/#post-18c8ace2dfd6))
-- **2026-11-17:** Carbonaide: What better time to get selected for EIC Accelerator funding than the day before ... ([source](https://www.linkedin.com/company/carbonaide/#post-bcbdf8eb8349))
-- **2026-10-17:** Carbonaide: Vuonna 2027 kaikki Rakennusbetonin pihakivet ja harkot valmistetaan hyödyntäen ... ([source](https://www.linkedin.com/company/carbonaide/#post-3dac8ced84dd))
-- **2026-07-26:** Carbonway: (Communiqué de presse FR) - Carbonaide et Carbonway ont conclu un partenariat pour ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
+- **2026-11-23:** Carbonaide bags significant funding from EIC Accelerator EIC just announced up ... (found in the feed of Vantaan Energia) ([LinkedIn page](https://www.linkedin.com/company/vantaan-energia-oy/))
+- **2026-11-17:** What better time to get selected for EIC Accelerator funding than the day before ... ([LinkedIn page](https://www.linkedin.com/company/carbonaide/))
+- **2026-10-17:** Vuonna 2027 kaikki Rakennusbetonin pihakivet ja harkot valmistetaan hyödyntäen Carbonaid ([LinkedIn page](https://www.linkedin.com/company/carbonaide/))
 
 </div>
 </div>

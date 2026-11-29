@@ -17,7 +17,7 @@ aliases: ["/directory/equinorrolls-royce/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the direct air capture demonstrator from the Rolls-Royce acquisition counts as carbon removal here. Equinor's oil, gas and power business, and its transport and storage of fossil CO2 captured from industry, are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-01-07</span> <span class="why">Rests on dated evidence of 2026-01-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.equinor.com/" target="_blank" rel="noopener">equinor.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/equinor/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -26,6 +26,7 @@ aliases: ["/directory/equinorrolls-royce/"]
   <tr><th>Method</th><td>Liquid solvent</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/northern-lights/">Northern Lights</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Liquid solvent.</strong> Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</p></details>
@@ -62,7 +63,7 @@ Equinor is an energy company headquartered in Stavanger, Norway, that produces o
 
 ### News that name the company
 
-- **2026-09-01:** Equinor/Rolls Royce: More gas for Troll A and Kollsnes Thirty years after the Troll A platform ... ([source](https://www.linkedin.com/company/equinor/#post-1a19db08e55e))
+- **2026-09-01:** More gas for Troll A and Kollsnes Thirty years after the Troll A platform first ([LinkedIn page](https://www.linkedin.com/company/equinor/))
 
 </div>
 </div>

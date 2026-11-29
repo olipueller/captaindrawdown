@@ -2,25 +2,24 @@
 title: "Aquarry"
 layout: "single"
 type: "directory"
-description: "Dissolves alkaline minerals (including mine tailings/waste rock) into flooded open-pit mine lakes to absorb atmospheric CO2 and precipitate it as stable carbonates on the lake floor."
+description: "Dissolves alkaline mine tailings and waste rock in flooded pit lakes so the water absorbs atmospheric CO2 and stores it as carbonate minerals."
 url: "/directory/aquarry/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Aquarry: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.aquarry.earth/"
 company_linkedin: "https://www.linkedin.com/company/aquarry-inc/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a public mention on 2026-11-04 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <a href="https://www.linkedin.com/company/aquarry-inc/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.aquarry.earth/" target="_blank" rel="noopener">aquarry.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aquarry-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR, Mineralization</td></tr>
   <tr><th>Method</th><td>Pit-lake alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Aquarry is a California-based (also listed in Denver) CDR startup founded in 2023 that enhances alkalinity in post-mining pit lakes to passively draw down atmospheric CO2 while remediating water quality and recovering critical metals from tailings. The company is conducting lab work and preparing limited-scale field trials at the Renard site in Quebec in partnership with Winsome Resources, with registry work via Isometric.
+Aquarry is a US company that turns flooded open-pit mine lakes into carbon removal sites. Alkaline minerals from tailings and waste rock are dissolved in the pit lake so the water absorbs CO2 from the air, which then settles on the lake floor as limestone-like carbonate minerals. The process also improves water quality and lets mine owners recover critical metals from the reprocessed waste. Aquarry designs the projects with mine owners, who build and run them, and it handles validation, registration and sale of the credits. In late 2026 it launched its first pilot, a pit lake it built itself at a mine remediation site in Wyoming.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/aquarry.png" alt="Homepage of Aquarry" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,7 +57,7 @@ Aquarry is a California-based (also listed in Denver) CDR startup founded in 202
 ### News that name the company
 
 - **2026-11-02:** Aquarry Launches Its First Mine Remediation Pilot Site In Wyoming ([source](https://carbonherald.com/aquarry-launches-its-first-mine-remediation-pilot-site-in-wyoming/))
-- **2026-09-20:** Aquarry: Mining wastes and infrastructure could help permanently remove more than 1 billion tons ... ([source](https://www.linkedin.com/company/aquarry-inc/#post-e58488609e9a))
+- **2026-08-15:** Mining wastes and infrastructure could help permanently remove more than 1 billion tons ... ([LinkedIn page](https://www.linkedin.com/company/aquarry-inc/))
 
 </div>
 </div>

@@ -7,14 +7,14 @@ url: "/directory/ekovilla/"
 pathway: "Biomass Burial"
 liveliness: "No recent evidence"
 seo_title: "Ekovilla: biomass burial as a side business, Finland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ekovilla.com"
 company_linkedin: "https://www.linkedin.com/company/ekovilla-oy/"
 company_country: "Finland"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the wood-fibre carbon held in insulation inside long-lived buildings is counted here as storage, and how long it lasts depends on the life of the building. Asphalt fibre, airtightness products and installation services are not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the wood-fibre carbon held in insulation inside long-lived buildings counts here as storage, and how long it lasts depends on the life of the building. Asphalt fibre, airtightness products and installation services are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ekovilla.com" target="_blank" rel="noopener">ekovilla.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ekovilla-oy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -35,7 +35,7 @@ company_country: "Finland"
 
 ## About
 
-Ekovilla Oy makes wood-fibre-based cellulose insulation in Kuusankoski, Finland, and belongs to the Finnish circular-economy company EcoUp. It sells blown insulation, insulation boards and loose fibre for new and renovated buildings, and its own installation network works across Finland. The company also sells asphalt fibre and airtightness products. Its website says the insulation binds more carbon dioxide than its manufacture emits, and the wood carbon stays stored in the building structure for as long as the insulation remains in place.
+Ekovilla Oy makes wood-fibre-based cellulose insulation in Kuusankoski, Finland, and belongs to the Finnish circular-economy company EcoUp. It sells blown insulation, insulation boards and loose fibre for new and renovated buildings, and its own installation network works across Finland. The company also sells asphalt fibre and airtightness products. The insulation holds more carbon dioxide in its wood fibre than its manufacture emits, and that carbon stays in the building structure for as long as the insulation remains in place.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ekovilla.png" alt="Homepage of Ekovilla" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,17 +2,19 @@
 title: "Eco Up"
 layout: "single"
 type: "directory"
-description: "Its Ekovilla subsidiary makes cellulose insulation from recycled paper and issues Puro.earth CORCs under the \"Wooden Building Elements\" method for the biogenic carbon stored in buildings."
+description: "EcoUp is a Finnish construction circular-economy group whose Ekovilla insulation earned Puro.earth removal credits until 2022."
 url: "/directory/eco-up/"
 pathway: "Biomass Burial"
 liveliness: "No recent evidence"
 seo_title: "Eco Up: biomass burial as a side business, Finland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://ecoup.fi"
 company_country: "Finland"
 aliases: ["/directory/eco-up-oyj/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic carbon stored in Ekovilla insulation, credited on Puro.earth from 2018 to November 2022, counted as durable removal. The low-carbon concrete, demolition waste and blast furnace slag business reduces emissions but removes no carbon.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ecoup.fi" target="_blank" rel="noopener">ecoup.fi <span aria-hidden="true">↗</span></a></p>
@@ -30,7 +32,7 @@ aliases: ["/directory/eco-up-oyj/"]
 
 ## About
 
-EcoUp Oyj is a Finnish construction materials and circular-economy group listed in Helsinki, with about EUR 29M revenue in 2025. Its businesses include Ekovilla cellulose insulation, Cubecos geopolymer products and WasteX recycling technology. Since 2019 it has sold Puro.earth CO2 removal certificates (CORCs) based on the carbon stored in its Ekovilla insulation, but carbon removal is a small side activity.
+EcoUp Oyj is a Finnish circular-economy group for the construction industry, listed on Nasdaq First North Growth Market since 2021. Its Ekovilla subsidiary makes cellulose insulation from recycled wood fibre. Its technology business develops low-carbon concrete recipes from demolition waste and industrial side streams and supplies ground blast furnace slag, including under a 2026 agreement with Consolis Parma. Ekovilla had three Puro.earth projects under the Wooden Building Elements method for the biogenic carbon stored in its insulation, and their crediting periods ended in November 2022.
 
 ## Registry Activity
 

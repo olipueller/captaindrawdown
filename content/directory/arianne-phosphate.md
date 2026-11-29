@@ -7,13 +7,13 @@ url: "/directory/arianne-phosphate/"
 pathway: "Mineralization"
 liveliness: "No recent evidence"
 seo_title: "Arianne Phosphate: mineralization as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.arianne-inc.com"
 company_country: "Canada"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Phosphate mining and phosphoric acid production are not carbon removal. Only the CO2 mineralized into calcium carbonate through the Travertine Technologies process could count as durable removal, and that process belongs to the partner.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Phosphate mining and phosphoric acid production are not carbon removal. Only the CO2 bound as calcium carbonate in the joint venture with Travertine Technologies could count as durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.arianne-inc.com" target="_blank" rel="noopener">arianne-inc.com <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "Canada"
 
 ## About
 
-Arianne Phosphate is a Canadian mineral company, listed on the TSX Venture Exchange as DAN, that is developing the fully permitted Lac à Paul phosphate project in Saguenay-Lac-Saint-Jean, Quebec. It also plans to turn its phosphate concentrate into purified phosphoric acid for food and LFP batteries. It began producing phosphoric acid continuously in May 2026, according to its website. Through a joint venture framework with Travertine Technologies, the acid process yields a calcium carbonate by-product that binds CO2, and the company reported in October 2026 that the partnership had produced marketable calcium carbonate.
+Arianne Phosphate is a Canadian mineral company, listed on the TSX Venture Exchange as DAN, that develops the permitted Lac à Paul phosphate project in Saguenay-Lac-Saint-Jean, Quebec. It began producing phosphoric acid continuously in May 2026 and delivered purified phosphoric acid samples, aimed at food and LFP battery markets, in July 2026. In a joint venture with Travertine Technologies, its acid process yields a calcium carbonate by-product that binds CO2. In October 2026 the partnership reported that it had produced marketable calcium carbonate.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/arianne-phosphate.png" alt="Homepage of Arianne Phosphate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

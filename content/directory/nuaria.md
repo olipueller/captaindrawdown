@@ -2,12 +2,12 @@
 title: "NuAria"
 layout: "single"
 type: "directory"
-description: "Develops a novel solid sorbent for DAC formed into cylindrical wound membrane modules to capture CO2 from ambient air."
+description: "Develops direct air capture modules built from a low-cost solid sorbent made as spiral wound membranes."
 url: "/directory/nuaria/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "NuAria: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.nuaria.com/"
 company_linkedin: "https://www.linkedin.com/company/nuaria/"
 company_country: "United States"
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-NuAria is a US-based early-stage direct air capture startup developing a solid sorbent packaged as cylindrical wound membranes for scalable, low-cost CO2 removal. The company offers carbon credit subscriptions and upfront purchases to industries and governments pursuing net-zero targets. Public signals are limited, with only a small team and no reported funding or registry issuances.
+NuAria is a US startup developing direct air capture with a low-cost solid sorbent made as spiral wound membranes and housed in cylindrical modules that can be combined by the hundreds. It plans to grow to 1,000 tons of CO2 per year by January 2027, to start shipping CO2 to customers in the second quarter of 2027, and to offer carbon credit subscriptions and pre-purchases in late 2028. Its technology was named one of seven semi-finalists of the US Department of Energy's DAC Pre-Commercial Technology Prize in December 2023. Early results on its sorbent were published in the journal ChemSusChem in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nuaria.png" alt="Homepage of NuAria" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

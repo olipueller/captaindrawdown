@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolyzes agricultural biomass residues in India into biochar sold as a soil enhancer and registered as CDR projects via the SunCarbon Saarthi farmer platform."
 url: "/directory/suncarbon/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "SunCarbon: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://suncarbon.in/"
 company_linkedin: "https://www.linkedin.com/company/suncarbon/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://suncarbon.in/" target="_blank" rel="noopener">suncarbon.in <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/suncarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -44,6 +44,7 @@ SunCarbon is a biochar brand operated by Teo Ventures in India that converts agr
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://suncarbon.in/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://suncarbon.in/))

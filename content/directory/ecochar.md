@@ -7,14 +7,14 @@ url: "/directory/ecochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "EcoChar: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ecochar.tech/"
 company_linkedin: "https://www.linkedin.com/company/ecochar1/"
 company_country: "France"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar applied to soil can count as durable carbon removal. The charcoal briquettes are burned as fuel and the energy from gasification is not removal, and the sources show no measured storage or issued credits.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar applied to soil can count as durable carbon removal. The charcoal briquettes are burned as fuel, and the energy from gasification is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ecochar.tech/" target="_blank" rel="noopener">ecochar.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecochar1/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>

@@ -2,12 +2,12 @@
 title: "Reverse Carbon"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of agri-industrial biomass residues in Kenya to produce biochar that is permanently sequestered in disused mining sites for ecological restoration."
+description: "Develops projects in Kenya that make biochar from agri-industrial residues and store it in deep repositories on closed mining land."
 url: "/directory/reverse-carbon/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Reverse Carbon: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.reversecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/reverse-carbon/"
 company_country: "Sweden"
@@ -32,7 +32,7 @@ company_country: "Sweden"
 
 ## About
 
-Reverse Carbon is a Swedish climate tech company based in Stockholm, founded by Kenneth Möllersten and Jenny Fellenius, with a project team in Nairobi, Kenya. The company plans to produce biochar via pyrolysis of agri-industrial biomass residues in developing countries and sequester it in deep biochar repositories in closed mining lands as part of eco-restoration. It issues biochar carbon removal (BCR) credits but remains small-scale with limited public activity since 2024.
+Reverse Carbon is a Stockholm-based company founded by Kenneth Möllersten and Jenny Fellenius, with a project team in Nairobi, Kenya. It develops projects that turn agri-industrial biomass residues in developing countries into biochar by pyrolysis. The biochar goes into deep repositories in closed mining land as part of restoring those sites, and the company sells the result as biochar carbon removal credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/reverse-carbon.png" alt="Homepage of Reverse Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

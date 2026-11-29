@@ -2,19 +2,21 @@
 title: "Carbon Removed"
 layout: "single"
 type: "directory"
-description: "Web/API marketplace that resells CDR credits from a curated set of supplier partners to retail and developer customers."
+description: "Swiss online shop and API that sells carbon removal from partner suppliers to individuals and businesses, once or by subscription."
 url: "/directory/carbon-removed/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbon Removed: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonremoved.com"
 company_linkedin: "https://www.linkedin.com/company/carbon-removed/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Credits from direct air capture, bio-oil injection, biochar, olivine spreading and kelp sinking count as durable removal. The tree planting it also sells does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbonremoved.com" target="_blank" rel="noopener">carbonremoved.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-removed/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +35,7 @@ company_country: "Switzerland"
 
 ## About
 
-Carbon Removed is a B2C/B2B carbon removal marketplace operated by Climacrux GmbH, a Swiss start-up based in Kastanienbaum/Lucerne. The platform lets individuals and businesses purchase one-time or subscription CDR credits sourced from third-party suppliers such as Climeworks, Charm Industrial, greenSand and Eden Reforestation. Climacrux also offers a developer-facing 'CDR Platform' API for embedding removals into other products.
+Carbon Removed is an online carbon removal shop run by Climacrux GmbH in Kastanienbaum near Lucerne, Switzerland, for individuals and businesses who buy once or by monthly subscription. It orders removals from partner suppliers two to four times a year, across direct air capture with storage, bio-oil injection, olivine spreading, kelp sinking, biochar and tree planting, and sends each customer a certificate. It keeps a 15% fee and publishes the invoices and confirmations it receives from its partners. Purchases are also available to developers through an API.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-removed.png" alt="Homepage of Carbon Removed" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,6 +47,7 @@ Carbon Removed is a B2C/B2B carbon removal marketplace operated by Climacrux Gmb
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://carbonremoved.com))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Marketplace and broker ([source](https://carbonremoved.com))

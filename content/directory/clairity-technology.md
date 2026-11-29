@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Clairity Technology is a Los Angeles-based direct air capture startup founded in 2022 by former SpaceX engineer Glen Meyerowitz. The company operates Project Juniper in North Las Vegas, Nevada — the first integrated DAC and storage project in the US — using low-cost carbonate sorbents and ex-situ mineralization. It raised $6.75M seed funding in 2024 from Lowercarbon Capital and Initialized Capital.
+Clairity Technology is a Los Angeles-based direct air capture startup founded in 2022 by former SpaceX engineer Glen Meyerowitz. The company operates Project Juniper in North Las Vegas, Nevada, the first integrated DAC and storage project in the US, using low-cost carbonate sorbents and ex-situ mineralization. It raised $6.75M seed funding in 2024 from Lowercarbon Capital and Initialized Capital.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/clairity-technology.png" alt="Homepage of Clairity Technology" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

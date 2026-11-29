@@ -2,25 +2,25 @@
 title: "pHathom"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO2 from coastal biomass power plants and reacts it with seawater and crushed limestone in onshore weathering reactors to produce stable bicarbonate that is released to the ocean for durable storage."
+description: "Captures CO2 at coastal biomass power plants and reacts it with limestone and seawater into bicarbonate that is stored in the ocean."
 url: "/directory/phathom/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "pHathom: ocean CDR company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://phathom.tech/"
 company_linkedin: "https://www.linkedin.com/company/phathomtech/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-15</span> <span class="why">Rests on a public mention on 2026-09-15 (&quot;pHathom pilot facility at Huntsman Marine Science Centre — other-emerging&quot;) and 1 more dated sign.</span> <a href="https://www.cbc.ca/news/canada/nova-scotia/climate-heats-up-nova-scotia-startup-harnessing-ocean-climate-solution-9.7255195" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://phathom.tech/" target="_blank" rel="noopener">phathom.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/phathomtech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
+  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Ocean alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-pHathom Technologies is a Halifax, Nova Scotia cleantech startup founded in 2024 developing a hybrid BECCS + ocean alkalinity pathway. Its "bolt-on" reactor captures biogenic CO2 from coastal bioenergy plants and reacts it with seawater and limestone to form dissolved bicarbonate, which is returned to the ocean for durable storage. In February 2026 it closed a C$4M seed round led by Propeller Ventures, bringing total committed capital past $12M, and it is a participant in Frontier's advance purchase program.
+pHathom Technologies is a startup in Halifax, Nova Scotia, that captures CO2 from coastal biomass power plants and stores it in the ocean. A reactor bolted onto the plant reacts the captured CO2 with a slurry of limestone and seawater, turning it into dissolved bicarbonate that is released into a nearby bay. It works with Statolith on sustainable biomass supply and with Aquatic Labs on ocean measurement, and plans full-scale commercial projects by 2030. In February 2026 it closed a C$4M seed round led by Propeller Ventures, bringing its total committed capital above $12M.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/phathom.png" alt="Homepage of pHathom" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,7 +61,7 @@ pHathom Technologies is a Halifax, Nova Scotia cleantech startup founded in 2024
 ### News that name the company
 
 - **2026-11-01:** pHathom pilot facility at Huntsman Marine Science Centre, other-emerging ([source](https://www.cbc.ca/news/canada/nova-scotia/climate-heats-up-nova-scotia-startup-harnessing-ocean-climate-solution-9.7255195))
-- **2026-07-25:** pHathom Technologies: Ocean Supercluster has announced funding for a project that marks a major ... ([source](https://www.linkedin.com/company/phathomtech/#post-8fb3e939d7fc))
+- **2026-07-25:** Ocean Supercluster has announced funding for a project that marks a major step ([LinkedIn page](https://www.linkedin.com/company/phathomtech/))
 
 </div>
 </div>

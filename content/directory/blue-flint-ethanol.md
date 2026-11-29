@@ -2,12 +2,12 @@
 title: "Blue Flint Ethanol"
 layout: "single"
 type: "directory"
-description: "North Dakota corn ethanol plant that captures fermentation CO2 and injects it deep underground for permanent geologic storage."
+description: "North Dakota corn ethanol plant that captures its fermentation CO2 and injects it deep underground for permanent geologic storage."
 url: "/directory/blue-flint-ethanol/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Blue Flint Ethanol: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://harvestonelcp.com/fccp-blue-flint-19634"
 company_country: "United States"
 ---
@@ -15,7 +15,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic fermentation CO2 that is captured and stored underground counts as carbon removal. The ethanol and corn oil sold as fuel are burned and release their carbon again.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://harvestonelcp.com/fccp-blue-flint-19634" target="_blank" rel="noopener">harvestonelcp.com/fccp-blue-flint-19634 <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Blue Flint Ethanol is a corn ethanol biorefinery near Underwood, North Dakota, owned by Harvestone Low Carbon Partners. It processes about 25 million bushels of corn a year into ethanol fuel, distillers grains for livestock feed and corn oil, with an ethanol capacity of 77 million gallons. Since October 2023 the plant has captured the CO2 released during fermentation, compressed it and injected it about 4,700 feet underground for permanent storage. The site has a capture capacity of 600 metric tons of CO2 per day, and Harvestone states it can store about 200,000 metric tons a year.
+Blue Flint Ethanol is a corn ethanol biorefinery near Underwood, North Dakota, owned by Harvestone Low Carbon Partners. It processes about 25 million bushels of corn a year into ethanol fuel, distillers grains for livestock feed and corn oil, with an ethanol capacity of 77 million gallons. Since October 2023 the plant has captured the CO2 released during fermentation, compressed it and injected it about 4,700 feet underground for permanent storage. The site has a capture capacity of 600 metric tons of CO2 per day and can store about 200,000 metric tons a year.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/blue-flint-ethanol.png" alt="Homepage of Blue Flint Ethanol" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -48,6 +48,7 @@ Blue Flint Ethanol is a corn ethanol biorefinery near Underwood, North Dakota, o
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** LinkedIn link removed: it led to the page of its owner Harvestone; the size class read from it is removed with it
 - **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://harvestonelcp.com/fccp-blue-flint-19634))
 - **2026-04-19:** Now listed as side business ([source](https://www.businesswire.com/news/home/20240905948295/en/Harvestone-Low-Carbon-Partners-and-Bank-of-America-Close-205-Million-Carbon-Capture-and-Sequestration-Tax-Equity-Financing))
@@ -61,7 +62,7 @@ Blue Flint Ethanol is a corn ethanol biorefinery near Underwood, North Dakota, o
 
 ### News that name the company
 
-- **2026-11-05:** Blue Flint Ethanol: The Andersons announced today that it has entered into a definitive agreement ... ([source](https://www.linkedin.com/company/harvestonelcp/#post-63334eebea2f))
+- **2026-11-05:** The Andersons announced today that it has entered into a definitive agreement to ([LinkedIn page](https://www.linkedin.com/company/harvestonelcp/))
 
 </div>
 </div>

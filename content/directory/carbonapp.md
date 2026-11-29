@@ -2,19 +2,21 @@
 title: "Carbonapp"
 layout: "single"
 type: "directory"
-description: "Carbonapp operates as a mandataire (recognized agent) that develops, certifies and aggregates multi-sector carbon contribution projects (forestry, agriculture, biochar, construction) under Label Bas-Carbone, Puro.earth and Riverse standards, then connects them to corporate financiers."
+description: "Carbonapp develops and certifies carbon projects in France and abroad, from forestry and farming to biochar, and sells their credits to companies."
 url: "/directory/carbonapp/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbonapp: carbon removal services across pathways, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonapp.fr/"
 company_linkedin: "https://www.linkedin.com/company/carbonapp-fr/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-06</span> <span class="why">Rests on a public mention on 2026-09-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar and other durable removal projects certified under standards such as Puro.earth count as carbon removal here. The forestry, agricultural and building projects under Label Bas-Carbone and the avoidance projects do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-27</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-27 (&quot;We issued our 500,000th carbon credit in July. It&#x27;s been three and a half years since we …&quot;).</span> <a href="https://www.linkedin.com/company/carbonapp-fr/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonapp.fr/" target="_blank" rel="noopener">carbonapp.fr <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonapp-fr/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +35,7 @@ company_country: "France"
 
 ## About
 
-Founded in March 2021, Carbonapp is a mission-driven company that develops low-carbon projects in France and internationally. As a recognized agent, Carbonapp certifies projects according to the main standards (Label Bas-Carbone, Rainbow, Puro.earth, etc.) and connects them to committed financiers. The company partners with biochar producers such as Groupe BORDET, which it supports in Puro.earth certification of biochar production, and acts as an aggregator/broker for French carbon projects rather than physically removing CO2 itself.
+Carbonapp is a French mission-driven company (société à mission) with offices in Rennes, Paris and Barcelona. It develops certified carbon projects in France and abroad and sells their credits to companies such as Edenred and Carmila. Its portfolio mixes removal and avoidance projects certified under Label Bas-Carbone, Rainbow, Puro.earth and CSI, including biochar production by Groupe BORDET, which it supports through Puro.earth certification. In July 2026 it issued its 500,000th carbon credit.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonapp.png" alt="Homepage of Carbonapp" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -51,7 +53,6 @@ Founded in March 2021, Carbonapp is a mission-driven company that develops low-c
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Marketplace and broker ([source](https://www.carbonapp.fr/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
-- **2026-04-19:** Pathway changed from Biochar to Enabling Tech ([source](https://www.carbonapp.fr/en/a-propos))
 - **2026-04-18:** Classified as Biochar, enabling company ([source](https://www.carbonapp.fr/en))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
@@ -60,9 +61,7 @@ Founded in March 2021, Carbonapp is a mission-driven company that develops low-c
 
 ### News that name the company
 
-- **2026-08-27:** Carbonapp: We issued our 500,000th carbon credit in July. It's been three and a half years since ... ([source](https://www.linkedin.com/company/carbonapp-fr/#post-48f56ecd54ab))
-- **2026-08-13:** Carbonapp: Le projet de reconditionnement de matériel IT porté par Largo vient d'émettre pour la ... ([source](https://www.linkedin.com/company/carbonapp-fr/#post-8881a34b4bdf))
-- **2026-07-30:** Carbonapp: Dans le cadre de la démarche de contribution carbone volontaire du Festival de ... ([source](https://www.linkedin.com/company/carbonapp-fr/#post-f4b86980a60b))
+- **2026-08-27:** We issued our 500,000th carbon credit in July. It's been three and a half years since we ([LinkedIn page](https://www.linkedin.com/company/carbonapp-fr/))
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-01</span> <span class="why">Rests on a public mention on 2026-08-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-01</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-01 (&quot;Yesterday, PureField Ingredients celebrated the launch of our carbon capture and …&quot;).</span> <a href="https://www.linkedin.com/company/purefield-ingredients/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.purefield.com/" target="_blank" rel="noopener">purefield.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/purefield-ingredients/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-PureField Carbon Capture, LLC is a subsidiary of PureField Ingredients authorized to inject CO2 from its Russell, Kansas ethanol operations into deep rock formations over a 12-year period. EPA Region 7 issued the final Class VI well permit in April 2026 — the first such permit in Kansas and across the four-state Heartland region. The permit allows up to 150,000 metric tons of CO2 annually, totaling 1.8 million metric tons over 12 years.
+PureField Carbon Capture, LLC is a subsidiary of PureField Ingredients authorized to inject CO2 from its Russell, Kansas ethanol operations into deep rock formations over a 12-year period. EPA Region 7 issued the final Class VI well permit in April 2026, the first such permit in Kansas and across the four-state Heartland region. The permit allows up to 150,000 metric tons of CO2 annually, totaling 1.8 million metric tons over 12 years.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/purefield-carbon.png" alt="Homepage of PureField Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -59,8 +59,8 @@ PureField Carbon Capture, LLC is a subsidiary of PureField Ingredients authorize
 
 ### News that name the company
 
-- **2026-08-01:** PureField Carbon: The results are in: injection is successful, and carbon is now being safely ... ([source](https://www.linkedin.com/company/purefield-ingredients/#post-88e1ca766755))
-- **2026-08-01:** PureField Carbon: Yesterday, PureField Ingredients celebrated the launch of our carbon capture and ... ([source](https://www.linkedin.com/company/purefield-ingredients/#post-d19f18d9cc8e))
+- **2026-08-01:** Yesterday, PureField Ingredients celebrated the launch of our carbon capture and s ([LinkedIn page](https://www.linkedin.com/company/purefield-ingredients/))
+- **2026-08-01:** The results are in: injection is successful, and carbon is now being safely stored ([LinkedIn page](https://www.linkedin.com/company/purefield-ingredients/))
 
 </div>
 </div>

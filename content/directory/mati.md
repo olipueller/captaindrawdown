@@ -2,19 +2,19 @@
 title: "Mati"
 layout: "single"
 type: "directory"
-description: "Mati spreads crushed basalt on smallholder farmland so that atmospheric CO2 is turned into bicarbonate. It tracks the process with soil sampling, geotagging, transport data and software-based MRV."
+description: "MATI spreads crushed basalt on smallholder farmland in Asia and Africa to remove CO2 through enhanced rock weathering and sells the verified credits."
 url: "/directory/mati/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Mati: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.mati.earth/"
 company_linkedin: "https://www.linkedin.com/company/maticarbonremovals/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16 (&quot;MATI, from the field - Hiralal Baghel describes the changes in his soil, his harvest and …&quot;).</span> <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7528076545517793285/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.mati.earth/" target="_blank" rel="noopener">mati.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/maticarbonremovals/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -30,7 +30,7 @@ company_country: "United States"
 
 ## About
 
-Mati Carbon is a carbon removal company based in Houston. Shantanu Agarwal founded it in 2022, and it runs enhanced rock weathering on smallholder farms in India, Zambia and Tanzania. It won the $50M grand prize of the XPRIZE Carbon Removal competition in 2025 and has issued CO2 removal certificates (CORCs) under Puro.earth's enhanced rock weathering methodology.
+MATI (Mati Carbon) is a Houston-based enhanced rock weathering company that spreads crushed basalt on the fields of smallholder farmers in seven countries across Asia and Africa, including India, Zambia and Tanzania. It issues verified ERW credits on the Puro.earth and Isometric registries and has delivered 717 tonnes of CO2 Removal Certificates under the Puro Standard methodology from its project in Chhattisgarh, India. MATI won the XPRIZE Carbon Removal Grand Prize in 2025 and runs field research partnerships with IITA and the Alliance of Bioversity International and CIAT.
 
 ## Registry Activity
 
@@ -62,9 +62,6 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-19:** MATI-Associate – HR Compliance & Payroll / Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529116776316551168/))
-- **2026-11-19:** MATI-Senior Accountant – Accounts & Finance / Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529120241797488640/))
-- **2026-11-18:** ERW-Joint-Press-Release.pdf / Mati Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528749904085630978/))
 - **2026-11-16:** MATI, from the field - Hiralal Baghel describes the changes in his soil, his harvest and his input ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528076545517793285/))
 
 </div>

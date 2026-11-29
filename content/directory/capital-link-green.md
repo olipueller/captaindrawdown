@@ -2,13 +2,14 @@
 title: "Capital Link Green"
 layout: "single"
 type: "directory"
-description: "Capital Link Green makes biochar from waste biomass by pyrolysis and sells carbon removal credits registered with Isometric."
+description: "Capital Link Green makes biochar from waste biomass by pyrolysis in the US and sells carbon removal credits registered with Isometric."
 url: "/directory/capital-link-green/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
-seo_title: "Capital Link Green: biochar company | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "Capital Link Green: biochar company, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://www.capital.link/"
+company_country: "United States"
 ---
 
 
@@ -19,7 +20,7 @@ company_url: "https://www.capital.link/"
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
-  <tr><th>Country</th><td>Unknown</td></tr>
+  <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>
@@ -30,7 +31,7 @@ company_url: "https://www.capital.link/"
 
 ## About
 
-Capital Link Green (CLG) turns forest residue, agricultural byproducts and textile waste into biochar by high-temperature pyrolysis and sells carbon removal credits from it. It was founded in 2024 as part of Capital Link Group and works with kiln and biochar partner Biochar Now LLC. Its biochar project is registered with Isometric, data checks run through Offstream, and buyers can insure credits against reversal through Oka, backed by Lloyd's of London. The biochar is also sold for agriculture, water filtration, mine remediation and cement blending.
+Capital Link Green (CLG) turns forest residue, agricultural byproducts and textile waste into biochar by high-temperature pyrolysis in the United States and sells carbon removal credits from it. It was founded in 2024 as part of Capital Link Group and works with kiln and biochar partner Biochar Now LLC. Its biochar project is registered with Isometric, Offstream audits its data and automates measurement, and buyers can insure credits against reversal through Oka, backed by Lloyd's of London. The biochar is also sold for agriculture, water filtration, mine remediation and cement blending.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/capital-link-green.png" alt="Homepage of Capital Link Green" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -49,6 +50,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### The entry
 
+- **2026-11-29:** Country changed from Unknown to United States: the company's own website places it there
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.capital.link/))
 - **2026-11-28:** Method set to Biochar production ([source](https://www.capital.link/))
 - **2026-04-19:** Merged with a duplicate entry: Capital Link

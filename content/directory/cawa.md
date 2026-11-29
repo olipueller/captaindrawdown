@@ -14,7 +14,7 @@ company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-27</span> <span class="why">Rests on a post dated 2026-09-27 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-27</span> <span class="why">Rests on a post dated 2026-09-27 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cawa.tech/" target="_blank" rel="noopener">cawa.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cawa-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,8 +60,8 @@ Cawa is an Amsterdam-based software startup (founded 2022) that provides API inf
 
 ### News that name the company
 
-- **2026-08-30:** CAWA: Cawa has been endorsed as a C-Sink Trader. Cawa is a carbon removal platform built on ... ([source](https://www.linkedin.com/company/cawa-tech/#post-446b2cca8591))
-- **2026-07-25:** CAWA: New offtake announcement: IMC x Cawa IMC Trading has just secured 4,000 tonnes of Carboneers ... ([source](https://www.linkedin.com/company/cawa-tech/#post-3407f9d64c77))
+- **2026-07-25:** Cawa has been endorsed as a C-Sink Trader. Cawa is a carbon removal platform built on ... ([LinkedIn page](https://www.linkedin.com/company/cawa-tech/))
+- **2026-07-25:** New offtake announcement: IMC x Cawa IMC Trading has just secured 4,000 tonnes of Carboneers ... ([LinkedIn page](https://www.linkedin.com/company/cawa-tech/))
 
 </div>
 </div>

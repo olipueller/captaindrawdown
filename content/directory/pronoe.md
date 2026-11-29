@@ -2,25 +2,24 @@
 title: "Pronoe"
 layout: "single"
 type: "directory"
-description: "Pronoe builds van-sized electrochemical water-treatment units that plug into desalination plant outflows, dissolving crushed limestone into seawater to produce an alkaline discharge that enhances ocean CO2 uptake."
+description: "Pronoe builds electrochemical units that make the outflows of coastal industrial sites more alkaline so that the sea absorbs more CO2."
 url: "/directory/pronoe/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Pronoe: ocean CDR company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.pronoe.earth/"
 company_linkedin: "https://www.linkedin.com/company/pronoe-earth/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a public mention on 2026-11-02 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-13</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-08-13 (&quot;Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/cellamineral/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.pronoe.earth/" target="_blank" rel="noopener">pronoe.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pronoe-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Ocean alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "France"
 
 ## About
 
-Pronoe is a Paris-based ocean CDR startup developing electrochemical ocean alkalinity enhancement (OAE) systems that attach to coastal industrial outflows such as desalination plants. Its process uses electricity to dissolve cheap limestone in brine, producing an alkaline stream without lime calcination or on-site CO2 storage. In January 2026 the company was selected as Frontier's first French portfolio company, receiving part of a $3.05M prepurchase alongside Cella.
+Pronoe is a Paris-based company that develops automated water treatment systems installed downstream of coastal industrial sites such as desalination plants. The systems use electricity to dissolve limestone into the return flow, so the water going back to the sea is less acidic or more alkaline and takes up more CO2 from the air. Pronoe sells CO2 removal certificates from this process. In January 2026 Frontier signed a prepurchase of removals from Pronoe, part of $3.05M in prepurchases shared with Cella.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pronoe.png" alt="Homepage of Pronoe" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,8 +56,8 @@ Pronoe is a Paris-based ocean CDR startup developing electrochemical ocean alkal
 
 ### News that name the company
 
-- **2026-11-02:** Pronoe: ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic ... ([source](https://www.linkedin.com/company/pronoe-earth/#post-83ad5055f2a2))
-- **2026-08-13:** Cella Mineral Storage: Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE ... ([source](https://www.linkedin.com/company/cellamineral/#post-03e89769440b))
+- **2026-10-03:** ### BREAKING NEWS ### PRONOE is thrilled to announce the signing of a catalytic ... ([LinkedIn page](https://www.linkedin.com/company/pronoe-earth/))
+- **2026-08-13:** Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE (F (found in the feed of Cella Mineral Storage) ([LinkedIn page](https://www.linkedin.com/company/cellamineral/))
 
 </div>
 </div>

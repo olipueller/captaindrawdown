@@ -5,16 +5,16 @@ type: "directory"
 description: "Operates a voluntary carbon market registry platform where new crediting methodologies and projects are developed and approved via independent expert peer-review panels."
 url: "/directory/open-carbon-protocol/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Open Carbon Protocol: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ocp.earth/"
 company_linkedin: "https://www.linkedin.com/company/open-carbon-protocol/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a public mention on 2026-11-02.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ocp.earth/" target="_blank" rel="noopener">ocp.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/open-carbon-protocol/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -44,6 +44,7 @@ Open Carbon Protocol (OCP) is a collaborative carbon crediting registry and meth
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.ocp.earth/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Registry and standard ([source](https://www.ocp.earth/))

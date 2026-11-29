@@ -2,12 +2,12 @@
 title: "WasteX"
 layout: "single"
 type: "directory"
-description: "Develops small-scale, semi-automated biochar carbonizer equipment deployed at mills and farms in Southeast Asia to pyrolyze agri-waste into biochar, generating soil/agronomic benefits and carbon credits."
+description: "Builds small decentralized pyrolysis carbonizers and a digital MRV app for turning farm residues into biochar at mills and farms in Asia."
 url: "/directory/wastex/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "WasteX: biochar equipment and inputs, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.wastex.io/"
 company_linkedin: "https://www.linkedin.com/company/wastex/"
 company_country: "Singapore"
@@ -33,7 +33,7 @@ company_country: "Singapore"
 
 ## About
 
-WasteX is a Singapore-based climate-tech startup founded in 2022 by Pawel Kuznicki that builds proprietary small-scale carbonizer equipment and runs biochar facilities in partnership with mills and farms in Indonesia, the Philippines, and India. The company sells equipment, biochar, and carbon credits, and has raised roughly $975K including a $450K P4G grant in 2024.
+WasteX is a Singapore company that builds small, decentralized biochar carbonizers: autothermal continuous screw pyrolysis reactors (models Y 2.3 and Y 2.4) that turn rice husks, corn cobs, wood chips and other farm residues into biochar at the source. It sells them to mills, farms, fertilizer producers and agri companies, with installation, operator training and a digital MRV app for recording production and preparing carbon credit certification. It operates from Indonesia and India, with implementations in Indonesia, India and Thailand. Its equipment and dMRV carry Carbon Standards International endorsements under the Global Artisan C-Sink, and the equipment holds CE marking.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/wastex.png" alt="Homepage of WasteX" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

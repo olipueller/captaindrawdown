@@ -60,9 +60,9 @@ PYREG GmbH is a German cleantech company founded in 2009 as a TH Bingen Universi
 
 ### News that name the company
 
-- **2026-11-24:** Pyreg: Industrial-scale data is essential when evaluating how PFAS treatment performs under real ... ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-f925f4595ba5))
-- **2026-07-23:** Pyreg: New scientific insights on PFAS destruction in biosolids biochar will soon be presented at ... ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-755029ca8ca2))
-- **2026-07-23:** Pyreg: A major milestone for circularity in wastewater treatment! We are thrilled to see our ... ([source](https://www.linkedin.com/company/pyreg-gmbh/#post-e19253a69034))
+- **2026-11-24:** Industrial-scale data is essential when evaluating how PFAS treatment performs under real ... ([LinkedIn page](https://www.linkedin.com/company/pyreg-gmbh/))
+- **2026-07-23:** A major milestone for circularity in wastewater treatment! We are thrilled to see our ... ([LinkedIn page](https://www.linkedin.com/company/pyreg-gmbh/))
+- **2026-07-23:** New scientific insights on PFAS destruction in biosolids biochar will soon be presented at ... ([LinkedIn page](https://www.linkedin.com/company/pyreg-gmbh/))
 
 </div>
 </div>

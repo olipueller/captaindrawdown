@@ -2,7 +2,7 @@
 title: "Strategic Biofuels"
 layout: "single"
 type: "directory"
-description: "Developing the Louisiana Green Fuels (LGF) BECCS facility in Caldwell Parish, LA — a 100MW wood-fired power plant using forestry residues with on-site CO2 capture and Class VI well sequestration (~1M tonnes CO2/yr)."
+description: "Developing the Louisiana Green Fuels (LGF) BECCS facility in Caldwell Parish, LA, a 100MW wood-fired power plant using forestry residues with on-site CO2 capture and Class VI well sequestration (~1M tonnes CO2/yr)."
 url: "/directory/strategic-biofuels/"
 pathway: "BECCS"
 liveliness: "Active"
@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-01</span> <span class="why">Rests on a public mention on 2026-11-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-20</span> <span class="why">Rests on a post of its own of 2026-10-20 (&quot;Louisiana Green Fuels — other-emerging&quot;).</span> <a href="https://strategicbiofuels.com/news/new-carbon-cycle-from-louisiana-forests-to-reliable-power" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://strategicbiofuels.com/" target="_blank" rel="noopener">strategicbiofuels.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/strategic-biofuels/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,9 +57,9 @@ Strategic Biofuels is a US project development company building a flagship BECCS
 ### News that name the company
 
 - **2026-11-01:** Louisiana Green Fuels, other-emerging ([source](https://strategicbiofuels.com/news/new-carbon-cycle-from-louisiana-forests-to-reliable-power))
-- **2026-10-04:** Strategic Biofuels: Valmet has been selected to provide biomass power generation and flue gas ... ([source](https://www.linkedin.com/company/strategic-biofuels/#post-41c9d00dbfb4))
-- **2026-08-29:** Strategic Biofuels: A major milestone for Strategic Biofuels and the future of clean energy in ... ([source](https://www.linkedin.com/company/strategic-biofuels/#post-79a634a0ac78))
-- **2026-08-22:** Strategic Biofuels: Strategic Biofuels has reached a major milestone in advancing Louisiana’s ... ([source](https://www.linkedin.com/company/strategic-biofuels/#post-8ff70d63fd7d))
+- **2026-10-04:** Valmet has been selected to provide biomass power generation and flue gas cleani ([LinkedIn page](https://www.linkedin.com/company/strategic-biofuels/))
+- **2026-07-31:** Strategic Biofuels has reached a major milestone in advancing Louisiana’s next c ([LinkedIn page](https://www.linkedin.com/company/strategic-biofuels/))
+- **2026-07-24:** A major milestone for Strategic Biofuels and the future of clean energy in Louis ([LinkedIn page](https://www.linkedin.com/company/strategic-biofuels/))
 - **2026-06-30:** Strategic Biofuels Secures Landmark Class VI Permit ([source](https://carbonherald.com/strategic-biofuels-secures-landmark-class-vi-permit/))
 
 </div>

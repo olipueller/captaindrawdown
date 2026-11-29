@@ -2,17 +2,19 @@
 title: "Atmoz Restore"
 layout: "single"
 type: "directory"
-description: "Carbon-credit brokerage/reseller: curates a portfolio of third-party removal and avoidance projects (biochar, boreal forestry, cookstoves) and retires credits on behalf of corporate clients through its carbon management platform."
+description: "Swedish company that resells credits from biochar, boreal forestry and avoidance projects run by others and retires them for corporate customers."
 url: "/directory/atmoz-restore/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Atmoz Restore: carbon removal services across pathways, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.atmozrestore.earth/"
 company_country: "Sweden"
 aliases: ["/directory/atmoz-restore-ab/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the sale of durable removal credits such as biochar counts as enabling carbon removal here. Forestry and avoidance credits, such as cookstove projects, do not count as durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post dated 2026-11-28 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.atmozrestore.earth/" target="_blank" rel="noopener">atmozrestore.earth <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ aliases: ["/directory/atmoz-restore-ab/"]
 
 ## About
 
-Atmoz Restore AB is the carbon-credit/offset arm of the Swedish Atmoz group (parent Atmoz AB, Stockholm), which provides carbon management software and consulting. Atmoz Restore curates and resells a portfolio of third-party climate projects — both carbon removal (e.g. biochar via Creturner, Boreal Mix Swedish forestry) and avoidance credits — to corporate customers, and retires credits on their behalf. It is a broker/reseller, not a CDR project developer.
+Atmoz Restore AB is the carbon credit arm of the Swedish Atmoz group, whose parent Atmoz AB in Stockholm provides carbon management software and consulting. It curates a portfolio of climate projects run by other companies, resells their credits to corporate customers and retires the credits on their behalf. The portfolio combines removal credits, such as biochar from Creturner, with Boreal Mix Swedish forestry projects and avoidance credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/atmoz-restore.png" alt="Homepage of Atmoz Restore" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

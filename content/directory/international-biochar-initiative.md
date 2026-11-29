@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-10</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-10-10 (&quot;The International Biochar Initiative &#x27;s recent “Guide to Digital MRV for Biochar” covers …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://biochar-international.org/" target="_blank" rel="noopener">biochar-international.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/international-biochar-initiative/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,11 +58,11 @@ The International Biochar Initiative (IBI) is a U.S.-based 501(c)(3) nonprofit m
 
 ### News that name the company
 
-- **2026-10-10:** BlueLayer: The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” ... ([source](https://www.linkedin.com/company/getbluelayer/#post-a8ca5316fa9a))
-- **2026-08-12:** International Biochar Initiative: The International Biochar Initiative is proud to share that the ... ([source](https://www.linkedin.com/company/international-biochar-initiative/#post-c7881325aa52))
-- **2026-08-05:** International Biochar Initiative: Member Opportunity: Request for Quotation, Industrial ... ([source](https://www.linkedin.com/company/international-biochar-initiative/#post-a6870dedc510))
-- **2026-07-29:** International Biochar Initiative: 930 voices from around the world projected 9.3 million metric ... ([source](https://www.linkedin.com/company/international-biochar-initiative/#post-d26f22cc8922))
-- **2026-07-27:** Tierra Prieta: Really appreciate the International Biochar Initiative for featuring Tierra Prieta ! ([source](https://www.linkedin.com/company/tierra-prieta/#post-2cd3168ea3d5))
+- **2026-10-10:** The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers (found in the feed of BlueLayer) ([LinkedIn page](https://www.linkedin.com/company/getbluelayer/))
+- **2026-08-12:** The International Biochar Initiative is proud to share that the Th ([LinkedIn page](https://www.linkedin.com/company/international-biochar-initiative/))
+- **2026-08-05:** Member Opportunity: Request for Quotation, Industrial Biocha ([LinkedIn page](https://www.linkedin.com/company/international-biochar-initiative/))
+- **2026-07-29:** 930 voices from around the world projected 9.3 million metric tonn ([LinkedIn page](https://www.linkedin.com/company/international-biochar-initiative/))
+- **2026-07-27:** Really appreciate the International Biochar Initiative for featuring Tierra Prieta ! (found in the feed of Tierra Prieta) ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
 
 <details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-14:</strong> We're joining the International Biochar Initiative on 21 July for a webinar built for ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7482690374163996672/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-27:</strong> Introducing the Biochar Operator Course - International Biochar Initiative (<a href="https://biochar-international.org/event/introducing-the-biochar-operator-course/" rel="noopener nofollow">source</a>)</li></ul></details>
 

@@ -2,19 +2,19 @@
 title: "Liferaft"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes agricultural and municipal biomass at facilities in Iowa and Illinois to produce biochar, which is blended with compost and applied to agricultural soils for durable carbon sequestration."
+description: "Turns corn stover and wood waste into biochar at sites in Iowa and Illinois and sells the carbon removal, including to Microsoft."
 url: "/directory/liferaft/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Liferaft: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.liferaft.cc/"
 company_linkedin: "https://www.linkedin.com/company/liferaftcc/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-29</span> <span class="why">Rests on a public mention on 2026-07-29.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-29</span> <span class="why">Rests on a public mention on 2026-07-29 (&quot;Liferaft, Microsoft, and Supercritical Finalize 10-Year Offtake Agreement for One Million …&quot;).</span> <a href="https://biochartoday.com/news/liferaft-microsoft-and-supercritical-finalize-10-year-offtake-agreement-for-one-million-carbon-removal-units/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.liferaft.cc/" target="_blank" rel="noopener">liferaft.cc <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/liferaftcc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Liferaft is a U.S.-headquartered biochar company focused on durable carbon capture and restoring rural economies, which finalized an agreement in March 2026 to supply Microsoft with one million carbon removal units over ten years. The company operates biochar facilities in Iowa and Illinois, with the Microsoft deal facilitated by Supercritical, producing biochar via pyrolysis of agricultural and municipal biomass that is blended with compost for agricultural soil applications.
+Liferaft is a biochar company headquartered in Chicago, Illinois. It pyrolyzes corn stover, wood waste and other agricultural and municipal biomass waste into biochar, which is blended with compost for agricultural use. It is developing biochar facilities in Iowa and Illinois, including a project in West Liberty, Iowa, and works under the Isometric standard. Microsoft has agreed to buy one million carbon removal units from Liferaft over ten years, in a deal facilitated by Supercritical.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/liferaft.png" alt="Homepage of Liferaft" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,7 +60,7 @@ Liferaft is a U.S.-headquartered biochar company focused on durable carbon captu
 ### News that name the company
 
 - **2026-07-29:** Liferaft, Microsoft, and Supercritical Finalize 10-Year Offtake Agreement for One Million Carbon ... ([source](https://biochartoday.com/news/liferaft-microsoft-and-supercritical-finalize-10-year-offtake-agreement-for-one-million-carbon-removal-units/))
-- **2026-07-27:** Liferaft: Liferaft is thrilled to announce our partnership with Microsoft on a one million carbon ... ([source](https://www.linkedin.com/company/liferaftcc/#post-8eff225af141))
+- **2026-07-27:** Liferaft is thrilled to announce our partnership with Microsoft on a one million carbon ... ([LinkedIn page](https://www.linkedin.com/company/liferaftcc/))
 
 </div>
 </div>

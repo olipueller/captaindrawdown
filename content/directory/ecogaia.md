@@ -2,19 +2,21 @@
 title: "EcoGaia"
 layout: "single"
 type: "directory"
-description: "Carbon project developer partnering with Emisiones Neutras to build biochar pyrolysis facilities in Argentina that convert forestry residues into durable stored carbon, while also developing ARR, REDD+, and other carbon credit projects."
+description: "Argentine carbon project developer and consultancy that runs biochar facilities with Emisiones Neutras and develops forest, farming and energy credit projects."
 url: "/directory/ecogaia/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "EcoGaia: biochar as a side business, Argentina | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ecogaia.earth/"
 company_linkedin: "https://www.linkedin.com/company/eco2gaia/"
 company_country: "Argentina"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-25</span> <span class="why">Rests on a public mention on 2026-07-25.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar produced with Emisiones Neutras counts as durable carbon removal. The forest protection, regenerative agriculture, renewable energy, energy efficiency and waste credit projects and the consulting services do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ecogaia.earth/" target="_blank" rel="noopener">ecogaia.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/eco2gaia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +34,7 @@ company_country: "Argentina"
 
 ## About
 
-EcoGaia is an Argentina-based sustainability consultancy and carbon project developer that works across carbon credit types including REDD+, ARR, biochar, efficient cookstoves, sustainable agriculture and renewable energy, having worked on 27+ projects in 15 countries. In December 2025 it signed an offtake agreement with Altitude for more than 165,000 tonnes of biochar CORCs from facilities in Argentina operated jointly with Emisiones Neutras, to be issued via the Puro Registry. Biochar CDR is one growing activity alongside the firm's broader sustainability/ESG consulting and carbon credit development services.
+EcoGaia is a sustainability consultancy and carbon project developer based in Argentina. It designs and certifies carbon credit projects in forest protection and regeneration, biochar, regenerative agriculture, renewable energy, energy efficiency and waste management, and also offers carbon footprint, decarbonization planning and life cycle assessment services. In December 2025 it signed an offtake agreement with Altitude for more than 165,000 tonnes of biochar removal credits (CORCs) from facilities in Argentina run jointly with Emisiones Neutras, to be issued on the Puro registry.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ecogaia.png" alt="Homepage of EcoGaia" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +49,7 @@ EcoGaia is an Argentina-based sustainability consultancy and carbon project deve
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.ecogaia.earth/))
 - **2026-11-28:** Method set to Biochar production ([source](https://www.ecogaia.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -61,7 +64,7 @@ EcoGaia is an Argentina-based sustainability consultancy and carbon project deve
 
 ### News that name the company
 
-- **2026-07-25:** EcoGaia: Carbon credits are only as good as the measurement behind them. Most soil carbon programs ... ([source](https://www.linkedin.com/company/eco2gaia/#post-e6aad02e0cc8))
+- **2026-07-25:** Carbon credits are only as good as the measurement behind them. Most soil carbon programs ... ([LinkedIn page](https://www.linkedin.com/company/eco2gaia/))
 
 </div>
 </div>

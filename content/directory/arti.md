@@ -5,16 +5,16 @@ type: "directory"
 description: "Designs and manufactures containerized pyrolysis reactors (Biochar Production Units) and produces biochar from agricultural/forestry biomass for soil amendment and carbon sequestration."
 url: "/directory/arti/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "ARTi: biochar equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.arti.com/"
 company_linkedin: "https://www.linkedin.com/company/arti-advanced-renewable-technology-international/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-15</span> <span class="why">Rests on a public mention on 2026-11-15.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.arti.com/" target="_blank" rel="noopener">arti.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/arti-advanced-renewable-technology-international/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ ARTi (Advanced Renewable Technology International) is a U.S.-based biochar compa
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.arti.com/))
 - **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28:** Method set to Pyrolysis equipment ([source](https://www.arti.com/))
@@ -61,7 +62,7 @@ ARTi (Advanced Renewable Technology International) is a U.S.-based biochar compa
 
 ### News that name the company
 
-- **2026-11-15:** ARTi: Pyronexus Licenses ARTi Pyrolysis Technology Pyronexus Announces Licensing of ARTi's ... ([source](https://www.linkedin.com/company/arti-advanced-renewable-technology-international/#post-1fdef19de7b6))
+- **2026-07-24:** Pyronexus Licenses ARTi Pyrolysis Technology Pyronexus Announces Licensing of ARTi's ... ([LinkedIn page](https://www.linkedin.com/company/advanced-renewable-technology-international-inc-artichar-/))
 
 </div>
 </div>

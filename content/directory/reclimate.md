@@ -14,7 +14,7 @@ company_country: "Malaysia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a public mention on 2026-10-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-26 (&quot;A milestone for Reclimate in Indonesia🌱 We’re pleased to announce that the Nusantara …&quot;).</span> <a href="https://www.linkedin.com/company/reclimateglobal/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.reclimate.earth/" target="_blank" rel="noopener">reclimate.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/reclimateglobal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,9 +56,9 @@ Reclimate has several biochar projects in its portfolio, working with farmers an
 
 ### News that name the company
 
-- **2026-10-26:** Reclimate: A milestone for Reclimate in Indonesia We’re pleased to announce that the Nusantara ... ([source](https://www.linkedin.com/company/reclimateglobal/#post-b340abbc5fa6))
-- **2026-09-20:** Reclimate: Reclimate and iPAGE Global Inc., through its Bangladesh-based agricultural intelligence ... ([source](https://www.linkedin.com/company/reclimateglobal/#post-0b46db830d5f))
-- **2026-08-15:** Reclimate: What was once left behind now has a new purpose. We’re excited to introduce the ... ([source](https://www.linkedin.com/company/reclimateglobal/#post-2d8f92d498ce))
+- **2026-10-26:** A milestone for Reclimate in Indonesia We’re pleased to announce that the Nusantara Arch ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))
+- **2026-09-20:** Reclimate and iPAGE Global Inc., through its Bangladesh-based agricultural intelligence a ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))
+- **2026-08-15:** What was once left behind now has a new purpose. We’re excited to introduce the Blora ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))
 
 </div>
 </div>

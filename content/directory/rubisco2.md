@@ -2,25 +2,24 @@
 title: "RubisCO2"
 layout: "single"
 type: "directory"
-description: "Operates pyrolysis reactors (\"Tlacuache 1\") that convert Caribbean Sargassum seaweed into biochar for use in construction materials and carbon sequestration."
+description: "Turns beached Caribbean sargassum into biochar by pyrolysis and locks it into concrete and asphalt in Mexico."
 url: "/directory/rubisco2/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "RubisCO2: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://rubisco2.com/"
 company_linkedin: "https://www.linkedin.com/company/rubisco2/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-23</span> <span class="why">Rests on a public mention on 2026-09-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://rubisco2.com/" target="_blank" rel="noopener">rubisco2.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/rubisco2/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-RubisCO2 is an early-stage startup founded by Pablo Navarro Maldonado that transforms Sargassum algae blooms into biochar, aiming to decarbonize construction while tackling coastal seaweed pollution. The company has tested prototype pyrolysis reactors in Mexico and participated in the EIT Climate-KIC Carbon Removal ClimAccelerator. The founder is based in Munich while the technical team operates in Guadalajara, Mexico.
+RubisCO2 collects sargassum seaweed from Caribbean beaches and turns it into biochar in modular pyrolysis reactors, then embeds the char in concrete and asphalt. Its first field project, the Tlacuache Project in Quintana Roo, Mexico, runs with the Municipio de Solidaridad and local partners, and its biochar is undergoing verification with the Isometric registry. The company was among the Top 100 teams of the XPRIZE Carbon Removal in 2024 and took part in EIT Climate-KIC's Carbon Removal ClimAccelerator.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/rubisco2.png" alt="Homepage of RubisCO2" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -48,6 +47,7 @@ RubisCO2 is an early-stage startup founded by Pablo Navarro Maldonado that trans
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://rubisco2.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://rubisco2.com/))
@@ -58,7 +58,7 @@ RubisCO2 is an early-stage startup founded by Pablo Navarro Maldonado that trans
 
 ### News that name the company
 
-- **2026-09-23:** RubisCO2: Today, president Claudia Sheinbaum Pardo , presented Mexico's strategy to turn ... ([source](https://www.linkedin.com/company/rubisco2/#post-19fb9e4a2020))
+- **2026-08-02:** Today, president Claudia Sheinbaum Pardo , presented Mexico's strategy to turn ... ([LinkedIn page](https://www.linkedin.com/company/rubisco2/))
 
 </div>
 </div>

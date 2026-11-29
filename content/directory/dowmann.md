@@ -2,17 +2,19 @@
 title: "Dowmann"
 layout: "single"
 type: "directory"
-description: "Dowmann pyrolyzes waste plant biomass into biochar for carbon storage, with bio-oil and syngas used for renewable fuel and electricity."
+description: "Dowmann is developing pyrolysis of waste plant biomass into biochar and is raising money for its first production facility."
 url: "/directory/dowmann/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Dowmann: biochar company, Ireland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.dowmann.com/"
 company_linkedin: "https://www.linkedin.com/company/dowmann/"
 company_country: "Ireland"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the carbon stored in the biochar counts as durable removal. The bio-oil and syngas used for fuel and electricity are burned and do not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.dowmann.com/" target="_blank" rel="noopener">dowmann.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/dowmann/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -23,7 +25,7 @@ company_country: "Ireland"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Ireland</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "Ireland"
 
 ## About
 
-Dowmann is an Irish company that turns waste plant biomass, such as forestry and landscaping residues, into biochar through pyrolysis. The process also produces bio-oil and syngas, which the company uses for renewable fuel and electricity. Dowmann is raising investment to build its first production facility. It took part in the EIT Climate-KIC Carbon Removal ClimAccelerator in 2024.
+Dowmann is an Irish company developing a pyrolysis process that turns waste plant biomass, such as forestry and landscaping residues, into biochar for carbon storage. The process also yields bio-oil and syngas, which the company intends to use for renewable fuel and electricity. Dowmann is raising investment to build its first production facility. It took part in the EIT Climate-KIC Carbon Removal ClimAccelerator in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/dowmann.png" alt="Homepage of Dowmann" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the stored CO2 from the biogenic share of the waste, about half according to the company, counts as durable carbon removal. Capturing fossil CO2 from the plastic and other fossil waste is an emissions reduction, and the core waste treatment and power business is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a public mention on 2026-11-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-07</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-07 (&quot;✅ We’re delighted to share that our plans to install a carbon capture plant at our Parc …&quot;).</span> <a href="https://www.linkedin.com/company/enfiniumuk/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://enfinium.co.uk/" target="_blank" rel="noopener">enfinium.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/enfiniumuk/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,13 +61,13 @@ enfinium operates energy-from-waste plants in the UK that burn unrecyclable wast
 
 ### News that name the company
 
-- **2026-11-07:** enfinium: We’re delighted to share that our plans to install a carbon capture plant at our Parc ... ([source](https://www.linkedin.com/company/enfiniumuk/#post-0e8f87cfa696))
+- **2026-11-07:** We’re delighted to share that our plans to install a carbon capture plant at our Parc ... ([LinkedIn page](https://www.linkedin.com/company/enfiniumuk/))
 - **2026-11-06:** Enfinium Secures Approval For Wales’ Largest Carbon Capture Project ([source](https://carbonherald.com/enfinium-secures-approval-for-wales-largest-carbon-capture-project/))
-- **2026-11-04:** Ferrybridge carbon capture project, other-emerging ([source](https://enfinium.co.uk/enfinium-launches-consultation-on-proposal-to-build-carbon-capture-technology-at-ferrybridge))
 - **2026-11-04:** Parc Adfer carbon capture, other-emerging ([source](https://enfinium.co.uk/parc-adfer-carbon-capture-planning-application-approved-by-flintshire-county-council))
+- **2026-11-04:** Ferrybridge carbon capture project, other-emerging ([source](https://enfinium.co.uk/enfinium-launches-consultation-on-proposal-to-build-carbon-capture-technology-at-ferrybridge))
 - **2026-10-06:** Enfinium Seeks Planning Approval For $265M Carbon Capture Plant ([source](https://carbonherald.com/enfinium-seeks-planning-approval-for-265m-carbon-capture-plant/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-09-24:</strong> enfinium: This time last week, we were in Parliament with UK technology firm Nuada to showcase our ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-64f5bb86e9b6" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-19:</strong> enfinium limited: A new partnership to manage residual waste and generate homegrown energy. We’re ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-b0fc8e75fa07" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> enfinium: A major milestone for enfinium Kelvin! This week, our new Kelvin Energy from Waste ... (<a href="https://www.linkedin.com/company/enfiniumuk/#post-308bdb42d904" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-09-24:</strong> This time last week, we were in Parliament with UK technology firm Nuada to showcase our ... (<a href="https://www.linkedin.com/company/enfiniumuk/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-08-19:</strong> A new partnership to manage residual waste and generate homegrown energy. We’re pl (<a href="https://www.linkedin.com/company/enfiniumuk/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> A major milestone for enfinium Kelvin! This week, our new Kelvin Energy from Waste ... (<a href="https://www.linkedin.com/company/enfiniumuk/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

@@ -5,9 +5,9 @@ type: "directory"
 description: "Operates controlled gasification units that convert cashew shell waste and other agricultural residues into biochar for soil amendment and durable carbon removal."
 url: "/directory/revata-carbon/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Revata Carbon: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://revatacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/revatacarbon/"
 company_country: "Singapore"
@@ -15,7 +15,7 @@ aliases: ["/directory/revata-carbon-pte-ltd/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-12</span> <span class="why">Rests on a public mention on 2026-10-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://revatacarbon.com/" target="_blank" rel="noopener">revatacarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/revatacarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ Revata Carbon is a Singapore-incorporated biochar project developer that convert
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Name changed from "Revata Carbon PTE LTD" to "Revata Carbon"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://revatacarbon.com/))
 - **2026-11-28:** Method set to Biochar production ([source](https://revatacarbon.com/))
@@ -61,8 +62,8 @@ Revata Carbon is a Singapore-incorporated biochar project developer that convert
 
 ### News that name the company
 
-- **2026-10-12:** Revata Carbon PTE LTD: On 18 June 2026, Valency / Revata Carbon inaugurated its biochar production ... ([source](https://www.linkedin.com/company/revatacarbon/#post-02c5345c9e8b))
-- **2026-07-24:** Revata Carbon PTE LTD: Our first bulk biomass export vessel has sailed. A milestone for Revata ... ([source](https://www.linkedin.com/company/revatacarbon/#post-ba374b1957f0))
+- **2026-07-24:** Our first bulk biomass export vessel has sailed. A milestone for Revata Carbo ([LinkedIn page](https://www.linkedin.com/company/revatacarbon/))
+- **2026-07-24:** On 18 June 2026, Valency / Revata Carbon inaugurated its biochar production f ([LinkedIn page](https://www.linkedin.com/company/revatacarbon/))
 
 </div>
 </div>

@@ -2,12 +2,12 @@
 title: "Carbon Standards"
 layout: "single"
 type: "directory"
-description: "Swiss standards body operating the EBC/WBC biochar certificates and the Global C-Sink Registry for biochar, ERW, biomass-in-construction, and tree-based carbon sinks."
+description: "Swiss standards body that certifies biochar and building-material carbon sinks and runs the Global C-Sink Registry."
 url: "/directory/carbon-standards/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Standards: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbon-standards.com/en/home"
 company_linkedin: "https://www.linkedin.com/company/carbon-standards/"
 company_country: "Switzerland"
@@ -34,7 +34,7 @@ aliases: ["/directory/carbon-standards-c-sink/"]
 
 ## About
 
-Carbon Standards International develops reliable solutions for the production of certified biochar and for delivering credible climate services, with innovative standards designed for global application. The company is headquartered in Switzerland. It owns the European Biochar Certificate (EBC), World Biochar Certificate (WBC), Global Biochar C-Sink, Global Artisan C-Sink, and related standards, and runs the Global C-Sink Registry where certified sinks are registered and traded.
+Carbon Standards, based in Frick, Switzerland, writes certification standards for biochar and for carbon removal and runs the Global C-Sink Registry, where certified carbon sinks are issued, transferred and retired. Its standards include the European Biochar Certificate, the World Biochar Certificate, the Global Biochar C-Sink, Global Artisan C-Sink and Technically Advanced Biochar Kilns standards, and the Global Construction C-Sink Standard for buildings that contain biomass-derived carbon sink materials. More than 870,000 tCO2e have been issued, from over 130 projects and more than 290 certified organisations in 50 countries.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-standards.png" alt="Homepage of Carbon Standards" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

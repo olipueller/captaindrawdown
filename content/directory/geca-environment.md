@@ -7,7 +7,7 @@ url: "/directory/geca-environment/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "GECA Environment: biochar services, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://gecaenviro.com/"
 company_linkedin: "https://www.linkedin.com/company/geca-environnement/"
 company_country: "Canada"
@@ -32,7 +32,7 @@ company_country: "Canada"
 
 ## About
 
-GECA Environnement is a Canadian consulting firm, founded by Suzanne Allaire, that works on pyrolysis and biochar projects in three areas: project development, carbon removal, and strategy. It advises companies, cities and organizations on turning waste into biochar and other products, including technology selection, market assessment and carbon credit requirements. Its website lists client work for Midori Climate Partner in Cambodia, where GECA evaluated pyrolysis technology suppliers for a project that now produces biochar and sells carbon removal credits, and for Bioway in Namibia and Biocarbon Industries in Belgium. GECA also leads the American Biochar Institute committees developing North American standards for biochar production and safe use.
+GECA Environnement is a Canadian consultancy, founded by Suzanne Allaire, that works on pyrolysis and biochar projects in three areas: project development, carbon removal and strategy. It advises companies, cities and organizations on turning waste into biochar and other products, covering technology selection, market assessment and carbon credit requirements. Clients include Midori Climate Partner in Cambodia, where GECA evaluated pyrolysis technology suppliers for a project that now produces biochar and sells carbon removal credits, as well as Bioway in Namibia and Biocarbon Industries in Belgium. GECA also leads the American Biochar Institute committees developing North American standards for biochar production and safe use.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/geca-environment.png" alt="Homepage of GECA Environment" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,9 +60,9 @@ GECA Environnement is a Canadian consulting firm, founded by Suzanne Allaire, th
 
 ### News that name the company
 
-- **2026-08-13:** GECA Environment: Stop venting the surplus pyrolysis syngas from your biochar facility, turn it ... ([source](https://www.linkedin.com/company/geca-environnement/#post-84e4aab4a7c5))
-- **2026-08-06:** GECA Environment: Canada just put federal money behind biochar infrastructure, and it's coming ... ([source](https://www.linkedin.com/company/geca-environnement/#post-c824f2c12283))
-- **2026-07-23:** GECA Environment: Carbon Removal Gets You Into the Market. Co-Benefits Command a Premium For ... ([source](https://www.linkedin.com/company/geca-environnement/#post-69880d829e8b))
+- **2026-08-13:** Stop venting the surplus pyrolysis syngas from your biochar facility, turn it int ([LinkedIn page](https://www.linkedin.com/company/geca-environnement/))
+- **2026-08-06:** Canada just put federal money behind biochar infrastructure, and it's coming from ([LinkedIn page](https://www.linkedin.com/company/geca-environnement/))
+- **2026-07-23:** Carbon Removal Gets You Into the Market. Co-Benefits Command a Premium For years, ([LinkedIn page](https://www.linkedin.com/company/geca-environnement/))
 
 </div>
 </div>

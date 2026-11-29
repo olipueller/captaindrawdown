@@ -14,7 +14,7 @@ company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-01</span> <span class="why">Rests on a public mention on 2026-08-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-04-29</span> <span class="why">Rests on a public mention on 2026-04-29 (&quot;This is also an excellent to follow if you are concerned about climate change and how it …&quot;).</span> <a href="https://bsky.app/profile/kevinleecaster.bsky.social/post/3mknjc4ty5c2t" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://bio-c.com/" target="_blank" rel="noopener">bio-c.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bioc-global/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -43,11 +43,24 @@ BioC is a Singapore-based biochar carbon removal supplier that operates PyroCCS 
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Method set to Biochar production ([source](https://bio-c.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://bio-c.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-05-23:** Want to know one of the most important things that makes me so angry about how academia ignored ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mmjljxazfk2s))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

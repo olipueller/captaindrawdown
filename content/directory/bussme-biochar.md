@@ -2,18 +2,20 @@
 title: "Bussme Energy"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes wood chips and garden/park waste in modified solid-fuel district heating boilers (PyCCS configuration) to co-produce heat and EBC-certified biochar, selling carbon removal as CORCs on Puro.earth."
+description: "Swedish district heating company that co-produced biochar and heat in modified boilers and sold the removal as Puro.earth credits."
 url: "/directory/bussme-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Bussme Energy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.bussmeenergy.se/biokol/"
 company_linkedin: "https://www.linkedin.com/company/bussme-energy/"
 company_country: "Sweden"
 aliases: ["/directory/bussme-energy/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar and its credits count as durable carbon removal. The district heat from the same plants does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.bussmeenergy.se/biokol/" target="_blank" rel="noopener">bussmeenergy.se/biokol <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bussme-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -24,6 +26,7 @@ aliases: ["/directory/bussme-energy/"]
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/solor-bioenergy/">Solör Bioenergy</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
@@ -34,7 +37,7 @@ aliases: ["/directory/bussme-energy/"]
 
 ## About
 
-Bussme Biochar AB is a Swedish biochar-producing subsidiary of family-owned district heating company Bussme Energy AB, based in Svedala/Kävlinge, Skåne. The parent modified its solid-fuel boilers (from Osby Parca) to restrict oxygen and run a pyrolysis process that co-produces biochar alongside district heat at four 1-5 MW plants in southern Sweden. In 2023-2024 the parent sold the three district-heating subsidiaries (Bjäre Biovärme, Munka-Ljungby Biovärme, Svedala Fjärrvärme) to Solör Bioenergi, which sees biochar production as an exciting development; Bussme continued operating the sites through end of 2024. Carbon removal credits are sold via Puro.earth as CORCs.
+Bussme Energy is a family-owned Swedish district heating company founded in 2010. It produced biochar by pyrolysis in modified solid-fuel boilers that also supplied district heat, at several plants in southern Sweden. It offers biochar in big bags or loose, with or without CO2 credits, and registered two biochar projects with Puro.earth in 2022. In 2023-2024 it sold its district heating subsidiaries Bjäre Biovärme, Munka-Ljungby Biovärme and Svedala Fjärrvärme to Solör Bioenergi and ran the sites until the end of 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bussme-biochar.png" alt="Homepage of Bussme Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

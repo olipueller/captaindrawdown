@@ -2,18 +2,18 @@
 title: "North Star CCS"
 layout: "single"
 type: "directory"
-description: "BECCS project in Saskatchewan that plans to capture CO2 from a sawmill-waste bioenergy plant and store it permanently underground."
+description: "BECCS project in Saskatchewan that captures CO2 from a bioenergy plant burning sawmill waste and stores it permanently underground."
 url: "/directory/north-star-ccs/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "North Star CCS: BECCS division, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonalpha.com/northstar"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-29</span> <span class="why">Rests on a public mention on 2026-08-29.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">carbonalpha.com/northstar <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
 
 <table class="company-facts cd-cfacts">
@@ -31,7 +31,7 @@ company_country: "Canada"
 
 ## About
 
-North Star is a bioenergy with carbon capture and storage (BECCS) project in Meadow Lake, Saskatchewan, developed by the Meadow Lake Tribal Council and Carbon Alpha, a Svante company. It is designed to capture biogenic CO2 from the existing MLTC Bioenergy Centre and inject it deep underground for permanent storage. The centre burns waste wood from the MLTC-owned NorSask Forest Products sawmill. According to its website, the project aims to generate 90,000 carbon removal credits, is listed on Puro.earth, and is Canada's first majority Indigenous-owned carbon removal project.
+North Star is a bioenergy with carbon capture and storage (BECCS) project in Meadow Lake, Saskatchewan, developed by the Meadow Lake Tribal Council and Carbon Alpha, a Svante company. It captures biogenic CO2 from the existing MLTC Bioenergy Centre, which burns waste wood from the MLTC-owned NorSask Forest Products sawmill, and injects it deep underground for permanent storage. The project is listed on Puro.earth and is Canada's first majority Indigenous-owned carbon removal project.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/north-star-ccs.png" alt="Homepage of North Star CCS" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -46,6 +46,7 @@ North Star is a bioenergy with carbon capture and storage (BECCS) project in Mea
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** LinkedIn link removed: it led to the page of its partner Carbon Alpha; the size class read from it is removed with it
 - **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://www.carbonalpha.com/northstar))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -60,8 +61,8 @@ North Star is a bioenergy with carbon capture and storage (BECCS) project in Mea
 
 ### News that name the company
 
-- **2026-08-29:** North Star CCS: A New Chapter for Carbon ([source](https://www.linkedin.com/company/carbon-alpha/#post-7d83a9f1a71e))
-- **2026-08-14:** North Star CCS: A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to ... ([source](https://www.linkedin.com/company/carbon-alpha/#post-529edf72eeb8))
+- **2026-08-29:** A New Chapter for Carbon ([LinkedIn page](https://www.linkedin.com/company/carbon-alpha/))
+- **2026-08-14:** A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to ann ([LinkedIn page](https://www.linkedin.com/company/carbon-alpha/))
 
 </div>
 </div>

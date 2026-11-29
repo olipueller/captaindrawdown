@@ -2,12 +2,12 @@
 title: "Bakz4ever"
 layout: "single"
 type: "directory"
-description: "Developing \"CarbonBank\", a cryogenic system that combines low-cost direct air capture with long-duration energy storage for renewable grids."
+description: "Develops CarbonBank, a cryogenic system that pairs direct air capture with long-duration energy storage for renewable grids."
 url: "/directory/bakz4ever/"
 pathway: "DAC"
 liveliness: "Likely dead"
 seo_title: "Bakz4ever: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bakz4ever.in/"
 company_linkedin: "https://www.linkedin.com/company/blue-rats-energy/"
 company_country: "India"
@@ -29,7 +29,7 @@ company_country: "India"
 
 ## About
 
-Bakz4ever (OPC) Pvt. Ltd. is a very small, unfunded startup in Noida, India. Parth Verma founded it in 2021. It is developing CarbonBank, a system that combines direct air capture with grid-scale energy storage. It plans to sell carbon removal credits and is also looking at industrial uses for the captured CO2. The company is pre-commercial and has no registry issuances.
+Bakz4ever (OPC) Pvt. Ltd. is a startup in Noida, India, founded by Parth Verma in 2021. It is developing CarbonBank, a cryogenic system that combines direct air capture with long-duration energy storage for renewable power grids. The company plans to sell carbon removal credits from the captured CO2.
 
 
 

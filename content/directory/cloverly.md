@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-29</span> <span class="why">Rests on a public mention on 2026-07-29 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-23</span> <span class="why">Rests on a post dated 2026-02-23 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cloverly.com/" target="_blank" rel="noopener">cloverly.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cloverly/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,7 +60,7 @@ Cloverly is an Atlanta-based carbon credit marketplace and software platform fou
 
 ### News that name the company
 
-- **2026-07-29:** Cloverly: We are pleased to announce that the US SecondCropTM Project has been assigned a Sylvera ... ([source](https://www.linkedin.com/company/cloverly/#post-c3d3e540d467))
+- **2026-07-22:** We are pleased to announce that the US SecondCropTM Project has been assigned a Sylvera ... ([LinkedIn page](https://www.linkedin.com/company/cloverly/))
 
 </div>
 </div>

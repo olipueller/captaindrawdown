@@ -5,15 +5,15 @@ type: "directory"
 description: "Uses a German Carbo-FORCE pyrolysis unit to turn forest biomass (beetle-kill and pinyon-juniper) into biochar, and uses the process heat to generate electricity."
 url: "/directory/co2-sync/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "CO2-Sync: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_linkedin: "https://www.linkedin.com/company/co2-sync/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a public mention on 2026-11-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/co2-sync/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -39,6 +39,7 @@ CO2-Sync is a biochar producer based in Utah's Wasatch Back and led by CEO Darre
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Classified as Biochar, supplier ([source](https://carbonherald.com/co2-sync-officially-launches-new-biochar-clean-energy-plant-in-utah/))
@@ -49,7 +50,7 @@ CO2-Sync is a biochar producer based in Utah's Wasatch Back and led by CEO Darre
 
 ### News that name the company
 
-- **2026-11-17:** CO2-Sync: https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE, and what we believe ... ([source](https://www.linkedin.com/company/co2-sync/#post-7cdf002df5be))
+- **2026-11-17:** https://lnkd.in/grH_sxNf A major milestone for CO2-Sync, Carbo-FORCE, and what we believe ... ([LinkedIn page](https://www.linkedin.com/company/co2-sync/))
 
 </div>
 </div>

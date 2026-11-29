@@ -14,7 +14,7 @@ company_country: "South Korea"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-14</span> <span class="why">Rests on a public mention on 2026-05-14.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-14</span> <span class="why">Rests on a public mention on 2026-05-14 (&quot;🌍🇰🇪🇰🇷 From South Korea to Kenya,carbon removal collaboration is going global. This week …&quot;).</span> <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7460597675093139458/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.beyondcaptur.com" target="_blank" rel="noopener">beyondcaptur.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/beyond-captur/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

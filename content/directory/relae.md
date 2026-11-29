@@ -7,13 +7,15 @@ url: "/directory/relae/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Relae: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://relae.co"
 company_linkedin: "https://www.linkedin.com/company/carbon-direct/"
 company_country: "United States"
 aliases: ["/directory/carbon-direct/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its diligence of removal projects and its advice to buyers of removal credits enable durable carbon removal. Its power and energy advisory and its work on forest and other nature-based credits do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://relae.co" target="_blank" rel="noopener">relae.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-direct/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +36,7 @@ aliases: ["/directory/carbon-direct/"]
 
 ## About
 
-Relae, known as Carbon Direct until September 2026, is a US advisory firm founded in 2020 that helps companies buy and assess carbon credits, including carbon dioxide removal. It reviews CDR projects for buyers, sells access to these reviews through its Diligence Collection, and also advises on clean power, energy strategy and nature risk. With Microsoft it publishes criteria for high-quality carbon dioxide removal, whose sixth edition in September 2026 added a delivery risk framework. It does not remove carbon itself.
+Relae, called Carbon Direct until September 2026, is a US advisory firm founded in 2020 that helps companies buy carbon credits, including carbon dioxide removal, and reviews removal projects for buyers. Since October 2026 it sells access to its project reviews through its Diligence Collection and works with Nasdaq on a data platform for the removal market. With Microsoft it publishes criteria for high-quality carbon dioxide removal, whose sixth edition in September 2026 added a delivery risk framework. It also advises on clean power, energy strategy and nature risk.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/relae.png" alt="Homepage of Relae" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,13 +63,13 @@ Relae, known as Carbon Direct until September 2026, is a US advisory firm founde
 
 ### News that name the company
 
+- **2026-11-27:** At a COP31 that failed to enhance climate finance or decarbonisation commitments ... ([LinkedIn page](https://www.linkedin.com/company/carbon-direct/))
 - **2026-11-27:** The New Nasdaq Issuance Calendar Advances Transparency in the Carbon Removal Market / Relae ... ([source](https://relae.co/blog/the-new-nasdaq-issuance-calendar-advances-transparency-in-the-carbon-removal-market))
-- **2026-11-27:** Carbon Direct: At a COP31 that failed to enhance climate finance or decarbonisation commitments ... ([source](https://www.linkedin.com/company/carbon-direct/#post-ee488b8fd66e))
 - **2026-09-23:** Relae, Microsoft Publish New High-Quality CDR Criteria, Addressing Delivery Risk For The First ... ([source](https://carbonherald.com/relae-microsoft-publish-new-high-quality-cdr-criteria-addressing-delivery-risk-for-the-first-time/))
 - **2026-09-22:** Carbon Direct Rebrands As Relae To Reflect Broader Climate And Energy Focus ([source](https://carbonherald.com/carbon-direct-rebrands-as-relae-to-reflect-broader-climate-and-energy-focus/))
-- **2026-09-02:** Carbon Direct: New case study: In March 2025, the Stockholm Exergi bioenergy with carbon ... ([source](https://www.linkedin.com/company/carbon-direct/#post-c0ac66dd247b))
+- **2026-09-02:** New case study: In March 2025, the Stockholm Exergi bioenergy with carbon captur ([LinkedIn page](https://www.linkedin.com/company/carbon-direct/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-26:</strong> Carbon Direct: Carbon Direct is proud that our scientist Katherine Vaz Gomes contributed to ... (<a href="https://www.linkedin.com/company/carbon-direct/#post-a37a2b531353" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Carbon Direct: We’re excited to announce our first agroforestry deal: carbon removal offtakes with ... (<a href="https://www.linkedin.com/company/carbon-direct/#post-a35d064c1843" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-26:</strong> Carbon Direct is proud that our scientist Katherine Vaz Gomes contributed to t (<a href="https://www.linkedin.com/company/carbon-direct/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-21:</strong> We’re excited to announce our first agroforestry deal: carbon removal offtakes with T (<a href="https://www.linkedin.com/company/carbon-direct/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

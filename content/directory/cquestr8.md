@@ -2,19 +2,17 @@
 title: "Cquestr8"
 layout: "single"
 type: "directory"
-description: "Reactor-based accelerated weathering of magnesium-rich silicates to lock concentrated industrial CO2 into stable carbonates and ocean bicarbonate."
+description: "Durham startup that developed a reactor process using magnesium-rich silicates to turn concentrated industrial CO2 into carbonates and ocean bicarbonate."
 url: "/directory/cquestr8/"
 closed: "true"
-seo_title: "Cquestr8: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://cquestr8.com/"
+seo_title: "Cquestr8 (closed): former mineralization company, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United Kingdom"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> By 2026 the cquestr8.com domain hosted a casino site, and the directory record notes limited public signal from the company since 2024. (<a href="https://cquestr8.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://cquestr8.com/" target="_blank" rel="noopener">cquestr8.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -28,7 +26,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Cquestr8 is a Durham, UK-based startup founded in 2020 developing a reactor-based accelerated mineral carbonation process using magnesium-rich silicates to sequester CO2 from concentrated industrial sources like cement, lime, steel, biogas and fermentation, producing stable carbonates and ocean bicarbonate. The company raised a $300K seed round from Counteract in April 2021 and was a finalist in the 2023 SOSV Climate Tech Summit Startup Innovation Challenge. Public signal since 2024 has been limited.
+Cquestr8 is a startup founded in 2020 in Durham, United Kingdom. It developed a reactor-based accelerated mineral carbonation process that uses magnesium-rich silicates to turn concentrated CO2 from cement, lime, steel, biogas and fermentation plants into stable carbonates and ocean bicarbonate. It raised a $300K seed round from Counteract in April 2021 and was a finalist in the 2023 SOSV Climate Tech Summit Startup Innovation Challenge.
 
 
 

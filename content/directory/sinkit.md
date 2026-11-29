@@ -2,17 +2,19 @@
 title: "Sinkit"
 layout: "single"
 type: "directory"
-description: "A cooperative marketplace/project-accelerator that curates, rates (SCORE methodology), and sells carbon removal credits, and co-invests in partner projects such as biochar retort kilns."
+description: "Dutch cooperative that rates carbon removal projects with its SCORE method and sells their credits to companies and individuals."
 url: "/directory/sinkit/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Sinkit: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.sinkit.org"
 company_linkedin: "https://www.linkedin.com/company/sinkit/"
 company_country: "Netherlands"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Credits from biochar, BECCS and mineralization projects count as durable removal here. Blue carbon projects do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.sinkit.org" target="_blank" rel="noopener">sinkit.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sinkit/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +36,7 @@ company_country: "Netherlands"
 
 ## About
 
-Sinkit is a Dutch cooperative carbon-removal platform that curates, rates (via its proprietary SCORE methodology), and sells carbon removal credits to companies and individuals. It also co-develops removal projects with partners — notably a biochar retort kiln in Uganda with Bamboo Uganda — and aims to realize at least 55 CDR projects by 2030. It is an initiative of Dutch energy-transition consultancy DAREL.
+Sinkit is a Dutch cooperative that sells carbon removal credits from partner projects to companies and individuals and rates projects with its own SCORE method. Its portfolio covers biochar, blue carbon, BECCS and mineralization, with biochar projects listed in Cameroon, India and Uganda. Members of the cooperative can invest in its projects, and Sinkit also guides projects through accreditation and verification. It aims for 55 carbon removal projects by 2030.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sinkit.png" alt="Homepage of Sinkit" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

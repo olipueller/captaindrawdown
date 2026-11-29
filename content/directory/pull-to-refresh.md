@@ -2,17 +2,19 @@
 title: "Pull to Refresh"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of municipal/shredded waste into stable carbon char for soil storage, with co-produced energy supplied to cement industry."
+description: "Develops pyrolysis of shredded municipal waste into stable char for soil storage, with surplus energy intended for cement plants."
 url: "/directory/pull-to-refresh/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Pull to Refresh: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://pulltorefresh.earth/"
 company_linkedin: "https://www.linkedin.com/company/pulltorefresh/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic carbon in the char that is stored durably in soil counts as removal. The energy supplied for cement production is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-11</span> <span class="why">Rests on a registry entry of 2026-03-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://pulltorefresh.earth/" target="_blank" rel="noopener">pulltorefresh.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pulltorefresh/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -20,11 +22,10 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -33,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Pull To Refresh Inc. is a San Francisco-based carbon removal startup founded in 2021 by CEO Arin Crumley. After initially pursuing an autonomous seaweed-sinking vessel concept as an XPRIZE Carbon Removal Top 100 (2024) honoree, the company pivoted to a biomass-fueled pyrolysis process that converts shredded municipal waste into carbon/hydrogen char for long-term soil carbon storage, with surplus energy aimed at cement-sector decarbonization.
+Pull To Refresh is a San Francisco company, founded in 2021 by Arin Crumley, that presents itself as an AI-powered waste management business. It develops a pyrolysis process that turns shredded municipal waste into a stable char for long-term storage in soil, with the surplus energy meant for cement plants. It earlier worked on an autonomous seaweed-sinking vessel and was named an XPRIZE Carbon Removal Top 100 team in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pull-to-refresh.png" alt="Homepage of Pull to Refresh" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

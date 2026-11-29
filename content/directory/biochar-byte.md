@@ -5,16 +5,16 @@ type: "directory"
 description: "Buys crop residues from smallholder farmers in Maharashtra and turns them into biochar for soil instead of open-field burning."
 url: "/directory/biochar-byte/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Biochar Byte: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://biocharbyte.com/"
 company_linkedin: "https://www.linkedin.com/company/biochar-byte-agtech-pvt-ltd/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://biocharbyte.com/" target="_blank" rel="noopener">biocharbyte.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biochar-byte-agtech-pvt-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "India"
 
 ## About
 
-Biochar Byte AgTech is a biochar company based in Pune, Maharashtra, India, founded in 2024 by Udaykumar Mathapati and Vinayak Patil. It buys crop residues such as cotton stalks from smallholder farmers and clears the fields using logistics based on geospatial imaging, so the residue is not burned in the open. Its website describes turning this biomass into biochar for soil application with Kon Tiki kilns and industrial pyrolysis. The company is also building a digital platform for cotton farmers with financial services integration.
+Biochar Byte AgTech is a biochar company based in Pune, Maharashtra, India, founded in 2024 by Udaykumar Mathapati and Vinayak Patil. It buys crop residues such as cotton stalks from smallholder farmers and clears their fields with logistics based on geospatial imaging, so the residue is not burned in the open. It turns this biomass into biochar for soil application with Kon Tiki kilns and industrial-scale pyrolysis. The company is also building a digital platform for cotton farmers with fintech integration.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/biochar-byte.png" alt="Homepage of Biochar Byte" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +44,7 @@ Biochar Byte AgTech is a biochar company based in Pune, Maharashtra, India, foun
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://biocharbyte.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://biocharbyte.com/))

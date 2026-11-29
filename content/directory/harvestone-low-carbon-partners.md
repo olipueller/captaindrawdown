@@ -2,15 +2,17 @@
 title: "Harvestone Low Carbon Partners"
 layout: "single"
 type: "directory"
-description: "Captures fermentation CO2 at its corn-ethanol plants and injects it into the Broom Creek saline formation in North Dakota for permanent geologic storage."
+description: "Makes corn ethanol and captures fermentation CO2 at its Blue Flint plant in North Dakota for permanent underground storage."
 url: "/directory/harvestone-low-carbon-partners/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Harvestone Low Carbon Partners: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the captured and stored fermentation CO2 counts as durable removal. The ethanol it sells is fuel that is burned, and that carbon is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 
@@ -26,7 +28,7 @@ company_country: "United States"
 
 ## About
 
-Harvestone Low Carbon Partners was formed in 2022 by Harvestone Group and Energy Capital Partners. It owns and runs the Blue Flint (Underwood, ND), Dakota Spirit (Jamestown, ND) and Iroquois Bioenergy (Indiana) ethanol plants. Since 2023 it has captured and stored nearly all of Blue Flint's CO2 underground, and it is looking at trucking about 230,000 t/yr of CO2 from Dakota Spirit to storage.
+Harvestone Low Carbon Partners produces corn ethanol and captures the biogenic CO2 from fermentation for underground storage. Harvestone Group and Energy Capital Partners formed the company in 2022. It owns and runs the Blue Flint plant in Underwood, North Dakota, the Dakota Spirit plant in Jamestown, North Dakota, and an ethanol plant in Indiana. Since 2023 it has captured nearly all of Blue Flint's fermentation CO2 and stored it underground.
 
 
 

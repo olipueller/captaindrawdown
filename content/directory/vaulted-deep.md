@@ -2,12 +2,12 @@
 title: "Vaulted Deep"
 layout: "single"
 type: "directory"
-description: "Slurry injection of organic waste (biosolids, manure, paper sludge, agricultural residues) into deep geologic formations via oil-and-gas-derived deep well injection technology."
+description: "Injects organic waste slurries such as biosolids and manure deep underground for permanent storage and sells the resulting carbon removal."
 url: "/directory/vaulted-deep/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Vaulted Deep: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://vaulteddeep.com/"
 company_linkedin: "https://www.linkedin.com/company/vaulted-deep/"
 company_country: "United States"
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Vaulted Deep is a Houston-based carbon removal company that injects organic waste (biosolids, manure, paper sludge, food and agricultural residues) deep underground using slurry injection technology for permanent storage. In 2025 it delivered over 23,000 tonnes of verified CO₂ removal and signed major offtake agreements with Microsoft (4.9 million tonnes through 2038) and Google (50,000 tonnes by 2030). The company was spun out of Advantek Waste Management in 2023 and operates its Great Plains Facility in Hutchinson, Kansas.
+Vaulted Deep is a Houston-based company that turns organic waste such as biosolids, manure, pulp and paper sludge and agricultural byproducts into a slurry and injects it 3,000 to 7,000 feet underground into porous rock or legacy salt caverns, under EPA Class V permits. Its Great Plains facility in Hutchinson, Kansas, has stored biosolids and manure since 2023, and its partner Advantek has run the Terminal Island deep well site in Los Angeles since 2008. Its waste partners include the City of Derby, Pratt Feeders and the City of Los Angeles. Two biomass injection projects are registered with Isometric with 59,083 tonnes of removal credits issued, and Microsoft has agreed to buy 4.9 million tonnes of removal through 2038.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/vaulted-deep.png" alt="Homepage of Vaulted Deep" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -67,11 +67,11 @@ Projects that carbon-credit registries list under this company's name:
 
 - **2026-11-10:** Exclusive: Vaulted Deep Welcomes Former RMI CEO Jules Kortenhorst As Senior Advisor ([source](https://carbonherald.com/exclusive-vaulted-deep-welcomes-former-rmi-ceo-jules-kortenhorst-as-senior-advisor/))
 - **2026-10-02:** Vaulted Deep secures $35M in financing for carbon removal expansion - Energy Capital ([source](https://energycapitalhtx.com/vaulted-deep-35m-debt-financing))
-- **2026-09-25:** Vaulted Deep: We’re all about scale. That’s why we’re thrilled to announce a $35 million debt ... ([source](https://www.linkedin.com/company/vaulted-deep/#post-ca8e4d3544ea))
-- **2026-09-23:** Sidley Represents CFP in Innovative Carbon Removal Financing for Vaulted Deep ([source](https://legaldesire.com/sidley-represents-cfp-in-innovative-carbon-removal-financing-for-vaulted-deep/))
+- **2026-09-25:** We’re all about scale. That’s why we’re thrilled to announce a $35 million debt facili ([LinkedIn page](https://www.linkedin.com/company/vaulted-deep/))
 - **2026-09-23:** Vaulted Deep Secures $35 Million for National Expansion - Sustainable Business Magazine ([source](https://sustainablebusinessmagazine.net/carbon-footprint/vaulted-deep-secures-35-million-for-national-expansion/))
+- **2026-09-23:** Sidley Represents CFP in Innovative Carbon Removal Financing for Vaulted Deep ([source](https://legaldesire.com/sidley-represents-cfp-in-innovative-carbon-removal-financing-for-vaulted-deep/))
 
-<details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-09-22:</strong> Vaulted Deep Secures $35 Million In Debt Financing From Mediobanca, Arranged By CFP ... (<a href="https://pulse2.com/vaulted-deep-secures-35-million-in-debt-financing-from-mediobanca-arranged-by-cfp-energy/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> Vaulted Deep gets $35M debt deal to expand injection well technology | Waste Dive (<a href="https://www.wastedive.com/news/vaulted-deep-gets-35m-debt-deal-to-expand-bio-waste-cdr-frontier-climate/830993/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Vaulted Deep gets $35M debt deal to expand bio-waste CDR | ESG Dive (<a href="https://www.esgdive.com/news/vaulted-deep-gets-35m-debt-deal-to-expand-bio-waste-cdr-frontier-climate/830912/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Vaulted Deep Secures $35 Million in Debt Financing to Expand Nationwide (<a href="https://finance.yahoo.com/energy/articles/vaulted-deep-secures-35-million-130500483.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Vaulted Deep Lands $35 Million As Big Tech Bets On Turning Waste Into Carbon Removal (<a href="https://carbonherald.com/vaulted-deep-lands-35-million-as-big-tech-bets-on-turning-waste-into-carbon-removal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Case Study: Vaulted Deep - Isometric (<a href="https://isometric.com/case-studies/vaulted-deep" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-09-22:</strong> Vaulted Deep gets $35M debt deal to expand injection well technology | Waste Dive (<a href="https://www.wastedive.com/news/vaulted-deep-gets-35m-debt-deal-to-expand-bio-waste-cdr-frontier-climate/830993/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-22:</strong> Vaulted Deep Secures $35 Million In Debt Financing From Mediobanca, Arranged By CFP ... (<a href="https://pulse2.com/vaulted-deep-secures-35-million-in-debt-financing-from-mediobanca-arranged-by-cfp-energy/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Vaulted Deep Lands $35 Million As Big Tech Bets On Turning Waste Into Carbon Removal (<a href="https://carbonherald.com/vaulted-deep-lands-35-million-as-big-tech-bets-on-turning-waste-into-carbon-removal/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Vaulted Deep Secures $35 Million in Debt Financing to Expand Nationwide (<a href="https://finance.yahoo.com/energy/articles/vaulted-deep-secures-35-million-130500483.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Vaulted Deep gets $35M debt deal to expand bio-waste CDR | ESG Dive (<a href="https://www.esgdive.com/news/vaulted-deep-gets-35m-debt-deal-to-expand-bio-waste-cdr-frontier-climate/830912/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Case Study: Vaulted Deep - Isometric (<a href="https://isometric.com/case-studies/vaulted-deep" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

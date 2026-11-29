@@ -2,15 +2,15 @@
 title: "Silver Bullet Biochar"
 layout: "single"
 type: "directory"
-description: "Silver Bullet Biochar develops biochar pilot projects in Sri Lanka that turn waste and invasive biomass into soil amendment for carbon removal."
+description: "Silver Bullet Biochar develops biochar pilot projects in Sri Lanka that turn waste cinnamon wood and invasive Prosopis into biochar for farmland."
 url: "/directory/silver-bullet-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
-seo_title: "Silver Bullet Biochar: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "Silver Bullet Biochar: biochar company, Sri Lanka | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://silverbulletbiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/silver-bullet-biochar/"
-company_country: "Singapore"
+company_country: "Sri Lanka"
 ---
 
 
@@ -21,7 +21,7 @@ company_country: "Singapore"
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
-  <tr><th>Country</th><td>Singapore</td></tr>
+  <tr><th>Country</th><td>Sri Lanka</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
@@ -32,7 +32,7 @@ company_country: "Singapore"
 
 ## About
 
-Silver Bullet Biochar works on biochar production in Sri Lanka and lists contacts in Sri Lanka, the UK and the USA. Its website describes pilot work at two Sri Lankan sites. One is a mechanised project in Udukawa that turns waste cinnamon wood into biochar for biofertiliser using its own NOVA-1 pyrolyser. The other is an artisanal project in Gonnoruwa that turns invasive Prosopis juliflora into biochar for local smallholder farms. The company also offers free educational material and workshops on biochar for farmers and gardeners.
+Silver Bullet Biochar develops biochar projects in Sri Lanka and has contacts in Sri Lanka, the UK and the USA. Its first pilot, in Udukawa, is designed to turn waste cinnamon wood into biochar for biofertiliser with the company's own NOVA-1 pyrolyser. In Gonnoruwa in the Hambantota region, an artisanal project works with small-scale farmers to turn invasive Prosopis juliflora into biochar that goes back onto their farmland. The company also offers free educational material and workshops on biochar for farmers and gardeners.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/silver-bullet-biochar.png" alt="Homepage of Silver Bullet Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +44,7 @@ Silver Bullet Biochar works on biochar production in Sri Lanka and lists contact
 
 ### The entry
 
+- **2026-11-29:** Country changed from Singapore to Sri Lanka: the company's own website places it there
 - **2026-11-28:** Method set to Biochar production ([source](https://silverbulletbiochar.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.linkedin.com/company/silver-bullet-biochar))

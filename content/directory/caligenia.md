@@ -2,12 +2,12 @@
 title: "Caligenia"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes organic waste into biochar, then combines it with plant-growth-promoting microorganisms (\"Bacterchar\") to restore degraded soils while sequestering carbon."
+description: "Turns organic waste into biochar and pairs it with plant-growth-promoting microbes to restore degraded soils while storing carbon."
 url: "/directory/caligenia/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Caligenia: biochar company, Argentina | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.caligenia.com/"
 company_linkedin: "https://www.linkedin.com/company/caligenia/"
 company_country: "Argentina"
@@ -32,7 +32,7 @@ company_country: "Argentina"
 
 ## About
 
-Caligenia is an Argentine biotechnology startup whose flagship product Bacterchar is a carbon-negative biofertilizer combining plant-growth-promoting bacteria with biochar, a soil amendment that retains carbon for long periods. The company is building Argentina's first biochar production plant in Luján. The firm has been publicly active through 2025, presenting at Aapresid 2025 and recruiting staff.
+Caligenia is an Argentine biotechnology company that turns organic waste into Microhabitat, a biochar-based soil amendment that stores stable carbon in the soil for hundreds of years. It combines the char with plant-growth-promoting microorganisms chosen for each agroecosystem to restore degraded farmland, and uses the gases from its production process to generate renewable energy. It is also developing a software platform that matches char and microorganism combinations to specific soil problems.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/caligenia.png" alt="Homepage of Caligenia" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

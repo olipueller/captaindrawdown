@@ -14,7 +14,7 @@ company_country: "Brazil"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-10</span> <span class="why">Rests on a public mention on 2026-08-10.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-10</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-10 (&quot;As we head into the year ahead, we&#x27;re excited to expand the reach of our Charm Duo. We …&quot;).</span> <a href="https://www.linkedin.com/company/atlantico2/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://atlantico2.com/" target="_blank" rel="noopener">atlantico2.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/atlantico2/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,13 +58,11 @@ AtlantiCO2 is a Brazilian carbon removal startup that has built in-house pyrolys
 
 ### News that name the company
 
-- **2026-08-10:** AtlantiCO2: As we head into the year ahead, we're excited to expand the reach of our Charm Duo. We ... ([source](https://www.linkedin.com/company/atlantico2/#post-110d190586ac))
-- **2026-08-03:** AtlantiCO2: Welcome Puro Supplier ATLANTICO2 AtlantiCO2’s ProtoChar01 biochar facility has ... ([source](https://www.linkedin.com/company/atlantico2/#post-4409cbc2a1a8))
-- **2026-07-27:** AtlantiCO2: We are proud to share that our first facility, ProtoChar01, has been listed by ... ([source](https://www.linkedin.com/company/atlantico2/#post-338a79cd6daf))
-- **2026-07-27:** AtlantiCO2: We're excited to announce our partnership with Wild Assets . Over the past months ... ([source](https://www.linkedin.com/company/atlantico2/#post-2758dc342d38))
-- **2026-07-27:** AtlantiCO2: #CDR and #COFFEE in film This week I had the pleasure of accompanying our ... ([source](https://www.linkedin.com/company/atlantico2/#post-ec0030b2c940))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-27:</strong> AtlantiCO2: Estamos muito animados com nossa expansão para Minas Gerais. Será nossa primeira ... (<a href="https://www.linkedin.com/company/atlantico2/#post-7944b1582af9" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-08-10:** As we head into the year ahead, we're excited to expand the reach of our Charm Duo. We r ([LinkedIn page](https://www.linkedin.com/company/atlantico2/))
+- **2026-08-03:** Welcome Puro Supplier ATLANTICO2 AtlantiCO2’s ProtoChar01 biochar facility has completed ([LinkedIn page](https://www.linkedin.com/company/atlantico2/))
+- **2026-07-27:** #CDR and #COFFEE in film This week I had the pleasure of accompanying our engineering ([LinkedIn page](https://www.linkedin.com/company/atlantico2/))
+- **2026-07-27:** We're excited to announce our partnership with Wild Assets . Over the past months, Matan ([LinkedIn page](https://www.linkedin.com/company/atlantico2/))
+- **2026-07-27:** We are proud to share that our first facility, ProtoChar01, has been listed by Puro.eart ([LinkedIn page](https://www.linkedin.com/company/atlantico2/))
 
 </div>
 </div>

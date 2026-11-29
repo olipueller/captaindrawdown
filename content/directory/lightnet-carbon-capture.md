@@ -2,40 +2,39 @@
 title: "LightNET Carbon Capture"
 layout: "single"
 type: "directory"
-description: "Spanish research spin-off that binds CO2 into stable carbonates using coatings, ceramics and filter units made partly from industrial waste."
+description: "Barcelona research spin-off that makes mineralizing coatings, ceramics and CO2 filters for point-source capture and direct air capture."
 url: "/directory/lightnet-carbon-capture/"
-pathway: "Mineralization"
+pathway: "DAC"
 liveliness: "No recent evidence"
-seo_title: "LightNET Carbon Capture: mineralization company, Spain | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "LightNET Carbon Capture: direct air capture equipment and inputs, Spain | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://www.lightnetcc.com/en"
 company_linkedin: "https://www.linkedin.com/company/lightnetcc/"
 company_country: "Spain"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 taken from the air (direct air capture) or of biogenic origin, such as biogas CO2, and mineralized into stable carbonates counts as removal. Mineralizing fossil or process CO2 captured at cement, lime, ceramics or steel plants is emission reduction, not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 taken from the air or of biogenic origin, such as biogas CO2, and mineralized into stable carbonates counts as removal. Capturing fossil or process CO2 at cement, lime, ceramics or steel plants is emission reduction, not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.lightnetcc.com/en" target="_blank" rel="noopener">lightnetcc.com/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lightnetcc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
-  <tr><th>Pathway</th><td>Mineralization</td></tr>
-  <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC</td></tr>
-  <tr><th>Method</th><td>Mineral carbonation process</td></tr>
+  <tr><th>Pathway</th><td>DAC</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
+  <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Mineral carbonation process.</strong> Runs a reactor process that turns CO2 and minerals into solid carbonate, not tied to one waste stream.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Sorbents and components.</strong> Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-LightNET Carbon Capture (LNCC) is a spin-off of Spanish research institutes ICN2 and CSIC, based on the UAB Campus in Bellaterra near Barcelona. It develops ex-situ mineralization, which speeds up natural weathering reactions in locally sourced materials and industrial waste so that CO2 is bound as stable carbonates. Its products are CO2atings coatings, CO2rallites ceramics and CO2 filter units, meant for both point-source capture and direct air capture. The company targets cement, lime, biogas, ceramics and steel producers, and in November 2025 CSIC formally became a shareholder.
+LightNET Carbon Capture (LNCC) is a spin-off of the Spanish research institutes ICN2 and CSIC, based on the UAB Campus in Bellaterra near Barcelona. It develops ex-situ mineralization materials that speed up natural weathering reactions in locally sourced materials and industrial waste, so that CO2 is bound as stable carbonates. Its products are CO2atings coatings, CO2rallites ceramics and CO2 filter units for both point-source capture and direct air capture. Its customer groups are cement, lime, biogas, ceramics and steel producers, and CSIC became a shareholder in November 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/lightnet-carbon-capture.png" alt="Homepage of LightNET Carbon Capture" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,7 +46,10 @@ LightNET Carbon Capture (LNCC) is a spin-off of Spanish research institutes ICN2
 
 ### The entry
 
-- **2026-11-28:** Method set to Mineral carbonation process ([source](https://www.lightnetcc.com/en))
+- **2026-11-29:** Listed as enabling company to fit the role enabling
+- **2026-11-29:** Method set to Sorbents and components ([source](https://www.lightnetcc.com/en))
+- **2026-11-29:** Pathway set to DAC ([source](https://www.lightnetcc.com/en))
+- **2026-11-29:** Role set to enabling ([source](https://www.lightnetcc.com/en))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Mineralization, supplier ([source](https://rdcsic.dicat.csic.es/en/environment/success-stories/the-csic-promotes-green-innovation-with-its-participation-in-the-spin-off-lightnet-carbon-capture))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))

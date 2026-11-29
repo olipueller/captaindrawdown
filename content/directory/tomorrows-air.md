@@ -2,17 +2,19 @@
 title: "Tomorrow's Air"
 layout: "single"
 type: "directory"
-description: "Travel-industry CDR marketplace/aggregator that channels traveler and travel-business contributions to DAC, biochar, and enhanced weathering suppliers, with blockchain-backed Digital Product Passports for tracking removal orders."
+description: "Travel-industry collective that sells carbon removal from direct air capture, biochar and enhanced weathering suppliers to travelers and travel businesses."
 url: "/directory/tomorrows-air/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Tomorrow's Air: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.tomorrowsair.com/"
 company_linkedin: "https://www.linkedin.com/company/tomorrows-air/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Purchases of permanent carbon removal for travelers and travel businesses count as enabling durable removal. Its support for sustainable aviation fuel innovators and its educational programs do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.tomorrowsair.com/" target="_blank" rel="noopener">tomorrowsair.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tomorrows-air/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-Tomorrow's Air is a carbon removal collective and marketplace for the travel industry, incubated and owned by the Adventure Travel Trade Association (ATTA). It aggregates contributions from travelers and travel businesses and channels them to permanent-storage CDR suppliers (Climeworks for DAC, Pacific Biochar for biochar, Eion for enhanced weathering, Octavia Carbon for DAC in Kenya) alongside educational campaigns. It does not remove CO2 itself; it is a demand-aggregator and education platform within the CDR ecosystem.
+Tomorrow's Air is a carbon removal collective for the travel industry, founded in 2019 and launched by the Adventure Travel Trade Association in partnership with Climeworks. It collects purchases from travelers and travel businesses and places orders for carbon dioxide removal with permanent storage from suppliers such as Climeworks (direct air capture), Pacific Biochar (biochar), Eion (enhanced weathering) and Octavia Carbon (direct air capture in Kenya). It also runs climate-conscious travel education, including podcasts, a newsletter and an artist program, and supports sustainable aviation fuel innovators. Tomorrow's Air has been acquired by Wren.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/tomorrows-air.png" alt="Homepage of Tomorrow&#x27;s Air" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

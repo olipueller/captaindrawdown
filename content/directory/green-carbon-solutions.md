@@ -2,19 +2,19 @@
 title: "Green Carbon Solutions"
 layout: "single"
 type: "directory"
-description: "Florida company that pyrolyzes wood into biochar for industry, soil and water, plus bio-oil and bio-energy, and offers biochar carbon credits."
+description: "US company that pyrolyzes wood into biochar for industry, soil, water and feed, plus bio-oil and bio-energy, and sells biochar carbon credits."
 url: "/directory/green-carbon-solutions/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Green Carbon Solutions: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.greencarbonsolutions.com/"
 company_linkedin: "https://www.linkedin.com/company/green-carbon-solutions/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar stored durably, for example in soil, counts as carbon removal here. Biochar used as industrial carbon, and bio-oil and bio-energy burned as fuel, release their carbon again and are not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar stored durably, for example in soil, counts as carbon removal here. Biochar used as industrial carbon, bio-oil and bio-energy burned as fuel, and liquid CO2 sold as a product release their carbon again and are not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.greencarbonsolutions.com/" target="_blank" rel="noopener">greencarbonsolutions.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/green-carbon-solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +22,6 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Green Carbon Solutions is a company in Indiantown, Florida, that pyrolyzes biomass, preferably purpose-grown wood, into engineered biocarbon (biochar), bio-oil and bio-energy. It burns process heat and syngas to make its own electricity and steam, sells bio-oil as fuel and wood vinegar, and also lists liquid CO2 among its products. Its biochar goes to industrial, soil health, water remediation and animal feed markets. The company also offers carbon credits from biochar-based carbon storage.
+Green Carbon Solutions is a US company that pyrolyzes biomass from non-virgin forests, preferably purpose-grown wood, into engineered biocarbon (biochar), bio-oil and bio-energy. It uses process heat and syngas to make its own electricity and steam, sells bio-oil as fuel and wood vinegar, and also lists liquid CO2 among its products. Its biochar goes to industrial, soil health, water remediation and animal feed markets, and the company sells carbon credits from biochar carbon storage.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/green-carbon-solutions.png" alt="Homepage of Green Carbon Solutions" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

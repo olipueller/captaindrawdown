@@ -2,19 +2,21 @@
 title: "Stathmos"
 layout: "single"
 type: "directory"
-description: "Stathmos develops modular direct air capture units that pull CO2 and water from the air, with the CO2 going to geological storage or industrial use."
+description: "Stathmos develops modular direct air capture units that pull CO2 and water from the air, for geological storage or industrial use."
 url: "/directory/stathmos/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Stathmos: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://stathmos.earth/"
 company_linkedin: "https://www.linkedin.com/company/stathmos-balance-the-climate/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-20</span> <span class="why">Rests on a registry entry of 2026-02-20.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 stored in geological formations counts as durable removal. CO2 sold to industry as a raw material does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://stathmos.earth/" target="_blank" rel="noopener">stathmos.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/stathmos-balance-the-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "France"
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "France"
 
 ## About
 
-Stathmos is a French startup based in Le Mans that develops direct air capture using solid sorbents, which the company describes as metal-organic frameworks (MOFs). Its modular Statbox units are designed to capture up to 1,000 tonnes of CO2 a year each while also extracting water from the air for arid regions. Captured CO2 is meant either for long-term storage in geological formations to generate carbon credits or for sale as a raw material for industry. The company aims to capture 2.5 million tonnes of CO2 a year by 2030, according to its website.
+Stathmos is a French company based in Le Mans that develops direct air capture with solid sorbents. Its modular Statbox units are designed to capture up to 1,000 tonnes of CO2 a year each and to extract water from the air for arid regions. The captured CO2 is meant either for storage in geological formations to generate carbon credits or for sale to industry as a raw material. The company aims to capture 2.5 million tonnes of CO2 a year by 2030.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/stathmos.png" alt="Homepage of Stathmos" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +46,7 @@ Stathmos is a French startup based in Le Mans that develops direct air capture u
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Solid sorbent ([source](https://stathmos.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Suspect → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://stathmos.earth/))

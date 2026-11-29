@@ -2,19 +2,21 @@
 title: "Varme"
 layout: "single"
 type: "directory"
-description: "Waste-to-energy combustion of municipal solid waste with amine-based post-combustion carbon capture and geological storage in Alberta's deep saline aquifers, generating BECCS credits from the biogenic fraction of waste."
+description: "Develops waste-to-energy plants in Alberta that capture the CO2 from burning household waste and store it underground."
 url: "/directory/varme/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Varme: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.varme.ca/"
 company_linkedin: "https://www.linkedin.com/company/varme-energy/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-24</span> <span class="why">Rests on a public mention on 2026-10-24 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the captured CO2 from the biogenic share of the waste counts as durable carbon removal. The captured CO2 from fossil-based waste such as plastics is avoided emissions, not removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06-29</span> <span class="why">Rests on a public mention on 2026-06-29 (&quot;Varme Energy and Torchlight Face Project Cancellations Following Revised Federal and …&quot;) and 1 more dated sign.</span> <a href="https://biochartoday.com/news/varme-energy-and-torchlight-face-project-cancellations-following-revised-federal-and-alberta-industrial-carbon-tax-agreement/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.varme.ca/" target="_blank" rel="noopener">varme.ca <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/varme-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "Canada"
   <tr><th>Method</th><td>Waste-to-energy with CCS</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Waste-to-energy with CCS.</strong> Captures CO2 at waste incinerators; the biogenic share counts as removal.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "Canada"
 
 ## About
 
-Varme Energy is a Canadian developer (subsidiary of Norway's Varme Energy AS) building Canada's first commercial-scale waste-to-energy facility with integrated carbon capture and storage in Strathcona County, Alberta. The AIH1 project is expected to divert ~205,000 tonnes of municipal solid waste from landfills annually and capture over 130,000 tonnes of CO₂ per year for permanent storage, targeting commercial operations in 2029.
+Varme Energy develops waste-to-energy plants in Alberta, Canada, that burn non-recyclable household waste for electricity and heat, capture the CO2 from the flue gas and store it underground. Its first project, in Strathcona County in Alberta's Industrial Heartland, has approval from the Alberta Utilities Commission, $2.8 million in Alberta government funding and a partnership with Canada Growth Fund and Gibson Energy. Carbon Direct became a partner in November 2025. In June 2026 the project was reported to face cancellation following revised federal and Alberta policies.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/varme.png" alt="Homepage of Varme" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,8 +60,8 @@ Varme Energy is a Canadian developer (subsidiary of Norway's Varme Energy AS) bu
 
 ### News that name the company
 
-- **2026-09-04:** Varme: Over $40 billion of low-carbon projects in Canada are at risk. And the runway to save them ... ([source](https://www.linkedin.com/company/varme-energy/#post-6e370cc0f926))
-- **2026-09-04:** Varme: Over $2.3 billion in clean fuel credit value has been leaking outside Canada to the US just ... ([source](https://www.linkedin.com/company/varme-energy/#post-47018e9cacb8))
+- **2026-09-04:** Over $2.3 billion in clean fuel credit value has been leaking outside Canada to the US just ... ([LinkedIn page](https://www.linkedin.com/company/varme-energy/))
+- **2026-09-04:** Over $40 billion of low-carbon projects in Canada are at risk. And the runway to save them ... ([LinkedIn page](https://www.linkedin.com/company/varme-energy/))
 - **2026-06-29:** Varme Energy and Torchlight Face Project Cancellations Following Revised Federal and Alberta ... ([source](https://biochartoday.com/news/varme-energy-and-torchlight-face-project-cancellations-following-revised-federal-and-alberta-industrial-carbon-tax-agreement/))
 
 </div>

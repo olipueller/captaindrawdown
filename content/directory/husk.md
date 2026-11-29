@@ -14,7 +14,7 @@ company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.huskventures.com/" target="_blank" rel="noopener">huskventures.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/huskventures/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -43,27 +43,10 @@ HUSK is a biochar producer headquartered in Singapore with operations in Cambodi
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
 - **2026-11-28:** Method set to Biochar production ([source](https://www.huskventures.com/))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.huskventures.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-09-14:** Boosting Bean Yields: Coffee Husk Biochar and Fertilizer Benefits ([source](https://biochartoday.com/news/combining-five-tons-of-coffee-husk-biochar-with-one-hundred-fifty-kilograms-of-blended-fertilizer-boosts-common-bean-yields-by-seventy-six-percent/))
-- **2026-09-10:** Boost Soil Health and Crop Yield with Rice Husk Biochar ([source](https://biochartoday.com/news/optimizing-rice-husk-biochar-application-rates-enhances-soil-carbon-sequestration-and-increases-wheat-yield-by-up-to-sixty-four-percent/))
-- **2026-09-06:** Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk. ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
-- **2026-07-22:** Carbonaires: Carbonaires has signed a five-year forward offtake agreement with Shoosmiths and HUSK  ([source](https://www.linkedin.com/company/carbonaires/#post-c8d95b52ff28))
-- **2026-07-10:** Shoosmiths To Invest In HUSK Biochar Credits Via Carbonaires ([source](https://carbonherald.com/shoosmiths-to-invest-in-husk-biochar-credits-via-carbonaires/))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

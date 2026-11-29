@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the fermentation CO2 that is captured and injected underground counts as durable carbon removal. The ethanol itself is sold as fuel and burned, so ethanol production is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-07-04</span> <span class="why">Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cardinalethanol.com/" target="_blank" rel="noopener">cardinalethanol.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cardinal-ethanol-llc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

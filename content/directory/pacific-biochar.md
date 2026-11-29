@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-12</span> <span class="why">Rests on a public mention on 2026-11-12 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a post dated 2026-10-29 on its website and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.pacificbiochar.com" target="_blank" rel="noopener">pacificbiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pacific-biochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Pacific Biochar is a California-based benefit corporation founded in 2014 that partners with bioenergy facilities and sawmills—retrofitting existing infrastructure—to produce biochar from forest residues and sawmill waste, with the biochar applied to agricultural land. The company is a leading biochar CDR supplier with credits on Puro.earth and, as of December 16, 2025, 3,042 credits issued under Isometric's Biochar Production and Storage Protocol from its flagship Humboldt Sawmill project in Scotia, CA (annual capacity ~10,000+ tCO2e).
+Pacific Biochar is a California-based benefit corporation founded in 2014 that partners with bioenergy facilities and sawmills, retrofitting existing infrastructure, to produce biochar from forest residues and sawmill waste, with the biochar applied to agricultural land. The company is a leading biochar CDR supplier with credits on Puro.earth and, as of December 16, 2025, 3,042 credits issued under Isometric's Biochar Production and Storage Protocol from its flagship Humboldt Sawmill project in Scotia, CA (annual capacity ~10,000+ tCO2e).
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pacific-biochar.png" alt="Homepage of Pacific Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -66,10 +66,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-12:** Pacific Biochar: Isometric has issued Pacific Biochar ’s first verified carbon removal credits ... ([source](https://www.linkedin.com/company/pacific-biochar/#post-1c26064fe40a))
-- **2026-10-11:** Pacific Biochar: Our Humboldt Sawmill project has been generating carbon credits since 2020, and ... ([source](https://www.linkedin.com/company/pacific-biochar/#post-38dcca3fad4e))
-- **2026-07-31:** Pacific Biochar/Wren: Our Humboldt Sawmill project has been generating carbon credits since 2020 ... ([source](https://www.linkedin.com/company/pacific-biochar/#post-868b6c3c8758))
-- **2026-07-24:** Pacific Biochar/Wren: Isometric has issued Pacific Biochar ’s first verified carbon removal ... ([source](https://www.linkedin.com/company/pacific-biochar/#post-8f5379d4865f))
+- **2026-07-31:** Our Humboldt Sawmill project has been generating carbon credits since 2020, an ([LinkedIn page](https://www.linkedin.com/company/pacific-biochar/))
+- **2026-07-24:** Isometric has issued Pacific Biochar ’s first verified carbon removal credits ([LinkedIn page](https://www.linkedin.com/company/pacific-biochar/))
 
 </div>
 </div>

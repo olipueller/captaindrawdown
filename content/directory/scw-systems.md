@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> SCW Systems' CO₂ CleanUp direct air capture technology, which the company says permanently removes CO₂ from the atmosphere, counts as removal; its renewable gas and hydrogen production from waste (SuperCritical CleanUp) and its metal recovery for steel producers (Steel CleanUp) do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-04</span> <span class="why">Rests on a public mention on 2026-09-04.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-30</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-07-30 (&quot;PFAS pollution is one of the most pressing environmental challenges of our time—together …&quot;).</span> <a href="https://www.linkedin.com/company/scw-systems/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.scwsystems.com/" target="_blank" rel="noopener">scwsystems.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/scw-systems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -63,9 +63,9 @@ SCW Systems is a Dutch energy-services company in Alkmaar that operates an indus
 
 ### News that name the company
 
-- **2026-09-04:** SCW Systems: For the past years, SCW Systems has been building quietly. Now, we are ready to share ... ([source](https://www.linkedin.com/company/scw-systems/#post-3347ef9aa658))
-- **2026-07-30:** SCW Systems: PFAS pollution is one of the most pressing environmental challenges of our ... ([source](https://www.linkedin.com/company/scw-systems/#post-289e343bdf45))
-- **2026-07-23:** SCW Systems B.V.: Steel CleanUp selected for funding from the EU Innovation Fund! Steel CleanUp ... ([source](https://www.linkedin.com/company/scw-systems/#post-edf084a41ee3))
+- **2026-09-04:** For the past years, SCW Systems has been building quietly. Now, we are ready to share m ([LinkedIn page](https://www.linkedin.com/company/scw-systems/))
+- **2026-07-30:** PFAS pollution is one of the most pressing environmental challenges of our time, togethe ([LinkedIn page](https://www.linkedin.com/company/scw-systems/))
+- **2026-07-23:** Steel CleanUp selected for funding from the EU Innovation Fund! Steel CleanUp ha ([LinkedIn page](https://www.linkedin.com/company/scw-systems/))
 
 </div>
 </div>

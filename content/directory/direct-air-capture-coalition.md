@@ -2,19 +2,19 @@
 title: "Direct Air Capture Coalition"
 layout: "single"
 type: "directory"
-description: "Non-profit multi-stakeholder coalition advocating for and coordinating the Direct Air Capture industry through policy engagement, conferences, and a global DAC deployment map."
+description: "Non-profit coalition that brings together DAC companies and stakeholders to advance direct air capture through education, events and policy work."
 url: "/directory/direct-air-capture-coalition/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Direct Air Capture Coalition: direct air capture services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://daccoalition.org/"
 company_linkedin: "https://www.linkedin.com/company/daccoalition/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-23</span> <span class="why">Rests on a public mention on 2026-07-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://daccoalition.org/" target="_blank" rel="noopener">daccoalition.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/daccoalition/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-The Direct Air Capture Coalition was founded in 2022 as a non-profit, multi-stakeholder, climate-focused coalition consisting of over 110 companies, civil society groups, and research and academic institutions focused on educating, engaging, and mobilizing society to scale DAC. It does not remove CO2 itself; instead it acts as an advocacy, convening, and knowledge-sharing body for the DAC sector, organizing conferences and engaging with policymakers.
+The Direct Air Capture Coalition is a US-based non-profit that brings together companies, investors, government and civil society to educate, engage and mobilize support for direct air capture. Its member companies include DAC developers such as Climeworks, Heirloom Carbon, Mission Zero Technologies, Octavia Carbon and Carbyon. It runs a conference, a report library, a DAC news feed, policy engagement, and maps of global DAC deployments and of its members and partners.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/direct-air-capture-coalition.png" alt="Homepage of Direct Air Capture Coalition" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +47,7 @@ The Direct Air Capture Coalition was founded in 2022 as a non-profit, multi-stak
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://daccoalition.org/))
 - **2026-11-28:** Method set to Services and field building ([source](https://daccoalition.org/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -59,7 +60,7 @@ The Direct Air Capture Coalition was founded in 2022 as a non-profit, multi-stak
 
 ### News that name the company
 
-- **2026-07-23:** Direct Air Capture Coalition: The U.S. Department of Energy is terminating billions in funding for ... ([source](https://www.linkedin.com/company/daccoalition/#post-a46320d87b6e))
+- **2026-07-23:** The U.S. Department of Energy is terminating billions in funding for p ([LinkedIn page](https://www.linkedin.com/company/daccoalition/))
 
 </div>
 </div>

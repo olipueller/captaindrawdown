@@ -17,7 +17,7 @@ aliases: ["/directory/ecofix-kenya/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from nut-processing residues counts as durable carbon removal. The oil, animal feed, fertilizer and biostimulant products are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a public mention on 2026-11-27.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-10-26 (&quot;Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal …&quot;).</span> <a href="https://www.linkedin.com/company/useoffstream/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.efk.co.ke/" target="_blank" rel="noopener">efk.co.ke <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecofix-kenya/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -62,11 +62,10 @@ EcoFix Kenya (EcoFix(K), formerly Ecofuels Kenya) is a social enterprise based i
 
 ### News that name the company
 
-- **2026-11-27:** Offstream: Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal ... ([source](https://www.linkedin.com/company/useoffstream/#post-b19f0a7b7d90))
-- **2026-08-08:** Terraton Industrial Inc.: A look inside the EcoFix Kenya Ltd (EFK) facility producing its first ... ([source](https://www.linkedin.com/company/terraton/#post-39dd2c8aa8d5))
-- **2026-08-01:** Terraton: A look inside the EcoFix Kenya Ltd (EFK) facility producing its first batches of biochar ([source](https://www.linkedin.com/company/terraton/#post-253c7b43db81))
-- **2026-07-27:** Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is ... ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
-- **2026-07-24:** Terraton Industrial Inc.: Another milestone at the EcoFix Kenya Ltd (EFK) facility: the site visit ... ([source](https://www.linkedin.com/company/terraton/#post-1376ddde6a5d))
+- **2026-10-26:** Congratulations to Terraton and EcoFix Kenya Ltd (EFK) on their first carbon removal cred (found in the feed of Offstream) ([LinkedIn page](https://www.linkedin.com/company/useoffstream/))
+- **2026-08-01:** A look inside the EcoFix Kenya Ltd (EFK) facility producing its first batches of biochar. (found in the feed of Terraton) ([LinkedIn page](https://www.linkedin.com/company/terraton/))
+- **2026-07-27:** A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is offici (found in the feed of Sanbra Foods) ([LinkedIn page](https://www.linkedin.com/company/sanbrafoods/))
+- **2026-07-24:** Another milestone at the EcoFix Kenya Ltd (EFK) facility: the site visit f (found in the feed of Terraton Industrial Inc.) ([LinkedIn page](https://www.linkedin.com/company/terraton/))
 
 </div>
 </div>

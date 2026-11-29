@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-02 (&quot;Ctrl+Alt+DAC 2026 — scaling from a modular product to an industrial plant. Last week, we …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/daclab-us/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.daclab.us" target="_blank" rel="noopener">daclab.us <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/daclab-us/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,6 +23,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/dacworx/">DACworx</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
@@ -57,13 +58,10 @@ DACLab is a Palo Alto-based climate-tech startup developing a modular solid-sorb
 
 ### News that name the company
 
-- **2026-11-16:** DACworx: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon ... ([source](https://www.linkedin.com/company/dacworx/#post-0c4824587573))
-- **2026-11-13:** DACworx Engineering: Exciting milestone for DACLAB . Our first carbon sequestration project is on ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-3298dc86737b))
-- **2026-11-02:** DACLAB: Ctrl+Alt+DAC 2026, scaling from a modular product to an industrial plant. Last week, we ... ([source](https://www.linkedin.com/company/daclab-us/#post-ee0772bdb3b2))
-- **2026-10-01:** DACLAB: Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon. ... ([source](https://www.linkedin.com/company/daclab-us/#post-c3b6fbfa0655))
-- **2026-08-10:** DACworx Engineering: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its ... ([source](https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-b68bdbc18fe2))
-
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-08-03:</strong> DACworx: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a ... (<a href="https://www.linkedin.com/company/dacworx-engineering-gmbh/#post-1bbafa726523" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-02:</strong> DACLAB: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a ... (<a href="https://www.linkedin.com/company/daclab-us/#post-1bbafa726523" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Deep Sky: Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower ... (<a href="https://www.linkedin.com/company/deep-sky-climate/#post-7ebecf20a082" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Deep Sky: Bientôt Ã Deep Sky Alpha. Deep Sky Alpha accueillera bientôt DACLAB et sa Kelvin ... (<a href="https://www.linkedin.com/company/deep-sky-climate/#post-abac5cee2d4a" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-11-02:** Ctrl+Alt+DAC 2026, scaling from a modular product to an industrial plant. Last week, we ... ([LinkedIn page](https://www.linkedin.com/company/daclab-us/))
+- **2026-07-29:** Bientôt Ã Deep Sky Alpha. Deep Sky Alpha accueillera bientôt DACLAB et sa Kelvin Tower, (found in the feed of Deep Sky) ([LinkedIn page](https://www.linkedin.com/company/deep-sky-climate/))
+- **2026-07-29:** Coming soon to Deep Sky Alpha. Deep Sky Alpha is welcoming DACLAB and its Kelvin Tower, a (found in the feed of Deep Sky) ([LinkedIn page](https://www.linkedin.com/company/deep-sky-climate/))
+- **2026-07-26:** Exciting milestone for DACLAB . Our first carbon sequestration project is on the horizon. ... ([LinkedIn page](https://www.linkedin.com/company/daclab-us/))
 
 </div>
 </div>

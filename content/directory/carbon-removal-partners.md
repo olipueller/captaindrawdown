@@ -14,7 +14,7 @@ company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a public mention on 2026-11-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-20</span> <span class="why">Rests on a public mention on 2026-10-20 (&quot;We’ll be attending INNOVATE Bau 2026 in Dübendorf this week. The building and …&quot;).</span> <a href="https://www.linkedin.com/feed/update/urn:li:share:7518281027451269120/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonremoval.partners" target="_blank" rel="noopener">carbonremoval.partners <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-removal-partners/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,7 +59,7 @@ Carbon Removal Partners (CRP) is a Zurich-based venture capital firm exclusively
 
 ### News that name the company
 
-- **2026-11-01:** Carbon Removal Partners: Congrats to the team at Cotierra , especially Thomas Käslin and Lorenz ... ([source](https://www.linkedin.com/company/carbon-removal-partners/#post-7c89ca09dee2))
+- **2026-10-02:** Congrats to the team at Cotierra , especially Thomas Käslin and Lorenz Buse ([LinkedIn page](https://www.linkedin.com/company/carbon-removal-partners/))
 - **2026-09-30:** Cotierra and Carbon Removal Partners Secure $3 Million to Advance Decentralized Biochar Toward ... ([source](https://biochartoday.com/news/cotierra-and-carbon-removal-partners-secure-3-million-to-advance-decentralized-biochar-toward-commercial-scale/))
 - **2026-05-21:** On the ground in APAC. This and next week, the Carbon Removal Partners team is spending time ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7462855670489571328/))
 

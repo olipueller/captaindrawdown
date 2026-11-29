@@ -67,8 +67,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-16:** Crystaltrade: 10,575 CORCs Issued: Another Milestone for Truecoco Ghana Ltd The seventh monitoring ... ([source](https://www.linkedin.com/company/crystalchain/#post-89c2b62f7611))
-- **2026-11-16:** Truecoco Ghana: We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a ... ([source](https://www.linkedin.com/company/truecoco-ghana-ltd/#post-7443e0f8705d))
+- **2026-11-16:** 10,575 CORCs Issued: Another Milestone for Truecoco Ghana Ltd The seventh monitoring ... (found in the feed of Crystaltrade) ([LinkedIn page](https://www.linkedin.com/company/crystalchain/))
+- **2026-10-15:** We are pleased to announce that Truecoco Ghana, Tikobo One has been assigned a Sylve ([LinkedIn page](https://www.linkedin.com/company/truecoco-ghana-ltd/))
 
 </div>
 </div>

@@ -2,21 +2,21 @@
 title: "Blue Planet"
 layout: "single"
 type: "directory"
-description: "Captures CO2 from flue gas or other sources and mineralizes it with calcium from waste streams (steel slag, cement kiln dust, recycled concrete) into synthetic limestone aggregate for concrete."
+description: "Turns CO2 from industrial flue gas or other sources and calcium from waste into synthetic limestone aggregate for concrete."
 url: "/directory/blue-planet/"
 pathway: "Mineralization"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Blue Planet: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.blueplanetsystems.com/"
 company_linkedin: "https://www.linkedin.com/company/blueplanetsystems/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 that Blue Planet mineralizes into aggregate from direct air capture or biogenic sources counts as carbon removal; CO2 taken from cement, steel, refinery, gas power or hydrogen plant flue gas is fossil and does not count as removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 from direct air capture or biogenic sources that is mineralized into the aggregate would count as carbon removal. CO2 from cement, steel, refinery, gas power or hydrogen plant flue gas is fossil and does not count, and no air or biogenic CO2 supply is named.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-10</span> <span class="why">Rests on a public mention on 2026-11-10 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.blueplanetsystems.com/" target="_blank" rel="noopener">blueplanetsystems.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/blueplanetsystems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Blue Planet Systems is a Silicon Valley-based carbon capture and mineralization company founded in 2013. Its patented Geomimetic® process converts captured CO2 into synthetic limestone aggregate for use in concrete, permanently sequestering carbon in the built environment. The company operates a demonstration plant in Pittsburg, California and is scaling up commercial production.
+Blue Planet Systems, based in Los Gatos, California, makes synthetic limestone aggregate for concrete by binding CO2 with calcium from waste materials such as demolished concrete, cement kiln dust and steel slag. Its process takes dilute flue gas directly from cement, steel, refinery, natural gas power and hydrogen plants, and it can also use pure CO2 from direct air capture. Each tonne of aggregate holds 440 kg of CO2 as carbonate. In February 2025 its aggregate went into a concrete slab placement with net zero embodied carbon.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/blue-planet.png" alt="Homepage of Blue Planet" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -49,6 +49,7 @@ Blue Planet Systems is a Silicon Valley-based carbon capture and mineralization 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to CO2 in concrete and building materials ([source](https://www.blueplanetsystems.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Merged with a duplicate entry: Blue Planet Systems
@@ -60,8 +61,7 @@ Blue Planet Systems is a Silicon Valley-based carbon capture and mineralization 
 
 ### News that name the company
 
-- **2026-11-10:** Blue Planet: Blue Planet Systems Corporation, a leader in carbon capture and utilization ... ([source](https://www.linkedin.com/company/blueplanetsystems/#post-fccf424abe30))
-- **2026-11-02:** Blue Planet Systems: Blue Planet Systems Corporation, a leader in carbon capture and utilization ... ([source](https://www.linkedin.com/company/blueplanet-ltd/#post-fccf424abe30))
+- **2026-09-05:** Blue Planet Systems Corporation, a leader in carbon capture and utilization technology, ([LinkedIn page](https://www.linkedin.com/company/blueplanetsystems/))
 
 </div>
 </div>

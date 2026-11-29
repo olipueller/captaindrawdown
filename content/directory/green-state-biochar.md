@@ -2,12 +2,12 @@
 title: "Green State Biochar"
 layout: "single"
 type: "directory"
-description: "Small-scale pyrolysis of locally sourced waste wood into biochar, sold as soil amendment and deployed in on-farm filtration units to capture phosphorus and other runoff contaminants."
+description: "Makes biochar from sawmill wood waste in Vermont and uses it in manure management and runoff filtration for dairy farms."
 url: "/directory/green-state-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Green State Biochar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://greenstatebiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/green-state-biochar/"
 company_country: "United States"
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Green State Biochar is a Vermont-based company in Greensboro Bend founded by Roger and Donna Pion and Luke Persons, producing biochar from wood waste purchased at local Northeast Kingdom sawmills. Their machine produces roughly 450 pounds of biochar in a 7-hour period, which they use in on-farm filtration units to prevent manure-pit runoff and sell directly to consumers, farmers and researchers. The company operates at bench scale and is not listed in major CDR registries.
+Green State Biochar makes biochar by pyrolysis of wood waste bought from sawmills in Vermont's Northeast Kingdom and is based in Greensboro Bend, Vermont. It sells the char in 5-gallon buckets and 2-cubic-yard supersacks to consumers, farmers and researchers. The company also works with dairy farms in Vermont and New Hampshire on manure management with biochar, including filtering manure-pit runoff and helping with grant and loan paperwork.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/green-state-biochar.png" alt="Homepage of Green State Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

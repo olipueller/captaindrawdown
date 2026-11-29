@@ -2,27 +2,26 @@
 title: "Taranis"
 layout: "single"
 type: "directory"
-description: "Perenco group investment arm that funds carbon capture, recycling and CO2 utilisation startups, African solar plants and forest conservation projects."
+description: "Investment arm of the Perenco group that funds carbon capture, recycling and CO2 use startups, African solar plants and forest projects."
 url: "/directory/taranis/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Taranis: carbon removal services across pathways, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://taranis.eu"
 company_linkedin: "https://www.linkedin.com/company/taranis-investment/"
 company_country: "France"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Most of the business is not durable carbon removal. Point-source capture, plastic recycling, CO2 utilisation, solar power and REDD+ forest conservation reduce or avoid emissions. Removal is limited to carbon dioxide removal as a stated focus area of Carbon Ventures and the announced Carraco ARR+ reforestation project.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Carbon dioxide removal is only a stated focus area of the Carbon Ventures fund, and none of its named holdings removes carbon: they work on plastic recycling, point-source capture and CO2 use. Solar and geothermal power, REDD+ forest conservation and the Carraco ARR+ reforestation project are not counted as durable removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a public mention on 2026-11-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-09 (&quot;🌱 Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based …&quot;).</span> <a href="https://www.linkedin.com/company/taranis-investment/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://taranis.eu" target="_blank" rel="noopener">taranis.eu <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/taranis-investment/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Finance and investment</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "France"
 
 ## About
 
-Taranis is the investment and project development arm of the family-owned Perenco group, with offices in Paris, London, Dakar and Kinshasa. It manages three funds. Carbon Ventures invests in Series A/B hardware startups in plastic recycling, point-source carbon capture, CO2 utilisation, methane abatement and carbon dioxide removal, with portfolio companies such as Pryme, Cool Planet Technologies, Novoloop and Econic. Energy for Africa owns and develops solar plants in Mali, Senegal and Sierra Leone. Nature-Based Solutions manages the Dibetou REDD+ forest conservation project in the DRC with the Shared Wood Company, and in November 2026 it announced Carraco ARR+, a landscape-scale nature-based project.
+Taranis is the investment and project development arm of the family-owned Perenco group, with offices in Paris, London, Dakar and Kinshasa. Its Carbon Ventures fund makes Series A/B investments in hardware startups working on plastic recycling, carbon capture and utilisation, methane abatement and carbon dioxide removal, with holdings such as Pryme, Cool Planet Technologies, Novoloop and Econic. Its Energy for Africa fund operates the 50 MWp Kita solar plant in Mali, develops solar farms in Senegal and Sierra Leone and has signed a convertible loan for the Corbetti geothermal project in Ethiopia. Its Nature-Based Solutions fund manages the Dibetou REDD+ forest conservation project in the DRC with the Shared Wood Company.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/taranis.png" alt="Homepage of Taranis" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,8 +60,8 @@ Taranis is the investment and project development arm of the family-owned Perenc
 
 ### News that name the company
 
-- **2026-11-09:** Taranis: Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based ... ([source](https://www.linkedin.com/company/taranis-investment/#post-14bc99d8a632))
-- **2026-09-04:** Taranis: Energy for Africa: Taranis signs convertible loan agreement for Corbetti Geothermal ... ([source](https://www.linkedin.com/company/taranis-investment/#post-f06f4c0f89e5))
+- **2026-11-09:** Project announcement: Taranis launches Carraco ARR+, a landscape-scale nature-based ... ([LinkedIn page](https://www.linkedin.com/company/taranis-investment/))
+- **2026-07-23:** Energy for Africa: Taranis signs convertible loan agreement for Corbetti Geothermal ... ([LinkedIn page](https://www.linkedin.com/company/taranis-investment/))
 - **2026-05-09:** Venture capital firm, Taranis, joins NEP ([source](https://www.negative-emissions.org/updates/venture-capital-firm-taranis-joins-nep))
 
 </div>

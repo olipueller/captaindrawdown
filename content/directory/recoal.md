@@ -5,16 +5,16 @@ type: "directory"
 description: "Uses hydrothermal carbonization (HTC) to convert wet-waste biomass into hydrochar, which is then stored in underground geological formations for durable carbon removal."
 url: "/directory/recoal/"
 pathway: "Biomass Burial"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Recoal: biomass burial company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://recoal.net/"
 company_linkedin: "https://www.linkedin.com/company/recoal-net/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a public mention on 2026-11-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://recoal.net/" target="_blank" rel="noopener">recoal.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/recoal-net/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Recoal AG is a Zurich-based CDR startup founded in 2023 that converts wet-waste 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biomass processing and storage ([source](https://recoal.net/))
 - **2026-04-18:** Classified as Biomass Burial, supplier ([source](https://recoal.net/en/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -56,7 +57,7 @@ Recoal AG is a Zurich-based CDR startup founded in 2023 that converts wet-waste 
 
 ### News that name the company
 
-- **2026-10-19:** Recoal: REACT-2 has arrived! REACT, short for Recoal Advanced Carbonization Technology, is the ... ([source](https://www.linkedin.com/company/recoal-net/#post-587cb3373594))
+- **2026-10-19:** REACT-2 has arrived! REACT, short for Recoal Advanced Carbonization Technology, is the ... ([LinkedIn page](https://www.linkedin.com/company/recoal-net/))
 
 </div>
 </div>

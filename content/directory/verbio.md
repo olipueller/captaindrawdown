@@ -2,18 +2,18 @@
 title: "Verbio"
 layout: "single"
 type: "directory"
-description: "Captures biogenic fermentation CO2 at its bioethanol/biomethane biorefineries; current Zörbig capture with Nippon Gases goes to utilization, and geological CCS is planned as upside, notably at its US Nevada, Iowa plant."
+description: "German biofuel producer that captures biogenic CO2 at its Zörbig biorefinery with Nippon Gases and sells it for industrial use."
 url: "/directory/verbio/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Verbio: BECCS as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.verbio.de"
 company_country: "Germany"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic CO2 that Verbio stores underground, as planned for its plant in Nevada, Iowa, would count as removal; its biofuels and the CO2 it sells for use do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its biofuels and the CO2 it sells for use are not durable removal. Only biogenic CO2 stored underground would count, and the company stores none today.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.verbio.de" target="_blank" rel="noopener">verbio.de <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-VERBIO SE is a listed German biofuel producer making bioethanol, biodiesel and biomethane in Germany, the US and other markets. It produced a record 1.218 Mt of liquid biofuels and 1,410 GWh of biomethane in FY2025/26. CO2 capture and storage is a small, add-on part of a business built mainly on biofuels.
+Verbio SE is a listed German company that runs biorefineries in Europe, Asia and North America. They turn agricultural raw materials and residues into biodiesel, bioethanol and biomethane, along with animal feed, plant proteins, glycerin and phytosterols. At its Zörbig site it captures biogenic CO2 with Nippon Gases and sells it for industrial use. It stores no CO2 underground.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/verbio.png" alt="Homepage of Verbio" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,17 +2,19 @@
 title: "Sponge DAC"
 layout: "single"
 type: "directory"
-description: "Develops direct air capture equipment that cycles a moving web of solid sorbent between a cool CO2 capture zone and a hot release zone."
+description: "Develops direct air capture that cycles a moving web of solid sorbent between a cool capture zone and a hot release zone, and turns the CO2 into products."
 url: "/directory/sponge-dac/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Sponge DAC: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.spongedac.com"
 company_linkedin: "https://www.linkedin.com/company/sponge-dac/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capturing CO2 from the air counts as durable removal only where the CO2 is stored for decades or longer. CO2 that goes into products and is released again does not count, and the company names no storage.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.spongedac.com" target="_blank" rel="noopener">spongedac.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sponge-dac/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Sponge DAC, Inc. is a direct air capture company based in Cambridge, Massachusetts, led by CEO Marek Herrmann-Nowosielski. Its design uses a moving web of solid sorbent that passes between a cool zone, where it absorbs CO2 from the air, and a hot zone, where the CO2 is released. The company has filed US patent applications and a trademark application for the name SPONGE. According to its website, it turns the captured CO2 into products and services.
+Sponge DAC, Inc. is a direct air capture company based in Cambridge, Massachusetts. Its design moves a web of solid sorbent between a cool zone, where the sorbent absorbs CO2 from the air, and a hot zone, where the CO2 is released. The company turns the captured CO2 into products and services. It has filed US patent applications and a trademark application for the name SPONGE.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sponge-dac.png" alt="Homepage of Sponge DAC" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

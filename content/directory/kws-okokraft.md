@@ -7,14 +7,14 @@ url: "/directory/kws-okokraft/"
 pathway: "Biochar"
 liveliness: "Suspect"
 seo_title: "KWS Ökokraft: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oekokraft.at"
 company_country: "Austria"
 aliases: ["/directory/kws-ökokraft/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar applied to soil counts as carbon removal here. The electricity and district-heat supply, which is the core business, does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar applied to soil counts as carbon removal here. The electricity and district heat the plant sells do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.oekokraft.at" target="_blank" rel="noopener">oekokraft.at <span aria-hidden="true">↗</span></a></p>

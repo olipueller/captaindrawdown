@@ -2,20 +2,17 @@
 title: "Opna"
 layout: "single"
 type: "directory"
-description: "Software/finance platform for sourcing, diligence, pooled-fund financing, and impact management of carbon removal projects on behalf of corporate buyers."
+description: "Opna sources, reserves and finances high-voltage power equipment for data centres, renewables developers and industry in Europe."
 url: "/directory/opna/"
 closed: "true"
-seo_title: "Opna: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://opna.earth"
-company_linkedin: "https://www.linkedin.com/company/opna-earth/"
+seo_title: "Opna (closed): former carbon removal services across pathways, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United Kingdom"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> Opna broadened its scope in 2025 toward power and data-centre infrastructure; by its June 2026 World Economic Forum Technology Pioneer announcement, the company described itself only as market infrastructure for critical power equipment. (<a href="https://opna.earth" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://opna.earth" target="_blank" rel="noopener">opna.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/opna-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -28,7 +25,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Opna is a UK-based climate finance platform founded in 2022 by Shilpika Gautam that helps corporates discover, finance, and manage high-integrity carbon removal projects through offtakes and forward agreements, backed by an impact assessment framework. In 2025 the company expanded its scope to also mobilise financing for critical power infrastructure, clean energy and AI data-centre infrastructure, while continuing to operate its CDR sourcing and diligence software.
+Opna is a London-based company that sources and finances critical power equipment such as transformers, switchgear, HV cables and generators for data centre operators, renewables developers and industrial firms across Europe. It holds manufacturing slots with a panel of manufacturers in Europe and Asia, pays manufacturers' upfront costs and lets buyers pay as their projects draw down. Founded in 2022 by Shilpika Gautam, Opna earlier helped corporate buyers find and finance carbon removal projects through offtakes and forward agreements, and in 2025 it moved its work to power infrastructure. The World Economic Forum named it a 2026 Technology Pioneer.
 
 
 

@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-06</span> <span class="why">Rests on a public mention on 2026-11-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a public mention on 2026-10-22 (&quot;Banyu Carbon direct-air-capture prototype trial at CSIRO In-Situ Laboratory — dac&quot;).</span> <a href="https://www.greatlakesadvocate.com.au/story/9378644/aussie-sun-meets-us-tech-in-carbon-capture-experiment" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.banyucarbon.com/" target="_blank" rel="noopener">banyucarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/banyu-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

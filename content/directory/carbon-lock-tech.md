@@ -7,14 +7,14 @@ url: "/directory/carbon-lock-tech/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Carbon Lock Tech: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonlocktech.com"
 company_linkedin: "https://www.linkedin.com/company/carbonlocktech/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 2 open roles on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 2 open roles on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbonlocktech.com" target="_blank" rel="noopener">carbonlocktech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonlocktech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-Carbon Lock Tech is a Manitoba company that converts biomass and organic waste into biochar in a patented pyrolysis reactor for long-term carbon storage. It sells the biochar as products for soils, concrete, water filtration, land remediation and landfills, and works with RXN HUB on a bio-bitumen for asphalt. Its website describes a contribution agreement with the National Research Council of Canada's IRAP to support commercial demonstration of the reactor, and a demonstration project with the Municipality of Ritchot. It has also received funding from the Manitoba Mineral Development Fund to research biochar for mine-site remediation together with Indigenous communities.
+Carbon Lock Tech is a Manitoba company that converts biomass and organic waste into biochar in a patented pyrolysis reactor for long-term carbon storage. It sells the char as products for soils, concrete, water filtration, land remediation and landfills, and develops a bio-bitumen for asphalt with RXN HUB. A contribution agreement with the National Research Council of Canada's IRAP supports the commercial demonstration of the reactor, and the company runs a demonstration project with the Municipality of Ritchot. Funding from the Manitoba Mineral Development Fund supports its research with Indigenous communities on biochar for mine-site remediation.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-lock-tech.png" alt="Homepage of Carbon Lock Tech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -59,7 +59,7 @@ Carbon Lock Tech is a Manitoba company that converts biomass and organic waste i
 
 ### News that name the company
 
-- **2026-11-22:** Carbon Lock Tech: Carbon Lock Tech is proud to have been selected by the Government of Canada ... ([source](https://www.linkedin.com/company/carbonlocktech/#post-6f87ab0b069d))
+- **2026-11-22:** Carbon Lock Tech is proud to have been selected by the Government of Canada ... ([LinkedIn page](https://www.linkedin.com/company/carbonlocktech/))
 
 </div>
 </div>

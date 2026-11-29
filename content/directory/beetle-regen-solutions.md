@@ -14,7 +14,7 @@ company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-19</span> <span class="why">Rests on a public mention on 2026-09-19 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-11-19</span> <span class="why">Rests on a post dated 2025-11-19 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.beetleregen.com/" target="_blank" rel="noopener">beetleregen.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/beetle-regen-solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,7 +58,7 @@ Beetle Regen Solutions is an India-based regenerative agriculture startup founde
 
 ### News that name the company
 
-- **2026-09-19:** Beetle Regen Solutions: Beetle Regen Solutions has partnered with IDH India and BESTSELLER on a ... ([source](https://www.linkedin.com/company/beetle-regen-solutions/#post-ef3208ce8351))
+- **2026-09-19:** Beetle Regen Solutions has partnered with IDH India and BESTSELLER on a new ([LinkedIn page](https://www.linkedin.com/company/beetle-regen-solutions/))
 
 </div>
 </div>

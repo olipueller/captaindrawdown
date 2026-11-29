@@ -2,19 +2,19 @@
 title: "Yellow Duck"
 layout: "single"
 type: "directory"
-description: "Wave-powered floating device that tilts with ocean waves to generate electricity, driving DAC sorbent capture of atmospheric CO2 alongside hydrogen production via seawater electrolysis."
+description: "Develops a wave-powered floating device that electrolyses seawater to produce hydrogen and capture CO2 from the air."
 url: "/directory/yellow-duck/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Yellow Duck: direct air capture company, Japan | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://wave-dac.com/"
 company_linkedin: "https://www.linkedin.com/company/big-yellow-duck/"
 company_country: "Japan"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture of CO2 from the air with the Wave-DAC device counts as removal where the CO2 is stored durably, which the website does not yet describe; the hydrogen it produces, and any CO2 made into e-fuel, do not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture of CO2 from the air would count as removal only if the CO2 were stored durably, and no storage route is described. The hydrogen and any e-fuel made from the energy or the CO2 do not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://wave-dac.com/" target="_blank" rel="noopener">wave-dac.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/big-yellow-duck/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +22,6 @@ company_country: "Japan"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Electrochemical</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "Japan"
 
 ## About
 
-Yellow Duck Inc. is a Kobe, Japan startup led by CEO Shigeo Nakayama developing the Wave-DAC system, an egg-shaped floating device that uses wave motion to generate electricity, capture CO2 from the atmosphere, and produce hydrogen via seawater electrolysis. The company is at prototype/basic-research stage, having won the NEDO Prize and Marinetech Grand Prix 2023, and exhibited at Expo 2025 Osaka.
+Yellow Duck Inc. is a company in Kobe, Japan, founded in 2023, that develops Wave-DAC. Wave-DAC is a floating device that tilts with ocean waves to generate electricity and uses it to electrolyse filtered seawater, producing hydrogen and capturing CO2 from the air. A prototype about 2 m tall is in basic research at sea, and tests have confirmed CO2 capture and hydrogen production in waves of about 30 cm. The company holds two Japanese patents, won the NEDO Prize in 2022 and the Marinetech Grand Prix in 2023, and in November 2024 began a floating fish reef demonstration with the City of Kobe.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/yellow-duck.png" alt="Homepage of Yellow Duck" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

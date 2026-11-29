@@ -2,12 +2,12 @@
 title: "Recarbono"
 layout: "single"
 type: "directory"
-description: "Develops and operates biomass pyrolysis projects that produce biochar for permanent carbon storage, aligned with EU CRCF certification."
+description: "Portuguese developer of biochar plants that turn fire-risk forest and farm residue into carbon removal credits, with first production planned for 2027."
 url: "/directory/recarbono/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Recarbono: biochar company, Portugal | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.recarbono.com"
 company_country: "Portugal"
 ---
@@ -30,7 +30,7 @@ company_country: "Portugal"
 
 ## About
 
-Recarbono Next, Lda is a young carbon removal project developer registered in Cascais, Portugal. Its registered purpose covers biomass processing and the production and sale of biochar. Its website describes building and operating biochar removal projects, and it publishes explainers on the EU CRCF.
+Recarbono is a Portuguese biochar project developer that plans to turn fire-risk forestry and agricultural residue into biochar by pyrolysis and sell the resulting carbon removal credits. Its first plant, Facility 1 in Miranda do Corvo in the Coimbra district, is in development, with commissioning targeted for mid 2027 and first production the same year. It has siting and permitting protocols with the municipalities of Miranda do Corvo and Sabugal, works with the Centro da Biomassa para a Energia on feedstock characterisation, and aims to certify its credits with Puro.earth and Isometric. It also plans to place pyrolysis units at partner sites to convert their own residues.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/recarbono.png" alt="Homepage of Recarbono" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

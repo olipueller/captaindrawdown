@@ -14,7 +14,7 @@ company_country: "Sweden"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-28</span> <span class="why">Rests on a public mention on 2026-10-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-28</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-28 (&quot;Historisk dag och historiskt beslut! 30/9 fattade Öresundskrafts styrelse Final …&quot;) and 2 more dated signs.</span> <a href="https://www.linkedin.com/company/nordbex/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://nordbex.com/" target="_blank" rel="noopener">nordbex.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nordbex/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,8 +56,8 @@ Nordbex AB is a Swedish climate-tech company developing BECCUS plants; its flags
 
 ### News that name the company
 
-- **2026-10-28:** Nordbex: Historisk dag och historiskt beslut! 30/9 fattade Öresundskrafts styrelse Final ... ([source](https://www.linkedin.com/company/nordbex/#post-ece4373e4f14))
-- **2026-09-21:** Nordbex: I was genuinely moved when we arrived in Esbjerg and saw the CO2 storage vessel Carbon ... ([source](https://www.linkedin.com/company/nordbex/#post-1a908af128f3))
+- **2026-10-28:** Historisk dag och historiskt beslut! 30/9 fattade Öresundskrafts styrelse Final ... ([LinkedIn page](https://www.linkedin.com/company/nordbex/))
+- **2026-09-21:** I was genuinely moved when we arrived in Esbjerg and saw the CO2 storage vessel Carbon ... ([LinkedIn page](https://www.linkedin.com/company/nordbex/))
 
 </div>
 </div>

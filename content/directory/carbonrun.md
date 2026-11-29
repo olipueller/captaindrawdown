@@ -2,25 +2,24 @@
 title: "CarbonRun"
 layout: "single"
 type: "directory"
-description: "Adds crushed limestone to acidified rivers (River Alkalinity Enhancement), converting CO2 to bicarbonate that is transported to the ocean for multi-millennial storage while simultaneously restoring salmon habitat."
+description: "Adds crushed limestone to acidified rivers in Nova Scotia so that CO2 becomes bicarbonate and is carried to the ocean for long-term storage."
 url: "/directory/carbonrun/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "CarbonRun: enhanced weathering company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonrun.io/"
 company_linkedin: "https://www.linkedin.com/company/carbonrun/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a public mention on 2026-11-13 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-03</span> <span class="why">Rests on a funding announcement of 2026-03-03 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonrun.io/" target="_blank" rel="noopener">carbonrun.io <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonrun/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>River alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -34,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-CarbonRun is a Nova Scotia-based CDR startup founded in 2022 that deploys river alkalinity enhancement (RAE) — adding finely crushed limestone to acidified rivers to neutralize acid-rain damage while converting CO2 into bicarbonate that is transported to the ocean for long-term storage. The company operates the world's first full-scale RAE project on the West River in Pictou County and signed a $25.4M / 55,000-tonne offtake with Frontier in September 2024, with Isometric certifying the first RAE protocol in 2025.
+CarbonRun is a Nova Scotia company that adds crushed limestone to rivers acidified by acid rain. The limestone turns CO2 in the river into bicarbonate, which the river carries to the ocean for long-term storage, and it also reduces river acidity. Its West River project in Pictou County is in operation. The company has a $25.4 million offtake agreement with Frontier buyers and has issued its first verified credits under Isometric's river alkalinity enhancement protocol, using mineral feedstock from Omya.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonrun.png" alt="Homepage of CarbonRun" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -67,7 +66,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-10-03:** CarbonRun: In June 2025, we paid CarbonRun for 450 tons of river alkalinity credits that hadn't ... ([source](https://www.linkedin.com/company/carbonrun/#post-b5edb88e0020))
+- **2026-10-03:** In June 2025, we paid CarbonRun for 450 tons of river alkalinity credits that hadn't been ([LinkedIn page](https://www.linkedin.com/company/carbonrun/))
 
 </div>
 </div>

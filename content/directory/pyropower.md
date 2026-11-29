@@ -5,16 +5,16 @@ type: "directory"
 description: "Develops Pyro-ClinX pyrolysis CHP systems that combine an externally fired micro gas turbine with pyrolysis to produce biochar, heat and electricity from woody residues."
 url: "/directory/pyropower/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "pyropower: biochar equipment and inputs, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://pyro-power.com/"
 company_linkedin: "https://www.linkedin.com/company/pyropowergmbh/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-22</span> <span class="why">Rests on a public mention on 2026-11-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://pyro-power.com/" target="_blank" rel="noopener">pyro-power.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pyropowergmbh/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ pyropower GmbH is a German cleantech company based in Cottbus, Lusatia, founded 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Pyrolysis equipment)
 - **2026-11-28:** Method set to Pyrolysis equipment ([source](https://pyro-power.com/))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://pyro-power.com/en/welcome-to-pyro-power/))
@@ -57,8 +58,7 @@ pyropower GmbH is a German cleantech company based in Cottbus, Lusatia, founded 
 
 ### News that name the company
 
-- **2026-11-22:** pyropower: Six months of construction in 18 seconds. Three Pyro-ClinX are going up at one site in ... ([source](https://www.linkedin.com/company/pyropowergmbh/#post-6bd08886dcaf))
-- **2026-07-24:** pyropower: Die EU hat den ersten staatlich gestützten Standard für permanente CO2-Entnahme in ... ([source](https://www.linkedin.com/company/pyropowersystems/#post-e42e1d5d1d91))
+- **2026-11-22:** Six months of construction in 18 seconds. Three Pyro-ClinX are going up at one site in ... ([LinkedIn page](https://www.linkedin.com/company/pyropowergmbh/))
 
 </div>
 </div>

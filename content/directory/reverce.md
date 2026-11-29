@@ -2,12 +2,12 @@
 title: "reverce"
 layout: "single"
 type: "directory"
-description: "Develops an end-to-end ERW process chain — matching silicate rock dust to soil/crop combinations on farmland and using direct measurement MRV to quantify CO2 removal."
+description: "German enhanced rock weathering company that spreads silicate rock on farmland under an end-to-end standard aiming for direct measurement of captured CO2."
 url: "/directory/reverce/"
 pathway: "Enhanced Weathering"
 liveliness: "No recent evidence"
 seo_title: "reverce: enhanced weathering company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://reverce.com/"
 company_linkedin: "https://www.linkedin.com/company/reverce-carbon/"
 company_country: "Germany"
@@ -23,6 +23,7 @@ company_country: "Germany"
   <tr><th>Method</th><td>Cropland rock application</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/carbon-drawdown-initiative/">Carbon Drawdown Initiative</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>
@@ -32,7 +33,7 @@ company_country: "Germany"
 
 ## About
 
-reverce is a German enhanced rock weathering (ERW) startup that launched in 2023, spun out of Carbon Drawdown Initiative GmbH, with a focus on direct-measurement MRV and an end-to-end operational standard for ERW carbon removal. The company collaborates with farmers to tailor rock materials, measure CO2 removal in field trials, and generate carbon removal credits, with participation in Project Carbdown in Germany and the Olivine Project in Greece.
+reverce is a German company that removes CO2 through enhanced rock weathering, spreading crushed silicate rock on farmland. It was spun out of Carbon Drawdown Initiative GmbH in 2023 and works to an end-to-end operational standard that documents every step, with the aim of measuring captured CO2 directly. It ran enhanced rock weathering field experiments in Greece in 2022. Its initiative leader, Jelle Bijma, co-founded Project Carbdown in 2020 to develop measurement, reporting and verification for rock weathering.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/reverce.png" alt="Homepage of reverce" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

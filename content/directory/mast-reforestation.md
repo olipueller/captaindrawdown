@@ -7,7 +7,7 @@ url: "/directory/mast-reforestation/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Mast Reforestation: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.mastreforest.com/"
 company_linkedin: "https://www.linkedin.com/company/mast-reforest/"
 company_country: "United States"
@@ -35,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-Mast Reforestation is a Seattle-based public benefit corporation that buries fire-killed trees from wildfire sites in low-oxygen chambers on land and uses the carbon credit revenue to replant the burned areas. Its first site, Wood Preserve MT1 in Bighorn County, Montana, delivered 4,277 Puro.earth CORCs in the first quarter of 2026, with buyers including Royal Bank of Canada and CNaught. A second burial project, OR1 in Oregon, targets more than 60,000 tonnes of credits by the second quarter of 2028, according to its website. The company also runs reforestation projects and the Silvaseed and Cal Forest conifer nurseries.
+Mast Reforestation is a Seattle-based public benefit corporation that buries fire-killed trees from wildfire sites in low-oxygen chambers on land and uses the carbon credit revenue to replant the burned areas. Its first site, Wood Preserve MT1 in Bighorn County, Montana, holds a BeZero A rating and delivered 4,277 Puro.earth CORCs in the first quarter of 2026, with buyers including Royal Bank of Canada and CNaught. A second burial project, Wood Preserve OR1 in Oregon, targets more than 60,000 tonnes of credits by the second quarter of 2028. The company also runs reforestation projects and the Silvaseed and Cal Forest conifer nurseries.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/mast-reforestation.png" alt="Homepage of Mast Reforestation" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -67,7 +67,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-08-02:** Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain ... ([source](https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4))
+- **2026-08-02:** Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain &amp (found in the feed of Tau Carbon) ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
 - **2026-05-22:** EFM, Anew Climate And Mast Reforestation Issue Verified Credits From Henry Creek Project ([source](https://carbonherald.com/efm-anew-climate-and-mast-reforestation-issue-verified-credits-from-henry-creek-project/))
 
 </div>

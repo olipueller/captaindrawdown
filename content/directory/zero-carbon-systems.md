@@ -2,12 +2,12 @@
 title: "Zero Carbon Systems"
 layout: "single"
 type: "directory"
-description: "Zero Carbon Systems develops continuous, all-electric direct air capture based on a proprietary solid sorbent from its acquisition of Global Thermostat."
+description: "Zero Carbon Systems develops continuous, all-electric direct air capture built on a proprietary solid sorbent from its acquisition of Global Thermostat."
 url: "/directory/zero-carbon-systems/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Zero Carbon Systems: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.zerocarbonsystems.com/"
 company_linkedin: "https://www.linkedin.com/company/zero-carbon-systems/"
 company_country: "United States"
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Zero Carbon Systems is a US company developing direct air capture. Its process uses a proprietary solid sorbent to adsorb CO2 from air in a continuous, all-electric design with heat recovery, built for operation at megaton scale. In May 2024 it acquired Global Thermostat, whose sorbent technology forms the core of the design. The company aims to remove 500 million tons of CO2 per year by 2050, according to its website.
+Zero Carbon Systems is a US company developing direct air capture. Its process moves air past a proprietary solid sorbent that adsorbs CO2, in a continuous, all-electric design with heat recovery built for operation at megaton scale. In May 2024 it acquired Global Thermostat, whose sorbent technology forms the core of the design. The company aims to remove 500 million tons of CO2 per year by 2050.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/zero-carbon-systems.png" alt="Homepage of Zero Carbon Systems" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,17 +2,19 @@
 title: "Takachar"
 layout: "single"
 type: "directory"
-description: "Portable, tractor/truck-mounted oxygen-lean torrefaction/pyrolysis reactors that convert agricultural and forestry residues into biochar on-site for soil application."
+description: "Takachar builds tractor-mounted reactors that turn crop and forest residues into biochar on site and sells the resulting removal credits."
 url: "/directory/takachar/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Takachar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://takachar.com/"
 company_linkedin: "https://www.linkedin.com/company/takachar/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar applied to soil in fertilizer blends counts as durable removal. The biofuels and chemicals its process can also make are not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-10-31 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://takachar.com/" target="_blank" rel="noopener">takachar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/takachar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -20,20 +22,20 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Method</th><td>Smallholder kiln projects</td></tr>
+  <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2028-10-31)</small></td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-Takachar is an MIT spin-off social enterprise that builds small-scale, portable thermochemical reactors (Takavator and T1000) that mount on tractors/pickups to convert crop and forest residues into biochar at the point of production. The company commercially launched its Takavator in October 2025 and has deployments across the US, Canada, India, Kenya and elsewhere, selling biochar carbon removal credits to buyers including Klarna and WRLD Foundation via Milkywire.
+Takachar builds small, low-cost portable thermochemical reactors, the Takavator and T1000, that attach to tractors and pickup trucks and turn crop and forest residues into biochar and other bioproducts on site. The process grew out of research at MIT, and the company works with the owners and operators of its equipment in rural areas, with deployments in the US, Canada, India and Kenya. It has a biochar project registered with Puro since 2022 and sells biochar removal credits to buyers including Klarna and the WRLD Foundation.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/takachar.png" alt="Homepage of Takachar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -55,7 +57,9 @@ Projects that carbon-credit registries list under this company's name:
 
 ### The entry
 
-- **2026-11-28:** Method set to Smallholder kiln projects ([source](https://takachar.com/))
+- **2026-11-29:** Method set to Biochar production ([source](https://takachar.com/))
+- **2026-11-29:** Pathway set to Biochar ([source](https://takachar.com/))
+- **2026-11-29:** Role set to supplier ([source](https://takachar.com/))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://takachar.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
@@ -64,8 +68,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-10-17:** Takachar: We are excited to share that Takachar's Takavator technology has officially earned ... ([source](https://www.linkedin.com/company/takachar/#post-4b537b8f394b))
-- **2026-07-23:** Takachar: Excited to introduce the Rainbow Partner Program, the largest ecosystem of dMRV ... ([source](https://www.linkedin.com/company/takachar/#post-b8359905ff33))
+- **2026-09-11:** We are excited to share that Takachar's Takavator technology has officially earned ... ([LinkedIn page](https://www.linkedin.com/company/takachar/))
+- **2026-07-23:** Excited to introduce the Rainbow Partner Program, the largest ecosystem of dMRV providers ([LinkedIn page](https://www.linkedin.com/company/takachar/))
 
 </div>
 </div>

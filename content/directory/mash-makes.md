@@ -16,7 +16,7 @@ company_country: "Denmark"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the carbon stored in the biochar counts as durable removal here. The biofuel co-product is burned, so its carbon returns to the atmosphere and is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post dated 2026-11-28 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post dated 2026-11-28 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.mashmakes.com/" target="_blank" rel="noopener">mashmakes.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/mashmakes/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,7 +58,7 @@ MASH Makes is an Indo-Danish company that runs a pyrolysis plant in Udupi distri
 
 ### News that name the company
 
-- **2026-09-15:** MASH Makes: Seven seasons. One biochar application. And the crops are STILL outperforming the ... ([source](https://www.linkedin.com/company/mashmakes/#post-61420ad5b7e9))
+- **2026-07-29:** Seven seasons. One biochar application. And the crops are STILL outperforming the contro ([LinkedIn page](https://www.linkedin.com/company/mash-energy/))
 
 </div>
 </div>

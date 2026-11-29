@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a public mention on 2026-10-29 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-28</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-28 (&quot;We&#x27;re thrilled to announce BC Biocarbon &#x27;s second Puro.earth CORC issuance from our …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/350solutions/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://350solutions.com/" target="_blank" rel="noopener">350solutions.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/350solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,11 +58,11 @@ company_country: "United States"
 
 ### News that name the company
 
-- **2026-10-29:** 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
-- **2026-08-23:** 350solutions: Microsoft is excited to share its latest carbon removal purchase agreement with ... ([source](https://www.linkedin.com/company/350solutions/#post-d886485cafd6))
-- **2026-08-16:** 350solutions: Why was Puro.earth 's COO at a neustark facility this month? Benno Fuchs recently ... ([source](https://www.linkedin.com/company/350solutions/#post-2ff9aa11ae02))
-- **2026-08-01:** 350solutions: Here they are! The first CDR credits issued through Isometric ’s River Alkalinity ... ([source](https://www.linkedin.com/company/350solutions/#post-e944827d38bf))
-- **2026-07-25:** 350solutions: March was a crazy month for Enhanced Rock Weathering ( #ERW )! The 350 team was busy ... ([source](https://www.linkedin.com/company/350solutions/#post-4a43938f1559))
+- **2026-09-28:** We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our Bi ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
+- **2026-08-16:** Microsoft is excited to share its latest carbon removal purchase agreement with CREW ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
+- **2026-08-16:** Why was Puro.earth 's COO at a neustark facility this month? Benno Fuchs recently join ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
+- **2026-08-01:** Here they are! The first CDR credits issued through Isometric ’s River Alkalinity Enha ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
+- **2026-07-25:** March was a crazy month for Enhanced Rock Weathering ( #ERW )! The 350 team was busy w ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
 
 </div>
 </div>

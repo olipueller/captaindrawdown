@@ -2,18 +2,20 @@
 title: "Climate Action Reserve"
 layout: "single"
 type: "directory"
-description: "Nonprofit carbon offset registry that develops crediting protocols, oversees third-party verification, and issues/tracks carbon credits (Climate Reserve Tonnes) for voluntary and California compliance markets."
+description: "Nonprofit registry in Los Angeles that writes carbon crediting protocols, including one for biochar, and registers and issues carbon credits."
 url: "/directory/climate-action-reserve/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Climate Action Reserve: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.climateactionreserve.org/"
 company_linkedin: "https://www.linkedin.com/company/climate-action-reserve/"
 company_country: "United States"
 aliases: ["/directory/climate-action-reserve-car/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the work under the U.S. and Canada Biochar protocol supports durable carbon removal. The forest, grassland, soil carbon, methane and industrial gas protocols cover avoidance or nature-based storage and do not count as durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a post dated 2026-11-18 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.climateactionreserve.org/" target="_blank" rel="noopener">climateactionreserve.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climate-action-reserve/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +36,7 @@ aliases: ["/directory/climate-action-reserve-car/"]
 
 ## About
 
-Climate Action Reserve (CAR) is a Los Angeles-based environmental nonprofit carbon offset registry that develops protocols, accredits verifiers, and issues carbon credits for North American voluntary and compliance markets (including California's Cap-and-Trade Program). Founded in 2001 as the California Climate Action Registry, CAR serves as infrastructure for the carbon market rather than developing CDR projects itself, though it publishes protocols covering CDR-relevant pathways such as biochar and forest carbon.
+Climate Action Reserve is a nonprofit carbon offset registry based in Los Angeles. It writes crediting protocols, sets requirements for verification bodies and registers and issues carbon credits, but does not sell them. Most of its protocols cover forests, grassland, soil, landfill and livestock methane, mine methane and industrial gases, and it runs a U.S. and Canada Biochar protocol. It registered and issued credits for its first project in Canada and opened an office in Singapore in November 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/climate-action-reserve.png" alt="Homepage of Climate Action Reserve" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -13,7 +13,7 @@ company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-09</span> <span class="why">Rests on a registry entry of 2025-12-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-09</span> <span class="why">Rests on dated evidence of 2025-12-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.haliburtonforestbiochar.com/" target="_blank" rel="noopener">haliburtonforestbiochar.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

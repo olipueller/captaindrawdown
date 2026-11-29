@@ -62,13 +62,13 @@ DeCarbon Tech is a Shenzhen company, founded in 2022, that builds modular, conta
 
 ### News that name the company
 
-- **2026-09-02:** DeCarbon Tech: PROJECT LICHUN / FROM AIR TO VALUE Capturing CO2 from the air is only the ... ([source](https://www.linkedin.com/company/decarbon-tech/#post-c2c8058641e0))
-- **2026-08-25:** DeCarbon Technology: Isometric has signed its first project developers in China, providing the ... ([source](https://www.linkedin.com/company/decarbon-tech/#post-fb194392fed1))
-- **2026-08-25:** DeCarbon Technology: PROJECT LICHUN / FROM AIR TO VALUE Capturing CO2 from the air is only the ... ([source](https://www.linkedin.com/company/decarbon-tech/#post-0cb36cb2a269))
-- **2026-08-18:** DeCarbon Tech: Isometric has signed its first carbon removal projects in China, expanding its ... ([source](https://www.linkedin.com/company/decarbon-tech/#post-64be3b1f8bd3))
-- **2026-08-18:** DeCarbon Tech: “We partnered with Isometric because of its rigorous, science-based approach and ... ([source](https://www.linkedin.com/company/decarbon-tech/#post-911918bfc406))
+- **2026-08-25:** PROJECT LICHUN / FROM AIR TO VALUE Capturing CO2 from the air is only the start ([LinkedIn page](https://www.linkedin.com/company/decarbon-tech/))
+- **2026-08-18:** “We partnered with Isometric because of its rigorous, science-based approach and its ([LinkedIn page](https://www.linkedin.com/company/decarbon-tech/))
+- **2026-08-18:** Isometric has signed its first carbon removal projects in China, expanding its certif ([LinkedIn page](https://www.linkedin.com/company/decarbon-tech/))
+- **2026-08-12:** Isometric Signs Tongao Greenchar, Vastwing Energy, and DeCarbon Tech to Certify First Chinese ... ([source](https://biochartoday.com/news/isometric-signs-tongao-greenchar-vastwing-energy-and-decarbon-tech-to-certify-first-chinese-carbon-removals/))
+- **2026-08-10:** Isometric has signed its first project developers in China, providing the high-qualit ([LinkedIn page](https://www.linkedin.com/company/decarbon-tech/))
 
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-08-12:</strong> Isometric Signs Tongao Greenchar, Vastwing Energy, and DeCarbon Tech to Certify First Chinese ... (<a href="https://biochartoday.com/news/isometric-signs-tongao-greenchar-vastwing-energy-and-decarbon-tech-to-certify-first-chinese-carbon-removals/" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-10:</strong> DeCarbon Tech: We’re pleased to share that DeCarbon Tech has signed a long-term agreement with ... (<a href="https://www.linkedin.com/company/decarbon-tech/#post-54f6dae2ea24" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-10:</strong> DeCarbon Tech: Isometric has signed its first project developers in China, providing the ... (<a href="https://www.linkedin.com/company/decarbon-tech/#post-647d1f3027df" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-27:</strong> DeCarbon Technology: Proud to have joined Ecosperity Week 2026 in Singapore, one of the world's ... (<a href="https://www.linkedin.com/company/decarbon-tech/#post-eba4cf42f7f5" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-10:</strong> We’re pleased to share that DeCarbon Tech has signed a long-term agreement with Isome (<a href="https://www.linkedin.com/company/decarbon-tech/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-27:</strong> Proud to have joined Ecosperity Week 2026 in Singapore, one of the world's l (<a href="https://www.linkedin.com/company/decarbon-tech/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

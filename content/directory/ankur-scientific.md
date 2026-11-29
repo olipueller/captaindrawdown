@@ -2,17 +2,19 @@
 title: "Ankur Scientific"
 layout: "single"
 type: "directory"
-description: "Builds biomass and MSW gasifiers and pyro-gasifiers that produce syngas for heat and power, with biochar as a co-product that is marketed for carbon sequestration."
+description: "Builds biomass and waste gasifiers for heat and power, and pyrolyzers whose biochar can be used for long-term carbon storage."
 url: "/directory/ankur-scientific/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Ankur Scientific: biochar equipment and inputs, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ankurscientific.com"
 company_linkedin: "https://www.linkedin.com/company/ankur-scientific-energy-technologies-pvt-ltd/"
 company_country: "India"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the pyrolyzers and biochar generators that make char for long-term storage enable carbon removal. The gasifiers for heat, power and fuels, the Omni Processor for sludge and the pyrolysis oil used as fuel do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ankurscientific.com" target="_blank" rel="noopener">ankurscientific.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ankur-scientific-energy-technologies-pvt-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "India"
 
 ## About
 
-Ankur Scientific Energy Technologies is a gasification and waste-to-energy equipment maker in Vadodara, India. Dr. B.C. Jain founded it in 1986. Its core business is biomass and municipal solid waste gasifiers for industrial heat and power. It brought out a pyro-gasifier/biochar generator in 2010-11, now promotes biochar and carbon sequestration, and started an initiative in 2025 to make activated carbon from biochar.
+Ankur Scientific Energy Technologies, founded in 1986 and based in Vadodara, India, builds gasifiers that turn biomass, agricultural residues, municipal solid waste and industrial waste into syngas for industrial heat, power, fuels and chemicals. It also builds pyrolyzers and biochar generators that produce char, pyrolysis gas and oil, and it promotes the char for soil use and long-term carbon storage. Its Omni Processor thermally treats fecal sludge into water, energy and ash. The company reports projects in more than 60 countries.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ankur-scientific.png" alt="Homepage of Ankur Scientific" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

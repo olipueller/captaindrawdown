@@ -5,16 +5,16 @@ type: "directory"
 description: "Broker/retailer of BECCS-derived Carbon Removal Certificates sourced from Stockholm Exergi's Värtan facility, targeting Nordic corporate buyers."
 url: "/directory/catch-23/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Catch 23: BECCS services, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://catch23.se/"
 company_linkedin: "https://www.linkedin.com/company/catch-23se/"
 company_country: "Sweden"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-04</span> <span class="why">Rests on a public mention on 2026-10-04.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://catch23.se/" target="_blank" rel="noopener">catch23.se <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/catch-23se/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Sweden"
 
 ## About
 
-Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), founded in 2020/2021 and headquartered in Stockholm. The company has an agreement with Stockholm Exergi to market and sell CRCs from the latter's planned Värtan BECCS facility to Nordic corporate buyers seeking to neutralize hard-to-abate emissions. Catch 23 does not physically capture or store CO2 itself — it operates purely as a brokerage/retail intermediary in the CDR value chain.
+Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), founded in 2020/2021 and headquartered in Stockholm. The company has an agreement with Stockholm Exergi to market and sell CRCs from the latter's planned Värtan BECCS facility to Nordic corporate buyers seeking to neutralize hard-to-abate emissions. Catch 23 does not physically capture or store CO2 itself, it operates purely as a brokerage/retail intermediary in the CDR value chain.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/catch-23.png" alt="Homepage of Catch 23" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +47,7 @@ Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Services and field building ([source](https://catch23.se/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as BECCS, enabling company ([source](https://www.catch23.se/news-1))
@@ -57,7 +58,7 @@ Catch 23 AB is a Swedish reseller/broker of carbon removal certificates (CRCs), 
 
 ### News that name the company
 
-- **2026-10-04:** Catch 23: Historic day for carbon removals in Europe! The European Commission today proposed ... ([source](https://www.linkedin.com/company/catch-23se/#post-54c56eac8ff8))
+- **2026-07-26:** Historic day for carbon removals in Europe! The European Commission today proposed ... ([LinkedIn page](https://www.linkedin.com/company/catch-23se/))
 
 </div>
 </div>

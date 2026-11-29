@@ -57,10 +57,10 @@ CUR8 is a UK-based company that helps corporate buyers plan, procure and manage 
 
 ### News that name the company
 
-- **2026-11-15:** CUR8: When it comes to climate action it pays to use portfolios. A new paper in Nature Climate ... ([source](https://www.linkedin.com/company/cur8earth/#post-5e123e4c5e4e))
-- **2026-08-27:** CUR8: Well, it’s finally happened. The European Commission has published its proposal for bringing ... ([source](https://www.linkedin.com/company/cur8earth/#post-5577c033df5a))
-- **2026-08-20:** CUR8: Superpollutant supplier intake is live. Methane, N2O, ODS, HFCs: developers can now ... ([source](https://www.linkedin.com/company/cur8earth/#post-0a64346b1bc5))
-- **2026-08-20:** CUR8: Superpollutants drive roughly 45% of current warming. Yet, they account for less ... ([source](https://www.linkedin.com/company/cur8earth/#post-a508190dc37b))
+- **2026-11-15:** When it comes to climate action it pays to use portfolios. A new paper in Nature Climate ... ([LinkedIn page](https://www.linkedin.com/company/cur8earth/))
+- **2026-08-20:** Superpollutants drive roughly 45% of current warming. Yet, they account for less than ([LinkedIn page](https://www.linkedin.com/company/cur8earth/))
+- **2026-08-20:** Superpollutant supplier intake is live. Methane, N2O, ODS, HFCs: developers can now ... ([LinkedIn page](https://www.linkedin.com/company/cur8earth/))
+- **2026-07-22:** Well, it’s finally happened. The European Commission has published its proposal for bringing ... ([LinkedIn page](https://www.linkedin.com/company/cur8earth/))
 - **2026-06-09:** NATS To Invest Over $600k In A Carbon Removal Portfolio Through CUR8 ([source](https://carbonherald.com/nats-to-invest-over-600k-in-a-carbon-removal-portfolio-through-cur8/))
 
 </div>

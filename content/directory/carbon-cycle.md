@@ -7,14 +7,14 @@ url: "/directory/carbon-cycle/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Carbon Cycle: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbon-cycle.de"
 company_linkedin: "https://www.linkedin.com/company/carbon-cycle-gmbh-%26-co.-kg/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-18</span> <span class="why">Rests on dated evidence of 2026-02-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbon-cycle.de" target="_blank" rel="noopener">carbon-cycle.de <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-cycle-gmbh-%26-co.-kg/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -45,26 +45,11 @@ Carbon Cycle GmbH & Co. KG is a biochar producer based in Rieden, Bavaria, Germa
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
 - **2026-11-28:** Method set to Biochar production ([source](https://carbon-cycle.de))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/carbon-cycle-germany-premium-quality-biochar-100018))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-11-01:** Biochar not only interrupts the carbon cycle by sequestering carbon. Biochar soil amendment ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mzb3qm62zc2q))
-- **2026-08-07:** Carbon Cycle, 001, Rieden, DE - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/carbon-cycle-001-rieden-de/))
-- **2026-07-28:** Exeter climate conference 5 - Plenary: Carbon cycle ([source](https://suenethercott.substack.com/p/exeter-climate-conference-5-plenary))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

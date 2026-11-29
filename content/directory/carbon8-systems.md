@@ -2,21 +2,18 @@
 title: "Carbon8 Systems"
 layout: "single"
 type: "directory"
-description: "Former UK developer of Accelerated Carbonation Technology that mineralised flue-gas CO2 into industrial residues, now in administration since November 2025."
+description: "UK developer of Accelerated Carbonation Technology that bound flue-gas CO2 into industrial residues, in administration since November 2025."
 url: "/directory/carbon8-systems/"
 closed: "true"
-seo_title: "Carbon8 Systems: mineralization company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://www.carbon8.co.uk/"
-company_linkedin: "https://www.linkedin.com/company/carbon8-systems-limited/"
+seo_title: "Carbon8 Systems (closed): former mineralization company, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United Kingdom"
 aliases: ["/directory/carbon8-systems-limited/"]
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to the directory record and Global Cement, Carbon8 Systems entered administration on 12 November 2025 with Quantuma appointed, after cashflow difficulties and unsuccessful investment efforts, and its sites were closing. (<a href="https://www.globalcement.com/news/20145-carbon8-systems-enters-administration" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> Entered administration on 12 November 2025 with Quantuma appointed as administrator, after cashflow difficulties; its sites were closing (Global Cement). (<a href="https://www.globalcement.com/news/20145-carbon8-systems-enters-administration" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbon8.co.uk/" target="_blank" rel="noopener">carbon8.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon8-systems-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>
@@ -29,7 +26,7 @@ aliases: ["/directory/carbon8-systems-limited/"]
 
 ## About
 
-Carbon8 Systems Limited was a UK company spun out of the University of Greenwich in 2006 that developed Accelerated Carbonation Technology (ACT). The process captured CO2 from flue gas and bound it into industrial residues to make aggregates and fertiliser, deployed at cement and energy-from-waste plants with clients including Vicat, Hanson and AVR. The company entered administration on 12 November 2025 with Quantuma appointed as administrator after cashflow difficulties and unsuccessful investment efforts, and its Medway Campus and Wraxhalls sites are closing.
+Carbon8 Systems is a UK company, spun out of the University of Greenwich in 2006, that developed Accelerated Carbonation Technology (ACT). The process captures CO2 from flue gas and binds it as carbonate into industrial residues to make aggregates and fertiliser. Clients at cement and energy-from-waste plants included Vicat, Hanson and AVR. The company entered administration on 12 November 2025, and the same technology is used by O.C.O Technology, which runs three factories in the UK and sells carbon mineralisation removal credits used in Euroclear's net zero strategy.
 
 
 
@@ -53,7 +50,7 @@ Carbon8 Systems Limited was a UK company spun out of the University of Greenwich
 
 ### News that name the company
 
-- **2026-08-28:** Carbon8 Systems Limited: Carbon8: Accelerating Decarbonisation in Cement We’re proud to ... ([source](https://www.linkedin.com/company/carbon8-systems-limited/#post-4afb25b6b631))
+- **2026-07-23:** Carbon8: Accelerating Decarbonisation in Cement We’re proud to share ([LinkedIn page](https://www.linkedin.com/company/carbon8-systems-limited/))
 
 </div>
 </div>

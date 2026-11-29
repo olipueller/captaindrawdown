@@ -16,7 +16,7 @@ company_country: "Portugal"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Ecochar, the biochar applied to agricultural and forest soils, counts as durable carbon removal. Charcoal Zero is sold as barbecue fuel and is burned, so it releases its carbon again and is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-12</span> <span class="why">Rests on a public mention on 2026-11-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-12</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-12 (&quot;📢 New publication 🌍 Are Europe&#x27;s land carbon sinks keeping pace with its climate …&quot;).</span> <a href="https://www.linkedin.com/company/imflorestal/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://en.imflorestal.com/" target="_blank" rel="noopener">en.imflorestal.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/imflorestal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,13 +60,13 @@ Ibero Massa Florestal is a Portuguese company, founded in 2011, that turns agric
 
 ### News that name the company
 
-- **2026-11-12:** Ibero Massa Florestal, S.A.: New publication Are Europe's land carbon sinks keeping pace with ... ([source](https://www.linkedin.com/company/imflorestal/#post-617f47d05eb3))
-- **2026-10-12:** Ibero Massa Florestal: New scientific evidence highlights biochar's potential beyond carbon ... ([source](https://www.linkedin.com/company/imflorestal/#post-a9e63675e5ab))
-- **2026-09-06:** Ibero Massa Florestal: New Publication! My recent review, “Biochar enhances soil hydrological ... ([source](https://www.linkedin.com/company/imflorestal/#post-8bd915132d71))
-- **2026-09-06:** Ibero Massa Florestal: Orgulho em partilhar mais uma relevante contribuição científica do nosso ... ([source](https://www.linkedin.com/company/imflorestal/#post-aa7e9c7babf1))
-- **2026-08-22:** Ibero Massa Florestal: Won a tonne of carbon removal from Portugal’s current largest biochar ... ([source](https://www.linkedin.com/company/imflorestal/#post-a1c31669d7d7))
+- **2026-11-12:** New publication Are Europe's land carbon sinks keeping pace with ... ([LinkedIn page](https://www.linkedin.com/company/imflorestal/))
+- **2026-10-12:** New scientific evidence highlights biochar's potential beyond carbon remova ([LinkedIn page](https://www.linkedin.com/company/imflorestal/))
+- **2026-09-06:** New Publication! My recent review, “Biochar enhances soil hydrological buff ([LinkedIn page](https://www.linkedin.com/company/imflorestal/))
+- **2026-08-22:** Won a tonne of carbon removal from Portugal’s current largest biochar produce ([LinkedIn page](https://www.linkedin.com/company/imflorestal/))
+- **2026-07-25:** Novo artigo científico publicado pela equipa de I&D da Ibero Massa Flores ([LinkedIn page](https://www.linkedin.com/company/imflorestal/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-01:</strong> Ibero Massa Florestal, S.A.: Novo artigo científico publicado pela equipa de I&amp;D da Ibero ... (<a href="https://www.linkedin.com/company/imflorestal/#post-3a5156800d05" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Ibero Massa Florestal: New publication I am pleased to share our newly published Short ... (<a href="https://www.linkedin.com/company/imflorestal/#post-74defa9144f4" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Ibero Massa Florestal: Novo artigo científico publicado pela equipa de I&amp;D da Ibero Massa ... (<a href="https://www.linkedin.com/company/imflorestal/#post-eabb17791263" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-25:</strong> New publication I am pleased to share our newly published Short Communicati (<a href="https://www.linkedin.com/company/imflorestal/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

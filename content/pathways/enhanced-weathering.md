@@ -14,7 +14,7 @@ hideMeta: true
 <li><b>460 of the 643 researchers</b> who published in 2025 had not published on enhanced rock weathering before. <a href="/cdr-researcher-census/pathways/enhanced-weathering/#researchers">researchers per year →</a></li>
 <li><b>14 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (276 works with an abstract). <a href="#evidence">evidence →</a></li>
 <li><b>32 % of the funded works</b> since 2021 name a funder from the United States (381 works name a funder). <a href="/cdr-researcher-census/pathways/enhanced-weathering/#funders">funders →</a></li>
-<li><b>36 suppliers</b> and 7 enabling companies are listed; the most common method is cropland rock application (31). <a href="#companies">companies →</a></li>
+<li><b>35 suppliers</b> and 8 enabling companies are listed; the most common method is cropland rock application (30). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>

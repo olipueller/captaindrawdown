@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-01 (&quot;BeZero Carbon just published ex ante risk ratings on 14 carbon removal projects in …&quot;).</span> <a href="https://www.linkedin.com/company/desired-future-conditions/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.dfconditions.com/" target="_blank" rel="noopener">dfconditions.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/desired-future-conditions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Desired Future Conditions, PBC (DFC) is a U.S. public benefit corporation produc
 
 ### News that name the company
 
-- **2026-09-01:** Desired Future Conditions: BeZero Carbon just published ex ante risk ratings on 14 carbon removal ... ([source](https://www.linkedin.com/company/desired-future-conditions/#post-34f936a86852))
-- **2026-08-17:** Desired Future Conditions: 5 million tonnes of carbon. Going up in smoke. Every single year. ... ([source](https://www.linkedin.com/company/desired-future-conditions/#post-937bfe40ad59))
+- **2026-09-01:** BeZero Carbon just published ex ante risk ratings on 14 carbon removal pr ([LinkedIn page](https://www.linkedin.com/company/desired-future-conditions/))
+- **2026-08-17:** 5 million tonnes of carbon. Going up in smoke. Every single year. That's ([LinkedIn page](https://www.linkedin.com/company/desired-future-conditions/))
 
 </div>
 </div>

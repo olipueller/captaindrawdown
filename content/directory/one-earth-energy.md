@@ -2,17 +2,19 @@
 title: "One Earth Energy"
 layout: "single"
 type: "directory"
-description: "Capture of high-purity fermentation CO2 from a corn ethanol plant, compression, and planned pipeline transport to a Class VI injection well for permanent geologic storage in Mt. Simon Sandstone."
+description: "Corn ethanol plant in Illinois developing a project to capture its fermentation CO2 and store it underground in the Mt. Simon Sandstone."
 url: "/directory/one-earth-energy/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "One Earth Energy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oneearthenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/one-earth-enegry/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The ethanol and distillers' grain are sold as fuel and feed, so their carbon returns to the air and does not count as removal. Only fermentation CO2 that is captured and injected into the Class VI well would count as durable removal, and that project is still in development.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.oneearthenergy.com/" target="_blank" rel="noopener">oneearthenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/one-earth-enegry/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-One Earth Energy, LLC is a corn ethanol plant in Gibson City, Illinois, majority-owned by NYSE-listed REX American Resources Corp., currently expanding from 150 to 200 million gallons per year. Through sister entity One Earth Sequestration, the company is developing a BECCS project to capture fermentation CO2 and inject it into the Mt. Simon Sandstone via a Class VI well ~6 miles away in McLean County. Capture and compression are substantially built, but final EPA Class VI permitting and a CO2 pipeline (paused under Illinois's SAFE CCS Act moratorium through July 2026) remain pending.
+One Earth Energy produces fuel ethanol and distillers' grain at a corn ethanol plant in Gibson City, Illinois, and is majority-owned by REX American Resources. Through its sister entity One Earth Sequestration, it is developing a project to capture the plant's fermentation CO2 and inject it into the Mt. Simon Sandstone through a Class VI well in McLean County. Capture and compression equipment is largely built. In 2024 Illinois regulators rejected the permit for the CO2 pipeline to the well.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/one-earth-energy.png" alt="Homepage of One Earth Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

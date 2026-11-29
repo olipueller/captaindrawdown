@@ -59,13 +59,13 @@ CarbiCrete, based in Lachine, Quebec, licenses a process for making cement-free 
 
 ### News that name the company
 
-- **2026-10-24:** CarbiCrete: CarbiCrete is proud to share that our carbon removals are some of the earliest ... ([source](https://www.linkedin.com/company/carbicrete/#post-4559c307dc65))
+- **2026-10-24:** CarbiCrete is proud to share that our carbon removals are some of the earliest verified ([LinkedIn page](https://www.linkedin.com/company/carbicrete/))
 - **2026-10-15:** CarbiCrete Issues First Carbon Removal Tons From CO2-Negative Concrete ([source](https://carbonherald.com/carbicrete-issues-first-carbon-removal-tons-from-co2-negative-concrete/))
-- **2026-08-20:** CarbiCrete: The Construction Products Group and IAPMO UES are eager to announce that CarbiCrete ... ([source](https://www.linkedin.com/company/carbicrete/#post-6dfd45f95213))
-- **2026-08-20:** CarbiCrete: CarbiCrete is pleased to share that our cement-free #concrete masonry units are ... ([source](https://www.linkedin.com/company/carbicrete/#post-a81080d727a1))
-- **2026-07-22:** CarbiCrete: CarbiCrete is happy to announce we have been awarded $1 million by Innovation, Science ... ([source](https://www.linkedin.com/company/carbicrete/#post-1f5a7f9599c3))
+- **2026-08-20:** CarbiCrete is pleased to share that our cement-free #concrete masonry units are complian ([LinkedIn page](https://www.linkedin.com/company/carbicrete/))
+- **2026-08-20:** The Construction Products Group and IAPMO UES are eager to announce that CarbiCrete has ([LinkedIn page](https://www.linkedin.com/company/carbicrete/))
+- **2026-07-22:** CAGBC / Canada Green Building Council recently published a low-carbon #concrete procurem ([LinkedIn page](https://www.linkedin.com/company/carbicrete/))
 
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-22:</strong> CarbiCrete: CAGBC | Canada Green Building Council recently published a low-carbon #concrete ... (<a href="https://www.linkedin.com/company/carbicrete/#post-11517498a9c3" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-22:</strong> CarbiCrete is happy to announce we have been awarded $1 million by Innovation, Science a (<a href="https://www.linkedin.com/company/carbicrete/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolyzes coconut shell/husk biomass in the Philippines into stable biochar for long-term carbon storage, selling BCR credits at $199/tonne."
 url: "/directory/biochar-earth/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Biochar Earth: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://biochar.earth"
 company_linkedin: "https://www.linkedin.com/company/biochar-earth/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-24</span> <span class="why">Rests on a public mention on 2026-08-24 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://biochar.earth" target="_blank" rel="noopener">biochar.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biochar-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Biochar Earth is a biochar carbon removal (BCR) supplier focused on converting c
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://biochar.earth))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://biochar.earth/bcr-biochar-carbon-removal-how-it-works-and-why-it-matters/))
@@ -57,8 +58,8 @@ Biochar Earth is a biochar carbon removal (BCR) supplier focused on converting c
 
 ### News that name the company
 
-- **2026-08-24:** Biochar Earth: Biochar has huge potent ([source](https://www.linkedin.com/company/biochar-earth/#post-5820bb92b1a5))
-- **2026-08-09:** Biochar Earth: The EU just did something historic for carbon removal. And it matters more than ... ([source](https://www.linkedin.com/company/biochar-earth/#post-6b60e60877ae))
+- **2026-08-24:** Biochar has huge potent ([LinkedIn page](https://www.linkedin.com/company/biochar-earth/))
+- **2026-08-09:** The EU just did something historic for carbon removal. And it matters more than most ([LinkedIn page](https://www.linkedin.com/company/biochar-earth/))
 
 </div>
 </div>

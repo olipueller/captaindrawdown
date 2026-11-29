@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a public mention on 2026-08-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-01</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-01 (&quot;Sharing progress on our EPA permit. You can enter comments related to this narrow scope …&quot;).</span> <a href="https://www.linkedin.com/company/carboniferous/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carboniferous.co/" target="_blank" rel="noopener">carboniferous.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carboniferous/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,9 +58,9 @@ Carboniferous places densified crop byproducts (biomass) in the hypersaline and 
 
 ### News that name the company
 
-- **2026-08-30:** Carboniferous: Huge news: After close coordination with the Environmental Protection Agency and ... ([source](https://www.linkedin.com/company/carboniferous/#post-4e7cdd3c2d04))
-- **2026-08-01:** Carboniferous: Sharing progress on our EPA permit. You can enter comments related to this narrow ... ([source](https://www.linkedin.com/company/carboniferous/#post-2ef30f42c019))
-- **2026-07-25:** Carboniferous: A brief update on our EPA permit: Following a review of public comments on our Orca ... ([source](https://www.linkedin.com/company/carboniferous/#post-169410c5b39e))
+- **2026-08-01:** Sharing progress on our EPA permit. You can enter comments related to this narrow sco ([LinkedIn page](https://www.linkedin.com/company/carboniferous/))
+- **2026-07-25:** Huge news: After close coordination with the Environmental Protection Agency and two ([LinkedIn page](https://www.linkedin.com/company/carboniferous/))
+- **2026-07-25:** A brief update on our EPA permit: Following a review of public comments on our Orca B ([LinkedIn page](https://www.linkedin.com/company/carboniferous/))
 
 </div>
 </div>

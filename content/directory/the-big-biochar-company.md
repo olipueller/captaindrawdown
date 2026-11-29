@@ -2,12 +2,12 @@
 title: "The Big Biochar Company"
 layout: "single"
 type: "directory"
-description: "Makes biochar in a distributed network of modified Kon-Tiki kilns designed to cut methane, for durable carbon removal credits."
+description: "Makes biochar in a distributed network of modified Kon-Tiki kilns built to cut methane emissions, for carbon removal credits."
 url: "/directory/the-big-biochar-company/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "The Big Biochar Company: biochar company | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://thebigbiochar.com/"
 ---
 
@@ -29,7 +29,7 @@ company_url: "https://thebigbiochar.com/"
 
 ## About
 
-The Big Biochar Company makes biochar for carbon removal in modified Kon-Tiki flame-curtain kilns operated as a distributed network. It adapts the kilns to reduce methane emissions during pyrolysis. It aims to sell durable carbon removal credits backed by industrial-grade verification.
+The Big Biochar Company makes biochar for carbon removal in modified Kon-Tiki flame-curtain kilns run as a distributed network. It adapts the kilns to cut methane emissions during pyrolysis. Its removal credits are meant to be backed by industrial-grade verification.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/the-big-biochar-company.png" alt="Homepage of The Big Biochar Company" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

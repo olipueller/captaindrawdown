@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-31</span> <span class="why">Rests on a public mention on 2026-08-31.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-31</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-31 (&quot;📍 New from our backyard: the University of Missouri just landed a $960,000 USDA grant to …&quot;).</span> <a href="https://www.linkedin.com/company/terra-char/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.terra-char.com/" target="_blank" rel="noopener">terra-char.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terra-char/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Terra Char is the registered brand of BioEnergy Innovations Global, Inc., a Colu
 
 ### News that name the company
 
-- **2026-08-31:** Terra Char: New from our backyard: the University of Missouri just landed a $960,000 USDA grant ... ([source](https://www.linkedin.com/company/terra-char/#post-5420bd42e321))
-- **2026-08-15:** Terra Char: Peer-reviewed and confirmed: a University of Missouri-led study found biochar ... ([source](https://www.linkedin.com/company/terra-char/#post-dcaf1ec9c451))
+- **2026-08-31:** New from our backyard: the University of Missouri just landed a $960,000 USDA grant to ([LinkedIn page](https://www.linkedin.com/company/terra-char/))
+- **2026-08-15:** Peer-reviewed and confirmed: a University of Missouri-led study found biochar improves ([LinkedIn page](https://www.linkedin.com/company/terra-char/))
 
 </div>
 </div>

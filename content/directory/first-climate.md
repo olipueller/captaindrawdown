@@ -2,38 +2,39 @@
 title: "First Climate"
 layout: "single"
 type: "directory"
-description: "Carbon project developer and credit marketer running a biochar carbon removal program (industrial and artisanal biochar projects) alongside nature-based and peatland projects, selling verified removal credits to corporate buyers."
+description: "German carbon credit developer and climate consultancy that helps biochar producers turn their output into carbon removal credits."
 url: "/directory/first-climate/"
-pathway: "CDR in general"
+pathway: "Biochar"
 liveliness: "Active"
-seo_title: "First Climate: carbon removal services across pathways, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "First Climate: biochar services, Germany | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://www.firstclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/first-climate/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the work for biochar producers relates to durable carbon removal. The emission reduction, peatland and other nature-based credits, the consulting and the green energy business do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-05</span> <span class="why">Rests on a public mention on 2026-05-05 (&quot;Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate …&quot;).</span> <a href="https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.firstclimate.com/" target="_blank" rel="noopener">firstclimate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/first-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
-  <tr><th>Pathway</th><td>CDR in general</td></tr>
+  <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
-  <tr><th>Method</th><td>Advisory and project development</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
-  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Advisory and project development.</strong> Advises buyers or suppliers, or develops projects across several pathways.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-First Climate is a German/Swiss carbon asset manager and climate services firm founded in 1999 that develops, finances, certifies, and markets carbon credits—including biochar carbon removal credits—on behalf of project partners. They also provide carbon footprinting, net-zero strategy consulting, and green energy procurement. They do not operate removal technology themselves but are a long-standing broker/developer in the CDR ecosystem.
+First Climate develops, finances and markets carbon credits for companies from offices in Bad Vilbel (Germany), Zurich and Vienna. Its portfolio of more than 650 projects includes emission reduction projects, nature-based projects such as the ZukunftMoor peatland rewetting in Lower Saxony, and a biochar programme with an online tool that lets biochar producers assess their credit potential and start registration. The company also offers carbon footprinting, science-based targets, CSRD and ESG reporting advice, and green power through guarantees of origin.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/first-climate.png" alt="Homepage of First Climate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -48,8 +49,10 @@ First Climate is a German/Swiss carbon asset manager and climate services firm f
 
 ### The entry
 
+- **2026-11-29:** Method set to Services and field building ([source](https://www.firstclimate.com/))
+- **2026-11-29:** Pathway set to Biochar ([source](https://www.firstclimate.com/))
+- **2026-11-29:** Role set to enabling ([source](https://www.firstclimate.com/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.firstclimate.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, enabling company ([source](https://www.firstclimate.com/carbon-removals?lang=en))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -59,7 +62,7 @@ First Climate is a German/Swiss carbon asset manager and climate services firm f
 
 ### News that name the company
 
-- **2026-11-21:** First Climate: #Kenya and #Switzerland grant first-ever Article 6.2 authorisation for landmark ... ([source](https://www.linkedin.com/company/first-climate/#post-319bfa58b3d4))
+- **2026-11-21:** #Kenya and #Switzerland grant first-ever Article 6.2 authorisation for landmark ... ([LinkedIn page](https://www.linkedin.com/company/first-climate/))
 - **2026-05-05:** Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... ([source](https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/))
 
 </div>

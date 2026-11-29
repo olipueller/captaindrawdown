@@ -5,9 +5,9 @@ type: "directory"
 description: "Ontario mine that supplies and spreads crushed wollastonite on Eastern Ontario farmland with UNDO Carbon for enhanced rock weathering."
 url: "/directory/canadian-wollastonite/"
 pathway: "Enhanced Weathering"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Canadian Wollastonite: enhanced weathering equipment and inputs, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://canadianwollastonite.com"
 company_linkedin: "https://www.linkedin.com/company/canadian-wollastonite/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the wollastonite supplied and spread with UNDO Carbon for enhanced rock weathering relates to carbon removal. The aggregates, retail soil products and industrial mineral sales are not carbon removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-26</span> <span class="why">Rests on a public mention on 2026-07-26.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://canadianwollastonite.com" target="_blank" rel="noopener">canadianwollastonite.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/canadian-wollastonite/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -49,6 +49,7 @@ Canadian Wollastonite mines and crushes wollastonite, a calcium silicate mineral
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://canadianwollastonite.com))
 - **2026-11-28:** Method set to Rock and input supply ([source](https://canadianwollastonite.com))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -62,8 +63,8 @@ Canadian Wollastonite mines and crushes wollastonite, a calcium silicate mineral
 
 ### News that name the company
 
-- **2026-07-26:** Canadian Wollastonite: Kingston leads Ontario in climate action The City of Kingston has announced ... ([source](https://www.linkedin.com/company/canadian-wollastonite/#post-5a7da33a9d98))
-- **2026-07-26:** Canadian Wollastonite: Major Win! Our Canadian Wollastonite Partnership with UNDO won the $5 ... ([source](https://www.linkedin.com/company/canadian-wollastonite/#post-40da88a85506))
+- **2026-07-26:** Major Win! Our Canadian Wollastonite Partnership with UNDO won the $5 Milli ([LinkedIn page](https://www.linkedin.com/company/canadian-wollastonite/))
+- **2026-07-26:** Kingston leads Ontario in climate action The City of Kingston has announced a ([LinkedIn page](https://www.linkedin.com/company/canadian-wollastonite/))
 
 </div>
 </div>

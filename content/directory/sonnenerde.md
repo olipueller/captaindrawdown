@@ -2,19 +2,21 @@
 title: "Sonnenerde"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of woody composting residues (sieve residues) into EBC-certified biochar, using a Pyreg-based process and now a new large-scale \"KOHLOSS\" carbonization plant."
+description: "Austrian compost and soil maker that produces biochar by pyrolysis and sells carbon removal certificates registered with Puro.earth."
 url: "/directory/sonnenerde/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Sonnenerde: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.sonnenerde.at"
 company_linkedin: "https://www.linkedin.com/company/sonnenerde/"
 company_country: "Austria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-05</span> <span class="why">Rests on a public mention on 2026-10-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar production and the certificates sold for it count as durable carbon removal. The compost, soil and substrate business does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.sonnenerde.at" target="_blank" rel="noopener">sonnenerde.at <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sonnenerde/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +36,7 @@ company_country: "Austria"
 
 ## About
 
-Sonnenerde GmbH is an Austrian composting and soil-production company in Riedlingsdorf, Burgenland, founded in 1998, that also operates a biochar pyrolysis facility. In April 2025 it opened a new large-scale carbonization plant ("KOHLOSS") that scales biochar output to around 2,000 tons per year, bound to roughly 4,000 tons of CO2. The company sells biochar carbon-removal credits via Puro.earth while its core business remains quality soil and compost products.
+Sonnenerde GmbH is a composting and soil company in Riedlingsdorf, Burgenland, Austria, that makes more than 30 soils and substrates and also produces biochar by pyrolysis of biomass. In 2025 it opened a new large carbonization plant, called KOHLOSS, which raises biochar output to around 2,000 tonnes a year, equal to roughly 4,000 tonnes of CO2. The biochar goes into soil products, animal feed and slurry treatment. The company sells carbon removal certificates from two biochar projects registered with Puro.earth since 2022.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sonnenerde.png" alt="Homepage of Sonnenerde" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -56,6 +58,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Biochar production ([source](https://www.sonnenerde.at))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://www.sonnenerde.at/en/climate-protection/sonnenerde-biochar-plant))
@@ -67,7 +70,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-10-05:** Sonnenerde: 85% efficiency That is what our EU LIFE demonstration plant delivered, day after ... ([source](https://www.linkedin.com/company/sonnenerde/#post-b940fee2f909))
+- **2026-10-05:** 85% efficiency That is what our EU LIFE demonstration plant delivered, day after day ([LinkedIn page](https://www.linkedin.com/company/sonnenerde/))
 
 </div>
 </div>

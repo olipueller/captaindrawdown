@@ -24,7 +24,7 @@ aliases: ["/directory/net-zero-richardton-llc/"]
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Related entries</th><td><a href="/directory/gevo/">Gevo</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/gevo/">Gevo</a>, <a href="/directory/biorecro/">Biorecro</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2027-06-29)</small></td></tr>
 </table>

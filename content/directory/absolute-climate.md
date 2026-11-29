@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-12</span> <span class="why">Rests on a public mention on 2026-11-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-12</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-12 (&quot;📣 Version 2.3 of the Absolute Carbon Standard (ACS) has been published for public …&quot;).</span> <a href="https://www.linkedin.com/company/we-are-absolute-climate/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.absoluteclimate.com" target="_blank" rel="noopener">absoluteclimate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/we-are-absolute-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,13 +60,11 @@ Absolute Climate is an independent quality-assurance and standards developer for
 
 ### News that name the company
 
-- **2026-11-12:** Absolute Climate: Version 2.3 of the Absolute Carbon Standard (ACS) has been published for public ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-d28c79478e9b))
-- **2026-10-12:** Absolute Climate: Today, Absolute Climate is releasing our first environmental attribute ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-2f54b4d57425))
-- **2026-09-07:** C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
-- **2026-09-06:** Absolute Climate: There is one week left to provide your input on the future of carbon ... ([source](https://www.linkedin.com/company/we-are-absolute-climate/#post-0aba8abffd5a))
-- **2026-08-30:** C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
-
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-08:</strong> Absolute Climate: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a ... (<a href="https://www.linkedin.com/company/we-are-absolute-climate/#post-858b925b990d" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Evident: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-72161c507b55" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Evident: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (<a href="https://www.linkedin.com/company/international-rec-services/#post-7c39e486f22e" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-11-12:** Version 2.3 of the Absolute Carbon Standard (ACS) has been published for public ... ([LinkedIn page](https://www.linkedin.com/company/we-are-absolute-climate/))
+- **2026-10-12:** Today, Absolute Climate is releasing our first environmental attribute certifica ([LinkedIn page](https://www.linkedin.com/company/we-are-absolute-climate/))
+- **2026-08-01:** There is one week left to provide your input on the future of carbon removal cre ([LinkedIn page](https://www.linkedin.com/company/we-are-absolute-climate/))
+- **2026-07-25:** Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to brin (found in the feed of C-Capsule) ([LinkedIn page](https://www.linkedin.com/company/c-capsule/))
+- **2026-07-22:** We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (found in the feed of Evident) ([LinkedIn page](https://www.linkedin.com/company/international-rec-services/))
 
 </div>
 </div>

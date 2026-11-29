@@ -2,19 +2,19 @@
 title: "Carbon Removal India Alliance"
 layout: "single"
 type: "directory"
-description: "Industry alliance/coalition convening CDR developers, researchers, and policymakers to build a durable CDR sector in India; it does not itself remove CO2."
+description: "Indian membership alliance that supports durable carbon removal developers through research, policy engagement and convenings."
 url: "/directory/carbon-removal-india-alliance/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Removal India Alliance: carbon removal services across pathways, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.cria.earth/"
 company_linkedin: "https://www.linkedin.com/company/cria-earth/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-24 (&quot;India’s Fertiliser Control Order now formally recognises biochar The Ministry of …&quot;).</span> <a href="https://www.linkedin.com/company/cria-earth/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cria.earth/" target="_blank" rel="noopener">cria.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cria-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "India"
 
 ## About
 
-The Carbon Removal India Alliance (CRIA) is a non-partisan membership organisation and industry coalition dedicated to accelerating the development, commercialisation, and deployment of durable carbon dioxide removal technologies in India. It supports its members (biochar, ERW, and other CDR developers such as Mati Carbon, MASH Makes, Varaha, and Takachar) through research, policy engagement, and convenings, and publishes policy briefs on India's CDR sector.
+The Carbon Removal India Alliance (CRIA) is a non-partisan membership organisation in India that works to grow a durable carbon removal sector in the country, focused on methods that store carbon for several centuries. It does research, policy engagement, knowledge transfer and international outreach to bring credit demand and capital to Indian removal projects, with much of its work on biochar and enhanced rock weathering. It has signed a memorandum of understanding with the Council on Energy, Environment and Water (CEEW) on research and policy and published a joint issue brief with it. It has also joined the Oxford Offsetting Principles Forum and partners in the City CDR Initiative.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-removal-india-alliance.png" alt="Homepage of Carbon Removal India Alliance" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,11 +61,11 @@ The Carbon Removal India Alliance (CRIA) is a non-partisan membership organisati
 
 ### News that name the company
 
-- **2026-11-24:** Carbon Removal India Alliance: India’s Fertiliser Control Order now formally recognises biochar The ... ([source](https://www.linkedin.com/company/cria-earth/#post-4c7ea74e9a5e))
-- **2026-09-25:** Carbon Removal India Alliance: India’s Top Carbon Removal Suppliers As durable c ([source](https://www.linkedin.com/company/cria-earth/#post-503ebe639179))
-- **2026-08-21:** Carbon Removal India Alliance: We welcome the Union Cabinet’s approval of the ₹23,731 crore ... ([source](https://www.linkedin.com/company/cria-earth/#post-07964e42db42))
-- **2026-08-13:** Carbon Removal India Alliance: Healthy soils mak ([source](https://www.linkedin.com/company/cria-earth/#post-d029b5267741))
-- **2026-07-23:** Carbon Removal India Alliance: CRIA was invited to engage with the Central Pollution Control Board ... ([source](https://www.linkedin.com/company/cria-earth/#post-765622fb0c06))
+- **2026-11-24:** India’s Fertiliser Control Order now formally recognises biochar The ... ([LinkedIn page](https://www.linkedin.com/company/cria-earth/))
+- **2026-09-25:** India’s Top Carbon Removal Suppliers As durable c ([LinkedIn page](https://www.linkedin.com/company/cria-earth/))
+- **2026-08-21:** We welcome the Union Cabinet’s approval of the ₹23,731 crore GOBARdha ([LinkedIn page](https://www.linkedin.com/company/cria-earth/))
+- **2026-08-13:** Healthy soils mak ([LinkedIn page](https://www.linkedin.com/company/cria-earth/))
+- **2026-07-23:** CRIA was invited to engage with the Central Pollution Control Board ( ([LinkedIn page](https://www.linkedin.com/company/cria-earth/))
 
 </div>
 </div>

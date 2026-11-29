@@ -33,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove Nexus platform tracks CO2 across CDR and CCS project value chains, supporting pathways including biochar, BECCS, DAC, and marine CDR. They do not remove CO2 themselves — they provide the data, accounting, and registry-reporting infrastructure used by CDR suppliers including Charm Industrial, Summit Carbon Solutions, Carbon Capture Scotland, Super6 Carbon, Frontier Carbon Solutions, and Remova.
+Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove Nexus platform tracks CO2 across CDR and CCS project value chains, supporting pathways including biochar, BECCS, DAC, and marine CDR. They do not remove CO2 themselves, they provide the data, accounting, and registry-reporting infrastructure used by CDR suppliers including Charm Industrial, Summit Carbon Solutions, Carbon Capture Scotland, Super6 Carbon, Frontier Carbon Solutions, and Remova.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/mangrove-systems.png" alt="Homepage of Mangrove Systems" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,10 +58,10 @@ Mangrove Systems is a Toronto-based digital MRV software company whose Mangrove 
 
 ### News that name the company
 
-- **2026-11-22:** Mangrove Systems: Big news for two of our Canadian carbon removers! Svante and Remova Carbon ... ([source](https://www.linkedin.com/company/mangrovesystems/#post-33a2ebaafaba))
-- **2026-09-05:** Mangrove Systems: We're thrilled to announce our new partnership with 易境永續設計顧問有限公司 GreenJump ... ([source](https://www.linkedin.com/company/gomangrove/#post-2d5f53b96777))
-- **2026-07-24:** Mangrove Systems: We're excited to share that Mangrove Systems has partnered with A Healthier ... ([source](https://www.linkedin.com/company/gomangrove/#post-b39b306039c0))
-- **2026-07-23:** Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. Mangrove ... ([source](https://www.linkedin.com/company/grain-ecosystem/#post-6b24e80dbaec))
+- **2026-11-22:** Big news for two of our Canadian carbon removers! Svante and Remova Carbon ... ([LinkedIn page](https://www.linkedin.com/company/mangrovesystems/))
+- **2026-09-05:** We're thrilled to announce our new partnership with 易境永續設計顧問有限公司 GreenJump Sustain ([LinkedIn page](https://www.linkedin.com/company/gomangrove/))
+- **2026-07-24:** We're excited to share that Mangrove Systems has partnered with A Healthier Earth ([LinkedIn page](https://www.linkedin.com/company/gomangrove/))
+- **2026-07-23:** Today, we’re proud to share an important update in the Grain journey. Mangrove Sy (found in the feed of Grain Ecosystem) ([LinkedIn page](https://www.linkedin.com/company/grain-ecosystem/))
 - **2026-04-22:** Mangrove Systems Acquires Biochar Carbon Removal ... ([source](https://www.esgtoday.com/mangrove-systems-acquires-biochar-carbon-removal-platform-grain-ecosystem/))
 
 </div>

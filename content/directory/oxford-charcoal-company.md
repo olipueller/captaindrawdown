@@ -7,7 +7,7 @@ url: "/directory/oxford-charcoal-company/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Oxford Charcoal Company: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oxfordcharcoal.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/the-oxford-charcoal-company-ltd/"
 company_country: "United Kingdom"
@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Oxford Charcoal Company is a UK maker of lumpwood barbecue charcoal, produced by heating wood from British woodlands in a sealed retort and certified under the Grown in Britain standard. It also sells charcoal from partners in Ukraine, along with briquettes, smoking logs and barbecue accessories. Alongside its fuel products, the company sells biochar for adding to garden and horticultural soil.
+Oxford Charcoal Company is a UK maker of lumpwood barbecue charcoal, made by heating wood from British woodlands in a sealed retort and certified under the Grown in Britain standard. Since 2019 it has also sold lumpwood charcoal from partners in Ukraine, along with briquettes, smoking and pizza-oven logs and barbecue accessories. It also sells biochar as a soil additive for gardens and horticulture, with no carbon credits or removal volumes described.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/oxford-charcoal-company.png" alt="Homepage of Oxford Charcoal Company" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

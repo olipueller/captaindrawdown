@@ -14,7 +14,7 @@ company_country: "Finland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-12</span> <span class="why">Rests on a public mention on 2026-10-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-01</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-01 (&quot;👀 ETS Proposal: Are these realistic CDR costs? 👀 🤷♂️ Here we go again: wild CDR costs i&quot;).</span> <a href="https://www.linkedin.com/company/puhi/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.puhi.fi/" target="_blank" rel="noopener">puhi.fi <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/puhi/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,7 +57,7 @@ PUHI is a Finland-based biochar and carbon removal company operating its first p
 
 ### News that name the company
 
-- **2026-08-15:** PUHI: ETS Proposal: Are these realistic CDR costs? Here we go again: wild CDR costs in an ... ([source](https://www.linkedin.com/company/puhi/#post-4dc7a9a0528e))
+- **2026-08-01:** ETS Proposal: Are these realistic CDR costs? Here we go again: wild CDR c ([LinkedIn page](https://www.linkedin.com/company/puhi/))
 
 </div>
 </div>

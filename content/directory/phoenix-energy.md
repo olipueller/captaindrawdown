@@ -2,29 +2,30 @@
 title: "Phoenix Energy"
 layout: "single"
 type: "directory"
-description: "Develops and operates community-scale biomass gasification plants that convert forestry and agricultural waste into renewable electricity, heat, and biochar, with the solid carbon sequestered as a durable CDR product."
+description: "Builds community-scale biomass gasification plants in California that produce renewable electricity and biochar and sells carbon credits from the char."
 url: "/directory/phoenix-energy/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Phoenix Energy: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.phoenixenergy.net/"
 company_linkedin: "https://www.linkedin.com/company/phoenix-energy-1/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-06</span> <span class="why">Rests on a public mention on 2026-09-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the carbon stored in the biochar counts as durable removal. The electricity sales and the credits for avoided emissions from waste that would otherwise rot or be burned do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-06</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-06 (&quot;Hey look at that! Three cheers to CA Wildfire &amp; Forest Resilience Task Force and in …&quot;).</span> <a href="https://www.linkedin.com/company/phoenix-energy-1/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.phoenixenergy.net/" target="_blank" rel="noopener">phoenixenergy.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/phoenix-energy-1/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar as a co-product.</strong> Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</p></details>
 
@@ -33,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Phoenix Energy develops, owns, and operates community-scale Bioenergy with Carbon Capture and Storage (BECCS) plants in California, having completed the 2MW North Fork Community Power (NFCP) project in the Sierra National Forest, with construction underway on a 3MW plant (BMEC) at the Stanislaus/Eldorado National Forests intersection and a third project at Napa Recycling & Waste Services (NRWS) breaking ground in 2025. The company describes itself as the largest owner operator of community scale bioenergy and carbon removal facilities in California, with products including wildfire mitigation services, hydrogen-rich syngas for renewable energy, biochar, and carbon credits.
+Phoenix Energy builds and runs community-scale biomass gasification plants in California that turn forest, agricultural and landfill-bound waste into electricity and biochar. Its projects include North Fork Community Power, a 2 MW plant in North Fork, and Blue Mountain Electric Company, a 3 MW plant in Wilseyville. It sells the electricity to PG&E and other utilities under long-term contracts and sells the biochar under its Earthworks Biochar brand. It holds forward contracts with carbon brokers for credits from its biochar production.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/phoenix-energy.png" alt="Homepage of Phoenix Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,8 +59,8 @@ Phoenix Energy develops, owns, and operates community-scale Bioenergy with Carbo
 
 ### News that name the company
 
-- **2026-09-06:** Phoenix Energy: Hey look at that! Three cheers to CA Wildfire & Forest Resilience Task Force ... ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-3a7f17556ac7))
-- **2026-07-24:** Phoenix Energy: ICYMI: USDA allocated $61.24 million to three California companies through its ... ([source](https://www.linkedin.com/company/phoenix-energy-1/#post-a4d56a97551f))
+- **2026-09-06:** Hey look at that! Three cheers to CA Wildfire & Forest Resilience Task Force and ([LinkedIn page](https://www.linkedin.com/company/phoenix-energy-1/))
+- **2026-07-24:** ICYMI: USDA allocated $61.24 million to three California companies through its Timbe ([LinkedIn page](https://www.linkedin.com/company/phoenix-energy-1/))
 
 </div>
 </div>

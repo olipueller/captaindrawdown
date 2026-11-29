@@ -5,16 +5,16 @@ type: "directory"
 description: "Develops supercapacitor-based electrochemical Direct Air Capture that integrates energy storage with CO2 capture to reduce net energy consumption."
 url: "/directory/norma/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Norma: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://norma.tech/"
 company_linkedin: "https://www.linkedin.com/company/norma-tech/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-06</span> <span class="why">Rests on a public mention on 2026-11-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://norma.tech/" target="_blank" rel="noopener">norma.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/norma-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Norma is a Paris-based climate tech startup building a novel Direct Air Capture 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Electrochemical ([source](https://norma.tech/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://norma.tech/))
@@ -57,7 +58,7 @@ Norma is a Paris-based climate tech startup building a novel Direct Air Capture 
 
 ### News that name the company
 
-- **2026-10-26:** Norma: We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen Germany's ... ([source](https://www.linkedin.com/company/norma-tech/#post-15c0f4a750de))
+- **2026-08-14:** We've signed a project with SPRIND - Bundesagentur für Sprunginnovationen Germany's ... ([LinkedIn page](https://www.linkedin.com/company/norma-tech/))
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.andes.bio/" target="_blank" rel="noopener">andes.bio <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/andesbio/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,9 +59,9 @@ Andes is a climate tech startup headquartered in Alameda, California that uses b
 
 ### News that name the company
 
-- **2026-11-07:** Andes: New carbon dioxide removal methodology published! Gold Standard has released a Microbial ... ([source](https://www.linkedin.com/company/andesbio/#post-84deb749fb05))
-- **2026-10-03:** Andes: We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0 ... ([source](https://www.linkedin.com/company/andesbio/#post-e08aaae53a65))
-- **2026-08-29:** Andes: We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation ... ([source](https://www.linkedin.com/company/andesbio/#post-7b4f2165608b))
+- **2026-07-29:** We are proud to share that Andes has been selected as a winner of CarbonX Program 2.0 ... ([LinkedIn page](https://www.linkedin.com/company/andesag/))
+- **2026-07-29:** We’re excited to share that Gold Standard’s Microbial Carbon Dioxide Mineralisation ... ([LinkedIn page](https://www.linkedin.com/company/andesag/))
+- **2026-07-29:** New carbon dioxide removal methodology published! Gold Standard has released a Microbial ... ([LinkedIn page](https://www.linkedin.com/company/andesag/))
 
 </div>
 </div>

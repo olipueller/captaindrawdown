@@ -2,17 +2,19 @@
 title: "Aquatic Labs"
 layout: "single"
 type: "directory"
-description: "Builds solid-state carbon/alkalinity sensors and eDNA samplers for real-time ocean carbon-system measurement and MRV of ocean CDR projects."
+description: "Makes reagent-free solid-state sensors that measure alkalinity, pH, conductivity and temperature for ocean carbon removal monitoring and other water uses."
 url: "/directory/aquatic-labs/"
 pathway: "Ocean CDR"
 liveliness: "No recent evidence"
 seo_title: "Aquatic Labs: ocean CDR services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.aquatic-labs.com/"
 company_linkedin: "https://www.linkedin.com/company/aquatic-labs/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its sensors for monitoring marine carbon removal projects support durable removal. Sales for pools, spas, industrial cooling and process water do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.aquatic-labs.com/" target="_blank" rel="noopener">aquatic-labs.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aquatic-labs/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Aquatic Labs is a Cambridge, Massachusetts-based ocean sensing startup founded in 2022 by MIT physicist Allan Adams. The company builds solid-state sensors that measure pH, total alkalinity, conductivity and temperature for ocean carbon-system monitoring, along with eDNA sampling tools, targeting MRV for ocean CDR, coastal monitoring, and industrial water applications. They are an MRV/enabling-tech provider rather than a direct CO2 remover.
+Aquatic Labs is a Cambridge, Massachusetts company founded in 2022 by MIT physics professor Allan Adams. It makes a solid-state sensor that measures total alkalinity, pH, conductivity and temperature in water continuously and in place, by in-situ titration without consumable reagents. The sensor is built for long unattended deployments and is used for monitoring marine carbon removal and oceanographic research, as well as pools, industrial cooling and process water.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/aquatic-labs.png" alt="Homepage of Aquatic Labs" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

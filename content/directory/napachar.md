@@ -2,12 +2,12 @@
 title: "Napachar"
 layout: "single"
 type: "directory"
-description: "Runs flame-cap biochar kilns on site to pyrolyze pulled vines and forestry slash that would otherwise be burned in open piles, and returns the biochar to vineyard soils."
+description: "Turns vineyard and forest wood waste into biochar on site with portable kilns in Napa and Sonoma, replacing open burn piles."
 url: "/directory/napachar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Napachar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://napachar.com/"
 company_country: "United States"
 ---
@@ -28,7 +28,7 @@ company_country: "United States"
 
 ## About
 
-Napachar is a small biochar-as-a-service company in Napa, California, founded by Eric Mayer, who holds a Stanford PhD in environmental engineering. It turns woody waste from vineyards and forest fuel-reduction work in Napa and Sonoma counties into biochar on site, replacing open burn piles. The company has not listed on any carbon-credit registry.
+Napachar is a biochar company in Napa County, California, that offers biochar production as a service to vineyard, orchard and forest managers in Napa and Sonoma counties. It brings portable kilns to burn piles of pulled vines and forest fuel-reduction slash and converts the wood into biochar on site, where it can go straight into the soil. It also sells biochar and has a project registered with the Climate Action Reserve.
 
 ## Registry Activity
 

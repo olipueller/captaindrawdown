@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-06</span> <span class="why">Rests on a public mention on 2026-11-06 (&quot;Vycarb Secures A $2.7M Govt Grant For Carbon Capture And Storage In Colorado&quot;).</span> <a href="https://carbonherald.com/vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.vy-carb.com/" target="_blank" rel="noopener">vy-carb.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/vycarb/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,7 +58,7 @@ Vycarb is a Brooklyn-based ocean alkalinity enhancement startup founded in 2022 
 ### News that name the company
 
 - **2026-11-06:** Vycarb Secures A $2.7M Govt Grant For Carbon Capture And Storage In Colorado ([source](https://carbonherald.com/vycarb-secures-a-2-7m-govt-grant-for-carbon-capture-and-storage-in-colorado/))
-- **2026-10-15:** Vycarb: We’ve demonstrated something that could change CCS entirely: permanently storing ... ([source](https://www.linkedin.com/company/vycarb/#post-3f3d973aa7c8))
+- **2026-10-15:** We’ve demonstrated something that could change CCS entirely: permanently storing ... ([LinkedIn page](https://www.linkedin.com/company/vycarb/))
 - **2026-09-19:** Vycarb Successfully Stores Low-Purity CO2 In Seawater - CleanTechnica ([source](https://cleantechnica.com/2026/08/28/vycarb-successfully-stores-low-purity-co2-in-seawater/))
 
 </div>

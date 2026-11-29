@@ -7,7 +7,7 @@ url: "/directory/biochar-europe/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Biochar Europe: biochar services, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.biochareurope.eu/"
 company_linkedin: "https://www.linkedin.com/company/biochareurope/"
 company_country: "Germany"
@@ -15,7 +15,7 @@ aliases: ["/directory/european-biochar-industry-consortium/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a public mention on 2026-08-30 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-21</span> <span class="why">Rests on a post dated 2026-07-21 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.biochareurope.eu/" target="_blank" rel="noopener">biochareurope.eu <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biochareurope/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ aliases: ["/directory/european-biochar-industry-consortium/"]
 
 ## About
 
-Biochar Europe, formerly the European Biochar Industry Consortium (EBI), is a registered association in Germany that represents the European biochar sector and has over 124 members. It works on policy and advocacy, helps develop standards for industrial biochar use, and publishes the annual European Biochar Market Report, now in its fifth edition (2025/2026). It argues for biochar carbon removal in EU rules such as the EU Emissions Trading System and the EN 15804 construction standard. It also runs the yearly Biochar Summit, held in Austria in June 2026, with the next one planned for Valencia, Spain, in June 2027, according to its website.
+Biochar Europe, formerly the European Biochar Industry Consortium (EBI), is a registered association in Germany that represents the European biochar sector and has over 124 members. It works on policy and advocacy, helps develop standards for industrial biochar use, and publishes the annual European Biochar Market Report, now in its fifth edition (2025/2026). It argues for recognising biochar carbon removal in EU rules such as the EU Emissions Trading System and the EN 15804 construction standard. It runs the yearly Biochar Summit, held in Austria in June 2026, and plans the next one for Valencia, Spain, in June 2027.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/biochar-europe.png" alt="Homepage of Biochar Europe" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

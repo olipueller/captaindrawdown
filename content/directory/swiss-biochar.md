@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolyzes biogenic residues (wood, grape pomace, miscanthus, urban lop) at ~400-700°C to produce EBC-certified biochar for soil applications and CDR credits."
 url: "/directory/swiss-biochar/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Swiss Biochar: biochar company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.swiss-biochar.com/"
 company_linkedin: "https://www.linkedin.com/company/swissbiochar/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.swiss-biochar.com/" target="_blank" rel="noopener">swiss-biochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/swissbiochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -43,26 +43,13 @@ Swiss Biochar is a Swiss producer of EBC-certified biochar and soil substrates b
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.swiss-biochar.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as supplier ([source](https://www.swiss-biochar.com/?lang=en))
 - **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://www.swiss-biochar.com/?lang=en))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-11-23:** Swiss Biochar Study Finds Variable Carbon Gains, Less Nitrogen ([source](https://biochartoday.com/news/agroscope-and-university-of-peradeniya-five-year-swiss-trial-finds-biochar-reduces-nitrogen-demand-per-unit-of-soil-carbon-gained/))
-- **2026-08-06:** Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar ... ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

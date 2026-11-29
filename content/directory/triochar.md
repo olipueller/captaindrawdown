@@ -2,12 +2,12 @@
 title: "Triochar"
 layout: "single"
 type: "directory"
-description: "Works with smallholder farmers to turn agricultural residues into biochar for soil application, and sells the resulting biochar carbon removal (BCR) credits."
+description: "Organises smallholder farmers in the Global South to make biochar from crop residues in artisanal kilns and sells the carbon removal credits."
 url: "/directory/triochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Triochar: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://triochar.io/"
 company_country: "Germany"
 ---
@@ -27,7 +27,7 @@ company_country: "Germany"
 
 ## About
 
-Triochar is a biochar carbon removal developer. It works with smallholder farmers to turn agricultural waste into biochar for long-term carbon storage and better soils, and sells the resulting carbon removal credits to corporate buyers. It runs websites at triochar.io and in German at triochar.de.
+Triochar is a biochar carbon removal company that works with smallholder farmers in the Global South. The farmers turn agricultural residues into biochar in simple artisanal kilns such as the Kon-Tiki design, and Triochar sells the resulting removal credits to corporate buyers, describing them as certified under Swiss standards and tracked with a digital MRV system. It funds new production units through investor loans of €68,500 each, repaid from the pooled credit revenue.
 
 
 

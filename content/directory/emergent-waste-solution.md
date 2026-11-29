@@ -2,17 +2,19 @@
 title: "Emergent Waste Solution"
 layout: "single"
 type: "directory"
-description: "Operates a proprietary pyrolysis (\"Advanced Thermolysis System\") platform that converts diverse waste feedstocks into multiple products, with biomass-derived biochar being the CDR-relevant output, registered under the Puro.earth biochar methodology."
+description: "Pyrolyses waste and biomass in British Columbia into biochar, fuels and carbon black, with a biochar plant registered under the Puro.earth methodology."
 url: "/directory/emergent-waste-solution/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Emergent Waste Solution: biochar as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ewscanada.com/"
 company_linkedin: "https://www.linkedin.com/company/emergent-waste-solutions/"
 company_country: "Canada"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biomass and kept in soil or durable materials counts as carbon removal. Bio-coal, bio-oil, green diesel and renewable natural gas are burned as fuels, and carbon black and oil from tires and plastics come from fossil carbon, so none of these count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ewscanada.com/" target="_blank" rel="noopener">ewscanada.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/emergent-waste-solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "Canada"
 
 ## About
 
-Emergent Waste Solutions (EWS) is a British Columbia–based private company that owns and operates its proprietary Advanced Thermolysis System (ATS), a pyrolysis technology that converts waste streams (MSW, tires, plastics, biomass, livestock waste) into products including biochar, bio-oil, bio-coal, carbon black, biogas and renewable natural gas. Its Ruby Creek plant near Hope, BC, on Yale First Nation land, is in commercial biochar production and is registered under the Puro.earth biochar methodology. In March 2025 EWS signed a letter of intent with Graycliff Exploration to go public via a reverse-style amalgamation.
+Emergent Waste Solutions (EWS) is a private company in British Columbia, Canada, that runs its own pyrolysis process, the Advanced Thermolysis System (ATS). It converts municipal solid waste, tires, plastics, wood and other biomass, and livestock waste into biochar, bio-oil, bio-coal, carbon black, green diesel and renewable natural gas. Its Ruby Creek plant near Hope, BC, on Yale First Nation land, produces biochar and is registered under the Puro.earth biochar methodology. In March 2025 EWS signed a letter of intent with Graycliff Exploration to go public through an amalgamation.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/emergent-waste-solution.png" alt="Homepage of Emergent Waste Solution" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

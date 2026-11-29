@@ -2,19 +2,19 @@
 title: "Lithos"
 layout: "single"
 type: "directory"
-description: "Lithos Carbon spreads crushed basalt on US farmland to remove CO2 through enhanced rock weathering and measures the carbon from farm to ocean."
+description: "Lithos Carbon spreads crushed basalt on US farmland to remove CO2 through enhanced rock weathering and tracks the carbon from farm to ocean."
 url: "/directory/lithos/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Lithos: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.lithoscarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/lithoscarbon/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-29</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-07-29 (&quot;The original Frontier AMC has been nothing short of category-defining for CDR. This new …&quot;) and 3 more dated signs.</span> <a href="https://www.linkedin.com/company/lithoscarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.lithoscarbon.com/" target="_blank" rel="noopener">lithoscarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lithoscarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Lithos Carbon spreads crushed basalt on US cropland, where it reacts with rainwater and turns atmospheric CO2 into dissolved bicarbonate that rivers carry to the ocean for long-term storage. The company uses soil sampling and machine learning models to plan application for both carbon removal and crop yield, and it tracks the removed carbon from the farm through rivers to the ocean. Frontier buyers agreed in December 2023 to pay $57.1 million for 154,240 tonnes of CO2 removal between 2024 and 2028. In December 2025 the company announced the issuance of 5,160 registry-certified tonnes, and it has credits issued on the Isometric registry.
+Lithos Carbon spreads crushed basalt on cropland in the United States, where it reacts with rainwater and turns atmospheric CO2 into dissolved bicarbonate that rivers carry to the ocean. It uses soil samples and machine learning models to plan each application for both carbon removal and crop yield, and it tracks the carbon from the farm through rivers to the ocean. Frontier buyers agreed in December 2023 to pay $57.1 million for 154,240 tonnes of CO2 removal between 2024 and 2028. In December 2025 the company announced the issuance of 5,160 registry-certified tonnes, and the Isometric registry lists 1,602 tonnes issued since May 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/lithos.png" alt="Homepage of Lithos" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -66,13 +66,11 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-07:** Lithos: Four years ago, it was still an open question whether rocks would weather fast enough to ... ([source](https://www.linkedin.com/company/lithoscarbon/#post-9fddbf3aecfa))
-- **2026-09-03:** Lithos: Lithos Carbon has successfully issued 5,160 registry-certified tons of carbon dioxide ... ([source](https://www.linkedin.com/company/lithoscarbon/#post-3f449701c78a))
-- **2026-09-03:** Lithos: The original Frontier AMC has been nothing short of category-defining for CDR. This new ... ([source](https://www.linkedin.com/company/lithoscarbon/#post-1f8cf02b9ca9))
-- **2026-08-27:** Lithos Carbon: Lithos Carbon has successfully issued 5,160 registry-certified tons of carbon ... ([source](https://www.linkedin.com/company/lithoscarbon/#post-6c1a4b8497e5))
-- **2026-08-19:** Lithos Carbon: Lithos has issued our first batch of Isometric -verified carbon removal ... ([source](https://www.linkedin.com/company/lithoscarbon/#post-2a4c50fef95e))
-
-<details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-08-19:</strong> Lithos Carbon: Today we’re announcing that Frontier has raised an additional $915M for carbon ... (<a href="https://www.linkedin.com/company/lithoscarbon/#post-e06a045ec830" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Lithos Carbon: Four years ago, it was still an open question whether rocks would weather fast ... (<a href="https://www.linkedin.com/company/lithoscarbon/#post-60f4d9b90568" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Lithos: Lithos has issued our first batch of Isometric -verified carbon removal credits from the ... (<a href="https://www.linkedin.com/company/lithoscarbon/#post-c72d5d77bc8c" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Lithos: Today we’re announcing that Frontier has raised an additional $915M for carbon removal ... (<a href="https://www.linkedin.com/company/lithoscarbon/#post-e3e7a0ff2985" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> Frontier AMC Expands with New Growth Partnerships | Lithos Carbon posted on the topic | ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7473530006678188032/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-27:</strong> Lithos has issued our first batch of Isometric-verified carbon removal credits from the earliest ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7465090193377681408/" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-07-29:** The original Frontier AMC has been nothing short of category-defining for CDR. This new ... ([LinkedIn page](https://www.linkedin.com/company/lithoscarbon/))
+- **2026-07-29:** Lithos Carbon has successfully issued 5,160 registry-certified tons of carbon dioxide ... ([LinkedIn page](https://www.linkedin.com/company/lithoscarbon/))
+- **2026-07-22:** Four years ago, it was still an open question whether rocks would weather fast enough to ... ([LinkedIn page](https://www.linkedin.com/company/lithoscarbon/))
+- **2026-07-22:** Today we’re announcing that Frontier has raised an additional $915M for carbon removal ... ([LinkedIn page](https://www.linkedin.com/company/lithoscarbon/))
+- **2026-05-27:** Lithos has issued our first batch of Isometric-verified carbon removal credits from the earliest ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7465090193377681408/))
 
 </div>
 </div>

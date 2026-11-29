@@ -5,17 +5,14 @@ type: "directory"
 description: "Former Oregon plant that made biochar and torrefied wood pellets from forest thinnings and waste wood, closed in July 2024."
 url: "/directory/restoration-fuels/"
 closed: "true"
-seo_title: "Restoration Fuels: biochar company, United States | Captain Drawdown"
+seo_title: "Restoration Fuels (closed): former biochar company, United States | Captain Drawdown"
 lastmod: "2026-11-28"
-company_url: "https://restorationfuels.com/"
-company_linkedin: "https://www.linkedin.com/company/restoration-fuels/"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to the Blue Mountain Eagle, Restoration Fuels permanently closed its John Day, Oregon plant on July 15, 2024, after its parent, the U.S. Endowment for Forestry and Communities, decided that sole ownership of a manufacturing subsidiary was outside its mission and no private investors took it over. (<a href="https://bluemountaineagle.com/2024/07/31/restoration-fuels-shutters-john-day-torrefaction-plant/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://restorationfuels.com/" target="_blank" rel="noopener">restorationfuels.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/restoration-fuels/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

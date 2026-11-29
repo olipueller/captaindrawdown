@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-10</span> <span class="why">Rests on a public mention on 2026-10-10 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-13</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-13 (&quot;Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/cellamineral/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cellamineralstorage.com/" target="_blank" rel="noopener">cellamineralstorage.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cellamineral/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,13 +59,13 @@ Cella Mineral Storage is a New York-based carbon mineralization startup operatin
 
 ### News that name the company
 
-- **2026-08-13:** Cella Mineral Storage: Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE ... ([source](https://www.linkedin.com/company/cellamineral/#post-03e89769440b))
-- **2026-08-06:** Cella Mineral Storage: Grateful to Frontier , Stripe , Shopify , and Google for continued ... ([source](https://www.linkedin.com/company/cellamineral/#post-d32136400c45))
-- **2026-07-30:** Cella Mineral Storage: We’re pleased to announce a Research & Technology collaboration with ... ([source](https://www.linkedin.com/company/cellamineral/#post-2eadd8c1eb6c))
-- **2026-07-23:** Cella Mineral Storage: Big milestone for us at Cella: We’ve completed our first CO2 injection test ... ([source](https://www.linkedin.com/company/cellamineral/#post-72428974b093))
-- **2026-07-23:** Cella Mineral Storage: We’re pleased to share that Cella has entered into an agreement with ... ([source](https://www.linkedin.com/company/cellamineral/#post-0ed059b15df3))
+- **2026-08-13:** Frontier has facilitated $3.05M of carbon removal prepurchases from PRONOE (F ([LinkedIn page](https://www.linkedin.com/company/cellamineral/))
+- **2026-08-06:** Grateful to Frontier , Stripe , Shopify , and Google for continued confidence ([LinkedIn page](https://www.linkedin.com/company/cellamineral/))
+- **2026-07-30:** We’re pleased to announce a Research & Technology collaboration with Tot ([LinkedIn page](https://www.linkedin.com/company/cellamineral/))
+- **2026-07-23:** We’re thrilled to announce that Cella is among the winners of Tencent 's Carb ([LinkedIn page](https://www.linkedin.com/company/cellamineral/))
+- **2026-07-23:** We’re pleased to share that Cella has entered into an agreement with Battelle ([LinkedIn page](https://www.linkedin.com/company/cellamineral/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-23:</strong> Cella Mineral Storage: We’re thrilled to announce that Cella is among the winners of Tencent 's ... (<a href="https://www.linkedin.com/company/cellamineral/#post-7ef151d1a8b9" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Octavia Carbon And Cella Celebrate First Underground CO2 Injection (<a href="https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-23:</strong> Big milestone for us at Cella: We’ve completed our first CO2 injection test a (<a href="https://www.linkedin.com/company/cellamineral/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-05-12:</strong> Octavia Carbon And Cella Celebrate First Underground CO2 Injection (<a href="https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

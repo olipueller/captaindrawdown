@@ -2,25 +2,26 @@
 title: "ACT Group"
 layout: "single"
 type: "directory"
-description: "Amsterdam-based broker of carbon credits, energy certificates, biomethane certificates and biofuel credits for compliance and voluntary markets."
+description: "Broker of carbon credits and of energy attribute, biomethane and biofuel certificates, and developer of energy efficiency projects in France and Spain."
 url: "/directory/act-group/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "ACT Group: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.actgroup.com/"
 company_linkedin: "https://www.linkedin.com/company/actgroup/"
 company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a post dated 2026-11-17 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only brokered carbon credits that come from durable removal projects would count here, and the company does not say that it trades such credits. Energy attribute, biomethane and biofuel certificates and energy efficiency projects are not carbon removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a post dated 2026-11-17 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.actgroup.com/" target="_blank" rel="noopener">actgroup.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/actgroup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
@@ -33,7 +34,7 @@ company_country: "Netherlands"
 
 ## About
 
-ACT Group is an environmental commodities broker headquartered in Amsterdam, with offices in London, Madrid, Miami, New York, Paris, Singapore, Shanghai and Tokyo. It buys and sells carbon credits, energy attribute certificates, biomethane certificates, and biofuel tickets and e-credits for companies in compliance and voluntary markets. It also develops energy efficiency projects under France's CEE and Spain's CAE certificate programs. Its website names a collaboration with Qantas to expand access to sustainable aviation fuel certificates.
+ACT Group is a broker of environmental market instruments with offices in Amsterdam, London, Madrid, Miami, New York, Paris, Singapore, Shanghai and Tokyo. It buys and sells carbon credits, energy attribute certificates, biomethane certificates, and biofuel tickets and e-credits for companies in compliance and voluntary markets. It also develops energy efficiency projects as a delegated party in France's CEE and Spain's CAE certificate programs. It collaborates with Qantas to expand access to sustainable aviation fuel certificates.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/act-group.png" alt="Homepage of ACT Group" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -62,8 +63,8 @@ ACT Group is an environmental commodities broker headquartered in Amsterdam, wit
 
 ### News that name the company
 
-- **2026-11-14:** ACT Group: New ITMO transfer from Ghana! #Ghana and #Switzerland have taken another important step ... ([source](https://www.linkedin.com/company/actgroup/#post-0f516d008325))
-- **2026-09-12:** ACT Group: Brimex Energy® emite el primer certificado de biometano de México para Norteamérica ... ([source](https://www.linkedin.com/company/actgroup/#post-b7ef658e7aa9))
+- **2026-11-14:** New ITMO transfer from Ghana! #Ghana and #Switzerland have taken another important step ... ([LinkedIn page](https://www.linkedin.com/company/actgroup/))
+- **2026-09-12:** Brimex Energy® emite el primer certificado de biometano de México para Norteamérica Br ([LinkedIn page](https://www.linkedin.com/company/actgroup/))
 
 </div>
 </div>

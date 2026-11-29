@@ -2,25 +2,24 @@
 title: "Made of Air"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes wood and agricultural waste into biochar, then compounds the biochar with bioplastic binders to produce injection-moldable thermoplastic granules used in long-lived products (facade panels, automotive, consumer goods), storing the embedded carbon for decades."
+description: "Turns gasifier biochar into carbon-negative fillers, masterbatch and facade boards that store biogenic carbon in long-lived plastic and building products."
 url: "/directory/made-of-air/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Made of Air: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.madeofair.com/"
 company_linkedin: "https://www.linkedin.com/company/made-of-air/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-06</span> <span class="why">Rests on a public mention on 2026-08-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.madeofair.com/" target="_blank" rel="noopener">madeofair.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/made-of-air/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
   <tr><th>Method</th><td>Biochar in materials</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-Made of Air is a Berlin-based carbon-negative materials company, founded in 2016 by architects Allison Dring and Daniel Schwaag, that converts forestry and agricultural waste into biochar and combines it with bioplastic binders to create thermoplastic granules. The material is used in durable applications including building facade cladding (notably an Audi dealership in Munich), automotive parts, and consumer goods such as an H&M sunglasses line. The company operates an R&D facility ("Carbon Lab") in Berlin and has been selected for WEF Technology Pioneers 2024 and Kickstart Innovation 2024.
+Made of Air is a Berlin company that turns biochar from biomass gasification into engineered biocarbon fillers for plastics and composites. It sells the filler, masterbatch and ready-made boards, including Sequoia, a facade panel that stores the biogenic carbon in the building. The company has filed more than five patents, received nearly €1m from the IBB ProFIT funding program and joined the Kickstart Innovation 2024 cohort.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/made-of-air.png" alt="Homepage of Made of Air" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -48,6 +47,7 @@ Made of Air is a Berlin-based carbon-negative materials company, founded in 2016
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
 - **2026-11-28:** Method set to Biochar in materials ([source](https://www.madeofair.com/made-of-air-biocarbon-technology))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -59,7 +59,7 @@ Made of Air is a Berlin-based carbon-negative materials company, founded in 2016
 
 ### News that name the company
 
-- **2026-08-06:** Made of Air: Sequoia façade panels weigh just 9.8 kg/m2 - significantly reducing structural load ... ([source](https://www.linkedin.com/company/made-of-air/#post-30965abefb24))
+- **2026-08-06:** Sequoia façade panels weigh just 9.8 kg/m2 - significantly reducing structural load, fo ([LinkedIn page](https://www.linkedin.com/company/made-of-air/))
 
 </div>
 </div>

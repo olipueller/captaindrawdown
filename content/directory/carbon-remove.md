@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolyzes residual biomass into biochar at a Centro Experimental de Excelência em Biochar for soil bioinputs and carbon removal credits."
 url: "/directory/carbon-remove/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbon Remove: biochar company, Brazil | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonremove.com.br/en"
 company_linkedin: "https://www.linkedin.com/company/carbon-remove-biochar-solutions/"
 company_country: "Brazil"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-21</span> <span class="why">Rests on a public mention on 2026-05-21.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonremove.com.br/en" target="_blank" rel="noopener">carbonremove.com.br/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-remove-biochar-solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -43,6 +43,7 @@ Carbon Remove is a small Brazilian biochar startup founded in 2022 and based at 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.carbonremove.com.br/en))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.carbonremove.com.br/en))

@@ -7,20 +7,19 @@ url: "/directory/vesta/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Vesta: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.vesta.earth/"
 company_linkedin: "https://www.linkedin.com/company/vestaearth/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-04</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-09-04 (&quot;We have an important leadership announcement: After 5 1⁄2 years at the company, Tom Green …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/projectvesta/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.vesta.earth/" target="_blank" rel="noopener">vesta.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/vestaearth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Ocean alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Vesta, formerly Project Vesta, is a US Public Benefit Corporation based in San Francisco that develops marine enhanced rock weathering, a form of ocean alkalinity enhancement. It grinds the mineral olivine into beach-compatible sand and adds it to coastal systems such as shoreline protection projects, where it dissolves, reduces ocean acidity and stores carbon dioxide as bicarbonate. Vesta has run field pilots in Southampton, New York in 2022 and in Duck, North Carolina in 2024, where it placed about 8,200 metric tons of olivine under state and federal permits.
+Vesta, formerly Project Vesta, is a US public benefit corporation based in San Francisco that develops marine enhanced rock weathering, a form of ocean alkalinity enhancement. It grinds the mineral olivine into beach-compatible sand and adds it to coastal systems such as shoreline protection projects, where the sand dissolves, reduces ocean acidity and stores carbon dioxide as bicarbonate. Vesta ran a field pilot in Southampton, New York in 2022 and one in Duck, North Carolina in 2024, where it placed about 8,200 metric tons of olivine under state and federal permits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/vesta.png" alt="Homepage of Vesta" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,10 +60,9 @@ Vesta, formerly Project Vesta, is a US Public Benefit Corporation based in San F
 
 ### News that name the company
 
-- **2026-11-25:** Project Vesta: This brand new preprint publication from Hourglass Climate on our field trial in ... ([source](https://www.linkedin.com/company/projectvesta/#post-d96226a91b37))
-- **2026-09-29:** Vesta: Preprint alert! And this is a big one! "Olivine-based marine carbon dioxide removal ... ([source](https://www.linkedin.com/company/vestaearth/#post-f7f6e614771f))
-- **2026-09-04:** Vesta: We have an important leadership announcement: After 5 1⁄2 years at the company, Tom Green has ... ([source](https://www.linkedin.com/company/projectvesta/#post-f22e98fb5250))
-- **2026-08-28:** Vesta: This brand new preprint publication from Hourglass Climate on our field trial in ... ([source](https://www.linkedin.com/company/projectvesta/#post-9e7039810dd9))
+- **2026-09-04:** We have an important leadership announcement: After 5 1⁄2 years at the company, Tom Green has ... ([LinkedIn page](https://www.linkedin.com/company/projectvesta/))
+- **2026-07-23:** This brand new preprint publication from Hourglass Climate on our field trial in ... ([LinkedIn page](https://www.linkedin.com/company/projectvesta/))
+- **2026-07-23:** Preprint alert! And this is a big one! "Olivine-based marine carbon dioxide removal ... ([LinkedIn page](https://www.linkedin.com/company/projectvesta/))
 
 </div>
 </div>

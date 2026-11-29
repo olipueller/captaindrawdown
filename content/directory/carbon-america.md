@@ -2,19 +2,21 @@
 title: "Carbon America"
 layout: "single"
 type: "directory"
-description: "Vertically integrated CCS developer capturing fermentation CO2 from ethanol plants for Class VI geological storage, plus a proprietary cryogenic desublimation capture technology (FrostCC)."
+description: "US developer of carbon capture, transport and geologic storage projects, including capture of fermentation CO2 at ethanol plants."
 url: "/directory/carbon-america/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Carbon America: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonamerica.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonamerica/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-22</span> <span class="why">Rests on a public mention on 2026-05-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the capture and storage of biogenic CO2 from ethanol fermentation counts as durable carbon removal. Storing fossil CO2 from industrial and power emitters does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-22</span> <span class="why">Rests on a public mention on 2026-05-22 (&quot;Carbon America - 2026 Funding Rounds &amp; List of Investors - Tracxn&quot;) and 1 more dated sign.</span> <a href="https://tracxn.com/d/companies/carbonamerica/__TikgzqtJoFKisRM45W8vT_YZTNwpyzOF6JQ-aCbiiIM/funding-and-investors" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonamerica.com/" target="_blank" rel="noopener">carbonamerica.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonamerica/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Fermentation CO2 with storage.</strong> Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Carbon America is a Colorado-based vertically integrated CCS developer that finances, builds, owns and operates capture and Class VI geological storage projects. Its flagship BECCS projects target biogenic CO2 from ethanol plants in Yuma and Sterling (Colorado) and Bridgeport (Nebraska), and the company is also developing FrostCC, a proprietary cryogenic point-source capture technology piloted at the National Carbon Capture Center. Additional work includes Project Eos, a DOE CarbonSAFE-funded commercial carbon hub in southern Colorado.
+Carbon America is a US carbon capture and storage developer that covers the whole chain of CO2 capture, transport and geologic storage, from site screening through construction, operation and closure. Most of its work serves industrial and power plants that emit fossil CO2. It develops projects to capture the biogenic CO2 of ethanol fermentation in Yuma and Sterling, Colorado, and Bridgeport, Nebraska, for underground storage. Through Project Antheia it is developing permanent geologic CO2 storage for industries in Georgia and the Southeast.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-america.png" alt="Homepage of Carbon America" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -5,9 +5,9 @@ type: "directory"
 description: "Bavarian sludge-drying company that makes EBC-certified biochar from wood chips in two pyrolysis units and sells carbon removal credits."
 url: "/directory/okt-offenhausen/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "ÖKT Offenhausen: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "Germany"
 aliases: ["/directory/ökologische-klärschlammtrocknung-offenhausen-gmbh/", "/directory/ökt-offenhausen/"]
 ---
@@ -15,7 +15,7 @@ aliases: ["/directory/ökologische-klärschlammtrocknung-offenhausen-gmbh/", "/d
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from the pyrolysis units counts as durable carbon removal here. The drying of sewage sludge and digestate at the biogas plant is a waste-treatment service and is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-04</span> <span class="why">Rests on a public mention on 2026-09-04.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -46,6 +46,7 @@ aliases: ["/directory/ökologische-klärschlammtrocknung-offenhausen-gmbh/", "/d
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Website address removed: biochar-zero.com is not a website of the company
 - **2026-11-28:** LinkedIn link removed: it led to the page of a biochar directory; the size class read from it is removed with it
 - **2026-11-28:** Merged with a duplicate entry: Ökologische Klärschlammtrocknung Offenhausen GmbH
@@ -62,8 +63,8 @@ aliases: ["/directory/ökologische-klärschlammtrocknung-offenhausen-gmbh/", "/d
 
 ### News that name the company
 
-- **2026-09-04:** ÖKT Offenhausen: Big news from Brussels! The EU Member States have agreed on the 90% headline ... ([source](https://www.linkedin.com/company/biochar-zero/#post-ba73184358f4))
-- **2026-09-04:** ÖKT Offenhausen: EU lense: New EU Climate target with changes in CDR demand to come Yesterday ... ([source](https://www.linkedin.com/company/biochar-zero/#post-30ab5e2e0cce))
+- **2026-09-04:** EU lense: New EU Climate target with changes in CDR demand to come Yesterday, th ([LinkedIn page](https://www.linkedin.com/company/biochar-zero/))
+- **2026-09-04:** Big news from Brussels! The EU Member States have agreed on the 90% headline reduct ([LinkedIn page](https://www.linkedin.com/company/biochar-zero/))
 
 </div>
 </div>

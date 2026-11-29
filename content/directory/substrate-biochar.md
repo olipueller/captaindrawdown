@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a public mention on 2026-10-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-26 (&quot;BIG NEWS - Charworks 01, our first site in South Africa, is now operational. Our site in …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/substrate-biochar/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.substrate-biochar.com/" target="_blank" rel="noopener">substrate-biochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/substrate-biochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,9 +58,9 @@ Substrate Biochar is a UK-registered carbon-removal startup whose leadership com
 
 ### News that name the company
 
+- **2026-10-26:** BIG NEWS - Charworks 01, our first site in South Africa, is now operational. Our ([LinkedIn page](https://www.linkedin.com/company/substrate-biochar/))
 - **2026-10-26:** Substrate Biochar Launches First Production Site In South Africa ([source](https://carbonherald.com/substrate-biochar-launches-first-production-site-in-south-africa/))
-- **2026-10-26:** Substrate Biochar: BIG NEWS - Charworks 01, our first site in South Africa, is now operational. ... ([source](https://www.linkedin.com/company/substrate-biochar/#post-d0966624a72c))
-- **2026-07-26:** Substrate Biochar: Big news: Substrate Biochar has secured investment from Okavango Capital ... ([source](https://www.linkedin.com/company/substrate-biochar/#post-a2c90615b35b))
+- **2026-07-26:** Big news: Substrate Biochar has secured investment from Okavango Capital Partners ([LinkedIn page](https://www.linkedin.com/company/substrate-biochar/))
 
 </div>
 </div>

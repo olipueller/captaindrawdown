@@ -2,19 +2,21 @@
 title: "GreenChar Climate Solutions"
 layout: "single"
 type: "directory"
-description: "Biochar project developer and aggregator that partners with pyrolysis producers across China and Southeast Asia to convert agricultural/organic waste into biochar and generate certified carbon removal credits under Puro.Earth, Verra, Isometric, EBC, and CSI standards."
+description: "Helps biochar producers in China and Southeast Asia certify and sell carbon removal credits, and sources biochar products and equipment from China."
 url: "/directory/greenchar-climate-solutions/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "GreenChar Climate Solutions: biochar services, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.greenchar.co/"
 company_linkedin: "https://www.linkedin.com/company/greenchar-climate-solutions/"
 company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Certification, MRV support and credit sales for biochar producers enable durable removal. Trading biochar briquettes and other products sold for fuel or general use is not removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-10</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-10 (&quot;We’re proud to see Tongao Greenchar recognised as one of Isometric’s first project …&quot;).</span> <a href="https://www.linkedin.com/company/greenchar-climate-solutions/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.greenchar.co/" target="_blank" rel="noopener">greenchar.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/greenchar-climate-solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +34,7 @@ company_country: "Singapore"
 
 ## About
 
-GreenChar Climate Solutions is a Singapore-based startup that serves as a link between regional biochar producers in China and Southeast Asia and the international carbon removal market, focusing on carbon credit certification. The company presented its scalable biochar and carbon certification platform at the 2025 Tianjin-Singapore Eco-City exchange, showcasing a biochar-based carbon credit and soil regeneration model that turns agricultural waste into verified carbon-negative assets. It is also involved in the Nile Char Carbon Removal Project in Uganda as a partner supporting high-integrity biochar carbon removal project development.
+GreenChar Climate Solutions is a Singapore company with an office in Nanjing that connects biochar producers in China and Southeast Asia with the international carbon removal market. It helps producers and new project developers meet standards such as Puro.Earth, Verra, Isometric, EBC, CSI and USDA, and offers MRV support through a platform with IoT sensors and data tracking. It also sources biochar-related products from Chinese manufacturers for overseas buyers, including portable kilns, pyrolysis equipment, briquettes, soil additives and fertilizers, and handles vetting, quality control and shipping.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/greenchar-climate-solutions.png" alt="Homepage of GreenChar Climate Solutions" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,9 +60,9 @@ GreenChar Climate Solutions is a Singapore-based startup that serves as a link b
 
 ### News that name the company
 
-- **2026-11-20:** GreenChar Climate Solutions: Isometric has signed its first project developers in China, providing ... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-304decc0732f))
-- **2026-08-10:** GreenChar Climate Solutions: China's first biochar carbon removal project validated under Carbon ... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-b13dd57eebd4))
-- **2026-08-10:** GreenChar Climate Solutions: We’re proud to see Tongao Greenchar recognised as one of Isometric’s ... ([source](https://www.linkedin.com/company/greenchar-climate-solutions/#post-591466e95fa3))
+- **2026-08-10:** We’re proud to see Tongao Greenchar recognised as one of Isometric’s fi ([LinkedIn page](https://www.linkedin.com/company/greenchar-climate-solutions/))
+- **2026-08-10:** Isometric has signed its first project developers in China, providing t ([LinkedIn page](https://www.linkedin.com/company/greenchar-climate-solutions/))
+- **2026-07-27:** China's first biochar carbon removal project validated under Carbon Sta ([LinkedIn page](https://www.linkedin.com/company/greenchar-climate-solutions/))
 
 </div>
 </div>

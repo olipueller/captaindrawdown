@@ -14,7 +14,7 @@ hideMeta: true
 <li><b>360 of the 430 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="/cdr-researcher-census/pathways/mineralization/#researchers">researchers per year →</a></li>
 <li><b>5 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (234 works with an abstract). <a href="#evidence">evidence →</a></li>
 <li><b>25 % of the funded works</b> since 2021 name a funder from the United States (309 works name a funder). <a href="/cdr-researcher-census/pathways/mineralization/#funders">funders →</a></li>
-<li><b>37 suppliers</b> and 0 enabling companies are listed; the most common method is carbonation of waste and tailings (15). <a href="#companies">companies →</a></li>
+<li><b>34 suppliers</b> and 0 enabling companies are listed; the most common method is carbonation of waste and tailings (14). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>
@@ -61,17 +61,17 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 37</span></h2></summary>
+<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 34</span></h2></summary>
 
 <ul class="cd-rank plain">
 <li><span class="t"><a href="/directory/adaptavate/">Adaptavate</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">CO2 in concrete and building materials · United Kingdom</span></li>
 <li><span class="t"><a href="/directory/andes/">Andes</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biological mineralization · United States</span></li>
 <li><span class="t"><a href="/directory/anvil/">Anvil</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Mineral carbonation process · United States</span></li>
 <li><span class="t"><a href="/directory/bloomineral/">Bloomineral</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Carbonation of waste and tailings · France</span></li>
-<li><span class="t"><a href="/directory/carbfix/">Carbfix</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">In-situ mineralization · Iceland</span></li>
+<li><span class="t"><a href="/directory/carbicrete/">CarbiCrete</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">CO2 in concrete and building materials · Canada</span></li>
 </ul>
 
-<p class="cd-more"><a href="/directory/mineralization/">All 37 companies →</a></p>
+<p class="cd-more"><a href="/directory/mineralization/">All 34 companies →</a></p>
 
 </details>
 

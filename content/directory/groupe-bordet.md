@@ -2,19 +2,19 @@
 title: "Groupe Bordet"
 layout: "single"
 type: "directory"
-description: "French maker of charcoal, activated carbon and bio-oils by continuous slow pyrolysis of wood residues, including Puro.earth-certified biochar for soils and concrete."
+description: "French maker of charcoal, activated carbon and bio-oils from wood residues by continuous slow pyrolysis, including Puro.earth-certified biochar for soils and concrete."
 url: "/directory/groupe-bordet/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Groupe Bordet: biochar as a side business, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.groupebordet.fr/"
 company_linkedin: "https://www.linkedin.com/company/groupe-bordet/"
 company_country: "France"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar placed in soils and building materials under Puro.earth certification counts as durable removal here. Charcoal used as a coke or anthracite substitute, barbecue charcoal, bio-oils for fuel and activated carbon are not durable removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar placed in soils and building materials under Puro.earth certification counts as durable removal here. Charcoal used as a coke or anthracite substitute, bio-oils for fuels and activated carbon are not durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.groupebordet.fr/" target="_blank" rel="noopener">groupebordet.fr <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/groupe-bordet/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +22,6 @@ company_country: "France"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "France"
 
 ## About
 
-Groupe Bordet is a French company founded in 1860 in Leuglay, Burgundy, that turns wood residues into charcoal and bio-oils with its Carboépuré® slow, continuous, closed-loop pyrolysis process. Its biochar goes into farm soils and low-carbon concrete and is certified by Puro.earth, and the company reports 3,912 tCO₂e removed since 2024. It also sells charcoal that replaces coke and anthracite in steelmaking, metallurgy and other heavy industry, barbecue charcoal, bio-oils for fuels and coatings, and activated carbon for water and biogas treatment. The company licenses its process, including to Vallourec in Brazil, and is building a new plant in the Nièvre that won Bpifrance's "Première Usine" call in 2024.
+Groupe Bordet, founded in 1860 in Leuglay, Burgundy, turns wood residues into plant-based carbon and bio-oils with its Carboépuré® slow, continuous, closed-loop pyrolysis process. Its biochar goes into farm soils and low-carbon concrete, including concrete made with Holcim and Elemental. It is certified by Puro.earth, and the company reports 3,912 tCO₂e removed since 2024. The company also sells charcoal that replaces coke and anthracite in steelmaking and other heavy industry, bio-oils for fuels and coatings, and activated carbon for water and biogas treatment, licenses its process (including to Vallourec in Brazil) and is building a new plant in the Nièvre that won Bpifrance's "Première Usine" call in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/groupe-bordet.png" alt="Homepage of Groupe Bordet" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

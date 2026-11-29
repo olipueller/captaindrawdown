@@ -2,25 +2,24 @@
 title: "NULIFE GreenTech"
 layout: "single"
 type: "directory"
-description: "Uses hydrothermal liquefaction (HTL) to convert wet and dry biomass waste into bio-oil and biochar, which are injected into licensed salt caverns >1,000m underground for permanent geological storage."
+description: "Converts biomass residues into biocrude by hydrothermal liquefaction in Saskatoon and stores it permanently underground as verified carbon removal."
 url: "/directory/nulife-greentech/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "NULIFE GreenTech: biomass burial company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://nulifegreentech.com/"
 company_linkedin: "https://www.linkedin.com/company/nulife-greentech/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a public mention on 2026-11-04 (&quot;Frontier ↔ NULIFE GreenTech — biomass-injection&quot;) and 2 more dated signs.</span> <a href="https://www.datacenterdynamics.com/en/news/frontier-to-purchase-122000-tons-of-co2-removal-credits-from-canadas-nulife-greentech" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://nulifegreentech.com/" target="_blank" rel="noopener">nulifegreentech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nulife-greentech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Bio-oil injection</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -34,7 +33,7 @@ company_country: "Canada"
 
 ## About
 
-NULIFE GreenTech is a Canadian climate-tech company delivering permanent, Isometric-verified carbon removal through hydrothermal liquefaction (HTL), a form of biomass carbon removal and storage (BiCRS), operating modular HTL facilities close to biomass feedstock sources. The Saskatoon-based company converts biowaste into a concentrated bio-oil and stores the CO₂ geologically in licensed salt caverns, and Frontier buyers are paying NULIFE USD $44.2 million to remove 122,000 tons of CO₂ between 2026 and 2030.
+NULIFE GreenTech, based in Saskatoon, Canada, turns biomass residues such as crop residues, food-processing by-products and biosolids into a carbon-rich biocrude by hydrothermal liquefaction and stores the biocrude permanently underground. It builds, owns and operates modular facilities near feedstock sources, and its first commercial plant runs in Saskatoon. Credits under the Isometric Bio-oil Geological Storage protocol have been issued since September 2025. In December 2025 Frontier buyers, including Stripe, Google, Shopify and H&M Group, signed a USD 44.2 million offtake for 122,000 tons of removal between 2026 and 2030.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nulife-greentech.png" alt="Homepage of NULIFE GreenTech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -65,9 +64,9 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-13:** NULIFE GreenTech: Midway through the year and happy to report that the Frontier portfolio has ... ([source](https://www.linkedin.com/company/nulife-greentech/#post-e66e2e377376))
 - **2026-11-06:** Deal reported between Frontier and NULIFE GreenTech ([source](https://www.datacenterdynamics.com/en/news/frontier-to-purchase-122000-tons-of-co2-removal-credits-from-canadas-nulife-greentech))
-- **2026-07-25:** NULIFE GreenTech: Who would have thought that a bunch of pipes in a snowy Canadian winter equals ... ([source](https://www.linkedin.com/company/nulife-greentech/#post-8b0b35e7d985))
+- **2026-07-25:** Midway through the year and happy to report that the Frontier portfolio has remove ([LinkedIn page](https://www.linkedin.com/company/nulife-greentech/))
+- **2026-07-25:** Who would have thought that a bunch of pipes in a snowy Canadian winter equals car ([LinkedIn page](https://www.linkedin.com/company/nulife-greentech/))
 - **2026-05-23:** In 2024, Frontier buyers became NULIFE GreenTech's first customers, signing a prepurchase ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7463622319115063296/))
 
 </div>

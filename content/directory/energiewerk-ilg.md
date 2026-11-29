@@ -5,9 +5,9 @@ type: "directory"
 description: "Dornbirn energy producer whose wood-gasification CHP plants make biochar and, since 2025, capture biogenic CO2 for beverages and building materials."
 url: "/directory/energiewerk-ilg/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "EnergieWerk Ilg: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.biomassehof.at/energiewerk-ilg/"
 company_linkedin: "https://www.linkedin.com/company/energiewerk-ilg/"
 company_country: "Austria"
@@ -15,15 +15,14 @@ aliases: ["/directory/energiewerk-ilg-gmbh/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar from the wood-gasification plants, and captured CO2 that is bound permanently in building materials, can count as durable removal. Heat and power sales and captured CO2 sold to the beverage industry, where it is released again, do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar from the wood-gasification plants, and captured CO2 only where it is bound permanently in building materials, can count as durable removal. Heat and power sales and captured CO2 sold to the beverage industry, where it is released again, do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-17</span> <span class="why">Rests on a public mention on 2026-10-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.biomassehof.at/energiewerk-ilg/" target="_blank" rel="noopener">biomassehof.at/energiewerk-ilg <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/energiewerk-ilg/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -37,7 +36,7 @@ aliases: ["/directory/energiewerk-ilg-gmbh/"]
 
 ## About
 
-EnergieWerk Ilg GmbH is an energy producer in Dornbirn, Vorarlberg, Austria, that runs biomass heating plants and wood-gasification combined heat and power plants supplying green electricity and district heat. Its wood power plants at Hatlerdorf and Stöcken produce biochar as a by-product of the gasification process, about 3,200 m³ per year according to its website. Since September 2025 an amine-scrubbing unit on the wood power plant's exhaust has captured about 3,700 tonnes of biogenic CO2 per year as liquid CO2, which the company says replaces fossil CO2 in the beverage industry and can be bound permanently in building materials. The coupled biochar and carbon capture plant won the gold Austrian Wood Energy Prize (Holzenergiepreis Österreich) in 2025.
+EnergieWerk Ilg GmbH is an energy producer in Dornbirn, Vorarlberg, Austria, that runs biomass heating plants and wood-gasification combined heat and power plants supplying green electricity and district heat. Its wood power plants at Hatlerdorf and Stöcken produce biochar as a by-product of gasification, about 3,200 m³ per year. Since September 2025 an amine-scrubbing unit on the exhaust of one wood power plant captures about 3,700 tonnes of biogenic CO2 per year as liquid CO2, which replaces fossil CO2 in the beverage industry and can be bound permanently in building materials. The coupled biochar and carbon capture plant won the gold Austrian Wood Energy Prize (Holzenergiepreis Österreich) in 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/energiewerk-ilg.png" alt="Homepage of EnergieWerk Ilg" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -52,6 +51,7 @@ EnergieWerk Ilg GmbH is an energy producer in Dornbirn, Vorarlberg, Austria, tha
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Name changed from "EnergieWerk Ilg GmbH" to "EnergieWerk Ilg"
 - **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.biomassehof.at/energiewerk-ilg/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -64,8 +64,8 @@ EnergieWerk Ilg GmbH is an energy producer in Dornbirn, Vorarlberg, Austria, tha
 
 ### News that name the company
 
-- **2026-10-17:** EnergieWerk Ilg GmbH: First Fire in der Energiezentrale Wallenmahd Nach rund drei Jahren Planung ... ([source](https://www.linkedin.com/company/energiewerk-ilg/#post-ad84deebca5e))
-- **2026-09-08:** EnergieWerk Ilg GmbH: Neues Heizwerk Wallenmahd: Investition in eine zukunftsorientierte ... ([source](https://www.linkedin.com/company/energiewerk-ilg/#post-b7cdfdf0a0f8))
+- **2026-10-17:** First Fire in der Energiezentrale Wallenmahd Nach rund drei Jahren Planung u ([LinkedIn page](https://www.linkedin.com/company/energiewerk-ilg/))
+- **2026-08-02:** Neues Heizwerk Wallenmahd: Investition in eine zukunftsorientierte Wärmeversor ([LinkedIn page](https://www.linkedin.com/company/energiewerk-ilg/))
 
 </div>
 </div>

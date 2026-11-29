@@ -57,10 +57,10 @@ Plantd is an Oxford, North Carolina-based company founded in 2021 that cultivate
 
 ### News that name the company
 
-- **2026-11-08:** Plantd Materials: Plantd is proud to be among the biochar producers partnering with American ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-11ec8af4f722))
-- **2026-09-03:** Plantd Materials: Today, Plantd is expanding beyond structural building panels with the launch of ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-62837e807e09))
-- **2026-08-20:** Plantd Materials: Plantd built a fully electric production line that turns fast-growing grass into ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-4fac16a1e079))
-- **2026-07-22:** Plantd Materials: Eight townhomes in #Charlotte will be a proof point for strategic relationships ... ([source](https://www.linkedin.com/company/plantdmaterials/#post-4ad9357a19f9))
+- **2026-11-08:** Plantd is proud to be among the biochar producers partnering with American ... ([LinkedIn page](https://www.linkedin.com/company/plantdmaterials/))
+- **2026-09-03:** Today, Plantd is expanding beyond structural building panels with the launch of Pl ([LinkedIn page](https://www.linkedin.com/company/plantdmaterials/))
+- **2026-08-20:** Plantd built a fully electric production line that turns fast-growing grass into c ([LinkedIn page](https://www.linkedin.com/company/plantdmaterials/))
+- **2026-07-22:** Eight townhomes in #Charlotte will be a proof point for strategic relationships to ([LinkedIn page](https://www.linkedin.com/company/plantdmaterials/))
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a public mention on 2026-11-27 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-27</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-27 (&quot;Kodama is proud to announce our oversubscribed $7M round! This funding expands our …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/kodama-systems/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://kodama.ai/" target="_blank" rel="noopener">kodama.ai <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/kodama-systems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,8 +60,8 @@ Kodama Systems is a Sonora, California-based forest management startup, operatin
 
 ### News that name the company
 
-- **2026-11-27:** Kodama Systems: Kodama is proud to announce our oversubscribed $7M round! This funding expands our ... ([source](https://www.linkedin.com/company/kodama-systems/#post-fabc6a721a76))
-- **2026-08-07:** Kodama Systems: Last week at Weyerhaeuser 's Investor Day, SVP of Timberlands Travis Keatley spoke ... ([source](https://www.linkedin.com/company/kodama-systems/#post-67732b839070))
+- **2026-11-27:** Kodama is proud to announce our oversubscribed $7M round! This funding expands our ... ([LinkedIn page](https://www.linkedin.com/company/kodama-systems/))
+- **2026-08-07:** Last week at Weyerhaeuser 's Investor Day, SVP of Timberlands Travis Keatley spoke a ([LinkedIn page](https://www.linkedin.com/company/kodama-systems/))
 
 </div>
 </div>

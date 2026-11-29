@@ -2,12 +2,12 @@
 title: "DeCarbo Cleantech"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes agricultural residues into biochar for durable carbon removal at a planned integrated biochar park (50 TPD processing unit, scalable to 600 TPD)."
+description: "Develops a biochar carbon removal project in India based on agricultural residues, with feedstock mapping and site planning underway."
 url: "/directory/decarbo-cleantech/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "DeCarbo Cleantech: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://decarbo.in/"
 company_country: "India"
 aliases: ["/directory/decarbo-cleantech-private-limited/"]
@@ -31,7 +31,7 @@ aliases: ["/directory/decarbo-cleantech-private-limited/"]
 
 ## About
 
-DeCarbo Cleantech Private Limited is an Indian startup that turns agricultural waste into biochar for carbon removal and soil use. It is developing what it calls India's first integrated biochar park on a 27-acre site and is raising a seed round of about €500k.
+DeCarbo Cleantech is an Indian company developing a biochar carbon removal project that turns agricultural residues sourced from farmers into biochar for farmland, with digital MRV to trace each batch for crediting. Feedstock mapping, site identification and deployment planning are underway, and production line suppliers and digital MRV technology partners are shortlisted. The company is in discussions with carbon registries and credit buyers about project validation and offtake. It does not yet run a processing plant or hold issued credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/decarbo-cleantech.png" alt="Homepage of DeCarbo Cleantech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

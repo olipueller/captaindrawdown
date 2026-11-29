@@ -2,7 +2,7 @@
 title: "Italian Carbon Removal Network"
 layout: "single"
 type: "directory"
-description: "National industry network/association coordinating Italian CDR stakeholders (startups, researchers, policymakers, investors) — not a technology developer or removal supplier itself."
+description: "National industry network/association coordinating Italian CDR stakeholders (startups, researchers, policymakers, investors), not a technology developer or removal supplier itself."
 url: "/directory/italian-carbon-removal-network/"
 pathway: "CDR in general"
 liveliness: "Active"
@@ -14,7 +14,7 @@ company_country: "Italy"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-07</span> <span class="why">Rests on a public mention on 2026-11-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-07</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-07 (&quot;✈️ E se, per l’aviazione, stoccare la CO2 catturata dall’aria costasse molto meno che …&quot;).</span> <a href="https://www.linkedin.com/company/rirc/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.rirc.it" target="_blank" rel="noopener">rirc.it <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/rirc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Italy"
 
 ## About
 
-The Italian Carbon Removal Network (Rete Italiana Rimozione Carbonio, RIRC) is Italy's first dedicated national carbon removal industry network, launched on 14 April 2026 in Padova during Padova Climate Action Week in collaboration with the Negative Emissions Platform (NEP). It serves as a coordinating industry body connecting supply and demand players in the Italian CDR sector, promoting governance and aligning efforts with EU carbon removal policy — analogous to France's AFEN, Germany's DVNE, and the Nordic NCRA.
+The Italian Carbon Removal Network (Rete Italiana Rimozione Carbonio, RIRC) is Italy's first dedicated national carbon removal industry network, launched on 14 April 2026 in Padova during Padova Climate Action Week in collaboration with the Negative Emissions Platform (NEP). It serves as a coordinating industry body connecting supply and demand players in the Italian CDR sector, promoting governance and aligning efforts with EU carbon removal policy, analogous to France's AFEN, Germany's DVNE, and the Nordic NCRA.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/italian-carbon-removal-network.png" alt="Homepage of Italian Carbon Removal Network" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,9 +58,8 @@ The Italian Carbon Removal Network (Rete Italiana Rimozione Carbonio, RIRC) is I
 
 ### News that name the company
 
-- **2026-11-07:** Italian Carbon Removal Network: E se, per l’aviazione, stoccare la CO2 catturata dall’aria ... ([source](https://www.linkedin.com/company/rirc/#post-40dfe0cc18e4))
-- **2026-10-06:** Italian Carbon Removal Network: E se la rimozione di CO2 non fosse un'attività a sé, ma un ... ([source](https://www.linkedin.com/company/rirc/#post-6229d7595317))
-- **2026-09-04:** Italian Carbon Removal Network: La rimozione del carbonio entra nell'EU ETS: la proposta ora è ... ([source](https://www.linkedin.com/company/rirc/#post-f0f21bfdeccd))
+- **2026-11-07:** E se, per l’aviazione, stoccare la CO2 catturata dall’aria ... ([LinkedIn page](https://www.linkedin.com/company/rirc/))
+- **2026-10-06:** E se la rimozione di CO2 non fosse un'attività a sé, ma un passagg ([LinkedIn page](https://www.linkedin.com/company/rirc/))
 - **2026-05-15:** The Italian Carbon Removal Network is live ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
 
 </div>

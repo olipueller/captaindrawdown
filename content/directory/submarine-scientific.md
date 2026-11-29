@@ -14,7 +14,7 @@ company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-09</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-10-09 (&quot;Today, Submarine Scientific and Carbon to Sea are launching the OAE Data Commons, a …&quot;).</span> <a href="https://www.linkedin.com/company/carbontosea/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.submarine.earth" target="_blank" rel="noopener">submarine.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/submarinescientific/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,9 +56,9 @@ Submarine Scientific (now branded as "Submarine") is a marine consulting firm pr
 
 ### News that name the company
 
-- **2026-11-16:** Submarine Scientific: We’re excited to announce the launch of the OAE Data Commons, developed by ... ([source](https://www.linkedin.com/company/submarinescientific/#post-a8135d664b19))
-- **2026-10-09:** Carbon to Sea Initiative: Today, Submarine Scientific and Carbon to Sea are launching the OAE Data ... ([source](https://www.linkedin.com/company/carbontosea/#post-574bea020646))
-- **2026-09-07:** Submarine Scientific: Ocean alkalinity enhancement could become a large-scale carbon removal ... ([source](https://www.linkedin.com/company/submarinemrv/#post-025268f38004))
+- **2026-10-15:** We’re excited to announce the launch of the OAE Data Commons, developed by Sub ([LinkedIn page](https://www.linkedin.com/company/submarinescientific/))
+- **2026-10-09:** Today, Submarine Scientific and Carbon to Sea are launching the OAE Data C (found in the feed of Carbon to Sea Initiative) ([LinkedIn page](https://www.linkedin.com/company/carbontosea/))
+- **2026-09-07:** Ocean alkalinity enhancement could become a large-scale carbon removal pathway ([LinkedIn page](https://www.linkedin.com/company/submarinemrv/))
 
 </div>
 </div>

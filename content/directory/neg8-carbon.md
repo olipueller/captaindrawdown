@@ -14,7 +14,7 @@ company_country: "Ireland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a public mention on 2026-11-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-12</span> <span class="why">Rests on a public mention on 2026-10-12 (&quot;NEG8 Carbon Earns International Recognition For Direct Air Capture Tech&quot;).</span> <a href="https://carbonherald.com/neg8-carbon-earns-international-recognition-for-direct-air-capture-tech/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=neg8-carbon-earns-international-recognition-for-direct-air-capture-tech" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://neg8carbon.com/" target="_blank" rel="noopener">neg8carbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/neg8carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,13 +57,13 @@ NEG8 Carbon is a Waterford, Ireland-based Direct Air Capture company (originally
 
 ### News that name the company
 
-- **2026-11-03:** NEG8 Carbon Selected for Net Zero Innovation Hub for Data Centres Accelerator Programme ([source](https://neg8carbon.com/data-centre-innovation-nzih))
 - **2026-11-03:** NEG8 Carbon Wins WCCUS Breakthrough Technology Award for Electrostatic Direct Air Capture ([source](https://neg8carbon.com/wccus-breakthrough-technology-award-for-electrostatic-direct-air-capture))
+- **2026-11-03:** NEG8 Carbon Selected for Net Zero Innovation Hub for Data Centres Accelerator Programme ([source](https://neg8carbon.com/data-centre-innovation-nzih))
 - **2026-10-12:** NEG8 Carbon Earns International Recognition For Direct Air Capture Tech ([source](https://carbonherald.com/neg8-carbon-earns-international-recognition-for-direct-air-capture-tech/))
 - **2026-10-01:** The NZIH Programme Welcomes NEG8 Carbon As A New Member, Linking DAC With Data Centers ([source](https://carbonherald.com/the-nzih-programme-welcomes-neg8-carbon-as-a-new-member-linking-dac-with-data-centers/))
-- **2026-08-28:** NEG8 Carbon: Amines are good at capturing carbon in Direct Air Capture (DAC) systems but they ... ([source](https://www.linkedin.com/company/trinity-green-energies/#post-ca4de809ae9e))
+- **2026-08-28:** Amines are good at capturing carbon in Direct Air Capture (DAC) systems but they can ([LinkedIn page](https://www.linkedin.com/company/trinity-green-energies/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-07:</strong> NEG8 Carbon: Today marks a major step forward for permanent carbon removal in Europe. The ... (<a href="https://www.linkedin.com/company/trinity-green-energies/#post-ce19db2ff5fc" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-24:</strong> What the EU ETS Proposal Means for Direct Air Capture - NEG8 Carbon (<a href="https://neg8carbon.com/what-the-eu-ets-proposal-means-for-direct-air-capture/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-31:</strong> Today marks a major step forward for permanent carbon removal in Europe. The European (<a href="https://www.linkedin.com/company/trinity-green-energies/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-24:</strong> What the EU ETS Proposal Means for Direct Air Capture - NEG8 Carbon (<a href="https://neg8carbon.com/what-the-eu-ets-proposal-means-for-direct-air-capture/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

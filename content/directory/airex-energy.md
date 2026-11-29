@@ -14,7 +14,7 @@ company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://airex-energy.com/" target="_blank" rel="noopener">airex-energy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airex-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,7 +59,7 @@ Airex Energy is a Québec-based biochar technology company that licenses and ope
 
 ### News that name the company
 
-- **2026-09-19:** Airex Energy: We are proud to see our portfolio company, Airex Energy , alongside Arbec Forest ... ([source](https://www.linkedin.com/company/airex-energy/#post-389c81698361))
+- **2026-09-19:** We are proud to see our portfolio company, Airex Energy , alongside Arbec Forest Produ ([LinkedIn page](https://www.linkedin.com/company/airex-energy/))
 
 </div>
 </div>

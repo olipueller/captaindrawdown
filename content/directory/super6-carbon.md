@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-03</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-03 (&quot;https://lnkd.in/gV-ryxDh ADM Teams Up with Super6 Carbon To Monetise Carbon Removal At …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/super6-carbon-inc/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.super6carbon.com/" target="_blank" rel="noopener">super6carbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/super6-carbon-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Super6 Carbon is a U.S. engineered-CDR project developer that aggregates concent
 
 ### News that name the company
 
-- **2026-09-01:** Super6 Carbon: Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to ... ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-0d3ba0d48e01))
-- **2026-08-03:** Super6 Carbon: https://lnkd.in/gV-ryxDh ADM Teams Up with Super6 Carbon To Monetise Carbon Removal ... ([source](https://www.linkedin.com/company/super6-carbon-inc/#post-29d2fed8ccd4))
+- **2026-08-03:** https://lnkd.in/gV-ryxDh ADM Teams Up with Super6 Carbon To Monetise Carbon Removal A ([LinkedIn page](https://www.linkedin.com/company/super6-carbon-inc/))
+- **2026-07-26:** Excited to share some big news: Super6 Carbon, Inc. and ADM have signed an MOU to pro ([LinkedIn page](https://www.linkedin.com/company/super6-carbon-inc/))
 
 </div>
 </div>

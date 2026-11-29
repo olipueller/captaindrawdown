@@ -2,21 +2,21 @@
 title: "Nova Pangaea Technologies"
 layout: "single"
 type: "directory"
-description: "REFNOVA® steam-assisted rapid pyrolysis process converts woody and agricultural biomass residues into 2G bioethanol (for Sustainable Aviation Fuel via alcohol-to-jet) plus biochar as a carbon-negative co-product."
+description: "Turns woody and agricultural residues into second-generation ethanol for aviation fuel, with biochar as a co-product, using its REFNOVA pyrolysis process."
 url: "/directory/nova-pangaea-technologies/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Nova Pangaea Technologies: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.novapangaea.com/"
 company_linkedin: "https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/"
 company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar co-product of the REFNOVA process counts as carbon removal; the 2G ethanol for sustainable aviation fuel and renewable diesel is burned again and does not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar co-product of the REFNOVA process counts as durable carbon removal. The ethanol, sustainable aviation fuel and renewable diesel are burned again and do not count.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-28</span> <span class="why">Rests on a public mention on 2026-08-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.novapangaea.com/" target="_blank" rel="noopener">novapangaea.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Nova Pangaea Technologies is a UK cleantech company headquartered in Wilton International, Redcar/Teesside that licenses its patented REFNOVA® biomass conversion technology, primarily positioning itself as a sustainable aviation fuel (SAF) specialist. Biochar (NOVACHAR) is a co-product of its process that provides carbon sequestration, but the company's main business is supplying 2G bioethanol for SAF production through partnerships such as Project Speedbird with British Airways and LanzaJet.
+Nova Pangaea Technologies, headquartered in Teesside in the UK, has developed REFNOVA, a patented process that uses steam-assisted rapid pyrolysis to turn woody and agricultural residues such as sawdust, bagasse and corn fibre into fermentable sugars and biochar. The sugars are fermented into second-generation ethanol for sustainable aviation fuel via the alcohol-to-jet route. The biochar can be used for soil improvement, as a peat replacement and as a filler in cement and asphalt. The company is a partner in Project Speedbird with British Airways and LanzaJet, is developing a first-of-a-kind plant in the UK, and in October 2026 signed a memorandum of understanding with NorSAF for a waste biomass-to-SAF supply chain in Latvia.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nova-pangaea-technologies.png" alt="Homepage of Nova Pangaea Technologies" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -49,6 +49,7 @@ Nova Pangaea Technologies is a UK cleantech company headquartered in Wilton Inte
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.novapangaea.com/technology/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://www.novapangaea.com/nova-pangaea-technologies-appoints-new-ceo-to-lead-global-growth/))
@@ -60,7 +61,7 @@ Nova Pangaea Technologies is a UK cleantech company headquartered in Wilton Inte
 
 ### News that name the company
 
-- **2026-08-28:** Nova Pangaea Technologies: Nova Pangaea Technologies continues to make significant progress ... ([source](https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/#post-55ea1f06a392))
+- **2026-08-28:** Nova Pangaea Technologies continues to make significant progress towards ([LinkedIn page](https://www.linkedin.com/company/nova-pangaea-technologies-uk-limited/))
 
 </div>
 </div>

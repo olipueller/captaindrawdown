@@ -2,16 +2,18 @@
 title: "Carbonloop"
 layout: "single"
 type: "directory"
-description: "Builds and runs on-site biomass pyrolysis/gasification units (Haffner Energy HYNOCA equipment) for industrial clients, producing renewable gas or hydrogen alongside biochar that is certified as a carbon sink."
+description: "Turns local biomass into renewable heat, power or hydrogen at industrial sites and stores the biochar co-product as a carbon sink."
 url: "/directory/carbonloop/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Carbonloop: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonloop.energy"
 company_country: "France"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the stored biochar counts as durable carbon removal. The heat, power and hydrogen sold to clients are energy products, not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonloop.energy" target="_blank" rel="noopener">carbonloop.energy <span aria-hidden="true">↗</span></a></p>
@@ -21,13 +23,13 @@ company_country: "France"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>France</td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar as a co-product.</strong> Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</p></details>
 
 ## About
 
-Carbonloop is a Paris-based startup launched in 2021 by the investment firm Kouros. It sells industrial clients a decarbonization service: local biomass is turned on site into renewable heat, power or hydrogen, and the biochar co-product is stored as a carbon sink. In 2023 it ordered HYNOCA equipment from Haffner Energy for its first two hydrogen and biochar sites, with the hydrogen to be sold through Hyliko, Kouros's sister company.
+Carbonloop is a Paris-based company launched in 2021 by the investment firm Kouros. It sells industrial clients a decarbonization service in which local biomass is turned on site into renewable heat, power or hydrogen. The biochar left from the process is stored as a carbon sink.
 
 
 

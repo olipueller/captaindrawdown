@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-07-31 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.karbonetiq.com/" target="_blank" rel="noopener">karbonetiq.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/karbonetiq-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -65,7 +65,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-01:** Karbonetiq: At Karbonetiq, we accelerate natural mineralization to deliver carbon removal that ... ([source](https://www.linkedin.com/company/karbonetiq-inc/#post-30b19228b44a))
+- **2026-07-26:** At Karbonetiq, we accelerate natural mineralization to deliver carbon removal that lasts ([LinkedIn page](https://www.linkedin.com/company/karbonetiq-inc/))
 
 </div>
 </div>

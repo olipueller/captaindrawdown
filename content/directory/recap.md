@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-15</span> <span class="why">Rests on a post dated 2026-07-15 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.recapcarbon.com/" target="_blank" rel="noopener">recapcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/recap-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,10 +58,7 @@ reCap Carbon Inc. is a US-based climate-tech company that converts municipal yar
 
 ### News that name the company
 
-- **2026-11-20:** Recap: Today was the final decommission of our 2nd Generation yardwaste-to-biochar pyrolysis pilot ... ([source](https://www.linkedin.com/company/recap-carbon/#post-d41e080a66f3))
-- **2026-10-06:** Let that sink in: the Carbon Gap CDR recap / Carbon Gap ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7512870406601457664/))
-- **2026-07-04:** Svante – Weekly Recap - TipRanks.com ([source](https://www.tipranks.com/news/private-companies/svante-weekly-recap-3))
-- **2026-06-24:** CRRA recap / Carbon Gap ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7475122909817217024/))
+- **2026-10-19:** Today was the final decommission of our 2nd Generation yardwaste-to-biochar pyrolysis pilot ... ([LinkedIn page](https://www.linkedin.com/company/recap-carbon/))
 
 </div>
 </div>

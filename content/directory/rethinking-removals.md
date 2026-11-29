@@ -7,7 +7,7 @@ url: "/directory/rethinking-removals/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Rethinking Removals: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://rethinkingremovals.org/"
 company_linkedin: "https://www.linkedin.com/company/rethinking-removals/"
 company_country: "United Kingdom"
@@ -15,7 +15,7 @@ aliases: ["/directory/rethinking-removal/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-28</span> <span class="why">Rests on a public mention on 2026-10-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-15</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-15 (&quot;When it comes to climate action it pays to use portfolios. A new paper in Nature Climate …&quot;).</span> <a href="https://www.linkedin.com/company/rethinking-removals/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://rethinkingremovals.org/" target="_blank" rel="noopener">rethinkingremovals.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/rethinking-removals/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -63,8 +63,9 @@ Rethinking Removals is a UK-based collaborative non-profit organisation focused 
 
 ### News that name the company
 
-- **2026-10-28:** Rethinking Removal: Where next for the ISO net zero standard? The draft ISO 14060 standard failed ... ([source](https://www.linkedin.com/company/rethinking-removals/#post-e0e361605761))
-- **2026-07-25:** Rethinking Removal: What a week for net zero standards. They’re like buses. You wait for years ... ([source](https://www.linkedin.com/company/rethinking-removals/#post-8522c1eb1298))
+- **2026-11-29:** When it comes to climate action it pays to use portfolios. A new paper in ... ([LinkedIn page](https://www.linkedin.com/company/rethinking-removals/))
+- **2026-10-28:** Where next for the ISO net zero standard? The draft ISO 14060 standard failed i ([LinkedIn page](https://www.linkedin.com/company/rethinking-removals/))
+- **2026-07-25:** What a week for net zero standards. They’re like buses. You wait for years and ([LinkedIn page](https://www.linkedin.com/company/rethinking-removals/))
 
 </div>
 </div>

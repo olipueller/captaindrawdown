@@ -14,7 +14,7 @@ company_country: "Israel"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-30</span> <span class="why">Rests on a public mention on 2026-10-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-01</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-01 (&quot;Our technology has been peer-reviewed in Nature Energy, published yesterday with the …&quot;).</span> <a href="https://www.linkedin.com/company/repair-carbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.repair-carbon.com/" target="_blank" rel="noopener">repair-carbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/repair-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,13 +56,13 @@ Founded in 2020, RepAir Carbon develops an ultra-efficient electrochemical syste
 
 ### News that name the company
 
-- **2026-10-30:** Earth Repair Global: A year ago, we commissioned Alithic's demonstration facility in Madison ... ([source](https://www.linkedin.com/company/earth-repair/#post-e14b14926baa))
-- **2026-10-01:** RepAir: Our technology has been peer-reviewed in Nature Energy, published yesterday with the ... ([source](https://www.linkedin.com/company/repair-carbon/#post-4a25ca326399))
-- **2026-09-24:** Good news in terms of the scale-up of Direct Air Capture deployment: RepAir Carbon published ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mwbhboxtyc2v))
+- **2026-10-30:** A year ago, we commissioned Alithic's demonstration facility in Madison, Wiscon (found in the feed of Earth Repair Global) ([LinkedIn page](https://www.linkedin.com/company/earth-repair/))
+- **2026-10-01:** Our technology has been peer-reviewed in Nature Energy, published yesterday with the ... ([LinkedIn page](https://www.linkedin.com/company/repair-carbon/))
 - **2026-09-24:** New Paper Shows RepAir’s Battery Design Could Enable Electrochemical DAC Below US$100 ... ([source](https://carbonherald.com/new-paper-shows-repairs-battery-design-could-enable-electrochemical-dac-below-us100-tco2/))
-- **2026-09-14:** Earth Repair Global: Our one-year-old eats mineral waste, stores CO2, and has a nameplate ... ([source](https://www.linkedin.com/company/earth-repair/#post-fa14aaf407b9))
+- **2026-09-24:** Good news in terms of the scale-up of Direct Air Capture deployment: RepAir Carbon published ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mwbhboxtyc2v))
+- **2026-08-08:** Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity o (found in the feed of Earth Repair Global) ([LinkedIn page](https://www.linkedin.com/company/earth-repair/))
 
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-07-22:</strong> RepAir: We're taking the heat out of carbon capture. Our Managing Director, Europe Jean-Philippe ... (<a href="https://www.linkedin.com/company/repair-carbon/#post-7f8934e54093" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-20:</strong> Massachusetts bill would end a costly gas pipeline repair program (<a href="https://www.canarymedia.com/articles/utilities/massachusetts-gas-pipeline-repair-program" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-08:</strong> Federal Register :: Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission ... (<a href="https://www.federalregister.gov/documents/2026/07/08/2026-13805/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-08:</strong> War Harms the Environment. Can a Peace Treaty Repair the Damage? (<a href="https://insideclimatenews.org/news/04052026/kurdish-fighters-turkey-peace-talks-environmental-impact/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-07-22:</strong> We're taking the heat out of carbon capture. Our Managing Director, Europe Jean-Philippe ... (<a href="https://www.linkedin.com/company/repair-carbon/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-20:</strong> Massachusetts bill would end a costly gas pipeline repair program (<a href="https://www.canarymedia.com/articles/utilities/massachusetts-gas-pipeline-repair-program" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-08:</strong> Federal Register :: Pipeline Safety: Repair Criteria for Hazardous Liquid and Gas Transmission ... (<a href="https://www.federalregister.gov/documents/2026/07/08/2026-13805/pipeline-safety-repair-criteria-for-hazardous-liquid-and-gas-transmission-pipelines" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-08:</strong> War Harms the Environment. Can a Peace Treaty Repair the Damage? (<a href="https://insideclimatenews.org/news/04052026/kurdish-fighters-turkey-peace-talks-environmental-impact/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

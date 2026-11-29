@@ -2,19 +2,19 @@
 title: "Carbon Neutral Initiative"
 layout: "single"
 type: "directory"
-description: "Applies crushed silicate minerals (olivine) to green roofs and garden soils to permanently remove atmospheric CO2 via enhanced rock weathering."
+description: "Dutch company that removes CO2 with crushed silicate rock in green roof substrates and garden soils, with weathering pilots in Spain and Suriname."
 url: "/directory/carbon-neutral-initiative/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Carbon Neutral Initiative: enhanced weathering company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbon-neutral-initiative.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-neutral-initiative/"
 company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a public mention on 2026-11-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-06</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-06 (&quot;Our new paper, led by Spyros Foteinis and Heriot-Watt University , explores Spain’s …&quot;).</span> <a href="https://www.linkedin.com/company/carbon-neutral-initiative/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbon-neutral-initiative.com/" target="_blank" rel="noopener">carbon-neutral-initiative.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-neutral-initiative/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Netherlands"
 
 ## About
 
-Carbon Neutral Initiative (CNI) is a Dutch company founded by Robert van der Luijt and Peter-Paul Laarhuis focused on permanently removing CO2 from the atmosphere. The company specializes in enhanced weathering applied to green roofs and garden soil, and is setting up a 9-hectare Enhanced Weathering project in Georgetown, Guyana with the aim to remove 1,200 tons of CO2.
+Carbon Neutral Initiative is a Dutch company that removes CO2 by enhanced rock weathering, spreading crushed silicate rock on land so that it binds CO2 as bicarbonate. Its main product is a carbon green roof whose substrate is enriched with rock and micro-organisms, developed with the scientific partner TNO and applied under the SNK methodology of the Dutch national carbon market foundation. One such roof is installed on the Valentijnschool together with NatureGreen. The company also offers a CO2-binding garden soil and a soil improver, and runs enhanced weathering pilots in Spain and Suriname.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-neutral-initiative.png" alt="Homepage of Carbon Neutral Initiative" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,11 +57,11 @@ Carbon Neutral Initiative (CNI) is a Dutch company founded by Robert van der Lui
 
 ### News that name the company
 
-- **2026-11-13:** Carbon Neutral Initiative: Our new paper, led by Spyros Foteinis and Heriot-Watt University ... ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-c7304a5b5cff))
-- **2026-09-06:** Carbon Neutral Initiative: NEW PAPER - Assessing urban green roofs for CO2 removal via enhanced ... ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-59751e1b90c3))
-- **2026-09-06:** Carbon Neutral Initiative: CNI was glad to contribute to this study by Liam Bullock and colleagues ... ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-7650e0654274))
-- **2026-08-01:** Carbon Neutral Initiative: Nieuw methodologiedocument gepubliceerd Stichting Nationale ... ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-b3ffcd31b011))
-- **2026-07-25:** Carbon Neutral Initiative: New methodology published: Carbon sequestration via enhanced rock ... ([source](https://www.linkedin.com/company/carbon-neutral-initiative/#post-4c2d5676043b))
+- **2026-09-06:** Our new paper, led by Spyros Foteinis and Heriot-Watt University , explor ([LinkedIn page](https://www.linkedin.com/company/carbon-neutral-initiative/))
+- **2026-08-01:** Nieuw methodologiedocument gepubliceerd Stichting Nationale Koolstofmar ([LinkedIn page](https://www.linkedin.com/company/carbon-neutral-initiative/))
+- **2026-07-25:** CNI was glad to contribute to this study by Liam Bullock and colleagues f ([LinkedIn page](https://www.linkedin.com/company/carbon-neutral-initiative/))
+- **2026-07-25:** NEW PAPER - Assessing urban green roofs for CO2 removal via enhanced rock ([LinkedIn page](https://www.linkedin.com/company/carbon-neutral-initiative/))
+- **2026-07-25:** New methodology published: Carbon sequestration via enhanced rock weath ([LinkedIn page](https://www.linkedin.com/company/carbon-neutral-initiative/))
 
 </div>
 </div>

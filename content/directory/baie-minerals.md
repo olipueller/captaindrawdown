@@ -5,16 +5,16 @@ type: "directory"
 description: "Ex-situ carbon mineralization via processing (heating, acid leaching, surface-area enhancement) of asbestos/ultramafic mine tailings to accelerate CO2 uptake into stable Mg-carbonates while also recovering critical minerals."
 url: "/directory/baie-minerals/"
 pathway: "Mineralization"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "BAIE Minerals: mineralization company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.baieminerals.com/"
 company_linkedin: "https://www.linkedin.com/company/baie-minerals-inc/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.baieminerals.com/" target="_blank" rel="noopener">baieminerals.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/baie-minerals-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ BAIE Minerals is a Canadian startup based in Baie Verte, Newfoundland (with a Ca
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://www.baieminerals.com/))
 - **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.baieminerals.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -56,7 +57,7 @@ BAIE Minerals is a Canadian startup based in Baie Verte, Newfoundland (with a Ca
 
 ### News that name the company
 
-- **2026-11-26:** BAIE Minerals: We are pleased to announce that Baie Minerals Inc/BAIE Technologies Inc. , operating ... ([source](https://www.linkedin.com/company/baie-minerals-inc/#post-094a31da4ed0))
+- **2026-11-26:** We are pleased to announce that Baie Minerals Inc/BAIE Technologies Inc. , operating ... ([LinkedIn page](https://www.linkedin.com/company/baie-minerals-inc/))
 
 </div>
 </div>

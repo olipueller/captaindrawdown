@@ -7,14 +7,14 @@ url: "/directory/trusted-carbon/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Trusted Carbon: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://trustedcarbon.org/"
 company_linkedin: "https://www.linkedin.com/company/trusted-carbon/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar credits on this registry count as durable carbon removal. Hemp cultivation, afforestation and reforestation store carbon in plants and soils that can release it again within decades, and the website does not state what share of its credits comes from biochar.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only credits from biochar projects on this registry count as durable carbon removal. Credits from hemp cultivation, afforestation and reforestation do not, because that carbon sits in plants and soils that can release it again.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://trustedcarbon.org/" target="_blank" rel="noopener">trustedcarbon.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/trusted-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -35,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-Trusted Carbon runs a carbon registry under its own Trusted Carbon Standard and sells nature-based carbon credits to businesses. The methods it supports include industrial hemp cultivation, afforestation, reforestation and biochar. It calls itself publicly traded, uses blockchain records to trace each credit from origin through verification to retirement, and says each credit stands for one tonne of carbon dioxide removed from the atmosphere. It says it reviews methodologies against the standards of the Integrity Council for the Voluntary Carbon Market.
+Trusted Carbon is a publicly traded registry that issues carbon credits under its own Trusted Carbon Standard and sells nature-based credits to businesses. The methods it accepts are industrial hemp cultivation, afforestation, reforestation and biochar, each reviewed against the criteria of the Integrity Council for the Voluntary Carbon Market. It records each credit on a blockchain from origin through verification to retirement. Its public registry lists no projects, issued credits or retirements yet.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/trusted-carbon.png" alt="Homepage of Trusted Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,19 +2,21 @@
 title: "Tamu group"
 layout: "single"
 type: "directory"
-description: "Holding company with subsidiaries producing biochar from sugarcane bagasse (Tera) and doing basalt-based enhanced rock weathering on Kenyan farmland (Flux), plus biomass fuel (Tamuwa) and a carbon credit trading platform (CYNK)."
+description: "Kenyan holding company whose subsidiaries make bagasse biochar, spread rock on farmland, make fuel briquettes and run a carbon credit platform."
 url: "/directory/tamu-group/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Tamu group: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.tamu-group.com"
 company_linkedin: "https://www.linkedin.com/company/tamugroup/"
 company_country: "Kenya"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a public mention on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar of Tera and the rock weathering of Flux count as durable carbon removal. The Tamuwa fuel briquettes are burned and release their carbon again, and the CYNK trading platform removes no carbon.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-28 (&quot;🪨One application of rock powder, and three harvests later, maize yields are still higher. …&quot;).</span> <a href="https://www.linkedin.com/company/tamugroup/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.tamu-group.com" target="_blank" rel="noopener">tamu-group.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tamugroup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -25,7 +27,7 @@ company_country: "Kenya"
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/tera/">Tera</a>, <a href="/directory/flux/">Flux</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -34,7 +36,7 @@ company_country: "Kenya"
 
 ## About
 
-Tamu Group is a Kenya-based (Singapore-incorporated) holding company that builds and scales environmental subsidiaries including Tamuwa (renewable biomass briquettes from sugarcane bagasse), Tera (biochar from bagasse pyrolysis), Flux (enhanced rock weathering on Kenyan farmland), and CYNK (a tokenized carbon credit trading platform). Through Tera and Flux it is a direct CDR supplier, while Tamuwa and CYNK handle biomass fuels and market infrastructure. The group is actively operating with recent (Nov 2025) coverage of Tera's biochar pilot in Western Kenya.
+Tamu Group is a holding company based in Kenya and incorporated in Singapore that builds and runs environmental businesses. Its subsidiary Tera makes biochar by pyrolysis of sugarcane bagasse and runs a biochar pilot in Western Kenya. Its subsidiary Flux spreads crushed rock on Kenyan farmland for enhanced weathering. The group also makes fuel briquettes from bagasse through Tamuwa and runs CYNK, a trading platform for tokenized carbon credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/tamu-group.png" alt="Homepage of Tamu group" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,8 +62,8 @@ Tamu Group is a Kenya-based (Singapore-incorporated) holding company that builds
 
 ### News that name the company
 
-- **2026-11-28:** Tamu group: One application of rock powder, and three harvests later, maize yields are still ... ([source](https://www.linkedin.com/company/tamugroup/#post-f35d6e8a49f3))
-- **2026-08-15:** Tamu group: Happy news from our alumni community! During London Climate Action Week, four remove ... ([source](https://www.linkedin.com/company/tamugroup/#post-a0bd3a473e47))
+- **2026-11-28:** One application of rock powder, and three harvests later, maize yields are still ... ([LinkedIn page](https://www.linkedin.com/company/tamugroup/))
+- **2026-08-15:** Happy news from our alumni community! During London Climate Action Week, four remove a ([LinkedIn page](https://www.linkedin.com/company/tamugroup/))
 
 </div>
 </div>

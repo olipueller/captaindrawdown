@@ -14,7 +14,7 @@ company_country: "Namibia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-31</span> <span class="why">Rests on a public mention on 2026-08-31 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-12</span> <span class="why">Rests on news about the company of 2025-12-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carboncapital.com.na/" target="_blank" rel="noopener">carboncapital.com.na <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carboncapitalnamibia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Carbon Capital is a Namibian bioeconomy company established in 2020 by Cirrus Ca
 
 ### News that name the company
 
-- **2026-08-31:** Carbon Capital: Credit where credit’s due (literally). Farm Gai Kaisa 159 is now A-rated by Sylvera ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-5bd751b5f8bf))
-- **2026-08-16:** Carbon Capital: We’re excited to share that Farm Gai Kaisa 159 in Namibia has earned an A rating ... ([source](https://www.linkedin.com/company/carboncapitalnamibia/#post-8f2a1817afd8))
+- **2026-07-26:** Credit where credit’s due (literally). Farm Gai Kaisa 159 is now A-rated by Sylvera ([LinkedIn page](https://www.linkedin.com/company/carboncapitalnamibia/))
+- **2026-07-26:** We’re excited to share that Farm Gai Kaisa 159 in Namibia has earned an A rating fro ([LinkedIn page](https://www.linkedin.com/company/carboncapitalnamibia/))
 
 </div>
 </div>

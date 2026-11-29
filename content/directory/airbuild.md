@@ -2,25 +2,24 @@
 title: "Airbuild"
 layout: "single"
 type: "directory"
-description: "Uses microalgae in solar-powered pods to treat polluted water and capture CO2, then pyrolyzes algal biomass with local organic waste into biochar for permanent carbon storage."
+description: "Grows microalgae in sewage lagoons to clean the water, then pyrolyzes the algae into biochar fertilizer that stores carbon in soil."
 url: "/directory/airbuild/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Airbuild: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.airbuildinc.com/"
 company_linkedin: "https://www.linkedin.com/company/airbuild/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a public mention on 2026-11-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.airbuildinc.com/" target="_blank" rel="noopener">airbuildinc.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airbuild/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Airbuild is a US climate tech startup (San Diego / Troy, NY) developing self-powered BioPod systems that cultivate microalgae to bioremediate wastewater while sequestering atmospheric carbon, then converting the algal biomass into biochar. The company is advancing its first commercial deployment on a 37-acre site in Green River, Utah and is exploring additional pilots in San Juan County, Utah.
+Airbuild is a US company that grows microalgae in its Biopod raceways inside municipal sewage lagoons, where the algae take up nitrogen, phosphorus and carbon from the wastewater. The algal biomass is then pyrolyzed into biochar that is sold to farmers as a slow-release fertilizer, with carbon removal credits measured through Isometric MRV. A demonstration site at a sewer lagoon in Green River, Utah treats about 4.5 million gallons a year on half an acre, and the company reports 16,343 tons of carbon removal contracted, including a pre-purchase by Terraset.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/airbuild.png" alt="Homepage of Airbuild" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -48,6 +47,7 @@ Airbuild is a US climate tech startup (San Diego / Troy, NY) developing self-pow
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.airbuildinc.com/))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.airbuildinc.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -57,7 +57,7 @@ Airbuild is a US climate tech startup (San Diego / Troy, NY) developing self-pow
 
 ### News that name the company
 
-- **2026-11-03:** Airbuild: Airbuild Inc has secured a carbon removal pre-purchase with Terraset . Terraset is one ... ([source](https://www.linkedin.com/company/airbuild/#post-ef56a791cb74))
+- **2026-11-03:** Airbuild Inc has secured a carbon removal pre-purchase with Terraset . Terraset is one of ([LinkedIn page](https://www.linkedin.com/company/airbuild/))
 
 </div>
 </div>

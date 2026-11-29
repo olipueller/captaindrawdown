@@ -2,18 +2,20 @@
 title: "Gevo"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO2 from corn-ethanol fermentation at its Richardton, ND plant and injects it into an onsite Class VI well in the Broom Creek formation, issuing Puro.earth CORCs."
+description: "Makes ethanol and renewable fuels and captures fermentation CO2 at its Richardton, North Dakota plant for storage in an onsite Class VI well."
 url: "/directory/gevo/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Gevo: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://gevo.com"
 company_linkedin: "https://www.linkedin.com/company/gevo/"
 company_country: "United States"
 aliases: ["/directory/gevo-inc/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic fermentation CO2 captured at Gevo North Dakota and injected into the Broom Creek formation counts as durable removal. The ethanol, renewable natural gas, aviation fuel and chemicals it makes are burned or release their carbon again, and its regenerative agriculture and soil carbon work does not count as removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://gevo.com" target="_blank" rel="noopener">gevo.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gevo/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +36,7 @@ aliases: ["/directory/gevo-inc/"]
 
 ## About
 
-Gevo, Inc. (NASDAQ: GEVO) is a US renewable fuels and chemicals company headquartered in Englewood, Colorado, producing low-carbon ethanol, SAF, and renewable natural gas. Its Gevo North Dakota facility (acquired from Red Trail Energy in January 2025) couples ethanol production with carbon capture and sequestration in an onsite Class VI well, and had issued more than 500,000 Puro.earth-certified CORCs as of January 2026. CDR is one revenue stream alongside fuels and chemicals; the broader business would continue without it.
+Gevo, Inc. is a renewable fuels and chemicals company headquartered in Englewood, Colorado. It makes low-carbon ethanol and renewable natural gas from dairy manure, and works on turning ethanol into sustainable aviation fuel and chemicals. At its Gevo North Dakota ethanol plant in Richardton, acquired from Red Trail Energy in January 2025, it captures the biogenic CO2 from fermentation and injects it into an onsite Class VI well in the Broom Creek formation, with capture running since 2022. The well is permitted for 180,000 tonnes of CO2 a year, and the project's credits are certified by Puro.earth under its Geologically Stored Carbon methodology, with more than 378,000 credits generated.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/gevo.png" alt="Homepage of Gevo" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

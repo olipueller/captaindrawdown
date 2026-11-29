@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-11</span> <span class="why">Rests on a public mention on 2026-10-11 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10</span> <span class="why">Rests on a post dated 2026-10 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonlimit.com/" target="_blank" rel="noopener">carbonlimit.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonlimit/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,11 +59,11 @@ Carbon Limit is a Boca Raton, Florida climate tech company founded in 2020/2021 
 
 ### News that name the company
 
-- **2026-10-11:** Carbon Limit: CaptureCrete® goes commercial! At the conclusion of last month, Carbon Limit, in ... ([source](https://www.linkedin.com/company/carbonlimit/#post-b30d5ed57d98))
-- **2026-08-29:** Carbon Limit: Carbon Limit team members, alongside of our partners at Maschmeyer Concrete Company ... ([source](https://www.linkedin.com/company/carbonlimit/#post-e0d4f6499394))
-- **2026-07-31:** Carbon Limit: We’re proud to share that we are officially registered on the Verra Standards ([source](https://www.linkedin.com/company/carbonlimit/#post-6bf37ba2d5f2))
-- **2026-07-31:** Carbon Limit: CaptureCrete® moves from engineering to real-world action. We’ve officially ... ([source](https://www.linkedin.com/company/carbonlimit/#post-94fd1254a284))
-- **2026-07-24:** Carbon Limit: Following our successful pilot, Richmond American Homes has expanded its deployment ... ([source](https://www.linkedin.com/company/carbonlimit/#post-7fa3b69ea8df))
+- **2026-07-31:** CaptureCrete® moves from engineering to real-world action. We’ve officially commiss ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
+- **2026-07-31:** We’re proud to share that we are officially registered on the Verra Standards ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
+- **2026-07-24:** Following our successful pilot, Richmond American Homes has expanded its deployment of ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
+- **2026-07-24:** CaptureCrete® goes commercial! At the conclusion of last month, Carbon Limit, in part ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
+- **2026-07-24:** Carbon Limit team members, alongside of our partners at Maschmeyer Concrete Company of ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
 
 </div>
 </div>

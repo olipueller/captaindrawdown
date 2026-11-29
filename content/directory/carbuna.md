@@ -2,21 +2,21 @@
 title: "Carbuna"
 layout: "single"
 type: "directory"
-description: "Trades and refines third-party EBC-certified biochar into agricultural, urban-greening, and construction products and sells the associated biochar carbon removal credits via Carbonfuture."
+description: "Refines certified biochar into soil, feed, urban greening and building material products and sells the carbon sink value of the biochar."
 url: "/directory/carbuna/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Carbuna: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbuna.com/"
 company_linkedin: "https://www.linkedin.com/company/carbuna/"
 company_country: "Germany"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar that Carbuna sells for soil, urban greening and building materials is certified as a carbon sink under EBC C-Sink; its metallurgical biocoke is used as a reducing agent and fuel and does not count as removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar that Carbuna sells for soil, urban greening and building materials is certified as a carbon sink under EBC C-Sink. Its metallurgical biocoke is burned or used as a reducing agent, so that carbon is released again and does not count as removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-03</span> <span class="why">Rests on a registry entry of 2025-12-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-03</span> <span class="why">Rests on dated evidence of 2025-12-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbuna.com/" target="_blank" rel="noopener">carbuna.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbuna/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "Germany"
 
 ## About
 
-Carbuna AG is a Memmingen, Germany-based biochar processing and trading company that sources EBC-certified biochar from European pyrolysis operators, refines it (milling, pelletizing, blending) into products for agriculture, animal husbandry, urban greening, and building materials, and trades biochar carbon removal (BCR) credits via Carbonfuture. The company has been actively issuing biochar carbon-removal credits since 2020 and remains visibly active in 2024–2025 through trade shows, research co-authorship, and industry events.
+Carbuna AG is a biochar company in Memmingen, Germany, that refines certified biochar into fertilisers, soil conditioners, animal feed charcoal, urban tree and green-roof substrates, and an additive for concrete and other building materials. Its biochar is certified as a carbon sink under EBC C-Sink and has an Environmental Product Declaration, and the company sells the carbon sink value of its products. It also sells metallurgical biocoke as a reducing agent and fuel for foundries and furnaces. Its urban greening work includes the Jungfernheide field trial in Berlin, which the Berliner Regenwasseragentur awarded in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbuna.png" alt="Homepage of Carbuna" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,19 +2,21 @@
 title: "Carbonplace"
 layout: "single"
 type: "directory"
-description: "Bank-backed transaction network/marketplace that provides settlement, custody and multi-registry management for voluntary carbon credits, including CDR removal credits."
+description: "Bank-founded platform for trading, settling, holding and retiring voluntary carbon credits across 14 registries, including carbon removal credits."
 url: "/directory/carbonplace/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbonplace: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonplace.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonplace/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-08</span> <span class="why">Rests on a public mention on 2026-11-08 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the trading and settlement of durable removal credits, such as those issued by Puro, Isometric or Rainbow, counts as enabling carbon removal. Most credits on the platform come from avoidance and forestry projects, which do not count.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-08</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-08 (&quot;We just issued 3,249 Rainbow carbon removal credits for CO2 stored in 19 wooden pile …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/carbonplace/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbonplace.com/" target="_blank" rel="noopener">carbonplace.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonplace/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,6 +25,7 @@ company_country: "United Kingdom"
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/climate-impact-x/">Climate Impact X</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Marketplace and broker.</strong> Sells or brokers removal credits from several suppliers.</p></details>
@@ -32,7 +35,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbonplace is a London-based carbon credit transaction and management platform founded in 2020 and backed by nine major international banks including Standard Chartered, UBS, BBVA, BNP Paribas and CIBC. It provides a bank-grade settlement network and multi-registry dashboard that lets buyers and sellers trade, hold and retire carbon credits (including CDR removal credits) across 12+ registries such as Verra, Gold Standard, Puro.earth, Isometric and ICR.
+Carbonplace is a London-based platform for trading, holding and retiring voluntary carbon credits, founded in 2020 by nine international banks including Standard Chartered, UBS, BBVA, BNP Paribas and CIBC. One account connects users to 14 registries, among them Verra, Gold Standard, Puro, Isometric and Rainbow, with bank-style delivery-versus-payment settlement and consolidated retirement records. Partners include Calyx Global for credit ratings and Carbonaires, which joined in 2025 to offer carbon removal credits. In August 2026 Carbonplace and Climate Impact X announced a merger.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonplace.png" alt="Homepage of Carbonplace" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,10 +63,10 @@ Carbonplace is a London-based carbon credit transaction and management platform 
 
 ### News that name the company
 
-- **2026-11-08:** Carbonplace: We just issued 3,249 Rainbow carbon removal credits for CO2 stored in 19 wooden pile ... ([source](https://www.linkedin.com/company/carbonplace/#post-2f4b89f4097a))
-- **2026-09-06:** Global Woods International: Welcoming Global Woods to the Carbonplace platform We’re ... ([source](https://www.linkedin.com/company/global-woods-international-ag/#post-49c94da1b037))
-- **2026-08-27:** Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon ... ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
-- **2026-08-27:** Carbonplace: We announced a significant milestone today. Climate Impact X and Carbonplace ... ([source](https://www.linkedin.com/company/carbonplace/#post-ed1b00fcd4ff))
+- **2026-11-08:** We just issued 3,249 Rainbow carbon removal credits for CO2 stored in 19 wooden pile ... ([LinkedIn page](https://www.linkedin.com/company/carbonplace/))
+- **2026-09-06:** Welcoming Global Woods to the Carbonplace platform We’re pleased (found in the feed of Global Woods International) ([LinkedIn page](https://www.linkedin.com/company/global-woods-international-ag/))
+- **2026-08-27:** We announced a significant milestone today. Climate Impact X and Carbonplace announce ([LinkedIn page](https://www.linkedin.com/company/carbonplace/))
+- **2026-08-27:** Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
 
 </div>
 </div>

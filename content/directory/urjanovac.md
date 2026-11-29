@@ -16,7 +16,7 @@ company_country: "India"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture of CO2 from ambient air that is turned into stable mineral carbonates counts as removal; capture of fossil CO2 from flue gas, and conversion of CO2 into carbon monoxide for industrial reuse, does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-09</span> <span class="why">Rests on a public mention on 2026-10-09 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-01-23</span> <span class="why">Rests on a dated post on its website of 2026-01-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.urjanovac.com/" target="_blank" rel="noopener">urjanovac.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/urjanovac-pvt-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,7 +60,7 @@ UrjanovaC is a Mumbai-based climate-tech startup founded in 2023 by IIT Bombay p
 
 ### News that name the company
 
-- **2026-10-09:** UrjanovaC: #INDIA × #JAPAN : #CARBON_MARKETS GOT A BIG BOOST! India and Japan have ... ([source](https://www.linkedin.com/company/urjanovac-pvt-ltd/#post-671d73b2ef6d))
+- **2026-10-09:** #INDIA × #JAPAN : #CARBON_MARKETS GOT A BIG BOOST! India and Japan have officiall ([LinkedIn page](https://www.linkedin.com/company/urjanovac-pvt-ltd/))
 
 </div>
 </div>

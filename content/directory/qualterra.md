@@ -2,19 +2,21 @@
 title: "Qualterra"
 layout: "single"
 type: "directory"
-description: "Qualterra operates patented Biomass Processing Units that pyrolyze agricultural waste (wheat straw, wood shavings, etc.) into biochar soil amendment while capturing renewable energy, with carbon credits issued via the Climate Action Reserve U.S."
+description: "Qualterra makes biochar from farm and forest residues in its own pyrolysis units in Washington State and sells the char and carbon removal credits."
 url: "/directory/qualterra/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Qualterra: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.qualterraag.com/"
 company_linkedin: "https://www.linkedin.com/company/qualterra/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-15</span> <span class="why">Rests on a public mention on 2026-09-15 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar production and the credits from it count as durable carbon removal. The plant propagation, genotype banking and plant testing businesses do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-23</span> <span class="why">Rests on a post dated 2026-03-23 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.qualterraag.com/" target="_blank" rel="noopener">qualterraag.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/qualterra/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Qualterra is a Washington State-based agricultural technology company that produces biochar from agricultural and forestry biomass at its Cheney, WA facility using proprietary Biomass Processing Units, and also manufactures these units for third parties. In April 2025 its Cheney project became only the third biochar project globally listed on the Climate Action Reserve registry under CAR's U.S. Biochar Protocol, with 3Degrees as carbon partner; in September 2025 it was awarded a fifth USDA SBIR grant to scale its next-generation BPU. The company also offers plant propagation and molecular plant testing services.
+Qualterra is a company in Pullman, Washington, that makes biochar by pyrolysis of agricultural and forestry residues in its own Biomass Processing Units at a facility in Cheney, Washington. It also builds these units for other operators and sells biochar soil amendments. Its Cheney biochar project has been listed on the Climate Action Reserve under the U.S. Biochar Protocol since April 2025, with 3Degrees as carbon partner. The company also propagates virus-tested nursery plants and runs a molecular plant testing lab.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/qualterra.png" alt="Homepage of Qualterra" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,8 +59,8 @@ Qualterra is a Washington State-based agricultural technology company that produ
 
 ### News that name the company
 
-- **2026-09-15:** Qualterra: We’re thrilled to share that Qualterra and Plantd have joined forces to advance ... ([source](https://www.linkedin.com/company/qualterra/#post-55a5ba9b385c))
-- **2026-08-16:** Qualterra: We want to thank our partners at the College of Agriculture, Food, and Natural ... ([source](https://www.linkedin.com/company/nuphyplants/#post-cff00b2062cd))
+- **2026-08-16:** We want to thank our partners at the College of Agriculture, Food, and Natural Resources ([LinkedIn page](https://www.linkedin.com/company/nuphyplants/))
+- **2026-08-16:** We’re thrilled to share that Qualterra and Plantd have joined forces to advance a true ([LinkedIn page](https://www.linkedin.com/company/nuphyplants/))
 
 </div>
 </div>

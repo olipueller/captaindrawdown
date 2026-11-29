@@ -2,18 +2,20 @@
 title: "BELOW2"
 layout: "single"
 type: "directory"
-description: "Runs an automated verification platform and its own Verified Carbon Impact standard for tokenized carbon credits from sink and avoidance projects."
+description: "Runs its own Verified Carbon Impact standard and an automated verification platform for tokenized carbon credits from sink and avoidance projects."
 url: "/directory/below2/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "BELOW2: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://below2.earth/"
 company_linkedin: "https://www.linkedin.com/company/below2/"
 company_country: "United States"
 aliases: ["/directory/below2-inc/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the verification and issuance of credits from biochar projects counts as enabling durable carbon removal. Credits from wind, solar, combined heat and power and reforestation projects are avoidance or nature-based and do not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://below2.earth/" target="_blank" rel="noopener">below2.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/below2/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ aliases: ["/directory/below2-inc/"]
 
 ## About
 
-BELOW2 Inc. is a United States company that runs a data-driven verification platform and its own carbon credit standard, issuing credits called Verified Carbon Impacts (VCI). Its Verification Automation Platform evaluates projects using data submitted by project developers and third-party sources such as commercial register excerpts and environmental reports. Credits come in two types, carbon sink (VCI-S) and carbon avoidance (VCI-A), and cover projects such as reforestation, biochar, wind, solar and combined heat and power. Each credit is issued as a token on the Polygon blockchain, with its records stored on the InterPlanetary File System (IPFS).
+BELOW2 is a United States company that runs its own carbon credit standard and a data-driven verification platform, issuing credits called Verified Carbon Impacts (VCI) in two types, carbon sink (VCI-S) and carbon avoidance (VCI-A). Its Verification Automation Platform evaluates projects using data from project developers and third-party sources such as commercial register excerpts and environmental reports. Project types include reforestation, biochar, wind, solar and combined heat and power plants. Each credit is minted as a token on Polygon with its records stored on IPFS, and the credits are also sold through the marketplaces Ceezer and senken.io.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/below2.png" alt="Homepage of BELOW2" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

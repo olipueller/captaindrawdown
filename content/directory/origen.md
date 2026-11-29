@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-22</span> <span class="why">Rests on a public mention on 2026-11-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-22</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-22 (&quot;Today we’re pleased to announce a $1 million award from the Colorado Energy Office …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/origen-carbon-solution/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.origencarbon.com/" target="_blank" rel="noopener">origencarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/origen-carbon-solution/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Origen (Origen Power Limited) is a UK/US climate-technology company headquartere
 
 ### News that name the company
 
-- **2026-11-22:** Origen: Today we’re pleased to announce a $1 million award from the Colorado Energy Office ... ([source](https://www.linkedin.com/company/origen-carbon-solution/#post-f09fbd91ecf1))
-- **2026-10-21:** Origen: We’re excited to share that Origen has been selected for Colorado’s Industrial Tax Credit ... ([source](https://www.linkedin.com/company/origen-carbon-solution/#post-f1dc2c413e7f))
+- **2026-11-22:** Today we’re pleased to announce a $1 million award from the Colorado Energy Office ... ([LinkedIn page](https://www.linkedin.com/company/origen-carbon-solution/))
+- **2026-07-23:** We’re excited to share that Origen has been selected for Colorado’s Industrial Tax Credit ... ([LinkedIn page](https://www.linkedin.com/company/origen-power/))
 
 </div>
 </div>

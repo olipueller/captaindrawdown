@@ -2,27 +2,26 @@
 title: "Macrocarbon"
 layout: "single"
 type: "directory"
-description: "Harvests free-floating Sargassum macroalgae in the open Atlantic and pyrolyzes the biomass into biochar plus bio-oil/SAF precursors for long-term carbon storage."
+description: "Grows seaweed in floating ocean farms off Gran Canaria and processes it into biochar, sustainable aviation fuel and biostimulants."
 url: "/directory/macrocarbon/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Macrocarbon: biochar company, Spain | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.macrocarbon.world/"
 company_linkedin: "https://www.linkedin.com/company/macrocarbon/"
 company_country: "Spain"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar MacroCarbon makes from its seaweed counts as carbon removal; the sustainable aviation fuel, bionaphtha and biostimulants it also produces do not, because their carbon is released again.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar Macrocarbon makes from its seaweed counts as durable carbon removal. The sustainable aviation fuel, bionaphtha and biostimulants it also produces do not, because their carbon is released again.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-22</span> <span class="why">Rests on a public mention on 2026-08-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-22</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-22 (&quot;We have completed our NEOTEC 2024 Project! We are glad to announce the successful …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/macrocarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.macrocarbon.world/" target="_blank" rel="noopener">macrocarbon.world <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/macrocarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "Spain"
 
 ## About
 
-MacroCarbon SL is a Las Palmas (Gran Canaria) startup spun out of Germany's Alfred Wegener Institute and US-based Carbonwave in March 2023, backed by SPRIND Carbon-to-Value funding. The company intercepts free-floating pelagic Sargassum macroalgae in the open Atlantic and processes the biomass through a thermal biorefinery (screw press, pyrolysis to biochar, methane pyrolysis) to produce bio-stimulants, carbon-negative sustainable aviation fuel (BlueSAF Plus), and durable biochar for carbon sequestration.
+Macrocarbon is a Las Palmas de Gran Canaria company that grows native brown seaweed in floating ocean farms and processes the biomass into biochar, sustainable aviation fuel and biostimulants. It was spun out of Germany's Alfred Wegener Institute and Carbonwave in 2023, after a pelagic Sargassum growing pilot with Seafields in St Vincent and the Grenadines that spring. It runs a 2,000 m² pilot seaweed farm in the harbour of Las Palmas, in place since August 2024. It is funded by Germany's SPRIND Carbon-to-Value Challenge and Spain's CDTI NEOTEC programme.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/macrocarbon.png" alt="Homepage of Macrocarbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,8 +59,8 @@ MacroCarbon SL is a Las Palmas (Gran Canaria) startup spun out of Germany's Alfr
 
 ### News that name the company
 
-- **2026-08-22:** Macrocarbon: We have completed our NEOTEC 2024 Project! We are glad to announce the successful ... ([source](https://www.linkedin.com/company/macrocarbon/#post-02335664bef2))
-- **2026-07-24:** Macrocarbon: Sargassum to SAF Validation ongoing !!! MacroCarbon has secured financial support ... ([source](https://www.linkedin.com/company/macrocarbon/#post-6456ebdda12a))
+- **2026-08-22:** We have completed our NEOTEC 2024 Project! We are glad to announce the successful compl ([LinkedIn page](https://www.linkedin.com/company/macrocarbon/))
+- **2026-07-24:** Sargassum to SAF Validation ongoing !!! MacroCarbon has secured financial support throu ([LinkedIn page](https://www.linkedin.com/company/macrocarbon/))
 
 </div>
 </div>

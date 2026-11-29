@@ -2,12 +2,12 @@
 title: "Carbon Square"
 layout: "single"
 type: "directory"
-description: "Early-stage Indian startup developing a liquid-solvent Direct Air Capture pilot, planning India's first DAC facility near Hyderabad targeting up to 8 tCO2/day, with both permanent sequestration and carbon reuse pathways."
+description: "Carbon Square captures CO2 from air with a solid sorbent and mineralizes it with industrial residues at its Project Genesys plant in Telangana, India."
 url: "/directory/carbon-square/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Carbon Square: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonsqr.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonsqr/"
 company_country: "India"
@@ -32,7 +32,7 @@ company_country: "India"
 
 ## About
 
-CarbonSQR is planning India's first pilot DAC facility near Hyderabad, expected to capture up to 8 tonnes of CO₂ per day. The company's mission is to sequester carbon permanently or repurpose it for beneficial applications, and it frames itself as delivering affordable Direct Air Capture credits. It is at an early, pre-commercial stage with no registry issuances to date.
+Carbon Square captures CO2 from ambient air with a regenerable solid sorbent and binds it as stable mineral carbonate by reacting it with alkaline industrial residues. Its first plant, Project Genesys in Khammam, Telangana, India, combines direct air capture and mineralization at one site with an initial design capacity of 2,000 tonnes of CO2 per year. Regeneration uses renewable electricity and biomass-derived heat. The facility is in system integration and testing, and removal credits are to be issued only after independent verification once it runs stably.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-square.png" alt="Homepage of Carbon Square" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

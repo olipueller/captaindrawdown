@@ -7,14 +7,14 @@ url: "/directory/ecomerit-technologies/"
 pathway: "Ocean CDR"
 liveliness: "No recent evidence"
 seo_title: "Ecomerit Technologies: ocean CDR as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ecomerittech.com/"
 company_linkedin: "https://www.linkedin.com/company/ecomerit-technologies/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Precipitor ocean alkalinity enhancement system is carbon removal. The turbines, wave energy, wind platform and desalination products are not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Precipitor ocean alkalinity enhancement system is carbon removal. The current turbines, wave energy, wind platform and desalination products are not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ecomerittech.com/" target="_blank" rel="noopener">ecomerittech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecomerit-technologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -22,7 +22,6 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Ocean alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Ecomerit Technologies is a Santa Barbara, California company that develops marine renewable energy and ocean-based technologies. Its carbon removal design, the Precipitor, uses wind power and seawater to make an alkaline mist that reacts with CO2 in the air. The resulting bicarbonate droplets fall into the ocean to reduce surface acidity, a form of ocean alkalinity enhancement. The company also develops Aquantis marine current turbines, Anacapa wave energy systems, a floating wind turbine platform and SeaWell desalination buoys.
+Ecomerit Technologies is a Santa Barbara, California company that develops marine renewable energy and ocean-based technologies. Its carbon removal design, the Precipitor, uses wind power and seawater to make an alkaline mist that reacts with CO2 in the air. The resulting bicarbonate droplets fall into the ocean and reduce surface acidity, a form of ocean alkalinity enhancement. The company also develops Aquantis marine current turbines, Anacapa wave energy systems, an offshore wind turbine platform and SeaWell desalination systems.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ecomerit-technologies.png" alt="Homepage of Ecomerit Technologies" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

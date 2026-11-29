@@ -5,16 +5,14 @@ type: "directory"
 description: "Two-stage ex-situ mineralisation process reacting magnesium hydroxide with CO2 from flue gas or DAC to form stable magnesium carbonate plus saleable mineral/metal co-products."
 url: "/directory/cambridge-carbon-capture/"
 closed: "true"
-seo_title: "Cambridge Carbon Capture: mineralization company, United Kingdom | Captain Drawdown"
+seo_title: "Cambridge Carbon Capture (closed): former mineralization company, United Kingdom | Captain Drawdown"
 lastmod: "2026-11-28"
-company_url: "https://www.co2loc.com/"
 company_country: "United Kingdom"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to a notice in The Gazette, the company entered creditors' voluntary liquidation on 3 June 2025, and KRE Corporate Recovery Limited was appointed as liquidators. (<a href="https://www.thegazette.co.uk/notice/4900649/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.co2loc.com/" target="_blank" rel="noopener">co2loc.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Mineralization</td></tr>

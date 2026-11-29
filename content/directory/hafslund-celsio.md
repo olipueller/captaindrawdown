@@ -2,19 +2,21 @@
 title: "Hafslund Celsio"
 layout: "single"
 type: "directory"
-description: "Amine-based (SLB Capturi Just Catch) post-combustion capture retrofit on a municipal waste-to-energy plant, with liquefied CO2 shipped via Oslo harbour to Northern Lights for sub-seabed storage; ~50% biogenic feedstock yields CDR."
+description: "Runs district heating and waste incineration in Oslo and is building carbon capture with seabed storage at its Klemetsrud waste-to-energy plant."
 url: "/directory/hafslund-celsio/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Hafslund Celsio: BECCS as a side business, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs"
 company_linkedin: "https://www.linkedin.com/company/hafslund/"
 company_country: "Norway"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-24</span> <span class="why">Rests on a public mention on 2026-10-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic share of the CO2 captured and stored from the Klemetsrud plant counts as durable removal. The captured fossil CO2 and the district heating business do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs" target="_blank" rel="noopener">hafslund.no/en/produkter-og-tjenester/oslo-ccs <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/hafslund/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +34,7 @@ company_country: "Norway"
 
 ## About
 
-Hafslund Celsio is Norway's largest district heating and waste-to-energy company, owned by Hafslund (60%), Infranode (20%) and HitecVision (20%). It is retrofitting its Klemetsrud WtE plant in Oslo with a full-scale carbon capture facility under Norway's Longship program, reaching FID in January 2025 and targeted to capture ~350,000 tonnes CO2/year from 2029, roughly half of which is biogenic (BECCS). The company's core business is district heating and waste incineration, with CDR as an emerging revenue stream via offtake deals with Frontier and Microsoft.
+Hafslund Celsio runs district heating and the Klemetsrud waste-to-energy plant in Oslo, Norway, and is owned by Hafslund (60%), Infranode (20%) and HitecVision (20%). It is building a carbon capture facility at Klemetsrud that is designed to capture up to 350,000 tonnes of CO2 a year from 2029, with the CO2 shipped to Northern Lights for storage under the seabed. Roughly half of that CO2 comes from biogenic waste. Microsoft has agreed to buy 1.1 million tonnes of permanent carbon removal over 10 years, and the buyer group Frontier has signed a pre-purchase of removals from the project.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/hafslund-celsio.png" alt="Homepage of Hafslund Celsio" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +49,7 @@ Hafslund Celsio is Norway's largest district heating and waste-to-energy company
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://www.hafslund.no/en/produkter-og-tjenester/oslo-ccs))
 - **2026-04-19:** Now listed as side business ([source](https://kommunikasjon.ntb.no/pressemelding/18583528/hafslund-celsio-announces-a-10-year-carbon-removal-agreement-with-microsoft))
 - **2026-04-18:** Classified as BECCS, division of a larger company ([source](https://www.slb.com/news-and-insights/newsroom/press-release/2025/slb-capturi-and-aker-solutions-win-contract-to-deliver-carbon-capture-solution-for-hafslund-celsio))
@@ -57,7 +60,7 @@ Hafslund Celsio is Norway's largest district heating and waste-to-energy company
 
 ### News that name the company
 
-- **2026-10-24:** Hafslund Celsio: Se Oslos karbonfangstanlegg ta form! Du har kanskje fått med deg at vi ... ([source](https://www.linkedin.com/company/hafslund/#post-20b3e05ba135))
+- **2026-10-24:** Se Oslos karbonfangstanlegg ta form! Du har kanskje fått med deg at vi bygger ([LinkedIn page](https://www.linkedin.com/company/hafslund/))
 
 </div>
 </div>

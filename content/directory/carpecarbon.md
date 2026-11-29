@@ -14,7 +14,7 @@ company_country: "Italy"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-11-05 (&quot;Some of this month&#x27;s most interesting DAC news came from a tire plant. CarpeCarbon and …&quot;).</span> <a href="https://www.linkedin.com/company/skyrenu-technologies/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carpecarbon.com/" target="_blank" rel="noopener">carpecarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carpecarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,13 +57,13 @@ CarpeCarbon is a Turin-based Italian climate-tech startup founded in 2022, posit
 
 ### News that name the company
 
-- **2026-11-05:** Skyrenu: Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and ... ([source](https://www.linkedin.com/company/skyrenu-technologies/#post-e671e0cd3d56))
+- **2026-11-05:** Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and ... (found in the feed of Skyrenu) ([LinkedIn page](https://www.linkedin.com/company/skyrenu-technologies/))
 - **2026-11-04:** CarpeCarbon DAC plant at Michelin Cuneo tyre factory, 300 t/yr · dac ([source](https://en.ilsole24ore.com/art/co-capture-capecarbon-and-michelin-agreement-first-industrial-plant-AJUwqsrB))
-- **2026-11-02:** CarpeCarbon: CarpeCarbon partners with Michelin Italiana to launch its first industrial-scale ... ([source](https://www.linkedin.com/company/carpecarbon/#post-420ebc86edbb))
+- **2026-11-02:** CarpeCarbon partners with Michelin Italiana to launch its first industrial-scale DAC ([LinkedIn page](https://www.linkedin.com/company/carpecarbon/))
 - **2026-10-30:** CarpeCarbon project, 300 t/yr · dac ([source](https://carpecarbon.com/news-events/carpecarbon-and-michelin-direct-air-capture))
 - **2026-10-29:** Michelin Italiana To Host CarpeCarbon’s First Industrial-Scale DAC Tech ([source](https://carbonherald.com/michelin-italiana-to-host-carpecarbons-first-industrial-scale-dac-tech/))
 
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-28:</strong> CarpeCarbon: The EU just turned Direct Air Capture from a bet into a business case. The ... (<a href="https://www.linkedin.com/company/carpecarbon/#post-162f176858cd" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-24:</strong> The EU just turned Direct Air Capture from a bet into a business case. The European (<a href="https://www.linkedin.com/company/carpecarbon/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

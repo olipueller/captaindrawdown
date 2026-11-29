@@ -5,9 +5,9 @@ type: "directory"
 description: "Financial intermediary structuring long-duration prepaid/deferred offtake agreements for carbon removal credits to align corporate emissions liabilities with removal supply."
 url: "/directory/capturenow/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "CaptureNow: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.capturenow.ai/"
 company_linkedin: "https://www.linkedin.com/company/capture-now-ai/"
 company_country: "United Kingdom"
@@ -15,7 +15,7 @@ aliases: ["/directory/capturenow-limited/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-28</span> <span class="why">Rests on a public mention on 2026-07-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.capturenow.ai/" target="_blank" rel="noopener">capturenow.ai <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/capture-now-ai/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ CaptureNow (legal name CAPTURENOW LIMITED) is a London-based pre-seed startup th
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Name changed from "CAPTURENOW LIMITED" to "CaptureNow"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.capturenow.ai/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
@@ -61,7 +62,7 @@ CaptureNow (legal name CAPTURENOW LIMITED) is a London-based pre-seed startup th
 
 ### News that name the company
 
-- **2026-07-28:** CAPTURENOW LIMITED: Exciting news out of Innovate4Climate at Ecosperity Week: On a panel with Marc ... ([source](https://www.linkedin.com/company/capture-now-ai/#post-57ead58d314f))
+- **2026-07-28:** Exciting news out of Innovate4Climate at Ecosperity Week: On a panel with Marc R ([LinkedIn page](https://www.linkedin.com/company/capture-now-ai/))
 
 </div>
 </div>

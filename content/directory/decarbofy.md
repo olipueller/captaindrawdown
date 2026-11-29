@@ -2,12 +2,12 @@
 title: "Decarbofy"
 layout: "single"
 type: "directory"
-description: "Decarbofy develops biochar carbon removal projects from biomass residues and advises companies on whether biochar suits their waste streams."
+description: "Decarbofy develops biochar projects from biomass residues and advises companies on whether a biochar facility makes technical and economic sense."
 url: "/directory/decarbofy/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
-seo_title: "Decarbofy: biochar company, Argentina | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "Decarbofy: biochar services, Argentina | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://decarbofy.com/"
 company_linkedin: "https://www.linkedin.com/company/decarbofy/"
 company_country: "Argentina"
@@ -19,20 +19,20 @@ company_country: "Argentina"
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Method</th><td>Biochar production</td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Argentina</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-Decarbofy is a biochar company based in Argentina that develops biochar carbon removal projects and advises companies holding biomass residues. It identifies sites, secures feedstock from sawmills and farms, structures technology partnerships and sets up the carbon credit pathway for pyrolysis facilities. Its advisory work assesses whether a biochar project makes technical and economic sense and links clients to technology providers and offtake partners.
+Decarbofy is a biochar company based in Argentina that develops biochar carbon removal projects and advises companies that hold biomass residues. In project development it identifies opportunities, secures feedstock from sawmills and farms, structures technology partnerships and builds the carbon credit pathway that makes a pyrolysis facility bankable. Its advisory work assesses whether a biochar project makes technical and economic sense and connects clients to its network of technology providers and offtake partners.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/decarbofy.png" alt="Homepage of Decarbofy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,8 +44,11 @@ Decarbofy is a biochar company based in Argentina that develops biochar carbon r
 
 ### The entry
 
+- **2026-11-29:** Listed as enabling company to fit the role enabling
+- **2026-11-29:** Method set to Services and field building ([source](https://decarbofy.com/))
+- **2026-11-29:** Pathway set to Biochar ([source](https://decarbofy.com/))
+- **2026-11-29:** Role set to enabling ([source](https://decarbofy.com/))
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://decarbofy.com/))
-- **2026-11-28:** Method set to Biochar production ([source](https://decarbofy.com/))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://agroempresario.com/publicacion/96714/decarbofy-planea-instalar-una-planta-de-biochar-en-el-parque-industrial-de-ituzaingo/))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory

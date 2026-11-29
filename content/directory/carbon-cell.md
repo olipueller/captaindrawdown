@@ -2,12 +2,12 @@
 title: "Carbon Cell"
 layout: "single"
 type: "directory"
-description: "Combines biochar with natural bio-based polymers to make an expandable, compostable rigid foam that replaces expanded polystyrene in packaging and insulation, locking biochar carbon into durable products."
+description: "Makes a compostable, plastic-free foam from biochar and a natural polymer to replace polystyrene and other plastic foams in packaging and insulation."
 url: "/directory/carbon-cell/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Carbon Cell: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carboncell.co/"
 company_linkedin: "https://www.linkedin.com/company/carbon-cell/"
 company_country: "United Kingdom"
@@ -20,7 +20,6 @@ company_country: "United Kingdom"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
   <tr><th>Method</th><td>Biochar in materials</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbon Cell is a London-based materials startup founded in 2023 by Imperial College London and Royal College of Art alumni Elizabeth Lee, Ori Blich, Eden Harrison and Juan Ignacio Rion. The company makes a patent-pending, plastic-free foam from biochar and natural polymers that has a low or negative carbon footprint and can replace expanded polystyrene, EPP and PUR/PIR in packaging and insulation. In May 2025 it raised a £1.2M pre-seed round to scale pellet manufacturing to 20kg per hour and deliver its first full commercial-scale order through 2026.
+Carbon Cell is a London company, founded in 2023, that makes a plastic-free expandable foam from biochar and a natural polymer for packaging and insulation, as a replacement for EPS, EPP and PIR/PUR. Its patent-pending process (application 2402238.6) compounds biochar made from agricultural waste with the polymer so that the mix expands with heat like conventional particle foams. The biochar comes from a collective of biochar producers. At end of life the polymer composts and the biochar stays in the soil, and the net negative footprint holds only if the material is not burned. In May 2025 the company raised a £1.2M pre-seed round.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-cell.png" alt="Homepage of Carbon Cell" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

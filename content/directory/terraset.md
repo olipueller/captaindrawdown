@@ -2,17 +2,17 @@
 title: "Terraset"
 layout: "single"
 type: "directory"
-description: "Nonprofit that pools tax-deductible donations into pre-purchases of durable carbon removal from early-stage suppliers, and runs a revolving fund that recycles the money."
+description: "Nonprofit that pools donations into pre-purchases of durable carbon removal from early-stage suppliers and runs a revolving fund that recycles the money."
 url: "/directory/terraset/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Terraset: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a public mention on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24 (&quot;PlantVillage+ and Terraset partnering to scale African biochar&quot;).</span> <a href="https://terraset.substack.com/p/plantvillage-and-terraset-partnering" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -25,7 +25,7 @@ company_country: "United States"
 
 ## About
 
-Terraset is a US 501(c)(3) nonprofit founded in October 2022 by Alex Roetter and Chris Wedding. It puts philanthropic money into buying carbon removal from early-stage startups working on enhanced weathering, ocean alkalinity, biochar and other pathways. In 2025 it launched a philanthropic revolving fund for CDR, with the Schmidt Family Foundation as anchor funder. It does not remove carbon itself.
+Terraset is a US 501(c)(3) nonprofit founded in October 2022 by Alex Roetter and Chris Wedding. It uses philanthropic donations to buy carbon removal from early-stage startups working on enhanced weathering, ocean alkalinity enhancement, biochar and other pathways. In 2025 it launched a philanthropic revolving fund for carbon removal with the Schmidt Family Foundation as anchor funder. It partners with PlantVillage+ to scale biochar in Africa.
 
 
 

@@ -2,19 +2,19 @@
 title: "CarboVerte"
 layout: "single"
 type: "directory"
-description: "Processes biomass via pyrolysis into biochar and sells biochar-based soil amendments, feed additives, and consumer products for agriculture, livestock, and gardening applications."
+description: "Sells biochar for gardens, feed charcoal and litter charcoal for animals, and barbecue charcoal through its webshop in Germany."
 url: "/directory/carboverte/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "CarboVerte: biochar services, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carboverte.de/"
 company_linkedin: "https://www.linkedin.com/company/carboverte-gmbh/"
 company_country: "Germany"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CarboVerte's biochar sold for soil, garden earth, and as feed and litter charcoal for animals counts as carbon storage; the barbecue charcoal it sells under CarboGrill is burned and does not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its biochar for soil, feed and animal litter can end up as stable carbon in soil. The barbecue charcoal sold under CarboGrill is burned and is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboverte.de/" target="_blank" rel="noopener">carboverte.de <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carboverte-gmbh/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "Germany"
 
 ## About
 
-CarboVerte GmbH is a trading company of biochar-based products located in Eibenstock, Germany, focused on the agricultural and livestock industry as well as urban green spaces. Founded in 2015, the company is registered at the Chemnitz court under HRB 29664, and its corporate purpose is the processing of and trade in biochar and biomass. It operates primarily as a retail/agricultural biochar business via its own webshop and partners, and is not currently listed on major CDR credit registries.
+CarboVerte GmbH is a trading company in Eibenstock, Germany, that sells biochar-based products through its own webshop. Its ranges cover biochar and biochar soils for gardens (CarboGarten), feed charcoal and litter additives for pets and livestock (CarboTier, CarboLandwirt), and barbecue charcoal with grilling accessories (CarboGrill). It sells the products themselves, not removal credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carboverte.png" alt="Homepage of CarboVerte" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

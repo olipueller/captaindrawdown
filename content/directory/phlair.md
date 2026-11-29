@@ -57,10 +57,10 @@ Phlair (formerly Carbon Atlantis) is a Munich-based Direct Air Capture startup f
 
 ### News that name the company
 
-- **2026-09-17:** Phlair: At Phlair, we’re building Direct Air Capture technology using an energy-efficient ... ([source](https://www.linkedin.com/company/phlair/#post-f8a5c6297f92))
-- **2026-08-06:** Phlair: Congrats to Alex Petre and our partner and customer Deep Sky . This is an important ... ([source](https://www.linkedin.com/company/phlair/#post-ab9934934138))
-- **2026-08-06:** Phlair: Interview: EU should reform #ETS to include direct air capture, the “gold standard” for ... ([source](https://www.linkedin.com/company/phlair/#post-9e960680a651))
-- **2026-07-22:** Phlair: WISAG has kept buildings clean for 60 years. Now they're turning to the CO2 in the air. ... ([source](https://www.linkedin.com/company/phlair/#post-4d7db5390021))
+- **2026-09-17:** At Phlair, we’re building Direct Air Capture technology using an energy-efficient ... ([LinkedIn page](https://www.linkedin.com/company/phlair/))
+- **2026-08-06:** Interview: EU should reform #ETS to include direct air capture, the “gold standard” for ... ([LinkedIn page](https://www.linkedin.com/company/phlair/))
+- **2026-08-06:** Congrats to Alex Petre and our partner and customer Deep Sky . This is an important ... ([LinkedIn page](https://www.linkedin.com/company/phlair/))
+- **2026-07-22:** WISAG has kept buildings clean for 60 years. Now they're turning to the CO2 in the air. ... ([LinkedIn page](https://www.linkedin.com/company/phlair/))
 
 </div>
 </div>

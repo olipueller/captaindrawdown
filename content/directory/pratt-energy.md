@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic fermentation CO2 that is injected and permanently stored would count as carbon removal. The ethanol itself is burned as transportation fuel and is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-05</span> <span class="why">Rests on a public mention on 2026-10-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-05</span> <span class="why">Rests on a public mention on 2026-10-05 (&quot;Antora and Pratt Energy announce nearly 6 GWh thermal battery project to deliver …&quot;).</span> <a href="https://ethanolproducer.com/articles/antora-and-pratt-energy-announce-nearly-6-gwh-thermal-battery-project-to-deliver-affordable-energy-and-strengthen-kansas-economy" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://prattenergy.com/" target="_blank" rel="noopener">prattenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pratt-energy-llc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

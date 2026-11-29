@@ -2,12 +2,12 @@
 title: "Bella Biochar"
 layout: "single"
 type: "directory"
-description: "Bella Biochar makes certified organic biochar from landfill-diverted wood waste in Canada and sells it for soil use and carbon removal credits."
+description: "Bella Biochar makes certified organic biochar from landfill-diverted wood waste in Canada for soil, environmental and industrial uses."
 url: "/directory/bella-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Bella Biochar: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bellabiochar.com/"
 company_linkedin: "https://www.linkedin.com/company/bella-biochar-corporation/"
 company_country: "Canada"
@@ -34,7 +34,7 @@ aliases: ["/directory/bella-biochar-corp/"]
 
 ## About
 
-Bella Biochar Corporation is a Canadian company that makes certified organic biochar from landfill-diverted forest debris and wood waste using a non-traditional pyrolysis process. It sells the biochar for soil amendment, agricultural, environmental and industrial uses, and for carbon removal credits. The company holds Puro.earth carbon removal certification and has a biochar project registered with Puro.earth since 2022. Its website says the biochar is used in five Canadian wetland restoration projects.
+Bella Biochar Corporation is a Canadian company that makes certified organic biochar by a non-traditional pyrolysis process from landfill-diverted forest debris and wood waste. It sells the biochar for agricultural, environmental and industrial uses such as soil amendment, animal bedding, water filtration and contaminant sorption. It was the first Canadian company to achieve Puro.earth carbon removal certification, and its biochar project on the Puro.earth registry had a crediting period from July 2021 to March 2022. Its biochar is used in five Canadian wetland restoration projects.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bella-biochar.png" alt="Homepage of Bella Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

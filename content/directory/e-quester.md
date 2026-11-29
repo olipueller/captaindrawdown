@@ -2,12 +2,12 @@
 title: "E-quester"
 layout: "single"
 type: "directory"
-description: "Liquid-solvent DAC using an electrochemical regeneration system that converts dissolved carbonates directly to CO2, aiming to eliminate the high-temperature calcination step of conventional alkaline DAC."
+description: "Develops direct air capture that binds CO2 in a liquid solution and releases it with an electrochemical regeneration system run on renewable power."
 url: "/directory/e-quester/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "E-quester: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://e-quester.com/"
 company_linkedin: "https://www.linkedin.com/company/e-quester/"
 company_country: "Canada"
@@ -32,7 +32,7 @@ company_country: "Canada"
 
 ## About
 
-E-quester is a University of Toronto spinout founded in 2021 that is developing a liquid-solvent direct air capture system with a novel electrochemical regeneration step to liberate captured CO2, powered by renewable electricity. The team won a US$250,000 XPRIZE Carbon Removal Student Award in 2021 and placed in the XPRIZE Top 60 Milestone round in 2022. Public activity has been limited since then, though the company was still featured in U of T's UTEST early-stage startup program as recently as 2025.
+E-quester is a Toronto company from the University of Toronto that develops a direct air capture system. Air passes through a contactor where a liquid capture solution binds CO2. A electrochemical regeneration step, powered by renewable electricity, then releases a pure CO2 stream and recycles the solution. The team won a US$250,000 XPRIZE Carbon Removal Student Award in 2021 and was named one of 60 finalists for the XPRIZE Carbon Removal Milestone Award in 2022.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/e-quester.png" alt="Homepage of E-quester" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

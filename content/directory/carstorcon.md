@@ -2,25 +2,24 @@
 title: "CarStorCon"
 layout: "single"
 type: "directory"
-description: "Produces a biochar-based concrete/asphalt additive (Clim@Add) that permanently stores technical carbon from pyrolyzed biogenic waste in building materials."
+description: "Makes Clim@Add, a biochar additive that stores carbon durably in concrete and asphalt, and issues sink certificates for the projects that use it."
 url: "/directory/carstorcon/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "CarStorCon: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carstorcon.technology/en/"
 company_linkedin: "https://www.linkedin.com/company/carstorcon-technologies/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-05</span> <span class="why">Rests on a public mention on 2026-10-05 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-05</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-05 (&quot;Neugründung der „Allianz für CO2-Entnahme im Bau“ 🎉 Am 23.9. haben wir gemeinsam mit …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/carstorcon-technologies/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carstorcon.technology/en/" target="_blank" rel="noopener">carstorcon.technology/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carstorcon-technologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar in materials</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-CarStorCon Technologies is a company founded in 2022 in Marienhafe, Germany. CarStorCon stands for Carbon Storage Concrete - the permanent storage of technical carbon in concrete applications. The Clim@Add technology from CarStorCon makes building materials climate-positive and reduces the carbon footprint of concrete and asphalt. The company classifies its approach as Biochar Carbon Removal (BCR) and uses biochar from regional biogenic waste streams as an additive in concrete and asphalt.
+CarStorCon Technologies makes Clim@Add, an additive of EBC-certified biochar from pyrolysed wood waste that binds carbon durably in concrete and asphalt. It was founded in Marienhafe, Germany, in 2022 and has been based in Dülmen since January 2026. Clim@Add has gone into the Hartwig Art Museum building in Amsterdam, a test series with Geelen Beton in the Netherlands and the Feldkirch city tunnel in Austria. The company issues sink certificates for its projects, which are either retired or traded.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carstorcon.png" alt="Homepage of CarStorCon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,13 +59,10 @@ CarStorCon Technologies is a company founded in 2022 in Marienhafe, Germany. Car
 
 ### News that name the company
 
-- **2026-10-05:** CarStorCon: Neugründung der „Allianz für CO2-Entnahme im Bau“ Am 23.9. haben wir gemeinsam mit ... ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-169d556114da))
-- **2026-08-30:** CarStorCon: „Decarbonizing the Built Environment with Biochar: A Blueprint“ - das Whitepaper ... ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-3c105b05636a))
-- **2026-08-23:** CarStorCon: Gemeinsam für die CO2-Entnahme in der Schweiz: Holcim investiert in die Inkoh AG Wir ... ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-6cdeea8de3be))
-- **2026-08-23:** CarStorCon: Mit Holcims Einstieg bei Inkoh wird BCR für die Bauwirtschaft strategisch! Wir ... ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-4a391685f756))
-- **2026-08-16:** CarStorCon: Luxemburgs erste Straße als CO2-Speicher: Differdingen zeigt, wie Net-Zero im ... ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-d6da439591a2))
-
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-08-16:</strong> CarStorCon: In Amsterdam wurde unser Clim@Add® in einem ganz besonderen Projekt verbaut Das ... (<a href="https://www.linkedin.com/company/carstorcon-technologies/#post-2ea7567cb103" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-01:</strong> CarStorCon: Een wereldprimeur in prefab beton! Op woningbouwproject Bloei in Barendrecht hebben ... (<a href="https://www.linkedin.com/company/carstorcon-technologies/#post-9f9c8d6a9b70" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-01:</strong> CarStorCon: Vor zwei Monaten hat Geelen Beton die erste Wand mit #ClimAdd vorgestellt, jetzt wurde ... (<a href="https://www.linkedin.com/company/carstorcon-technologies/#post-e4f9f6aca982" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> CarStorCon: Zwei Jahre nachdem unsere Technologie erstmalig in der TB-iNFO vorgestellt ... (<a href="https://www.linkedin.com/company/carstorcon-technologies/#post-11ed632a581b" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-08-30:** „Decarbonizing the Built Environment with Biochar: A Blueprint“ - das Whitepaper von ([LinkedIn page](https://www.linkedin.com/company/carstorcon-technologies/))
+- **2026-08-16:** In Amsterdam wurde unser Clim@Add® in einem ganz besonderen Projekt verbaut Das neue ([LinkedIn page](https://www.linkedin.com/company/carstorcon-technologies/))
+- **2026-08-01:** Vor zwei Monaten hat Geelen Beton die erste Wand mit #ClimAdd vorgestellt, jetzt wurde s ([LinkedIn page](https://www.linkedin.com/company/carstorcon-technologies/))
+- **2026-07-25:** Zwei Jahre nachdem unsere Technologie erstmalig in der TB-iNFO vorgestellt wurde ([LinkedIn page](https://www.linkedin.com/company/carstorcon-technologies/))
 
 </div>
 </div>

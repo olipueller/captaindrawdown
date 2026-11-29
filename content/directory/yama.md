@@ -59,8 +59,8 @@ Paris-based Yama Carbon is developing a DAC system using an electrochemical appr
 
 ### News that name the company
 
-- **2026-11-27:** Yama: A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA has ... ([source](https://www.linkedin.com/company/yamacarbon/#post-bb216bc645fe))
-- **2026-09-20:** Yama: Yesterday, we won The Liveability Challenge 2026 Grand Prize of $1m + $100k CarbonFix ... ([source](https://www.linkedin.com/company/yamacarbon/#post-1126c23caf3f))
+- **2026-10-26:** A photo in front of Salesforce Tower for a carbon removal deal backed by Salesforce! YAMA ... ([LinkedIn page](https://www.linkedin.com/company/yamacarbon/))
+- **2026-09-20:** Yesterday, we won The Liveability Challenge 2026 Grand Prize of $1m + $100k CarbonFix ... ([LinkedIn page](https://www.linkedin.com/company/yamacarbon/))
 
 </div>
 </div>

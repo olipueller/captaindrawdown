@@ -2,16 +2,18 @@
 title: "ClimateCarbon"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of forestry and industrial wood residues into biocarbon plus renewable energy, using carbonauten's modular carbonization reactors at a single pilot plant in Eberswalde."
+description: "Turns residual wood from German forests into biocarbon for soils, plastics and charcoal at a carbonization plant in Eberswalde, Brandenburg."
 url: "/directory/climatecarbon/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "ClimateCarbon: biochar division, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.climatecarbon.de/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biocarbon that goes into soils as Terra Preta or is bound into long-lived plastics counts as durable removal. Charcoal sold for burning and the energy and bio-oil from the plant do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.climatecarbon.de/" target="_blank" rel="noopener">climatecarbon.de <span aria-hidden="true">↗</span></a></p>
@@ -31,7 +33,7 @@ company_country: "Germany"
 
 ## About
 
-ClimateCarbon Eberswalde GmbH & Co. KG is a dedicated biochar subsidiary/SPV of the ForestFinance Group, founded in 2020 to build and operate a single carbonization plant in Eberswalde, Brandenburg, using technology from partner carbonauten GmbH, with a design capacity of ~4,800 t biocarbon per year from forestry and industrial wood residues. Financed by ~€3.6M of limited-partner capital, the project achieved only a first production test in December 2022 and no subsequent public evidence of commercial operation; its technology partner carbonauten has since entered insolvency proceedings, and the company's own website news feed has not been updated since 2022.
+ClimateCarbon Eberswalde is a limited partnership of the ForestFinance Group that turns damaged and residual wood from forestry and agriculture into biocarbon at a carbonization plant in Eberswalde, Brandenburg, Germany. The plant uses reactors from carbonauten and also yields renewable energy and bio-oil. The biocarbon is sold as Terra Preta for soils, as charcoal and as an input for CO2-reducing plastics. The plant was financed by private limited partners and ran a first production test in December 2022.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/climatecarbon.png" alt="Homepage of ClimateCarbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -7,7 +7,7 @@ url: "/directory/bynamic-group/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Bynamic Group: carbon removal services across pathways, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.bynamicgroup.com"
 company_linkedin: "https://www.linkedin.com/company/bynamic-group/"
 company_country: "Canada"
@@ -35,7 +35,7 @@ aliases: ["/directory/bynamic-group-inc/"]
 
 ## About
 
-Bynamic Group is a Canadian consultancy and carbon credit broker that connects project developers and corporate buyers of carbon credits. Its website lists nature-based and engineered credit projects, sourced under standards including Verra, Gold Standard, Puro.Earth and ACR, along with origination, due diligence, matchmaking and retirement management. The company also trades I-REC renewable energy certificates from more than 30 countries, develops projects, and advises producers and importers on the EU Carbon Border Adjustment Mechanism, starting with steel and aluminium.
+Bynamic Group is a Canadian consultancy and carbon credit broker that connects project developers and corporate buyers of carbon credits. It sources nature-based and engineered credits certified under standards including Verra, Gold Standard, Puro.Earth and ACR, and offers origination, due diligence, buyer-seller matchmaking and retirement management. It also trades I-REC renewable energy certificates from more than 30 countries, develops projects, and helps producers, exporters and importers with EU Carbon Border Adjustment Mechanism reporting, starting with steel and aluminium.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bynamic-group.png" alt="Homepage of Bynamic Group" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

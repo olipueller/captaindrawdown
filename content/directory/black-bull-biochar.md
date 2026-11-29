@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.blackbullbiochar.com/" target="_blank" rel="noopener">blackbullbiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/black-bull-biochar-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -65,8 +65,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-08-21:** Black Bull Biochar: Black Bull Biochar is back at #Groundswell ! Come find us at Stand E9. ... ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-962d8f05940e))
-- **2026-08-21:** Black Bull Biochar: I'm really thrilled to show you some great validation regarding biochar and ... ([source](https://www.linkedin.com/company/black-bull-biochar-ltd/#post-338803ee8a1c))
+- **2026-08-21:** I'm really thrilled to show you some great validation regarding biochar and its ([LinkedIn page](https://www.linkedin.com/company/black-bull-biochar-ltd/))
+- **2026-08-21:** Black Bull Biochar is back at #Groundswell ! Come find us at Stand E9. Daniel ([LinkedIn page](https://www.linkedin.com/company/black-bull-biochar-ltd/))
 
 </div>
 </div>

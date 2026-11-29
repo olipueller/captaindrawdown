@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a public mention on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-28 (&quot;Canada has become the first national government to run a procurement process for …&quot;).</span> <a href="https://www.linkedin.com/company/onnuhq/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.onnu.com/" target="_blank" rel="noopener">onnu.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/onnuhq/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Onnu is a UK-headquartered project developer and technology provider that builds its own pyrolysis plants and consults on plants for clients across Europe and SE Asia. It operates two commercial arms — Onnu Biochar (EBC-certified biochar retail) and Onnu Bioflow (renewable commodities trading) — and is registered with Puro.earth, with Wye Valley hubs expected to generate hundreds of thousands of CORCs.
+Onnu is a UK-headquartered project developer and technology provider that builds its own pyrolysis plants and consults on plants for clients across Europe and SE Asia. It operates two commercial arms, Onnu Biochar (EBC-certified biochar retail) and Onnu Bioflow (renewable commodities trading), and is registered with Puro.earth, with Wye Valley hubs expected to generate hundreds of thousands of CORCs.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/onnu.png" alt="Homepage of Onnu" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -56,11 +56,11 @@ Onnu is a UK-headquartered project developer and technology provider that builds
 
 ### News that name the company
 
-- **2026-11-28:** Onnu: Canada has become the first national government to run a procurement process for permanent ... ([source](https://www.linkedin.com/company/onnuhq/#post-698b18413ac4))
-- **2026-10-27:** Onnu: We’re pleased to announce that, following a rigorous validation of our CarboFlow technology ... ([source](https://www.linkedin.com/company/onnuhq/#post-21cbe8dd2c30))
-- **2026-09-13:** Onnu: Another household name is backing biochar PayPal is continuing to build a diversified ... ([source](https://www.linkedin.com/company/onnuhq/#post-cfca6d15d35a))
-- **2026-07-24:** Onnu: The US biochar market has tripled in value. The American Biochar Institute recently ... ([source](https://www.linkedin.com/company/onnuhq/#post-d17820e631f4))
-- **2026-07-24:** Onnu: Another positive move for the biochar market. Following an initial collaboration that ... ([source](https://www.linkedin.com/company/onnuhq/#post-195fcc91a427))
+- **2026-11-28:** Canada has become the first national government to run a procurement process for permanent ... ([LinkedIn page](https://www.linkedin.com/company/onnuhq/))
+- **2026-10-27:** We’re pleased to announce that, following a rigorous validation of our CarboFlow technology ... ([LinkedIn page](https://www.linkedin.com/company/onnuhq/))
+- **2026-09-13:** Another household name is backing biochar PayPal is continuing to build a diversified ... ([LinkedIn page](https://www.linkedin.com/company/onnuhq/))
+- **2026-07-24:** Another positive move for the biochar market. Following an initial collaboration that ... ([LinkedIn page](https://www.linkedin.com/company/onnuhq/))
+- **2026-07-24:** The US biochar market has tripled in value. The American Biochar Institute recently ... ([LinkedIn page](https://www.linkedin.com/company/onnuhq/))
 
 </div>
 </div>

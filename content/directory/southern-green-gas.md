@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 captured from air and stored permanently in geological formations counts as durable carbon removal. CO2 supplied to greenhouses or turned into synthetic fuels such as e-kerosene is released again and does not count.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a public mention on 2026-10-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-23</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-23 (&quot;Capturing CO2 directly from the atmosphere is a vital step for decarbonising sectors …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/southern-green-gas/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.southerngreengas.com.au/" target="_blank" rel="noopener">southerngreengas.com.au <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/southern-green-gas/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,8 +59,8 @@ Southern Green Gas is an Australian company based in Southbank, Victoria, that b
 
 ### News that name the company
 
-- **2026-10-22:** Southern Green Gas: Capturing CO2 directly from the atmosphere is a vital step for decarbonising ... ([source](https://www.linkedin.com/company/southern-green-gas/#post-dc61a5d1dd94))
-- **2026-08-01:** Southern Green Gas: After seven years of development, our team has successfully demonstrated our ... ([source](https://www.linkedin.com/company/southern-green-gas/#post-59d76eeb45a8))
+- **2026-08-23:** Capturing CO2 directly from the atmosphere is a vital step for decarbonising s ([LinkedIn page](https://www.linkedin.com/company/southern-green-gas/))
+- **2026-08-01:** After seven years of development, our team has successfully demonstrated our cor ([LinkedIn page](https://www.linkedin.com/company/southern-green-gas/))
 
 </div>
 </div>

@@ -2,17 +2,19 @@
 title: "Cascade Climate"
 layout: "single"
 type: "directory"
-description: "Nonprofit that builds ERW quantification standards, digital tools (Weathering Potential Explorer, ERW-MAC, Data Quarry), and funds R&D/policy to scale enhanced rock weathering as a CDR pathway."
+description: "Nonprofit that builds research networks, data sharing and tools for enhanced rock weathering, and also works on refrigerant emissions."
 url: "/directory/cascade-climate/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Cascade Climate: enhanced weathering services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://cascadeclimate.org/"
 company_linkedin: "https://www.linkedin.com/company/cascade-climate/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its enhanced rock weathering work supports durable carbon removal. Its lifecycle refrigerant management program cuts super pollutant emissions and is not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://cascadeclimate.org/" target="_blank" rel="noopener">cascadeclimate.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cascade-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-Cascade Climate is a philanthropically-backed US nonprofit (launched June 2023) that accelerates open-system CDR pathways, with an initial focus on enhanced rock weathering (ERW). It does not remove CO2 itself; instead it develops community quantification standards, tools like the Weathering Potential Explorer and ERW-MAC, the Data Quarry data-sharing platform, and funds ERW R&D and policy work. Backers include the Grantham Foundation, Quadrature Climate Foundation, Google, and Frontier.
+Cascade Climate is a philanthropy-backed nonprofit in the United States that builds the scientific, data and market foundations for enhanced rock weathering, alongside a second program on lifecycle refrigerant management. For weathering it runs the ERW Data Quarry, which shares ten commercial project datasets with academic researchers, and the Weathering Potential Explorer, a global map of regions suited to rapid silicate weathering. Its Bedrock Initiative coordinates standardized multi-year field trials, with the first Coordinated Research Network site in Mato Grosso, Brazil. It also works on carbon removal policy, including enhanced weathering in the EU certification framework.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/cascade-climate.png" alt="Homepage of Cascade Climate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,11 +59,11 @@ Cascade Climate is a philanthropically-backed US nonprofit (launched June 2023) 
 
 ### News that name the company
 
-- **2026-11-01:** Cascade Climate: We’re launching an open call for research funding for carbon removals and ... ([source](https://www.linkedin.com/company/cascade-climate/#post-8207a4d791d9))
-- **2026-08-06:** Cascade Climate: A year ago, we placed a bet: that shared ERW deployment data, not data locked ... ([source](https://www.linkedin.com/company/cascade-climate/#post-dfd7eca1a9dd))
-- **2026-08-06:** Cascade Climate: Rocks used in ERW, such as basalt and peridotite (olivine), naturally contain ... ([source](https://www.linkedin.com/company/cascade-climate/#post-75e5a06354c1))
-- **2026-07-30:** Cascade Climate: Cascade Climate is excited to announce the Bedrock Initiative, a coordinated ... ([source](https://www.linkedin.com/company/cascade-climate/#post-2eb4f47d3486))
-- **2026-07-22:** Cascade Climate: New Global Initiative Aims To Strengthen The Science Behind Enhanced Rock ... ([source](https://www.linkedin.com/company/cascade-climate/#post-c6e79aeff3b3))
+- **2026-08-13:** We’re launching an open call for research funding for carbon removals and superpoll ([LinkedIn page](https://www.linkedin.com/company/cascade-climate/))
+- **2026-08-06:** Rocks used in ERW, such as basalt and peridotite (olivine), naturally contain trace ([LinkedIn page](https://www.linkedin.com/company/cascade-climate/))
+- **2026-07-30:** Cascade Climate is excited to announce the Bedrock Initiative, a coordinated globa ([LinkedIn page](https://www.linkedin.com/company/cascade-climate/))
+- **2026-07-22:** A year ago, we placed a bet: that shared ERW deployment data, not data locked insi ([LinkedIn page](https://www.linkedin.com/company/cascade-climate/))
+- **2026-07-22:** New Global Initiative Aims To Strengthen The Science Behind Enhanced Rock Weather ([LinkedIn page](https://www.linkedin.com/company/cascade-climate/))
 
 <details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-05-14:</strong> Cascade Climate To Fortify ERW Scientific Evidence With New Global Bedrock Initiative (<a href="https://carbonherald.com/cascade-climate-to-fortify-erw-scientific-evidence-with-new-global-bedrock-initiative/" rel="noopener nofollow">source</a>)</li></ul></details>
 

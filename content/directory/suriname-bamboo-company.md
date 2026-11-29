@@ -2,18 +2,18 @@
 title: "Suriname Bamboo Company"
 layout: "single"
 type: "directory"
-description: "Turns residues from growing and processing Guadua bamboo into biochar at a pilot site in Suriname."
+description: "Grows Guadua bamboo in Suriname and is setting up biochar production from it for carbon removal, alongside timber and biomass energy."
 url: "/directory/suriname-bamboo-company/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Suriname Bamboo Company: biochar division, Suriname | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.surinamebamboocompany.com/"
 company_country: "Suriname"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from bamboo residues counts as removal; the bamboo building materials and the biomass energy do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from the bamboo counts as durable removal. The engineered timber, the biomass energy and the carbon stored in the growing bamboo do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on news about the company of 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.surinamebamboocompany.com/" target="_blank" rel="noopener">surinamebamboocompany.com <span aria-hidden="true">↗</span></a></p>
@@ -29,7 +29,7 @@ company_country: "Suriname"
 
 ## About
 
-Suriname Bamboo Company (SUBACO) grows Guadua bamboo on degraded land in Suriname and plans four products from it: engineered building materials, biomass energy, biochar and carbon removal credits. Residues from growing and processing the bamboo are to be turned into biochar. The company joined Puro.earth in November 2026 and registered its first production facility, at its pilot site in Suriname, under the Puro.earth biochar methodology on 23 November 2026. Registration comes before certification; no removal credits have been issued so far.
+Suriname Bamboo Company (SUBACO INTERNATIONAL N.V.), based in Paramaribo, grows native Guadua bamboo on degraded land in Suriname and plans four outputs from it: engineered timber, biomass energy, biochar and carbon credits. Its bamboo pilot project is in Coebiti, Para district, where it launched an environmental and social impact assessment in August 2026. On 23 November 2026 it registered its first biochar production facility, at the pilot site, under the Puro.earth Biochar Methodology as a step towards certification.
 
 
 

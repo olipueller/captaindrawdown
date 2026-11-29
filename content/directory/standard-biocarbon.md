@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyreg-technology pyrolysis of softwood sawmill residuals into high-carbon biochar for soil, remediation, and advanced-materials applications."
 url: "/directory/standard-biocarbon/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Standard Biocarbon: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.standardbiocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/standardbiocarbon/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-22</span> <span class="why">Rests on a public mention on 2026-08-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.standardbiocarbon.com/" target="_blank" rel="noopener">standardbiocarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/standardbiocarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Standard Biocarbon is a Maine-based biochar manufacturer operating a Pyreg-techn
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.standardbiocarbon.com/))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.standardbiocarbon.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -56,7 +57,7 @@ Standard Biocarbon is a Maine-based biochar manufacturer operating a Pyreg-techn
 
 ### News that name the company
 
-- **2026-08-22:** Standard Biocarbon: Standard Biocarbon and Black Earth Compost are excited to announce our ... ([source](https://www.linkedin.com/company/carbonx-llc/#post-5df00497230d))
+- **2026-08-22:** Standard Biocarbon and Black Earth Compost are excited to announce our partnersh ([LinkedIn page](https://www.linkedin.com/company/carbonx-llc/))
 
 </div>
 </div>

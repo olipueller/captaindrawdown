@@ -5,16 +5,16 @@ type: "directory"
 description: "Operates a rotary-kiln pyrolysis plant converting forestry and agricultural wood residues into biochar applied to Tanzanian farmland as a soil amendment."
 url: "/directory/dark-earth-carbon/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Dark Earth Carbon: biochar company, Tanzania | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.darkearthcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/dark-earth-carbon/"
 company_country: "Tanzania"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-21</span> <span class="why">Rests on a public mention on 2026-10-21.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.darkearthcarbon.com/" target="_blank" rel="noopener">darkearthcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/dark-earth-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,6 +56,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.darkearthcarbon.com/))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.atmosfair.de/en/climate-protection-projects/negative-emissions/tanzania-industrial-production-of-biochar/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -65,7 +66,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-10-21:** Dark Earth Carbon: Biochar + compost produced maize yields 4.6–6.6× higher than an unamended ... ([source](https://www.linkedin.com/company/dark-earth-carbon/#post-18454328f148))
+- **2026-08-01:** Biochar + compost produced maize yields 4.6–6.6× higher than an unamended control ([LinkedIn page](https://www.linkedin.com/company/dark-earth-carbon/))
 
 </div>
 </div>

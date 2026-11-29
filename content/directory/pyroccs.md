@@ -14,7 +14,7 @@ company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-14</span> <span class="why">Rests on a public mention on 2026-09-14 (&quot;PyroCCS Secures Funding To Scale Biocarbon And Carbon Removal Supply Chain&quot;).</span> <a href="https://carbonherald.com/pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://pyroccs.com" target="_blank" rel="noopener">pyroccs.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pyroccs/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,9 +61,9 @@ PyroCCS is a Cologne, Germany-based climate tech startup founded in 2022 that de
 
 - **2026-09-14:** PyroCCS Secures Funding To Scale Biocarbon And Carbon Removal Supply Chain ([source](https://carbonherald.com/pyroccs-secures-funding-to-scale-biocarbon-and-carbon-removal-supply-chain/))
 - **2026-09-08:** PyroCCS Secures Growth Funding to Scale Pyrolysis Infrastructure and Industrial Bioproduct Offtake ... ([source](https://biochartoday.com/news/pyroccs-secures-growth-funding-to-scale-pyrolysis-infrastructure-and-industrial-bioproduct-offtake-globally/))
-- **2026-09-05:** PyroCCS: Happy news from our alumni community! During London Climate Action Week, four remove ... ([source](https://www.linkedin.com/company/pyroccs/#post-9c412fcfa15e))
-- **2026-08-07:** PyroCCS: Today at the Science Museum in London, Tencent and TED Countdown announced the 16 winners ... ([source](https://www.linkedin.com/company/pyroccs/#post-ceab834c1b9b))
-- **2026-07-31:** PyroCCS: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of ... ([source](https://www.linkedin.com/company/pyroccs/#post-8e9257525ee9))
+- **2026-08-07:** Today at the Science Museum in London, Tencent and TED Countdown announced the 16 winners ... ([LinkedIn page](https://www.linkedin.com/company/pyroccs/))
+- **2026-07-24:** Happy news from our alumni community! During London Climate Action Week, four remove a ([LinkedIn page](https://www.linkedin.com/company/pyroccs/))
+- **2026-07-24:** Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winne ([LinkedIn page](https://www.linkedin.com/company/pyroccs/))
 
 </div>
 </div>

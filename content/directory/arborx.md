@@ -2,12 +2,12 @@
 title: "ArborX"
 layout: "single"
 type: "directory"
-description: "Collects wood and vegetative waste at drop-off sites and pyrolyzes it into biochar, which it sells as a soil additive and filtration material and uses to generate carbon removal credits."
+description: "Collects wood and vegetative waste at drop-off sites and turns it into biochar, sold as a soil and filtration product and as carbon removal credits."
 url: "/directory/arborx/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "ArborX: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://arborx.io/"
 company_country: "United States"
 aliases: ["/directory/arborx-inc/"]
@@ -29,7 +29,7 @@ aliases: ["/directory/arborx-inc/"]
 
 ## About
 
-ArborX, Inc. is a small biochar startup in Naples, Florida, led by President Chris Borgeson. It turns woody green waste into biochar for soil, filtration and carbon credits. In January 2025 Collier County approved incentives for a planned $2.5M headquarters and first plant in Immokalee, with 14 jobs expected. It is not related to Arbor Energy.
+ArborX, Inc. is a biochar company in Naples, Florida, that sets up drop-off sites where it sorts and processes wood and vegetative waste and turns it into biochar. The char is sold for uses such as soil amendment, water filtration, absorbent material and animal feed, and the removal is sold as carbon credits. ArborX has a project with the Climate Action Reserve. In January 2025 Collier County approved incentives for a planned headquarters and first plant in Immokalee.
 
 ## Registry Activity
 

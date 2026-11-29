@@ -2,19 +2,21 @@
 title: "CarbonPool"
 layout: "single"
 type: "directory"
-description: "Carbon credit insurance underwriter that pays claims in-kind (replacement carbon credits) to cover reversal, shortfall, and natural-catastrophe risk for buyers and developers of carbon removals."
+description: "Designs reversal and shortfall insurance for carbon credit projects, placed through a Lloyd's of London syndicate."
 url: "/directory/carbonpool/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "CarbonPool: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonpool.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbonpool/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a public mention on 2026-11-17 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its insurance covers carbon credits in general, much of it forest, land-use and conservation projects, which are not durable removal. Only cover for durable removal projects, such as geological storage under the Verra pilot, counts as enabling durable carbon removal here.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-17 (&quot;CarbonPool is delighted to announce that we are now backed with underwriting capacity by …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/carbonpool/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonpool.earth/" target="_blank" rel="noopener">carbonpool.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonpool/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +34,7 @@ company_country: "Switzerland"
 
 ## About
 
-CarbonPool is a Zurich-based carbon credit insurance company founded in 2023 by former Allianz executives. It provides in-kind insurance policies that pay claims in carbon credits rather than cash, covering reversals, shortfalls, and delivery risk in carbon removal projects. The company is part of the CDR ecosystem as a specialized insurer/risk-underwriter, not a supplier of removals.
+CarbonPool is a Zurich company that designs insurance for carbon credits. It offers Reversal Insurance and Shortfall Insurance, which cover the re-release of stored carbon and shortfalls in project delivery, and places them through Oka Syndicate 1922 at Lloyd's of London rather than acting as an insurer itself. Its Reversal Insurance is approved under Verra's durability pilot as an alternative to buffer pool contributions, and the first policy under that pilot was placed for developer Invert Inc., with underwriting capacity backed by Sompo International. With the European Space Agency and Gamma Remote Sensing it is developing CarbonEye, a satellite-based carbon mapping tool.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonpool.png" alt="Homepage of CarbonPool" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,10 +62,10 @@ CarbonPool is a Zurich-based carbon credit insurance company founded in 2023 by 
 
 ### News that name the company
 
-- **2026-11-17:** CarbonPool: CarbonPool is delighted to announce that we are now backed with underwriting capacity ... ([source](https://www.linkedin.com/company/carbonpool/#post-465a751da10c))
-- **2026-10-18:** CarbonPool: Big News! CarbonPool and Oka, The Carbon Insurance Company® are announcing today the ... ([source](https://www.linkedin.com/company/carbonpool/#post-1d43230a3a81))
-- **2026-08-28:** CarbonPool: We are live! Our Reversal Insurance Policy is officially approved by Verra under the ... ([source](https://www.linkedin.com/company/carbonpool/#post-61ec18ed1398))
-- **2026-07-30:** CarbonPool: BIG NEWS: We are Verra approved! CarbonPool is delighted to announce that Verra has ... ([source](https://www.linkedin.com/company/carbonpool/#post-e21c4a2a9c8f))
+- **2026-11-17:** CarbonPool is delighted to announce that we are now backed with underwriting capacity ... ([LinkedIn page](https://www.linkedin.com/company/carbonpool/))
+- **2026-10-18:** Big News! CarbonPool and Oka, The Carbon Insurance Company® are announcing today the fir ([LinkedIn page](https://www.linkedin.com/company/carbonpool/))
+- **2026-07-30:** BIG NEWS: We are Verra approved! CarbonPool is delighted to announce that Verra has appr ([LinkedIn page](https://www.linkedin.com/company/carbonpool/))
+- **2026-07-23:** We are live! Our Reversal Insurance Policy is officially approved by Verra under the Dur ([LinkedIn page](https://www.linkedin.com/company/carbonpool/))
 
 </div>
 </div>

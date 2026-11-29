@@ -59,8 +59,8 @@ Carbon Containment Lab is a 501(c)(3) climate nonprofit supporting the design, t
 
 ### News that name the company
 
-- **2026-11-02:** Carbon Containment Lab: Ready for development and destruction! After a multi-year process, we are ... ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-7212b2be185d))
-- **2026-08-29:** Carbon Containment Lab: The cheapest carbon removal in the West may already be sitting in slash ... ([source](https://www.linkedin.com/company/carbon-containment-lab/#post-cab788ab529b))
+- **2026-11-02:** Ready for development and destruction! After a multi-year process, we are th ([LinkedIn page](https://www.linkedin.com/company/carbon-containment-lab/))
+- **2026-08-29:** The cheapest carbon removal in the West may already be sitting in slash p ([LinkedIn page](https://www.linkedin.com/company/carbon-containment-lab/))
 
 </div>
 </div>

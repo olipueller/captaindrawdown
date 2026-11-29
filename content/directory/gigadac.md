@@ -5,36 +5,36 @@ type: "directory"
 description: "Builds filter-less, spray-based direct air capture contactors for DAC developers and sells liquefied food-grade CO2 captured from the air."
 url: "/directory/gigadac/"
 pathway: "DAC"
-liveliness: "Active"
-seo_title: "GigaDAC: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+liveliness: "No recent evidence"
+seo_title: "GigaDAC: direct air capture equipment and inputs, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://www.gigadac.org/"
 company_linkedin: "https://www.linkedin.com/company/gigadac/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Contactors used in deployments that store the captured CO2 durably, and captured CO2 delivered to removal programs with durable storage, count as carbon removal. Food-grade CO2 sold for beverages and greenhouses, and CO2 supplied as a feed for fuels, does not, because that carbon is released again.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Contactors sold into DAC deployments that store the captured CO2 durably enable carbon removal. Food-grade CO2 sold for beverages and greenhouses, and CO2 supplied as a feed for fuels, is not removal because that carbon is released again.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-31</span> <span class="why">Rests on a public mention on 2026-08-31.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.gigadac.org/" target="_blank" rel="noopener">gigadac.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gigadac/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
-  <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Method</th><td>Liquid solvent</td></tr>
+  <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
+  <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
+  <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Liquid solvent.</strong> Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Sorbents and components.</strong> Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based company that builds filter-less direct air capture contactors, in which air passes through an open chamber and meets a fine spray of liquid solvent. Its Alto contactor works with any liquid sorbent and is rated at 700 to 1,000 tons of CO2 per year per unit. The company also sells liquefied food-grade CO2 captured from the air to beverage and greenhouse buyers. The National Science Foundation funds its work, including a first commercial system that is being built in 2026, and the company plans first contactor deliveries to DAC customers in 2027, according to its website.
+GigaDAC (legal name Victory Over Carbon Inc.) is a US company that builds filter-less direct air capture contactors, in which air moves through an open chamber and meets a fine spray of liquid solvent. Its Alto contactor works with any liquid sorbent and either a conventional stripper or electrochemical regeneration, and is rated at 700 to 1,000 tons of CO2 per year per unit. The company also sells liquefied food-grade CO2 captured from the air to beverage and greenhouse buyers. With National Science Foundation funding it is building its first commercial system, and it plans first contactor deliveries to DAC customers in 2027.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/gigadac.png" alt="Homepage of GigaDAC" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -49,8 +49,12 @@ GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based company that bu
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
+- **2026-11-29:** Listed as enabling company to fit the role enabling
+- **2026-11-29:** Method set to Sorbents and components ([source](https://www.gigadac.org/))
+- **2026-11-29:** Pathway set to DAC ([source](https://www.gigadac.org/))
+- **2026-11-29:** Role set to enabling ([source](https://www.gigadac.org/))
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.gigadac.org/))
-- **2026-11-28:** Method set to Liquid solvent ([source](https://www.gigadac.org/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Merged with a duplicate entry: GigaDAC/Victory Over Carbon
 - **2026-04-19:** Website address added
@@ -62,7 +66,7 @@ GigaDAC (legal name Victory Over Carbon Inc.) is a Houston-based company that bu
 
 ### News that name the company
 
-- **2026-08-31:** GigaDAC/Victory Over Carbon: 700–1,000 tons of CO2 removal per year, per system. Third-party ... ([source](https://www.linkedin.com/company/gigadac/#post-7d69bb9e5d10))
+- **2026-08-31:** 700–1,000 tons of CO2 removal per year, per system. Third-party modelin ([LinkedIn page](https://www.linkedin.com/company/gigadac/))
 
 </div>
 </div>

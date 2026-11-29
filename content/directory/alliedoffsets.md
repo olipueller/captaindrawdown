@@ -2,16 +2,18 @@
 title: "AlliedOffsets"
 layout: "single"
 type: "directory"
-description: "Runs a carbon market data platform that tracks voluntary carbon market projects, prices and buyers (including CDR), and publishes market reports and an AO500 price index."
+description: "Runs a carbon market data platform with a dashboard, API and the AO500 price index, including a module on carbon removal offtakes, buyers and prices."
 url: "/directory/alliedoffsets/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "AlliedOffsets: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.alliedoffsets.com"
 company_country: "United Kingdom"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The carbon removals data and analysis serve durable carbon removal. Most of the platform covers the wider voluntary and compliance carbon market, including avoidance and nature-based credits, which are not durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.alliedoffsets.com" target="_blank" rel="noopener">alliedoffsets.com <span aria-hidden="true">↗</span></a></p>
@@ -31,7 +33,7 @@ company_country: "United Kingdom"
 
 ## About
 
-AlliedOffsets is a London-based carbon market intelligence company. It runs a database of voluntary carbon market projects, prices, transactions and corporate buyers. It also publishes market reports, including an annual State of the Market report on CDR and sector reports such as soil carbon. It does not remove carbon itself.
+AlliedOffsets is a carbon market intelligence company based in the United Kingdom. It aggregates data from more than 35 registries and data sources into a dashboard and API covering carbon projects, credit prices, retirements, corporate buyers and Article 6 and CORSIA policy, and it publishes the AO500 carbon price index. Its carbon removals module tracks removal technologies, developers, offtake volumes, buyers and prices. EcoSecurities is a named client.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/alliedoffsets.png" alt="Homepage of AlliedOffsets" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

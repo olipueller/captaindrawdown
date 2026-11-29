@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-02</span> <span class="why">Rests on a public mention on 2026-08-02 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-17</span> <span class="why">Rests on an event of 2026-03-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.nuwasolutions.org/" target="_blank" rel="noopener">nuwasolutions.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nuwasolutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,7 +57,7 @@ NuWa Solutions is a Maine-based company that develops coastal ocean alkalinity e
 
 ### News that name the company
 
-- **2026-08-02:** NuWa Solutions: Thank you to the ocean community at large for standing up for the Ocean ... ([source](https://www.linkedin.com/company/nuwasolutions/#post-717fea37ec08))
+- **2026-08-02:** Thank you to the ocean community at large for standing up for the Ocean Observatorie ([LinkedIn page](https://www.linkedin.com/company/nuwasolutions/))
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a public mention on 2026-11-04.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-02</span> <span class="why">Rests on a public mention on 2026-08-02 (&quot;NoviqTech Subsidiary Coralia and A Healthier Earth Partner on Offtake Agreement and …&quot;).</span> <a href="https://biochartoday.com/news/noviqtech-subsidiary-coralia-and-a-healthier-earth-partner-on-offtake-agreement-and-research-pact-for-great-barrier-reef-project/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ahealthierearth.com" target="_blank" rel="noopener">ahealthierearth.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ahealthierearth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "United Kingdom"
 
 ## About
 
-A Healthier Earth (AHE) is the UK climate-tech R&D subsidiary of Pure Data Centres Group, operating the £24M PureBiochar facility in Royal Wootton Bassett, Wiltshire — billed as the UK's largest biochar plant. The site began phase 1 commissioning in November 2025 and at full capacity is designed to produce ~11,500 tonnes of biochar annually, removing up to 18,500 tonnes of CO2, using PYREG PX6000/PX1500/P500 pyrolysis equipment. AHE also runs ForestFactory, a reforestation partnership with Blenheim Palace.
+A Healthier Earth (AHE) is the UK climate-tech R&D subsidiary of Pure Data Centres Group, operating the £24M PureBiochar facility in Royal Wootton Bassett, Wiltshire, billed as the UK's largest biochar plant. The site began phase 1 commissioning in November 2025 and at full capacity is designed to produce ~11,500 tonnes of biochar annually, removing up to 18,500 tonnes of CO2, using PYREG PX6000/PX1500/P500 pyrolysis equipment. AHE also runs ForestFactory, a reforestation partnership with Blenheim Palace.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/a-healthier-earth.png" alt="Homepage of A Healthier Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,13 +58,13 @@ A Healthier Earth (AHE) is the UK climate-tech R&D subsidiary of Pure Data Centr
 
 ### News that name the company
 
-- **2026-08-29:** A Healthier Earth: Most climate solutions don't need a breakthrough... they need a market. That's ... ([source](https://www.linkedin.com/company/ahealthierearth/#post-87736ce11ddb))
+- **2026-08-29:** Most climate solutions don't need a breakthrough... they need a market. That's on ([LinkedIn page](https://www.linkedin.com/company/ahealthierearth/))
 - **2026-08-02:** NoviqTech Subsidiary Coralia and A Healthier Earth Partner on Offtake Agreement and Research Pact ... ([source](https://biochartoday.com/news/noviqtech-subsidiary-coralia-and-a-healthier-earth-partner-on-offtake-agreement-and-research-pact-for-great-barrier-reef-project/))
+- **2026-07-24:** We're excited to share that Mangrove Systems has partnered with A Healthier Earth (found in the feed of Mangrove Systems) ([LinkedIn page](https://www.linkedin.com/company/gomangrove/))
 - **2026-07-08:** A Healthier Earth - Negative Emissions Platform / Negative Emissions Platform ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7479892849916870656/))
 - **2026-07-06:** A Healthier Earth joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/a-healthier-earth-joins-the-negative-emissions-platform))
-- **2026-05-29:** A Healthier Earth Launches The World’s First Integrated CDR Platform From The Data Center ... ([source](https://carbonherald.com/a-healthier-earth-launches-the-worlds-first-integrated-cdr-platform-from-the-data-center-sector/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-04-23:</strong> NoviqTech Subsidiary Coralia Partners With A Healthier Earth On Great Barrier Reef ... (<a href="https://carbonherald.com/noviqtech-subsidiary-coralia-partners-with-a-healthier-earth-on-great-barrier-reef-biochar/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-22:</strong> NoviqTech’s Coralia Strikes Strategic Biochar Carbon Credit MOU with A Healthier Earth - The Globe ... (<a href="https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/1436779/noviqtechs-coralia-strikes-strategic-biochar-carbon-credit-mou-with-a-healthier-earth/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-05-29:</strong> A Healthier Earth Launches The World’s First Integrated CDR Platform From The Data Center ... (<a href="https://carbonherald.com/a-healthier-earth-launches-the-worlds-first-integrated-cdr-platform-from-the-data-center-sector/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> NoviqTech Subsidiary Coralia Partners With A Healthier Earth On Great Barrier Reef ... (<a href="https://carbonherald.com/noviqtech-subsidiary-coralia-partners-with-a-healthier-earth-on-great-barrier-reef-biochar/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-21:</strong> NoviqTech’s Coralia Strikes Strategic Biochar Carbon Credit MOU with A Healthier Earth ... (<a href="https://www.tipranks.com/news/company-announcements/noviqtechs-coralia-strikes-strategic-biochar-carbon-credit-mou-with-a-healthier-earth" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

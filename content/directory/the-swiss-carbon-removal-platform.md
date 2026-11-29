@@ -14,7 +14,7 @@ company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-20 (&quot;Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum: Gemeinsam mit STORK …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/swiss-carbon-removal-platform/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbon-removal.ch" target="_blank" rel="noopener">carbon-removal.ch <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/swiss-carbon-removal-platform/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,9 +35,6 @@ The Swiss Carbon Removal Platform (CDR Swiss) is a Swiss multi-stakeholder assoc
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbon-removal.ch))
@@ -49,15 +46,5 @@ The Swiss Carbon Removal Platform (CDR Swiss) is a Swiss multi-stakeholder assoc
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.carbon-removal.ch/en/))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-11-20:** The Swiss Carbon Removal Platform: Eine weitere CO2-Speicheranlage in Betrieb und dazu ein Novum ... ([source](https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-9b15e0c911a0))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

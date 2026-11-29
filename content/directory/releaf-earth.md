@@ -14,7 +14,7 @@ company_country: "Nigeria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16 (&quot;Releaf Earth Iwuru biochar facility — Biochar&quot;) and 1 more dated sign.</span> <a href="https://news.sustainability-directory.com/innovation/industrial-biochar-plant-turns-agricultural-waste-into-stable-carbon-removal" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.wereleaf.earth/" target="_blank" rel="noopener">wereleaf.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/releaf-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,10 +59,10 @@ Releaf Earth is a Nigerian climate-agritech company that processes palm nuts fro
 ### News that name the company
 
 - **2026-11-16:** Releaf Earth Iwuru biochar facility, Biochar ([source](https://news.sustainability-directory.com/innovation/industrial-biochar-plant-turns-agricultural-waste-into-stable-carbon-removal))
-- **2026-11-01:** Releaf Earth: Congratulations to Releaf Earth (YC W19) , who has delivered their first carbon ... ([source](https://www.linkedin.com/company/releaf-earth/#post-a911bfa60a27))
-- **2026-09-26:** Releaf Earth: Most carbon removal founders are trying to prove their technology works. Uzoma ... ([source](https://www.linkedin.com/company/releaf-earth/#post-4ea686cea67f))
+- **2026-09-26:** Most carbon removal founders are trying to prove their technology works. Uzoma Bailey ([LinkedIn page](https://www.linkedin.com/company/releaf-earth/))
 - **2026-09-17:** Releaf Earth Executives Raise $1.5 Million to Turn Africa’s Farm Waste Into Carbon ... ([source](https://www.techcrier.com/2026/09/releaf-earth-executives-raise-15.html))
-- **2026-08-22:** Releaf Earth: We are excited to share a major milestone: Our CEO, Ikenna Nzewi , has officially ... ([source](https://www.linkedin.com/company/releaf-earth/#post-d148300c7e0a))
+- **2026-08-22:** We are excited to share a major milestone: Our CEO, Ikenna Nzewi , has officially anno ([LinkedIn page](https://www.linkedin.com/company/releaf-earth/))
+- **2026-08-15:** Congratulations to Releaf Earth (YC W19) , who has delivered their first carbon remova ([LinkedIn page](https://www.linkedin.com/company/releaf-earth/))
 
 <details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-20:</strong> Biochar Industrial Group Partners with Releaf Earth to Commercialize Agricultural Waste in Nigeria ... (<a href="https://biochartoday.com/news/biochar-industrial-group-partners-with-releaf-earth-to-commercialize-agricultural-waste-in-nigeria/" rel="noopener nofollow">source</a>)</li></ul></details>
 

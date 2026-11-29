@@ -58,8 +58,8 @@ Reverion is a 2022 spin-off from the Technical University of Munich that has cre
 ### News that name the company
 
 - **2026-10-01:** Reverion Raises $175M To Scale Carbon-Negative Energy ([source](https://carbonherald.com/reverion-raises-175m-to-scale-carbon-negative-energy/))
-- **2026-09-17:** Reverion: When great partners scale together, exciting things happen! Great to see the partnership ... ([source](https://www.linkedin.com/company/reverion/#post-f2028d3cda61))
-- **2026-08-12:** Reverion: Reverion is expanding its partnership with Doosan Fuel Cell for the large-scale supply ... ([source](https://www.linkedin.com/company/reverion/#post-c99717d1ec21))
+- **2026-08-12:** When great partners scale together, exciting things happen! Great to see the partnership ... ([LinkedIn page](https://www.linkedin.com/company/reverion/))
+- **2026-08-12:** Reverion is expanding its partnership with Doosan Fuel Cell for the large-scale supply of ([LinkedIn page](https://www.linkedin.com/company/reverion/))
 
 </div>
 </div>

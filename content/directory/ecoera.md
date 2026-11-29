@@ -14,7 +14,7 @@ company_country: "Sweden"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-27</span> <span class="why">Rests on a public mention on 2026-09-27.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06-22</span> <span class="why">Rests on a public mention on 2026-06-22 (&quot;In 2009, ECOERA AB started one of Europe&#x27;s earliest industrial biochar projects. Their …&quot;).</span> <a href="https://www.linkedin.com/feed/update/urn:li:share:7474748029082894336/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ecoera.se/" target="_blank" rel="noopener">ecoera.se <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecoera-ab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

@@ -16,7 +16,7 @@ company_country: "France"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar applied to soils or locked into materials counts as durable carbon removal here. Charcoal for grilling, biocarbon and biocoal used as reducing agents or fuel in metallurgy, and the electricity release their carbon again and are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 (&quot;SOLER Group has been producing charcoal in France since 1993. Two generations later …&quot;).</span> <a href="https://www.linkedin.com/feed/update/urn:li:share:7529107331398209536/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://soler-group.com/" target="_blank" rel="noopener">soler-group.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/solergroup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -64,10 +64,8 @@ SOLER Group is a family company in France that has made charcoal since 1993 and 
 ### News that name the company
 
 - **2026-11-19:** SOLER Group has been producing charcoal in France since 1993. Two generations later, they’re still ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7529107331398209536/))
-- **2026-11-10:** Carbonex / Soler Group: 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise ... ([source](https://www.linkedin.com/company/carbonex/#post-a3d032e00d10))
-- **2026-11-06:** SOLER Group: 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise familiale, franchit ... ([source](https://www.linkedin.com/company/solergroup/#post-a3d032e00d10))
-- **2026-09-22:** SOLER Group: For our most recent team retreat, we toured a climate-conscious champagne house and ... ([source](https://www.linkedin.com/company/solergroup/#post-9ecb7283d62e))
-- **2026-09-19:** Carbonex / Soler Group: For our most recent team retreat, we toured a climate-conscious champagne ... ([source](https://www.linkedin.com/company/carbonex/#post-9ecb7283d62e))
+- **2026-11-06:** 10 000 TONNES DE CO2 STOCKÉES DURABLEMENT ! SOLER Group entreprise familiale, franchit ... ([LinkedIn page](https://www.linkedin.com/company/solergroup/))
+- **2026-09-19:** For our most recent team retreat, we toured a climate-conscious champagne ho (found in the feed of Carbonex / Soler Group) ([LinkedIn page](https://www.linkedin.com/company/carbonex/))
 
 </div>
 </div>

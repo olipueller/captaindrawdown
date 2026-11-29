@@ -2,17 +2,19 @@
 title: "Shanghai HaiQi Environmental Technology"
 layout: "single"
 type: "directory"
-description: "Manufactures biomass gasification and low-temperature pyrolysis/carbonization equipment that converts waste biomass into power, heat, and biochar."
+description: "Builds and sells biomass gasification and pyrolysis carbonization equipment that turns waste biomass into power, heat and biochar."
 url: "/directory/shanghai-haiqi-environmental-technology/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Shanghai HaiQi Environmental Technology: biochar equipment and inputs, China | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.haiqienvtech.com/"
 company_linkedin: "https://www.linkedin.com/company/haiqigroup/"
 company_country: "China"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the pyrolysis carbonization plants sold to biochar producers count here as enabling durable carbon removal. Gasifiers for power, waste-to-energy systems and fuel by-products such as pyrolysis oil and green methanol are not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.haiqienvtech.com/" target="_blank" rel="noopener">haiqienvtech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/haiqigroup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "China"
 
 ## About
 
-Shanghai Haiqi Environmental Protection Technology is a Chinese biomass gasification and pyrolysis equipment manufacturer founded in 1995, headquartered in Pudong, Shanghai. Its core business is selling gasifiers, waste-to-energy systems, and carbonization/pyrolysis units to industrial customers globally (Thailand, Malaysia, Indonesia, France, etc.), with biochar produced as a co-product. The company recently rebranded toward "negative carbon CDR" marketing and references Puro.earth approval of its pyrolysis equipment.
+Shanghai Haiqi Environmental Protection Technology is the market expansion and equipment R&D arm of HaiQi Group, a Chinese environmental-energy group founded in 1995 with a Hong Kong parent holding company and a manufacturing subsidiary in Henan. The group builds biomass gasification systems, solid waste gasification units, biomass power generation systems and pyrolysis carbonization plants that turn waste biomass into energy, biochar, wood vinegar and pyrolysis oil. It sells, leases or builds this equipment under EPC and joint-venture models, and runs a Southeast Asian subsidiary in Thailand.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/shanghai-haiqi-environmental-technology.png" alt="Homepage of Shanghai HaiQi Environmental Technology" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

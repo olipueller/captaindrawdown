@@ -5,16 +5,16 @@ type: "directory"
 description: "Develops ocean fertilization technology using a proprietary macronutrient biostimulant (PhytoPlus) deployed from ships/offshore platforms to stimulate phytoplankton growth and sequester CO2 in the deep ocean."
 url: "/directory/ocean-nourishment-corporation/"
 pathway: "Ocean CDR"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Ocean Nourishment Corporation: ocean CDR company, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oceannourishment.com/"
 company_linkedin: "https://www.linkedin.com/company/ocean-nourishment-corporation/"
 company_country: "Australia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-17</span> <span class="why">Rests on a public mention on 2026-08-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.oceannourishment.com/" target="_blank" rel="noopener">oceannourishment.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ocean-nourishment-corporation/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Ocean Nourishment Corporation (ONC) is an Australian company incorporated in 200
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Ocean fertilisation ([source](https://www.oceannourishment.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.oceannourishment.com/))
@@ -57,7 +58,7 @@ Ocean Nourishment Corporation (ONC) is an Australian company incorporated in 200
 
 ### News that name the company
 
-- **2026-08-17:** Ocean Nourishment Corporation: Marine-Carbon Dioxide Removal (Sydney) Important marine research is ... ([source](https://www.linkedin.com/company/ocean-nourishment-corporation/#post-a441f069ed3a))
+- **2026-08-17:** Marine-Carbon Dioxide Removal (Sydney) Important marine research is h ([LinkedIn page](https://www.linkedin.com/company/ocean-nourishment-corporation/))
 
 </div>
 </div>

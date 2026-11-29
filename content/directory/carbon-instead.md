@@ -5,22 +5,21 @@ type: "directory"
 description: "German company that functionalizes waste-based biochar so it can be built into construction materials as a long-term carbon store."
 url: "/directory/carbon-instead/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbon Instead: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carboninstead.de/"
 company_linkedin: "https://www.linkedin.com/company/carbon-instead/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-31</span> <span class="why">Rests on a public mention on 2026-07-31.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboninstead.de/" target="_blank" rel="noopener">carboninstead.de <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-instead/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar in materials</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-Carbon Instead Solutions GmbH is a German company that develops functionalized biochar for construction materials. It works with biochar made by pyrolysis of biogenic waste and treats it so that it can be mixed into building materials, turning them into long-term carbon stores. The company does application-oriented research on biochar functionalization and says it develops its solutions with construction material producers, architects and civil engineers.
+Carbon Instead Solutions GmbH is a German company that develops functionalized biochar for construction materials. It works with biochar made by pyrolysis of biogenic waste and treats it so that it can be mixed into building materials, turning them into long-term carbon stores. The company does application-oriented research on biochar functionalization, aims to work independently of any one technology, and develops its solutions with construction material producers, architects and civil engineers.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-instead.png" alt="Homepage of Carbon Instead" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,6 +44,7 @@ Carbon Instead Solutions GmbH is a German company that develops functionalized b
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar in materials)
 - **2026-11-28:** Method set to Biochar in materials ([source](https://carboninstead.de/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))

@@ -16,7 +16,7 @@ company_country: "Japan"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar projects count as durable carbon removal here. Rice paddy and cattle methane reduction, forest conservation, mangrove, afforestation and carbon farming credits are emission reductions or nature-based storage and are not counted as durable removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-17</span> <span class="why">Rests on a public mention on 2026-10-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-03</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-03 (&quot;【🌾 Green Carbon Signs MOU with New Forests in Vietnam🇻🇳】 We are pleased to announce that …&quot;).</span> <a href="https://www.linkedin.com/company/green-carbon-inc/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://green-carbon.co.jp/" target="_blank" rel="noopener">green-carbon.co.jp <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/green-carbon-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -68,11 +68,11 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-10-17:** Green Carbon: Selected for the Tokyo Bay eSG Project / Advancing Direct Ocean Capture in Tokyo ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-187fe1f50c14))
-- **2026-09-03:** Green Carbon: 【 Green Carbon Signs MOU with New Forests in Vietnam】 We are pleased to announce ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-9c317eb4e2c2))
+- **2026-10-17:** Selected for the Tokyo Bay eSG Project / Advancing Direct Ocean Capture in Tokyo Ba ([LinkedIn page](https://www.linkedin.com/company/green-carbon-inc/))
+- **2026-09-03:** 【 Green Carbon Signs MOU with New Forests in Vietnam】 We are pleased to announce th ([LinkedIn page](https://www.linkedin.com/company/green-carbon-inc/))
 - **2026-09-02:** Green Carbon, New Forests Target Large-Scale Rice Methane Projects In Vietnam ([source](https://carbonherald.com/green-carbon-new-forests-target-large-scale-rice-methane-projects-in-vietnam/))
-- **2026-08-27:** Green Carbon: Turning Rice Paddies into Local Climate Action Green Carbon Inc. is pleased to ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-75667ba4f4df))
-- **2026-08-13:** Green Carbon: Unlocking Myanmar’s Rice Paddy Potential: 16 Million Tonnes of CO2 Reduction Green ... ([source](https://www.linkedin.com/company/green-carbon-inc/#post-83ef27dffe37))
+- **2026-08-27:** Turning Rice Paddies into Local Climate Action Green Carbon Inc. is pleased to annou ([LinkedIn page](https://www.linkedin.com/company/green-carbon-inc/))
+- **2026-08-13:** Unlocking Myanmar’s Rice Paddy Potential: 16 Million Tonnes of CO2 Reduction Green C ([LinkedIn page](https://www.linkedin.com/company/green-carbon-inc/))
 
 </div>
 </div>

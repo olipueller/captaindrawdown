@@ -2,12 +2,12 @@
 title: "Eversink"
 layout: "single"
 type: "directory"
-description: "Collects agricultural waste from farmers in China, pyrolyzes it at central plants into biochar, and spreads the biochar back on the same fields."
+description: "Develops biochar carbon removal projects in China, registered with Puro.earth, and invests in and trades durable removal credits."
 url: "/directory/eversink/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Eversink: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://eversink.com/"
 company_country: "United States"
 aliases: ["/directory/eversink-limited/"]
@@ -20,7 +20,6 @@ aliases: ["/directory/eversink-limited/"]
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Biomass Burial</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
@@ -30,7 +29,7 @@ aliases: ["/directory/eversink-limited/"]
 
 ## About
 
-Eversink Limited is the supplier listed on Puro.earth for two biochar projects in China: the Nian'da Biochar Facility in Nanjing (Puro calls it the first Puro biochar project in China, operating, with 330 CORCs in its first crediting period) and the Baoshun Biochar Facility. Its website, eversink.com ('Eversink Carbon', Hillsboro Beach, Florida), describes a business set up only to remove carbon, using biomass agriculture and carbon-negative product replacements. Climeworks' biochar page shows imagery from Eversink's China project.
+EverSink (Eversink Limited) develops, finances and sells durable carbon removal projects from offices in Beijing, Hong Kong, Macau and Singapore. Its main project is the Nian'da Biochar Facility in Nanjing, China, which turns agricultural and forestry residues into biochar by controlled pyrolysis. The facility is registered with Puro.earth as China's first Puro-certified biochar project, with a crediting period from August 2023 to August 2028, and a second biochar project, the Baoshun Biochar Facility, is also registered there. The company also invests in removal technologies and sells credits to buyers.
 
 ## Registry Activity
 

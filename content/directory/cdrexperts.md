@@ -2,19 +2,19 @@
 title: "CDRexperts"
 layout: "single"
 type: "directory"
-description: "Consultancy offering CDR R&D, project management, carbon-credit certification support and an enhanced-weathering quantification model; it does not remove carbon itself."
+description: "Bremen consultancy offering R&D, project management and certification support for enhanced weathering and biochar projects, plus a weathering model."
 url: "/directory/cdrexperts/"
 pathway: "CDR in general"
-liveliness: "Suspect"
+liveliness: "Likely dead"
 seo_title: "CDRexperts: carbon removal services across pathways, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://cdrexperts.earth/"
 company_linkedin: "https://www.linkedin.com/company/cdrexperts/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Has a public mention on 2026-11-17, but its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://cdrexperts.earth/" target="_blank" rel="noopener">cdrexperts.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cdrexperts/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -30,7 +30,7 @@ company_country: "Germany"
 
 ## About
 
-CDRexperts is a Bremen-based carbon dioxide removal consultancy led by geochemist Dr. Elisabete Trindade Pedrosa. A small team provides R&D, project management and carbon-credit certification services, mainly for enhanced rock weathering and biochar projects. It also offers an enhanced-weathering modelling tool.
+CDRexperts is a carbon dioxide removal consultancy in Bremen, Germany, led by geochemist Dr. Elisabete Trindade Pedrosa. It provides research and development, project management and carbon-credit certification services, mainly for enhanced rock weathering and biochar projects. It also offers a modelling tool that quantifies removal from enhanced weathering.
 
 
 
@@ -41,6 +41,7 @@ CDRexperts is a Bremen-based carbon dioxide removal consultancy led by geochemis
 
 ### The entry
 
+- **2026-11-29:** Status: Suspect → Likely dead. No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28)
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Advisory and project development ([source](https://cdrexperts.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Active → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -54,7 +55,7 @@ CDRexperts is a Bremen-based carbon dioxide removal consultancy led by geochemis
 
 ### News that name the company
 
-- **2026-11-17:** CDRexperts: How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked ... ([source](https://www.linkedin.com/company/cdrexperts/#post-b6a69920a794))
+- **2026-11-17:** How close is mineral carbonation (MC) to commercial-scale carbon removal? We checked ... ([LinkedIn page](https://www.linkedin.com/company/cdrexperts/))
 
 </div>
 </div>

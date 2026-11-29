@@ -2,16 +2,18 @@
 title: "Renova"
 layout: "single"
 type: "directory"
-description: "Plans post-combustion carbon capture on one of four lines at its Sävenäs waste-to-energy CHP plant (ReStore project, ~100,000 t CO2/yr), with transport to permanent storage; the biogenic share of the captured CO2 counts as removal."
+description: "Gothenburg waste company preparing carbon capture with permanent storage at its Sävenäs waste-to-energy plant through the ReStore project."
 url: "/directory/renova/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Renova: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.renova.se"
 company_country: "Sweden"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic share of the CO2 captured and stored at Sävenäs counts as durable removal. The fossil share from burning plastics and other fossil waste is storage of fossil CO2, and Renova's waste collection, recycling and energy services are not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.renova.se" target="_blank" rel="noopener">renova.se <span aria-hidden="true">↗</span></a></p>
@@ -30,7 +32,7 @@ company_country: "Sweden"
 
 ## About
 
-Renova AB is a municipally owned waste-management and recycling company in Gothenburg, Sweden. It runs the Sävenäs waste-to-energy combined heat and power plant. It is developing a CCS facility there (ReStore), which won EU Innovation Fund support in 2026. Waste management and energy are its core business; carbon capture is an add-on.
+Renova AB is a municipally owned waste management and recycling company based in Gothenburg, Sweden, serving western Sweden. It runs the Sävenäs waste-to-energy combined heat and power plant, where it is preparing post-combustion carbon capture on one of the plant's four lines (the ReStore project) for about 100,000 tonnes of CO2 a year, with transport to permanent storage. The ReStore project received EU Innovation Fund support in 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/renova.png" alt="Homepage of Renova" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

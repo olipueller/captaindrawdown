@@ -5,16 +5,16 @@ type: "directory"
 description: "Decentralized smallholder biochar production using low-tech Kon-Tiki flame-curtain kilns on crop residues, with MRV and farmer-revenue-sharing model."
 url: "/directory/kalp-climate-tech/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Kalp Climate Tech: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.krishecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/krishe-carbon/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-20</span> <span class="why">Rests on a public mention on 2026-09-20.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.krishecarbon.com/" target="_blank" rel="noopener">krishecarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/krishe-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Kalp Climate Tech (operating as KriSHE Carbon) is an India-based biochar CDR sup
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company posts under its name on its own LinkedIn page ([source](https://www.linkedin.com/company/krishe-carbon/))
 - **2026-11-28:** Method set to Smallholder kiln projects ([source](https://www.krishecarbon.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -59,7 +60,7 @@ Kalp Climate Tech (operating as KriSHE Carbon) is an India-based biochar CDR sup
 
 ### News that name the company
 
-- **2026-09-20:** Kalp Climate Tech: In June we showed up on a global list. AlliedOffsets named us among the top ... ([source](https://www.linkedin.com/company/krishe-carbon/#post-a848c547ba0c))
+- **2026-09-20:** In June we showed up on a global list. AlliedOffsets named us among the top issue ([LinkedIn page](https://www.linkedin.com/company/krishe-carbon/))
 
 </div>
 </div>

@@ -2,19 +2,19 @@
 title: "Climate Cleanup Foundation"
 layout: "single"
 type: "directory"
-description: "Amsterdam non-profit that develops measurement methods, certification, markets and policy for nature-based carbon removal, including carbon stored in biobased buildings."
+description: "Amsterdam non-profit that develops measurement methods, certification, finance and policy for nature-based carbon removal, including carbon stored in biobased buildings."
 url: "/directory/climate-cleanup-foundation/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Climate Cleanup Foundation: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://climatecleanup.org"
 company_linkedin: "https://www.linkedin.com/company/climatecleanup/"
 company_country: "Netherlands"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its work on carbon stored in biobased buildings is the part counted here as durable removal. Its soil, agroforestry and coastal ecosystem work is nature-based storage that is not durable in this sense.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its method for carbon stored in biobased buildings and its Sargassum sinking pilot relate to durable removal. Its work on farm soil, agroforestry, mangroves and seagrass is not counted as durable removal here.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a post dated 2026-11-04 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://climatecleanup.org" target="_blank" rel="noopener">climatecleanup.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climatecleanup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -36,7 +36,7 @@ company_country: "Netherlands"
 
 ## About
 
-Climate Cleanup is an Amsterdam-based non-profit that develops methods, certification, finance and policy for nature-based carbon removal across land, ocean, rock and construction. It developed a method to measure the carbon stored in buildings made from wood, bamboo, hemp or straw, and 24 such buildings are listed in the Oncra registry. Oncra, its accounting and certification system for nature-based removal, began at Climate Cleanup and is now an independent steward-owned company. Climate Cleanup is advisory partner in the ABC Interreg Europe project (2025 to 2029) led by the Province of Gelderland and runs an early-stage Sargassum sinking pilot in Mexico with Oceanus International.
+Climate Cleanup is an Amsterdam-based non-profit that develops measurement methods, certification, finance and policy for nature-based carbon removal across land, ocean, rock and construction. It developed a method to measure the carbon stored in buildings made from wood, bamboo, hemp or straw, and 24 such buildings are listed in the Oncra registry. Oncra, the certification system for nature-based removal that began at Climate Cleanup, is now an independent steward-owned company. Climate Cleanup is advisory partner in the ABC Interreg Europe project (2025 to 2029) led by the Province of Gelderland, and runs Golden Tides, an early-stage pilot with Oceanus International that sinks Sargassum seaweed into the deep ocean off Mexico's Yucatán coast.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/climate-cleanup-foundation.png" alt="Homepage of Climate Cleanup Foundation" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -63,8 +63,8 @@ Climate Cleanup is an Amsterdam-based non-profit that develops methods, certific
 
 ### News that name the company
 
-- **2026-09-18:** Climate Cleanup Foundation: Met koolstofcertificaten kunnen overheden effectief beleid voeren. We ... ([source](https://www.linkedin.com/company/climatecleanup/#post-f13c00b0b584))
-- **2026-07-23:** Climate Cleanup Foundation: New scientific report just dropped: State of Carbon Dioxide Removal ... ([source](https://www.linkedin.com/company/climatecleanup/#post-713baa6a40f0))
+- **2026-09-18:** Met koolstofcertificaten kunnen overheden effectief beleid voeren. We zi ([LinkedIn page](https://www.linkedin.com/company/climatecleanup/))
+- **2026-07-23:** New scientific report just dropped: State of Carbon Dioxide Removal (3rd ([LinkedIn page](https://www.linkedin.com/company/climatecleanup/))
 
 </div>
 </div>

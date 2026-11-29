@@ -2,18 +2,20 @@
 title: "Pinwheel"
 layout: "single"
 type: "directory"
-description: "Digital marketplace/engagement platform that curates vetted CDR and biodiversity projects and channels corporate and employee funding to them; not a physical removal operator."
+description: "UK platform that sources and sells carbon and biodiversity credits to businesses and tracks and reports the investments for them."
 url: "/directory/pinwheel/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Pinwheel: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.pinwheel.earth/"
 company_linkedin: "https://www.linkedin.com/company/pinwheelworld/"
 company_country: "United Kingdom"
 aliases: ["/directory/pinwheel-messier-holdings-limited/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only credits from durable carbon removal projects would count as enabling removal here. The forestry, grassland, regenerative agriculture, seagrass, biodiversity and plastic recovery projects in its portfolio are not durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.pinwheel.earth/" target="_blank" rel="noopener">pinwheel.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pinwheelworld/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +36,7 @@ aliases: ["/directory/pinwheel-messier-holdings-limited/"]
 
 ## About
 
-Pinwheel (trading name of Messier Holdings Limited) is a UK-based climate engagement platform that curates and brokers carbon removal and biodiversity projects for corporate clients, allowing employees and customers to vote on which projects receive funding. The company identifies, validates and verifies CDR projects (e.g. biochar, mineralization, biomass burial via InterEarth) and sources buyers, rather than operating any physical removal itself.
+Pinwheel is a UK company that sources, vets and sells carbon and biodiversity credits to businesses and advises them on beyond value chain mitigation. It builds project portfolios across carbon, biodiversity and circular economy, and its software platform lets clients track, report and share each investment with staff and customers. The projects it offers include reforestation, grassland and wetland restoration, regenerative agriculture, seagrass and coral restoration, and river plastic recovery in India and Indonesia.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pinwheel.png" alt="Homepage of Pinwheel" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -14,7 +14,7 @@ hideMeta: true
 <li><b>83 of the 88 researchers</b> who published in 2025 had not published on biomass burial before. <a href="/cdr-researcher-census/pathways/biomass-burial/#researchers">researchers per year →</a></li>
 <li><b>5 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (39 works with an abstract). <a href="#evidence">evidence →</a></li>
 <li><b>49 % of the funded works</b> since 2021 name a funder from the United States (45 works name a funder). <a href="/cdr-researcher-census/pathways/biomass-burial/#funders">funders →</a></li>
-<li><b>32 suppliers</b> and 0 enabling companies are listed; the most common method is biomass burial on land (19). <a href="#companies">companies →</a></li>
+<li><b>31 suppliers</b> and 1 enabling companies are listed; the most common method is biomass burial on land (19). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>
@@ -67,8 +67,8 @@ hideMeta: true
 <li><span class="t"><a href="/directory/charm-industrial/">Charm Industrial</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Bio-oil injection · United States</span></li>
 <li><span class="t"><a href="/directory/plantd-materials/">Plantd Materials</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass in building materials · United States</span></li>
 <li><span class="t"><a href="/directory/vaulted-deep/">Vaulted Deep</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass burial on land · United States</span></li>
-<li><span class="t"><a href="/directory/kodama-systems/">Kodama Systems</a></span><span class="v">evidence of 27 Nov 2026</span><span class="m">Biomass burial on land · United States</span></li>
 <li><span class="t"><a href="/directory/underground-forest/">Underground Forest</a></span><span class="v">evidence of 23 Nov 2026</span><span class="m">Biomass burial on land · Netherlands</span></li>
+<li><span class="t"><a href="/directory/restore-carbon/">Restore Carbon</a></span><span class="v">evidence of 19 Nov 2026</span><span class="m">Biomass burial on land · Netherlands</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/biomass-burial/">All 32 companies →</a></p>

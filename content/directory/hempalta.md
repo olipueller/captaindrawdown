@@ -2,20 +2,17 @@
 title: "HEMPALTA"
 layout: "single"
 type: "directory"
-description: "Generates carbon removal credits by combining industrial hemp cultivation with biochar application under an ISO 14064-2-certified methodology, operated via wholly-owned subsidiary Hemp Carbon Standard."
+description: "Former Canadian hemp carbon credit company, renamed Next Phase Ventures, that now offers its stock exchange listing for a reverse takeover or merger."
 url: "/directory/hempalta/"
 closed: "true"
-seo_title: "HEMPALTA: biochar services, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://www.hempalta.com/"
-company_linkedin: "https://www.linkedin.com/company/hemp-alta/"
+seo_title: "HEMPALTA (closed): former biochar services, Canada | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "Canada"
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to its website, Hempalta changed its name to Next Phase Ventures Ltd. and wound down its operating activities during a corporate reset completed within the past year; it now presents itself only as a public company platform for a strategic transaction. (<a href="https://www.hempalta.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> Hempalta changed its name to Next Phase Ventures Ltd. and wound down its operating activities; it now presents itself as a public company platform for a transaction. (<a href="https://www.hempalta.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.hempalta.com/" target="_blank" rel="noopener">hempalta.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/hemp-alta/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -29,7 +26,7 @@ company_country: "Canada"
 
 ## About
 
-Hempalta Corp. (TSXV: HEMP) is a Calgary-based AgTech and climate-technology company pioneering nature-based carbon removal solutions through its subsidiary Hemp Carbon Standard (HCS) and its proprietary blockchain-based registry, Trusted Carbon, leveraging industrial hemp to generate certified carbon credits under ISO 14064-2. Following the wind-down of its hemp processing operations announced September 8, 2025, the Company has transitioned from capital-intensive processing to a streamlined, carbon-credit-focused model. For the 2024 growing season, Hempalta verified 29,448 tonnes CO₂ of carbon credits across 12,669 acres and 38 farms in Canada, USA, UK, Ukraine, Sweden, Germany, and Australia.
+Hempalta Corp. of Calgary, Canada, now operates as Next Phase Ventures Ltd. (TSXV: NPV), a listed public company that is evaluating a reverse takeover, merger, recapitalization or other business combination. Under its former name it generated carbon credits from industrial hemp cultivation through its subsidiary Hemp Carbon Standard and a registry called Trusted Carbon. It announced the wind-down of its hemp processing on September 8, 2025, and has since completed a corporate reset that included a name change and the wind-down of its remaining operating activities.
 
 
 

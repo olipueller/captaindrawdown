@@ -14,7 +14,7 @@ company_country: "Spain"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-24</span> <span class="why">Rests on a public mention on 2026-08-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-24</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-24 (&quot;➡️ Menorca acaba de anunciar un proyecto que, aunque no sea gigantesco, me parece …&quot;).</span> <a href="https://www.linkedin.com/company/carbon-fields/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonfields.earth/" target="_blank" rel="noopener">carbonfields.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-fields/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,8 +59,8 @@ Carbon Fields is a Madrid-based biochar company that turns biomass waste into bi
 
 ### News that name the company
 
-- **2026-08-24:** CarbonFields: Menorca acaba de anunciar un proyecto que, aunque no sea gigantesco, me parece ... ([source](https://www.linkedin.com/company/carbon-fields/#post-eec7b76068d3))
-- **2026-07-26:** CarbonFields: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE ... ([source](https://www.linkedin.com/company/carbon-fields/#post-b6a8f9aef9ca))
+- **2026-08-24:** Menorca acaba de anunciar un proyecto que, aunque no sea gigantesco, me parece bast ([LinkedIn page](https://www.linkedin.com/company/carbon-fields/))
+- **2026-07-26:** After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE Proj ([LinkedIn page](https://www.linkedin.com/company/carbon-fields/))
 
 </div>
 </div>

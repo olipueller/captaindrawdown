@@ -2,19 +2,21 @@
 title: "NAWARO ENERGIE Betrieb"
 layout: "single"
 type: "directory"
-description: "Operates SynCraft wood-gas \"reverse power plants\" that co-produce biochar (~800 t/yr at Perg) alongside electricity and heat, plus three conventional biomass CHP plants."
+description: "Austrian bioenergy producer whose Perg wood-gas plant co-produces biochar alongside electricity and heat, next to biomass power plants and a pellet works."
 url: "/directory/nawaro-energie-betrieb/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "NAWARO ENERGIE Betrieb: biochar as a side business, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.nawaro-energie.at"
 company_linkedin: "https://www.linkedin.com/company/nawaro-energie/"
 company_country: "Austria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-06</span> <span class="why">Rests on a public mention on 2026-11-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from Perg that goes into soils and landscaping counts as durable removal. Biochar sold to metallurgy is burned as a reducing agent, and the electricity, heat and pellets are not removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.nawaro-energie.at" target="_blank" rel="noopener">nawaro-energie.at <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nawaro-energie/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +34,7 @@ company_country: "Austria"
 
 ## About
 
-NAWARO ENERGIE Betrieb GmbH is an Austrian bioenergy producer headquartered in Zwettl, Lower Austria, operating biomass power plants and SynCraft wood-gasification plants that supply green electricity, heat and pellets to ~32,500 households. Biochar is a byproduct of wood gasification at its Perg plant (EBC and PEFC certified), sold to agriculture, landscaping and metallurgy customers; the core business is renewable energy, not CDR.
+NAWARO ENERGIE Betrieb GmbH, based in Zwettl in Lower Austria, produces electricity, heat and wood pellets from regional forest wood. It runs three biomass power plants, two wood-gas plants and a pellet works with an annual capacity of 80,000 tonnes in the Waldviertel region. At its wood-gas plant in Perg, a two-stage SynCraft gasification process makes biochar alongside power and heat. The EBC and PEFC certified biochar is sold to agriculture, landscaping and metallurgy customers.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nawaro-energie-betrieb.png" alt="Homepage of NAWARO ENERGIE Betrieb" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +46,7 @@ NAWARO ENERGIE Betrieb GmbH is an Austrian bioenergy producer headquartered in Z
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Biochar as a co-product ([source](https://www.nawaro-energie.at))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://www.kaup.de/en/info-center/case-studies/nawaro-energie-betrieb-gmbh))

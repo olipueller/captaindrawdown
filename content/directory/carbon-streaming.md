@@ -2,17 +2,19 @@
 title: "Carbon Streaming"
 layout: "single"
 type: "directory"
-description: "Carbon credit streaming/royalty finance firm that provides upfront capital to project developers in exchange for rights to future credits, then sells those credits to corporate buyers."
+description: "Vancouver company that pays upfront for the future carbon credits of biochar, reforestation and other projects and sells those credits to buyers."
 url: "/directory/carbon-streaming/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Streaming: carbon removal services across pathways, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonstreaming.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonstreaming/"
 company_country: "Canada"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the streams on the Enfield and Waverly biochar projects finance durable carbon removal. The reforestation, Cerrado Biome and rice farming streams are not counted as durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a post dated 2026-11-23 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonstreaming.com/" target="_blank" rel="noopener">carbonstreaming.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonstreaming/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ company_country: "Canada"
 
 ## About
 
-Carbon Streaming Corporation is a publicly traded (NETZ/OFSTF) carbon credit streaming and royalty company headquartered in Vancouver, Canada. It provides upfront capital to carbon project developers in exchange for rights to purchase future carbon credits at a fixed price, then resells them to corporate buyers. Its portfolio spans both avoidance and removal projects, including biochar (Waverly, Enfield), reforestation (Sheep Creek, Feather River, Baccala Ranch), and blue carbon.
+Carbon Streaming Corporation is a publicly listed carbon credit streaming company based in Vancouver, Canada. It makes upfront deposits to project partners in return for the right to buy all or part of the future carbon credits of a project, then sells those credits to buyers. Its portfolio includes the Enfield and Waverly biochar projects, the Azuero reforestation project with Rubicon Carbon, Ponterra and Microsoft, the Cerrado Biome project and a rice farming project in Nalgonda. In 2026 it sold its Community Carbon stream and credit inventory for US$6 million.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-streaming.png" alt="Homepage of Carbon Streaming" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -57,8 +57,8 @@ Capture6 is a California- and New Zealand-based direct air capture supplier that
 
 ### News that name the company
 
-- **2026-11-15:** Capture6: Venn Foundation 's October newsletter (link below) spotlights an exciting new PRI ... ([source](https://www.linkedin.com/company/capture6/#post-08f48a6a0006))
-- **2026-10-15:** Capture6: Project Tortuga is live in Western Australia. Yesterday, we officially opened our ... ([source](https://www.linkedin.com/company/capture6/#post-8c84a9d40edc))
+- **2026-11-15:** Venn Foundation 's October newsletter (link below) spotlights an exciting new PRI ... ([LinkedIn page](https://www.linkedin.com/company/capture6/))
+- **2026-10-15:** Project Tortuga is live in Western Australia. Yesterday, we officially opened our ... ([LinkedIn page](https://www.linkedin.com/company/capture6/))
 - **2026-10-14:** Capture6 Officially Launches Project Tortuga In Western Australia ([source](https://carbonherald.com/capture6-officially-launches-project-tortuga-in-western-australia/))
 - **2026-10-13:** Capture6 Launches Project Tortuga in Western Australia, Demonstrating Scalable Water Recovery and ... ([source](https://www.prnewswire.com/news-releases/capture6-launches-project-tortuga-in-western-australia-demonstrating-scalable-water-recovery-and-carbon-removal-302906585.html))
 - **2026-04-22:** Capture6 Prepares For Phase 2 Of Monarch With Newly Secured Project-Level Financing ([source](https://carbonherald.com/capture6-prepares-for-phase-2-of-monarch-with-newly-secured-project-level-financing/))

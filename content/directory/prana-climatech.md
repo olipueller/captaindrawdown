@@ -2,12 +2,12 @@
 title: "Prana Climatech"
 layout: "single"
 type: "directory"
-description: "Uses industrial by-products (rock/mineral residues) and agro-wastes in CDR pathways, mainly enhanced rock weathering on Indian farmland, with soil sampling for MRV, to generate carbon removal credits."
+description: "Indian project developer that spreads mineral by-products on farmland for enhanced rock weathering and also works on biochar from agricultural wastes."
 url: "/directory/prana-climatech/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Prana Climatech: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "India"
 ---
 
@@ -27,7 +27,7 @@ company_country: "India"
 
 ## About
 
-Prana Climatech Private Limited is an Indian climate-tech company and carbon project developer, incorporated in 2025 in West Bengal. It turns industrial by-products and agricultural wastes into carbon removal projects, chiefly enhanced rock weathering, to generate verifiable carbon credits. It employs scientists for carbon conversion work and runs field soil-sampling programs.
+Prana Climatech Private Limited is an Indian carbon project developer incorporated in 2025 in West Bengal. It turns industrial by-products and agricultural wastes into carbon removal projects, chiefly enhanced rock weathering on Indian farmland, with biochar as a second pathway. It runs field soil-sampling programs to measure the removals and plans to sell the resulting carbon credits.
 
 
 

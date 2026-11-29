@@ -68,7 +68,7 @@ hideMeta: true
 <div class="cd-split">
 <div class="cd-main">
 
-**921 published companies** in release 2026-12.1 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,646 active companies in the database. Published means: active, and either a supplier of carbon removal (also as a division or side business of a larger company) or an enabling company (equipment, inputs, services). Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 401 of the published companies are based in Europe (geographic Europe: the EU27, the UK, Switzerland, Norway, Iceland and the other European countries).
+**921 published companies** in release 2026-12.1 (data as of 2026-11-28; [how a company counts](/cdr-researcher-census/method/#company)), out of 1,646 companies monitored in the database. Published means: active, and either a supplier of carbon removal (also as a division or side business of a larger company) or an enabling company (equipment, inputs, services). Buyers, entries under review, academic institutions, companies whose only pathway is afforestation, and companies whose captured carbon goes back into the atmosphere (CO2 for fuels, greenhouses, beverages or food) stay in the database but are not published. 401 of the published companies are based in Europe (geographic Europe: the EU27, the UK, Switzerland, Norway, Iceland and the other European countries).
 
 <div class="cd-tables">
 
@@ -138,12 +138,12 @@ The directory started from Grant Faber's public list of CDR companies (January 2
 
 The status says something about the company, not about how recently I looked.
 
-- **Active**: a dated sign of activity from the last 12 months that is about the company itself: credits issued on a registry or a registry project whose crediting period is running, a public mention in the news or on the company's own channels, a dated post on its website, or an open role on the cdrjobs board seen in the last 90 days.
+- **Active**: a dated sign of activity from the last 12 months that is about the company itself: credits issued on a registry or a registry project whose crediting period is running, a news item whose title names the company, a post of the company's own, a dated post on its website, or an open role on the cdrjobs board seen in the last 90 days. A news item counts with its own day. A post read from a public LinkedIn page carries no day; it counts with the day I first saw it, and only when I had read that page before. A company whose name is an ordinary word (Shell, BLOCK, Patch) is named only by its own channels. A profile in a business database is no sign of activity.
 - **No recent evidence**: I hold nothing dated from the last 12 months. That says nothing against the company; many small firms publish little.
-- **Suspect**: the company's website did not answer or shows a parked domain on the day I looked, although there is a dated sign of activity from the last 12 months; or its removal project is paused.
+- **Suspect**: the company's website did not answer or shows a parked domain on the day I looked, although there is a dated sign of activity from the last 12 months; or its removal project is paused; or a recent item reports an end, a takeover or a new name and the entry waits for a look. For a division or side business the tier is also Suspect, not Likely dead, when the address held for the removal activity is gone and nothing dated speaks of that activity: the larger company behind it is not judged by that.
 - **Likely dead**: the website did not answer or shows a parked domain, and there is no dated sign of activity from the last 12 months.
 
-A company whose end is documented (insolvency, shutdown, takeover) carries no status: it is on the list of [closed companies](/directory/closed/). For a company that runs removal as a division or side business, the status describes the removal activity only; the website and job postings of the wider company do not count. Each company page names the evidence its status rests on and the date. A status changes only when the facts change.
+A company whose end is documented by a source (insolvency, shutdown, takeover) carries no status: it is on the list of [closed companies](/directory/closed/); an end that only one line of text reports waits for a look first. For a company that runs removal as a division or side business, the status describes the removal activity only: the website and job postings of the wider company do not count, and a news item counts only when it is about removal. Each company page says in one sentence what its status rests on, with the date and, where the item has an address, a link. A status changes only when the facts change.
 
 
 ## Versions

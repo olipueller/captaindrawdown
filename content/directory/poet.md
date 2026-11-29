@@ -2,19 +2,21 @@
 title: "POET"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO2 from corn-ethanol fermentation at its bioprocessing plants and hands it off to third-party CO2 pipelines (Summit Carbon Solutions, Tallgrass Trailblazer) for permanent geologic sequestration."
+description: "Corn-ethanol producer that captures fermentation CO2 at some of its plants and sends it by pipeline for underground storage."
 url: "/directory/poet/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "POET: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://poet.com/"
 company_linkedin: "https://www.linkedin.com/company/poet/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-24</span> <span class="why">Rests on a public mention on 2026-07-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the fermentation CO2 that is piped away and stored underground counts as removal here. The ethanol is burned as fuel, and the CO2 sold for commercial use and as dry ice is released again, so neither counts.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://poet.com/" target="_blank" rel="noopener">poet.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/poet/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-POET LLC is the world's largest bioethanol producer, headquartered in Sioux Falls, South Dakota, operating 34 bioprocessing plants across eight states producing bioethanol, animal feed, corn oil, purified alcohol, asphalt rejuvenator, and renewable CO2. Its CDR activity consists of capturing biogenic fermentation CO2 at selected plants and delivering it to third-party CCS pipelines — Summit Carbon Solutions (17 Iowa/South Dakota plants, ~4.7 Mt CO2/yr) and Tallgrass Trailblazer (Fairmont, Nebraska plant) — for permanent underground sequestration. Ethanol and agricultural bioproducts are the core business; CCS is an add-on that improves fuel carbon intensity.
+POET makes bioethanol from corn at 35 bioprocessing plants in nine U.S. states and is headquartered in Sioux Falls, South Dakota. Alongside fuel it produces distillers grains, corn fermented protein, distillers corn oil, purified alcohol, asphalt rejuvenator, and biogenic CO2 that it sells for commercial use and as dry ice. At its Fairmont, Nebraska plant it captures fermentation CO2 and sends it through the Tallgrass Trailblazer pipeline for underground storage. Seventeen of its plants in Iowa and South Dakota are tied to the proposed Summit Carbon Solutions pipeline, which has not been built.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/poet.png" alt="Homepage of POET" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +46,7 @@ POET LLC is the world's largest bioethanol producer, headquartered in Sioux Fall
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://poet.com/))
 - **2026-04-19:** Now listed as side business ([source](https://poet.com/pr/poet-and-summit-carbon-solutions-announce-carbon-capture-partnership))
 - **2026-04-18:** Classified as BECCS ([source](https://poet.com/sustainability))

@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-27</span> <span class="why">Rests on a public mention on 2026-07-27 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-13</span> <span class="why">Rests on a dated post of 2026-02-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carboneyes.co/" target="_blank" rel="noopener">carboneyes.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carboneyesltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -65,7 +65,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-07-27:** Carboneyes: Meet Carboneyes , a new Isometric supplier working to remove over 500,000 tonnes of ... ([source](https://www.linkedin.com/company/carboneyesltd/#post-bc54706b80ec))
+- **2026-07-27:** Meet Carboneyes , a new Isometric supplier working to remove over 500,000 tonnes of carbo ([LinkedIn page](https://www.linkedin.com/company/carboneyesltd/))
 
 </div>
 </div>

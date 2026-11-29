@@ -7,7 +7,7 @@ url: "/directory/riziki-nature-based-solutions/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Riziki Nature Based Solutions: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.nbs-ea.com/"
 company_linkedin: "https://www.linkedin.com/company/riziki-nature-based-solutions/"
 company_country: "Kenya"
@@ -32,7 +32,7 @@ company_country: "Kenya"
 
 ## About
 
-Riziki Nature Based Solutions is a Nairobi-based company that clears invasive mesquite (Prosopis juliflora) from farm and conservation land in Kenya with local communities and turns it into biochar in its own mobile Nomad Pyro System kilns. Its operation in Baringo County has run since 2022 with 25 mobile kilns, according to its website, and has land agreements with the Kibogoch and Shompole conservancies, a partnership with Baringo County Government and scientific oversight from KEFRI. The company sells the biochar as a soil amendment, offers carbon removal credits, including forward credits, made under Puro.earth's biochar methodology, and sells and licenses its kiln to other producers.
+Riziki Nature Based Solutions is a Nairobi-based company that clears invasive mesquite (Prosopis juliflora) from farm and conservation land in Kenya with local communities and turns it into biochar in its own mobile Nomad Pyro System kilns. Its operation in Baringo County has run since 2022 with 25 mobile kilns. It has land agreements with the Kibogoch and Shompole conservancies, a partnership with Baringo County Government and scientific oversight from KEFRI. The company sells the biochar as a soil amendment, offers carbon removal credits, including forward credits, made under Puro.earth's biochar methodology, and sells and licenses its kiln to other producers.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/riziki-nature-based-solutions.png" alt="Homepage of Riziki Nature Based Solutions" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

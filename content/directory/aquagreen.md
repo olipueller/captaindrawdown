@@ -14,7 +14,7 @@ company_country: "Denmark"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-25 (&quot;One plant. Three test settings. Data the whole sector can use. Yesterday at the European …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/aquagreenaps/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://aquagreen.dk/" target="_blank" rel="noopener">aquagreen.dk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aquagreenaps/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,11 +60,11 @@ AquaGreen is a Danish cleantech company that develops and sells HECLA® integrat
 
 ### News that name the company
 
-- **2026-11-25:** AquaGreen: One plant. Three test settings. Data the whole sector can use. Yesterday at the European ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-91a491a9115f))
-- **2026-10-18:** AquaGreen: The disc in these slides is concrete. The black plaque next to it is a composite. Both ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-e89b0b70d9fa))
-- **2026-08-28:** AquaGreen: "The plant has run with very few stoppages over the past year, and the technology has ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-7d62d2828e86))
-- **2026-08-28:** AquaGreen: Congratulations to Severn Trent on leading this pioneering research. Sewage sludge is ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-939b7ca0f0de))
-- **2026-08-14:** AquaGreen: On 3 February 2026, the European Commission adopted the first #CRCF certification ... ([source](https://www.linkedin.com/company/aquagreenaps/#post-b7c26a8fc830))
+- **2026-11-25:** One plant. Three test settings. Data the whole sector can use. Yesterday at the European ... ([LinkedIn page](https://www.linkedin.com/company/aquagreenaps/))
+- **2026-10-18:** The disc in these slides is concrete. The black plaque next to it is a composite. Both ar ([LinkedIn page](https://www.linkedin.com/company/aquagreenaps/))
+- **2026-08-28:** Congratulations to Severn Trent on leading this pioneering research. Sewage sludge is not ([LinkedIn page](https://www.linkedin.com/company/aquagreenaps/))
+- **2026-08-28:** "The plant has run with very few stoppages over the past year, and the technology has pro ([LinkedIn page](https://www.linkedin.com/company/aquagreenaps/))
+- **2026-08-14:** On 3 February 2026, the European Commission adopted the first #CRCF certification methodo ([LinkedIn page](https://www.linkedin.com/company/aquagreenaps/))
 
 </div>
 </div>

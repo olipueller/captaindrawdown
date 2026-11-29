@@ -5,16 +5,16 @@ type: "directory"
 description: "Spreads crushed basalt (from quarry/mining waste) on agricultural fields to accelerate silicate weathering reactions that convert atmospheric CO2 into stable carbonate minerals while releasing soil nutrients."
 url: "/directory/carbonaught/"
 pathway: "Enhanced Weathering"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbonaught: enhanced weathering company, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonaught.io/"
 company_linkedin: "https://www.linkedin.com/company/carbonaught-pty-ltd/"
 company_country: "Australia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-11</span> <span class="why">Rests on a public mention on 2026-10-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonaught.io/" target="_blank" rel="noopener">carbonaught.io <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonaught-pty-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -44,6 +44,7 @@ Carbonaught is a Brisbane, Australia-based agtech startup founded in 2021 that a
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Cropland rock application ([source](https://www.carbonaught.io/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.remineralize.org/2025/09/carbonaught-turning-quarry-waste-into-climate-solutions/))

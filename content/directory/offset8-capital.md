@@ -16,7 +16,7 @@ company_country: "United Arab Emirates"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only its financing of biochar, such as the Sawa project in Indonesia, counts as durable carbon removal here. Reforestation, clean cooking, emission reduction credits and advisory work do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 (&quot;ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon …&quot;) and 1 more dated sign.</span> <a href="https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/?utm_source=bluesky&amp;utm_medium=jetpack_social" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://offset8capital.com/" target="_blank" rel="noopener">offset8capital.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/offset8-capital/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -64,7 +64,7 @@ Offset8 Capital is an Abu Dhabi-based investment firm, registered in the Abu Dha
 ### News that name the company
 
 - **2026-11-26:** ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon Governance ... ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/))
-- **2026-08-20:** Offset8 Capital: Japan's Carbon Market In April 2026, the GX-ETS entered its mandatory ... ([source](https://www.linkedin.com/company/offset8-capital/#post-b65aaa853b9b))
+- **2026-08-20:** Japan's Carbon Market In April 2026, the GX-ETS entered its mandatory compliance ([LinkedIn page](https://www.linkedin.com/company/offset8-capital/))
 
 </div>
 </div>

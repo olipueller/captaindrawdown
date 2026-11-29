@@ -2,20 +2,17 @@
 title: "Fiora Mara"
 layout: "single"
 type: "directory"
-description: "Cultivates kelp on biodegradable open-ocean farms that auto-sink upon maturity to sequester carbon at depth."
+description: "Developed biodegradable seaweed micro-farms that sink matured kelp to the deep ocean floor to store carbon, until it ceased operations in June 2026."
 url: "/directory/fiora-mara/"
 closed: "true"
-seo_title: "Fiora Mara: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://fioramara.com/"
-company_linkedin: "https://www.linkedin.com/company/fiora-mara/"
+seo_title: "Fiora Mara (closed): former ocean CDR company, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The company website states that Fiora Mara ceased operations as of June 2026. (<a href="https://fioramara.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://fioramara.com/" target="_blank" rel="noopener">fioramara.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/fiora-mara/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
@@ -28,7 +25,7 @@ company_country: "United States"
 
 ## About
 
-Fiora Mara is an early-stage New York–based marine CDR startup founded in 2024 that builds biodegradable seaweed farms designed to auto-sink matured kelp biomass to the deep ocean for long-term carbon sequestration. The company emerged from the ClimateBase Fellowship and has participated in AirMiners Launchpad and VentureWell accelerators, operating a seaweed hatchery and pilot farm with the RETI Center. It plans to sell carbon credits from sunk seaweed biomass.
+Fiora Mara was a New York-based startup that developed biodegradable floating seaweed micro-farms designed to sink with their matured kelp to the deep ocean floor for carbon storage. It grew out of a climate fellowship capstone project, took part in the AirMiners Launchpad and VentureWell accelerators, and ran a seaweed hatchery and pilot farm with the RETI Center. The company was a member of the Global Seaweed Coalition and ceased operations in June 2026.
 
 
 

@@ -33,7 +33,7 @@ aliases: ["/directory/húmica/"]
 
 ## About
 
-Húmica is a Mexican soil-biotechnology startup founded in 2020 that works with smallholder farmers — particularly women producers in Puebla, Veracruz, Tabasco, and Oaxaca — to produce tailored biochar and transition citrus, vanilla, bamboo, and honey operations to regenerative agroforestry. The company conducts soil diagnostics, formulates biochar-based biofertilizers, and helps farmers access carbon-credit markets.
+Húmica is a Mexican soil-biotechnology startup founded in 2020 that works with smallholder farmers, particularly women producers in Puebla, Veracruz, Tabasco, and Oaxaca, to produce tailored biochar and transition citrus, vanilla, bamboo, and honey operations to regenerative agroforestry. The company conducts soil diagnostics, formulates biochar-based biofertilizers, and helps farmers access carbon-credit markets.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/humica.png" alt="Homepage of Húmica" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

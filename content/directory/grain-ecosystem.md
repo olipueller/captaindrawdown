@@ -2,20 +2,17 @@
 title: "Grain Ecosystem"
 layout: "single"
 type: "directory"
-description: "Digital platform offering equipment selection software, project finance matching, and carbon accounting workflows for biochar project developers; not a physical CDR producer."
+description: "Former software platform that gave biochar project developers workflows, carbon accounting and financing tools until Mangrove Systems took over its assets."
 url: "/directory/grain-ecosystem/"
 closed: "true"
-seo_title: "Grain Ecosystem: biochar services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://grainecosystem.com/"
-company_linkedin: "https://www.linkedin.com/company/grain-ecosystem/"
+seo_title: "Grain Ecosystem (closed): former biochar services, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> In April 2026 Mangrove Systems acquired select operating assets of Grain Ecosystem and migrated its customer base of biochar operators onto Mangrove's MRV platform, according to Carbon Herald and the directory record. (<a href="https://carbonherald.com/in-a-strategic-biochar-move-mangrove-systems-acquires-grain-ecosystem/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://grainecosystem.com/" target="_blank" rel="noopener">grainecosystem.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/grain-ecosystem/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -29,7 +26,7 @@ company_country: "United States"
 
 ## About
 
-Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided software, workflows, and financing tools for biochar project developers, connecting operators with investors and equipment manufacturers. It did not physically produce biochar itself. In April 2026, Mangrove Systems acquired select operating assets and migrated Grain's customer base of biochar operators onto Mangrove's MRV platform, effectively winding down Grain as a standalone entity.
+Grain Ecosystem was a Boston-based software company, founded in 2022, that gave biochar project developers workflows, carbon accounting and financing tools. It also connected biochar operators with investors and equipment makers. In April 2026 Mangrove Systems acquired select operating assets of the company and moved its customer base of biochar operators onto Mangrove's MRV platform.
 
 
 
@@ -51,7 +48,7 @@ Grain Ecosystem was a Boston-based digital platform (founded 2022) that provided
 
 ### News that name the company
 
-- **2026-10-02:** Grain Ecosystem: Today, we’re proud to share an important update in the Grain journey. ... ([source](https://www.linkedin.com/company/grain-ecosystem/#post-0f744574a362))
+- **2026-07-23:** Today, we’re proud to share an important update in the Grain journey. Mangrove Sy ([LinkedIn page](https://www.linkedin.com/company/grain-ecosystem/))
 
 </div>
 </div>

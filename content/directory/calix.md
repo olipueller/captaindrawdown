@@ -2,18 +2,20 @@
 title: "Calix"
 layout: "single"
 type: "directory"
-description: "Calix sells its electrically heated flash-calcination kiln."
+description: "Calix licenses its flash-calcination kiln to Heirloom to regenerate limestone for direct air capture and uses it to capture process CO2 at cement and lime plants."
 url: "/directory/calix/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Calix: direct air capture equipment and inputs, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://calix.global"
 company_country: "Australia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the licence of its kiln technology for limestone-based direct air capture supports durable carbon removal. Capturing process CO2 at cement and lime plants, green iron, minerals processing and magnesia products are emission reduction or other industrial work, not removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://calix.global" target="_blank" rel="noopener">calix.global <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -31,7 +33,7 @@ company_country: "Australia"
 
 ## About
 
-Calix Limited is an Australian industrial technology company listed on the ASX as CXL. It builds its business around a proprietary calcination kiln and sells magnesia products for agriculture and water treatment, along with battery materials. Its Leilac subsidiary works on decarbonising cement and lime, which is point-source capture rather than removal. Its only atmospheric CO2 removal link is a global licence to Heirloom for limestone-based direct air capture.
+Calix is an Australian environmental technology company, listed on the ASX, built around a patented indirect heating process in which ground minerals are flash-calcined in externally heated steel tubes, powered by electricity or fuels. Calix has licensed this technology globally to Heirloom, which uses it to regenerate the limestone that captures CO2 from the air in its direct air capture plants. Its Leilac business uses the same process to keep the CO2 released from limestone in cement and lime making pure for use or storage. Other businesses apply it to green iron and steel, alumina, lithium, battery materials and magnesia products for water treatment and agriculture.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/calix.png" alt="Homepage of Calix" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -46,6 +48,7 @@ Calix Limited is an Australian industrial technology company listed on the ASX a
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Sorbents and components ([source](https://calix.global))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Classified as DAC, side business ([source](https://calix.global/direct-air-capture/))
@@ -56,7 +59,7 @@ Calix Limited is an Australian industrial technology company listed on the ASX a
 
 ### News that name the company
 
-- **2026-11-18:** Leilac/Calix: A major step forward for low-carbon cement production. Leilac and Adani Cement 's ... ([source](https://www.linkedin.com/company/leilac/#post-a20ba15e3da1))
+- **2026-11-18:** A major step forward for low-carbon cement production. Leilac and Adani Cement 's ... (found in the feed of Leilac/Calix) ([LinkedIn page](https://www.linkedin.com/company/leilac/))
 
 </div>
 </div>

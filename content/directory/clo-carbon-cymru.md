@@ -7,7 +7,7 @@ url: "/directory/clo-carbon-cymru/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Clo Carbon Cymru: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://clocarbon.cymru/"
 company_linkedin: "https://www.linkedin.com/company/clo-carbon-cymru/"
 company_country: "United Kingdom"
@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Clo Carbon Cymru is a Welsh company that works with farmers to turn biomass from agroforestry into biochar and store it in farm soils. It issues Carbon Lock Origin Certificates (CLOCs), each representing one tonne of CO₂e stored in laboratory-verified biochar, with chain-of-custody tracking and required biodiversity measures on participating farms. Its framework also covers planting silvoarable and silvopastoral agroforestry and deep soil carbon sequestration, which places biochar mixed with microbial inoculants 30 cm to 1 m below ground. The company targets at least 350,000 tonnes of removals a year by 2032, according to its website.
+Clo Carbon Cymru is a Welsh company that works with farmers to turn agroforestry biomass into biochar and store it in farm soils. It issues Carbon Lock Origin Certificates (CLOCs), each representing one tonne of CO₂e stored in laboratory-verified biochar, with chain-of-custody tracking and required biodiversity measures on participating farms. Its framework also covers silvoarable and silvopastoral agroforestry and deep soil carbon sequestration, which places biochar mixed with microbial inoculants 30 cm to 1 m below ground. The company aims to deliver at least 350,000 tonnes of removals a year by 2032, working with up to 5,000 farmers and landowners.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/clo-carbon-cymru.png" alt="Homepage of Clo Carbon Cymru" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

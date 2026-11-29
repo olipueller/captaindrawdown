@@ -2,16 +2,18 @@
 title: "ARC"
 layout: "single"
 type: "directory"
-description: "Amine/solvent-based post-combustion carbon capture retrofit on the CopenHill waste-to-energy plant, capturing biogenic CO2 from combustion of organic waste fractions for geological storage."
+description: "Copenhagen waste company that runs the Amager Bakke waste-to-energy plant and is developing carbon capture and storage there."
 url: "/directory/arc/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "ARC: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://a-r-c.dk/"
 company_country: "Denmark"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic share of CO2 captured at Amager Bakke and stored underground counts as durable removal. Waste collection, recycling and the energy from burning waste do not, and neither does the fossil share of the captured CO2.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://a-r-c.dk/" target="_blank" rel="noopener">a-r-c.dk <span aria-hidden="true">↗</span></a></p>
@@ -30,7 +32,7 @@ company_country: "Denmark"
 
 ## About
 
-ARC (Amager Resource Center) is a Danish inter-municipal waste management company that owns and operates the Amager Bakke (CopenHill) waste-to-energy plant in Copenhagen. Together with E.ON under the CopenCapture partnership, ARC is developing a full-scale CCS facility on the plant's flue stack targeting ~400,000–500,000 tonnes CO2/year, with the biogenic portion qualifying as BECCS carbon removal. Waste management and district heating remain ARC's core business.
+ARC (Amager Resource Center) is a waste company in Copenhagen, Denmark, that collects household and commercial waste, runs recycling centres and operates the Amager Bakke (CopenHill) waste-to-energy plant. ARC is developing a carbon capture facility at Amager Bakke in the CopenCapture partnership with E.ON. The plant would capture CO2 from the flue gas and store it underground, and the share from burned organic waste would count as carbon removal.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/arc.png" alt="Homepage of ARC" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

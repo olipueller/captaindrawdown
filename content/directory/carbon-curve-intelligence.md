@@ -2,18 +2,18 @@
 title: "Carbon Curve Intelligence"
 layout: "single"
 type: "directory"
-description: "Online searchable database and dashboard that tracks CDR deals, projects, policies and research papers, with every record dated and linked to its source."
+description: "Runs a searchable database of carbon removal deals, projects, policies and research papers, each record dated and linked to its source."
 url: "/directory/carbon-curve-intelligence/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Curve Intelligence: carbon removal services across pathways, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://intelligence.carboncurve.co"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a public mention on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08</span> <span class="why">Rests on a post dated 2026-08 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://intelligence.carboncurve.co" target="_blank" rel="noopener">intelligence.carboncurve.co <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -30,7 +30,7 @@ company_country: "Canada"
 
 ## About
 
-Carbon Curve Intelligence is a carbon removal market-intelligence platform launched in October 2026 by Na'im Merchant, Executive Director of Carbon Removal Canada. It sits alongside his Substack newsletter, The Carbon Curve, and has a free tier and a paid Pro tier. It does not remove carbon itself.
+Carbon Curve Intelligence is an online database of carbon removal deals, projects, policies and standards, funding and research papers, built by Na'im Merchant alongside his newsletter The Carbon Curve. Records are updated daily, each with a date and a link to its source, and filed by pathway and jurisdiction. A free account opens the database, and a paid Pro tier adds plain-English questions with cited answers, organisation dossiers, watch-list alerts and a plugin for Claude and ChatGPT.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-curve-intelligence.png" alt="Homepage of Carbon Curve Intelligence" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

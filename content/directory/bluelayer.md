@@ -7,16 +7,16 @@ url: "/directory/bluelayer/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "BlueLayer: carbon removal services across pathways, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bluelayer.io/"
 company_linkedin: "https://www.linkedin.com/company/getbluelayer/"
 company_country: "Germany"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> BlueLayer supplies software and does not remove carbon itself. Its work for durable-removal developers such as Rewind Earth, LongStraw Carbon and Bio-Logical supports durable removal, while its work for forestry and nature-based projects does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its software for durable-removal developers such as Rewind Earth, LongStraw Carbon and Bio-Logical supports durable carbon removal. Its work for forestry and nature-based developers such as Permian Global, New Forests and Carbon Tanzania does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 (&quot;ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon …&quot;) and 1 more dated sign.</span> <a href="https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/?utm_source=bluesky&amp;utm_medium=jetpack_social" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://bluelayer.io/" target="_blank" rel="noopener">bluelayer.io <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/getbluelayer/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "Germany"
 
 ## About
 
-BlueLayer is a German software company that builds an operating system for carbon project developers, covering project management, digital MRV, credit lifecycle management and credit sales. Its customers include durable-removal developers such as Rewind Earth, which uses the platform to track and quantify biomass injected into an underground mine in Georgia, as well as the biochar companies LongStraw Carbon and Bio-Logical. It also serves forestry and nature-based developers such as Permian Global, New Forests and Carbon Tanzania. In 2026 it announced a partnership with Tupana RGN on industrial biochar and joined the Negative Emissions Platform.
+BlueLayer is a German software company that builds a platform for carbon project developers, covering project management, digital MRV, credit lifecycle management and credit sales. Its customers include Rewind Earth, which uses the platform to track and quantify biomass injected into a deep underground mine in Georgia, and the removal developers LongStraw Carbon and Bio-Logical. It also serves forestry and nature-based developers such as Permian Global, New Forests and Carbon Tanzania. In 2026 it became a Rainbow Standard-endorsed dMRV provider, joined the Negative Emissions Platform and announced a partnership with Tupana RGN on industrial biochar.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bluelayer.png" alt="Homepage of BlueLayer" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -63,12 +63,12 @@ BlueLayer is a German software company that builds an operating system for carbo
 ### News that name the company
 
 - **2026-11-26:** ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon Governance ... ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/))
-- **2026-10-10:** BlueLayer: The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” ... ([source](https://www.linkedin.com/company/getbluelayer/#post-a8ca5316fa9a))
-- **2026-09-15:** Tupana: Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon ... ([source](https://www.linkedin.com/company/tupana-earth/#post-85daa4504bd9))
+- **2026-10-10:** The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers ([LinkedIn page](https://www.linkedin.com/company/getbluelayer/))
+- **2026-09-15:** Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon ... (found in the feed of Tupana) ([LinkedIn page](https://www.linkedin.com/company/tupana-earth/))
 - **2026-09-02:** BlueLayer joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/bluelayer-joins-the-negative-emissions-platform))
-- **2026-08-28:** BlueLayer: Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya ... ([source](https://www.linkedin.com/company/getbluelayer/#post-19d3993700e4))
+- **2026-08-06:** BlueLayer is now a Rainbow Standard -endorsed dMRV provider. We’ve been selected for the ([LinkedIn page](https://www.linkedin.com/company/getbluelayer/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-06:</strong> BlueLayer: BlueLayer is now a Rainbow Standard -endorsed dMRV provider. We’ve been selected for ... (<a href="https://www.linkedin.com/company/getbluelayer/#post-3463501a5dc5" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-23:</strong> BlueLayer: The Katingan Mentaya Project has verified approximately 20 million carbon credits (17.3 ... (<a href="https://www.linkedin.com/company/getbluelayer/#post-ce7b6ebfa570" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-23:</strong> Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya Pro (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-23:</strong> The Katingan Mentaya Project has verified approximately 20 million carbon credits (17.3 m (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

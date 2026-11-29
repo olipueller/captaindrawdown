@@ -2,20 +2,17 @@
 title: "Beaver Lake Renewable Energy"
 layout: "single"
 type: "directory"
-description: "Biomass gasification of forestry residues into green methanol, with ~1 Mt/yr of biogenic CO2 captured and permanently sequestered (BECCS co-product)."
+description: "SunGas Renewables subsidiary that developed a wood-to-methanol plant with biogenic CO2 storage in Louisiana until the project was stopped in 2026."
 url: "/directory/beaver-lake-renewable-energy/"
 closed: "true"
-seo_title: "Beaver Lake Renewable Energy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://beaverlakerenewable.com/"
-company_linkedin: "https://www.linkedin.com/company/beaver-lake-renewable-energy/"
+seo_title: "Beaver Lake Renewable Energy (closed): former BECCS as a side business, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> SunGas Renewables announced on 12 June 2026 that it ceases further development of the Beaver Lake Biofuels project in Louisiana. (<a href="https://sungasrenewables.com/sungas-announces-cessation-of-beaver-lake-biofuels-project/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://beaverlakerenewable.com/" target="_blank" rel="noopener">beaverlakerenewable.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/beaver-lake-renewable-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
@@ -28,7 +25,7 @@ company_country: "United States"
 
 ## About
 
-Beaver Lake Renewable Energy LLC is a wholly-owned subsidiary of SunGas Renewables formed in 2023 to build a green methanol production facility in Rapides Parish, Louisiana, producing roughly 400,000-500,000 metric tons/year of methanol for Maersk's methanol-powered vessels. The project uses SunGas' S-1000 gasification technology to convert woody biomass into low-carbon methanol and plans to capture and permanently sequester approximately 1 million tonnes of biogenic CO2 annually, generating CDR credits. The primary product is marine/aviation fuel; the BECCS-derived CDR credits are a co-product.
+Beaver Lake Renewable Energy is a subsidiary of SunGas Renewables, formed in 2023 to develop the Beaver Lake Biofuels project, a proposed plant near Alexandria in Central Louisiana that was to gasify wood fiber into low-carbon methanol. The design combined three SunGas S1000 syngas systems to produce about 553,000 tonnes of methanol a year and to store about 1.1 million tonnes of biogenic CO2 a year underground. On 12 June 2026 SunGas announced that it would cease further development of the project. It cited slow adoption of low-carbon marine fuels, uncertainty about the carbon capture and storage pathway, and unclear regulatory support and financing.
 
 
 

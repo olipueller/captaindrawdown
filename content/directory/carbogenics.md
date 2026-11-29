@@ -58,7 +58,7 @@ Carbogenics is a University of Edinburgh spinout (2016) that produces CreChar, a
 ### News that name the company
 
 - **2026-09-17:** Carbogenics USA secures first US production facility in Raton, New Mexico / Biomass ... ([source](https://biomassmagazine.com/articles/carbogenics-usa-secures-first-us-production-facility-in-raton-new-mexico))
-- **2026-08-28:** Carbogenics: We officially have a production facility in the US! We're incredibly excited to ... ([source](https://www.linkedin.com/company/carbogenics-ltd/#post-e8496f8c772b))
+- **2026-08-28:** We officially have a production facility in the US! We're incredibly excited to annou ([LinkedIn page](https://www.linkedin.com/company/carbogenics-ltd/))
 
 </div>
 </div>

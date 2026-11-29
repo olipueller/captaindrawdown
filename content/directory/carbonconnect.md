@@ -14,7 +14,7 @@ company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-13</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-10-13 (&quot;5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s biochar …&quot;).</span> <a href="https://www.linkedin.com/company/hempconnecthamburg/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonconnect.earth/" target="_blank" rel="noopener">carbonconnect.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonconnectearth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,8 +58,7 @@ CarbonConnect GmbH is a Hamburg-based biochar CDR project developer founded in 2
 
 ### News that name the company
 
-- **2026-11-16:** CarbonConnect: 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s ... ([source](https://www.linkedin.com/company/carbonconnectearth/#post-ff50139f4b74))
-- **2026-09-06:** CarbonConnect: Dans le cadre de la démarche de contribution carbone volontaire du Festival ... ([source](https://www.linkedin.com/company/hempconnecthamburg/#post-f4b86980a60b))
+- **2026-10-13:** 5,000+ tonnes of CO2. Back in the soil, not the air. That’s what CarbonConnect’s bioc ([LinkedIn page](https://www.linkedin.com/company/hempconnecthamburg/))
 
 </div>
 </div>

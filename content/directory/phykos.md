@@ -2,20 +2,17 @@
 title: "Phykos"
 layout: "single"
 type: "directory"
-description: "Develops solar-powered, autonomous robotic platforms that grow seaweed in the open ocean and then sink harvested biomass below 1,500 m for long-duration carbon sequestration."
+description: "Develops solar-powered autonomous vessels that grow seaweed in the open ocean and sink the biomass in the deep sea to store its carbon."
 url: "/directory/phykos/"
 closed: "true"
-seo_title: "Phykos: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://www.phykos.co/"
-company_linkedin: "https://www.linkedin.com/company/phykos-pbc/"
+seo_title: "Phykos (closed): former ocean CDR company, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The company website phykos.co now shows the domain for sale on the Domain Coasters expired-domain marketplace; the last outside mention in the record is a news item from June 2024. (<a href="https://www.phykos.co/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.phykos.co/" target="_blank" rel="noopener">phykos.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/phykos-pbc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
@@ -29,7 +26,7 @@ company_country: "United States"
 
 ## About
 
-Phykos, PBC is an Oakland, California ocean CDR startup founded in 2020 by ex-Google X engineers Jeff Zerger and Nico Julian and backed by Y Combinator (S21). The company builds mobile autonomous vessels that cultivate fast-growing seaweed on the open sea and deposit the biomass in the deep ocean to sequester carbon for ~1,000 years, selling the resulting credits. Funding and team are very small, and the company's public website and communications have not been meaningfully updated since 2023.
+Phykos, PBC is an ocean carbon removal startup from Oakland, California, founded in 2020 by former Google X engineers Jeff Zerger and Nico Julian and backed by Y Combinator in its Summer 2021 batch. It developed solar-powered autonomous vessels that grow fast-growing seaweed in the open ocean and sink the harvested biomass into the deep sea to store its carbon, with the aim of selling the removal as credits.
 
 
 

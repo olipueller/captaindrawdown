@@ -2,19 +2,19 @@
 title: "Hago Energetics"
 layout: "single"
 type: "directory"
-description: "Methane pyrolysis of biogas producing fuel-cell-grade hydrogen plus solid biochar, with carbon sequestration credited via biochar soil amendment."
+description: "Splits biogas methane into fuel cell hydrogen and solid carbon, which it puts into soil as a soil amendment."
 url: "/directory/hago-energetics/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Hago Energetics: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://hagoenergetics.com/"
 company_linkedin: "https://www.linkedin.com/company/hago-energetics/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the solid carbon from biogas pyrolysis that goes into soil as biochar counts as removal; the hydrogen fuel and any methanol made from biogas do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the solid biogenic carbon from biogas that is stored in soil can count as removal. The hydrogen and the methanol are fuels and do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-24</span> <span class="why">Rests on a post dated 2026-10-24 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://hagoenergetics.com/" target="_blank" rel="noopener">hagoenergetics.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/hago-energetics/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Hago Energetics is a California-based benefit corporation (HQ Camarillo) that uses a proprietary methane pyrolysis process to convert biogas from agricultural, landfill, and wastewater sources into fuel cell-grade hydrogen and solid biochar as a co-product for soil amendment. A third-party EcoEngineers LCA using CA-GREET 4.0 validated carbon intensities as low as -492 gCO₂e/MJ when biochar sequestration is included. The company was selected as a Qualified Hydrogen Supplier by California's First Public Hydrogen Authority in January 2026.
+Hago Energetics is a US company, founded in 2017, that splits methane from biogas into fuel cell hydrogen and solid carbon using a patented pyrolysis process. It sells the hydrogen mainly for fuel cell vehicle fleets and puts the solid carbon into soil as a soil amendment it calls biochar. The company says it can also make methanol from biogas. Its partners include Pure One Corporation, with which it signed a three-year hydrogen mobility collaboration in December 2025, and Emergent Waste Solutions, its partner on a waste-to-methanol study approved by the Municipality of Padre Garcia in the Philippines.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/hago-energetics.png" alt="Homepage of Hago Energetics" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

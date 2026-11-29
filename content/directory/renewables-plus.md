@@ -32,7 +32,7 @@ company_country: "Malaysia"
 
 ## About
 
-Renewables Plus Sdn Bhd (R+) is a Malaysian biomass gasification specialist and EPC contractor, incorporated in 2004, that builds Blue Flame™ downdraft gasification systems for energy recovery from agricultural residues across ASEAN and West Asia. Biochar is explicitly a by-product of their gasification process; their technology powers Carbon Plus's Bukit Selar Carbon Station (Malaysia's first industrial biochar facility), but Carbon Plus — not R+ — is the entity generating Puro.earth CORCs.
+Renewables Plus Sdn Bhd (R+) is a Malaysian biomass gasification specialist and EPC contractor, incorporated in 2004, that builds Blue Flame™ downdraft gasification systems for energy recovery from agricultural residues across ASEAN and West Asia. Biochar is explicitly a by-product of their gasification process; their technology powers Carbon Plus's Bukit Selar Carbon Station (Malaysia's first industrial biochar facility), but Carbon Plus, not R+, is the entity generating Puro.earth CORCs.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/renewables-plus.png" alt="Homepage of Renewables Plus" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

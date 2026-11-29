@@ -2,17 +2,19 @@
 title: "Lillianah Technologies"
 layout: "single"
 type: "directory"
-description: "Cultivates native diatoms in photobioreactors and releases them into nutrient-polluted coastal dead zones so their silica shells sink and sequester carbon in marine sediments."
+description: "Grows diatoms in photobioreactors and releases them into polluted coastal waters to store carbon in sediment, and develops biological wastewater treatment."
 url: "/directory/lillianah-technologies/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Lillianah Technologies: ocean CDR as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.lillianah.com/"
 company_linkedin: "https://www.linkedin.com/company/lillianah-technologies/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The release of diatoms into coastal waters so that their biomass settles into sediment is the removal part of the business. The biological wastewater and nutrient treatment it also develops is not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-11</span> <span class="why">Rests on a registry entry of 2026-03-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.lillianah.com/" target="_blank" rel="noopener">lillianah.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lillianah-technologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Lillianah Technologies is a Houston-based ocean CDR startup that cultivates native diatoms in photobioreactors and disperses them into nutrient-polluted nearshore dead zones (primarily on the Gulf Coast) to drive carbon sequestration via marine sedimentation. It is an IndieBio/SOSV portfolio company founded by Ben Slotnick that pitches its removal approach as significantly cheaper than direct air capture.
+Lillianah Technologies is a Houston-based company that grows selected diatom varieties in photobioreactors it builds itself and releases them into nutrient-polluted nearshore marine waters. There the diatoms outcompete harmful algae and take up excess nutrients, and the sediment they form is meant to store carbon. The company also develops biological treatment for municipal, agricultural and food-processing wastewater, designed to cut nitrogen by 20 to 30 percent. It tracks sites with GPS buoys that log dissolved oxygen and offers carbon removal to buyers on request.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/lillianah-technologies.png" alt="Homepage of Lillianah Technologies" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

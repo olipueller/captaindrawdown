@@ -7,11 +7,13 @@ url: "/directory/carbon-15/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Carbon 1.5: direct air capture company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbon15.eu/"
 company_country: "France"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The planned direct air capture units count as carbon removal. EcoSki, the snow-depth measurement tool, cuts resort emissions and is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbon15.eu/" target="_blank" rel="noopener">carbon15.eu <span aria-hidden="true">↗</span></a></p>
@@ -21,7 +23,7 @@ company_country: "France"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>France</td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
 
@@ -30,7 +32,7 @@ company_country: "France"
 
 ## About
 
-Carbon 1.5 is a start-up based in Val d'Isère in the French Alps that is developing direct air capture units designed to run at altitude near ski resorts. Its process uses metal-organic framework (MOF) sorbents supplied by its partner novoMOF AG. According to its website, it aims to deploy these units across the Alps to capture 1 Mt of CO2 by 2034. The company also offers EcoSki, a tool that uses radar satellite images from Iceye to measure snow depth so resorts can produce less artificial snow.
+Carbon 1.5 is a start-up in Val d'Isère in the French Alps that is developing direct air capture units built to run at altitude, aimed at helping ski resorts reach their carbon-neutral goals. Its capture process uses metal-organic framework (MOF) sorbents from its partner novoMOF AG. The company plans to deploy these units across the Alps to capture 1 Mt of CO2 by 2034. It also offers EcoSki, a tool that uses Iceye radar satellite images to measure snow depth so resorts can produce less artificial snow.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-15.png" alt="Homepage of Carbon 1.5" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

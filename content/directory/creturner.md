@@ -2,17 +2,19 @@
 title: "Creturner"
 layout: "single"
 type: "directory"
-description: "Converts residual wood biomass into biochar (Biochar Carbon Removal / bio-CCS) at a facility in Smedjebacken, Sweden, storing the carbon for permanent CO2 removal credits."
+description: "Swedish group that turns residual biomass into biochar and sells the stored carbon as offsets, alongside a technical computing business."
 url: "/directory/creturner/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Creturner: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.creturner.com"
 company_linkedin: "https://www.linkedin.com/company/creturner-group-ab/"
 company_country: "Sweden"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar business, which converts residual biomass into stored carbon, counts as durable carbon removal. The technical computing business does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.creturner.com" target="_blank" rel="noopener">creturner.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/creturner-group-ab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -24,7 +26,7 @@ company_country: "Sweden"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -33,7 +35,7 @@ company_country: "Sweden"
 
 ## About
 
-Creturner Group AB is a publicly listed Swedish environmental technology group with two business areas: a digital/high-performance-computing division and an environmental division that offers corporate customers a permanent offsetting method based on Biochar Carbon Removal (BCR), converting residual biomass into carbon for storage. The company is listed on NGM Nordic SME in Stockholm and on the Stuttgart Stock Exchange in Germany. The firm is headquartered in Smedjebacken, Sweden and remains operationally active as of early 2026.
+Creturner Group AB is a Swedish group based in Smedjebacken with two business areas: a technical computing business and an environmental business. The environmental business converts residual biomass into biochar by pyrolysis and sells the stored carbon to corporate customers as carbon offsets, tracked through smart contracts. The group runs its own facilities and production in Sweden and is listed on NGM Nordic SME in Stockholm and on the Stuttgart Stock Exchange.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/creturner.png" alt="Homepage of Creturner" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

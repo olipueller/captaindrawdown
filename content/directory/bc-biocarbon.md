@@ -64,8 +64,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-05:** BC Biocarbon: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/bc-biocarbon/#post-b026aca78ae0))
-- **2026-10-29:** 350solutions: We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our ... ([source](https://www.linkedin.com/company/350solutions/#post-29b0bc4c75d4))
+- **2026-09-28:** We're thrilled to announce BC Biocarbon 's second Puro.earth CORC issuance from our Bi (found in the feed of 350solutions) ([LinkedIn page](https://www.linkedin.com/company/350solutions/))
 
 </div>
 </div>

@@ -13,7 +13,7 @@ hideMeta: true
 <li><b>189 works</b> appeared in 2025, 2.9 times the 66 of 2020. <a href="#chart-cross-cutting-cdr-works-per-year">chart →</a></li>
 <li><b>368 of the 563 researchers</b> who published in 2025 had not published on carbon removal in general before. <a href="/cdr-researcher-census/pathways/cross-cutting-cdr/#researchers">researchers per year →</a></li>
 <li><b>52 % of the funded works</b> since 2021 name a funder from the EU or one of its member states (427 works name a funder). <a href="/cdr-researcher-census/pathways/cross-cutting-cdr/#funders">funders →</a></li>
-<li><b>148 enabling companies</b> serve several pathways; the largest group is marketplace and broker (55). <a href="#companies">companies →</a></li>
+<li><b>139 enabling companies</b> serve several pathways; the largest group is marketplace and broker (51). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>
@@ -60,17 +60,17 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="companies">Enabling companies with the newest evidence <span class="cd-n">of 148</span></h2></summary>
+<summary><h2 id="companies">Enabling companies with the newest evidence <span class="cd-n">of 139</span></h2></summary>
 
 <ul class="cd-rank plain">
+<li><span class="t"><a href="/directory/xpansiv/">Xpansiv</a></span><span class="v">evidence of 29 Nov 2026</span><span class="m">Marketplace and broker · United States · enabling</span></li>
 <li><span class="t"><a href="/directory/alliedoffsets/">AlliedOffsets</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Software and data · United Kingdom · enabling</span></li>
 <li><span class="t"><a href="/directory/atmoz-restore/">Atmoz Restore</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Marketplace and broker · Sweden · enabling</span></li>
 <li><span class="t"><a href="/directory/carbon-containment-lab/">Carbon Containment Lab</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Research and field building · United States · enabling</span></li>
-<li><span class="t"><a href="/directory/carbon-curve-intelligence/">Carbon Curve Intelligence</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Software and data · Canada · enabling</span></li>
 <li><span class="t"><a href="/directory/carbon-removal-canada/">Carbon Removal Canada</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Research and field building · Canada · enabling</span></li>
 </ul>
 
-<p class="cd-more"><a href="/directory/cdr-in-general/">All 148 companies →</a></p>
+<p class="cd-more"><a href="/directory/cdr-in-general/">All 139 companies →</a></p>
 
 </details>
 

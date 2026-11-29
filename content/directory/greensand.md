@@ -2,19 +2,19 @@
 title: "greenSand"
 layout: "single"
 type: "directory"
-description: "greenSand mines, grinds and distributes olivine rock as a replacement for conventional sand and stone to drive enhanced rock weathering, selling both certified olivine products and ONCRA-certified CO2 removal certificates."
+description: "greenSand sells ground olivine as a substitute for sand and gravel in paving and landscaping, and sells CO2 removal certificates from its olivine weathering projects."
 url: "/directory/greensand/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "greenSand: enhanced weathering company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://greensand.com/en"
 company_linkedin: "https://www.linkedin.com/company/greensand/"
 company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-20</span> <span class="why">Rests on a public mention on 2026-09-20 (&quot;CO2-Speicher in der Nordsee: Greensand startet&quot;).</span> <a href="https://www.cleanthinking.de/co2-speicher-nordsee-greensand" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://greensand.com/en" target="_blank" rel="noopener">greensand.com/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/greensand/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Netherlands"
 
 ## About
 
-greenSand is a Netherlands-based enhanced rock weathering supplier in Enkhuizen, led by Eddy Wijnker, that accelerates natural olivine weathering to permanently capture atmospheric CO2. The company distributes olivine for construction, landscaping and agricultural applications, and issues ONCRA-certified CO2 removal certificates. In late 2025 it launched greenSand Japan to expand its ERW method into Asia.
+greenSand, based in Enkhuizen in the Netherlands, grinds the mineral olivine and sells it as a replacement for sand, gravel and crushed stone in paths, semi-paving, gardens, sports fields and municipal projects, so that the rock weathers and binds CO2 from the air. It also sells CO2 removal certificates from Dutch olivine projects, among them a rail project at NS Arnhem and a tram line in Uithoorn. Its 0-6 mm olivine semi-paving is listed in the Dutch National Environmental Database with a negative environmental cost score. In November 2025 it launched greenSand Japan to take its method to Asia.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/greensand.png" alt="Homepage of greenSand" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,9 +58,9 @@ greenSand is a Netherlands-based enhanced rock weathering supplier in Enkhuizen,
 
 ### News that name the company
 
-- **2026-11-20:** greenSand: Carbon dioxide removal made it into the draft COP31 deal Huge news coming from ... ([source](https://www.linkedin.com/company/greensand/#post-2648dc31656f))
+- **2026-11-20:** Carbon dioxide removal made it into the draft COP31 deal Huge news coming from ... ([LinkedIn page](https://www.linkedin.com/company/greensand/))
 - **2026-09-20:** CO2-Speicher in der Nordsee: Greensand startet ([source](https://www.cleanthinking.de/co2-speicher-nordsee-greensand))
-- **2026-07-24:** Airfix: Another step forward in cross-border BECCS On Tuesday, Airfix visited the Greensand ... ([source](https://www.linkedin.com/company/airfixcarbon/#post-0f96af7d54c8))
+- **2026-07-24:** Another step forward in cross-border BECCS On Tuesday, Airfix visited the Greensand ... (found in the feed of Airfix) ([LinkedIn page](https://www.linkedin.com/company/airfixcarbon/))
 
 </div>
 </div>

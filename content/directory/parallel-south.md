@@ -7,13 +7,15 @@ url: "/directory/parallel-south/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Parallel South: biochar company, Mauritius | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://parallelsouth.earth/"
 company_linkedin: "https://www.linkedin.com/company/dca-earth/"
 company_country: "Mauritius"
 aliases: ["/directory/deep-carbon-africa-pvt-ltd/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar made by pyrolysis and applied to soils counts as durable carbon removal. The biogas projects and the policy advice to governments do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://parallelsouth.earth/" target="_blank" rel="noopener">parallelsouth.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/dca-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -24,7 +26,7 @@ aliases: ["/directory/deep-carbon-africa-pvt-ltd/"]
   <tr><th>Method</th><td>Smallholder kiln projects</td></tr>
   <tr><th>Country</th><td>Mauritius</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>
 
@@ -33,7 +35,7 @@ aliases: ["/directory/deep-carbon-africa-pvt-ltd/"]
 
 ## About
 
-Parallel South, formerly Deep Carbon Africa, develops biochar projects in Africa, with companies registered in Moka, Mauritius and Fourways, South Africa. It uses pyrolysis to turn agricultural and forestry residues and invasive plants such as water hyacinth into biochar for soils, and pairs this with farmer training. It also develops biogas projects and advises African governments and ministries on carbon removal aligned with national climate goals. Its website describes a pilot in Mauritius and a particular focus on vulnerable island nations.
+Parallel South, formerly Deep Carbon Africa, develops biochar projects in Africa, with companies registered in Moka, Mauritius and Fourways, South Africa. It uses pyrolysis to turn agricultural residues such as cassava peels and peanut shells, forestry residues and invasive plants such as water hyacinth into biochar for soils, and pairs this with farmer training. It runs a pilot in Mauritius and focuses on vulnerable island nations. It also develops biogas projects and advises African governments and ministries on carbon removal strategies aligned with their national climate goals.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/parallel-south.png" alt="Homepage of Parallel South" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

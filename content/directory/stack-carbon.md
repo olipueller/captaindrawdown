@@ -2,19 +2,19 @@
 title: "Stack Carbon"
 layout: "single"
 type: "directory"
-description: "Develops the Nile Char Project in Uganda, pyrolyzing agricultural waste into biochar-based fertilizer (30 t/day capacity) and also applying crushed basalt for enhanced rock weathering on farmlands."
+description: "Develops enhanced rock weathering and biochar carbon removal projects with smallholder farmers in Uganda and Madagascar."
 url: "/directory/stack-carbon/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Stack Carbon: biochar company, Uganda | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.stackcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/stackcarbon/"
 company_country: "Uganda"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a public mention on 2026-11-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-13 (&quot;What looks like a mountain of waste is actually an industrial foundation for climate …&quot;).</span> <a href="https://www.linkedin.com/company/stackcarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.stackcarbon.earth/" target="_blank" rel="noopener">stackcarbon.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/stackcarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Uganda"
 
 ## About
 
-Stack Carbon Investments UG Ltd is a Ugandan climate-tech company developing the Nile Char Carbon Removal Project, a large-scale biochar facility in mid-western Uganda that converts agricultural waste into biochar-based fertilizer. The company also works on Enhanced Rock Weathering using crushed basalt applied to farmlands. In January 2026 it signed an MoU with Jiaxing Tongao (China) and TerraCapX (Norway) for a USD $12M facility targeting Q3 2026 commercial operations.
+Stack Carbon is a Kampala-based company that develops carbon removal projects with smallholder farmers in Uganda. Its flagship Karibu Project spreads crushed basalt and other silicate rock on smallholder farm plots for enhanced rock weathering and is listed on the Rainbow registry. Its Nile Char Project in Uganda turns agricultural waste into biochar by pyrolysis for use on farm soils. The company also develops the Madagascar Monsoon rock weathering project.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/stack-carbon.png" alt="Homepage of Stack Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,13 +57,13 @@ Stack Carbon Investments UG Ltd is a Ugandan climate-tech company developing the
 
 ### News that name the company
 
-- **2026-11-13:** Stack Carbon: What looks like a mountain of waste is actually an industrial foundation for climate ... ([source](https://www.linkedin.com/company/stackcarbon/#post-485dd98f4ac5))
-- **2026-09-28:** Stack Carbon: Today marks a definin m ([source](https://www.linkedin.com/company/stackcarbon/#post-1e69f4d73a4d))
-- **2026-08-23:** Stack Carbon: This week saw some huge developments in durable CDR, as Microsoft bought 23,602 ... ([source](https://www.linkedin.com/company/stackcarbon/#post-17acd5342eb4))
-- **2026-08-16:** Stack Carbon: Abundant feedstock, ideal weather, 1,500+ farmers collaborating and a design that ... ([source](https://www.linkedin.com/company/stackcarbon/#post-1756e34f2bd2))
-- **2026-08-08:** Stack Carbon: Today marks a defining milestone for STACK CARBON We are proud to announce that we ... ([source](https://www.linkedin.com/company/stackcarbon/#post-94053f1e64a4))
+- **2026-11-13:** What looks like a mountain of waste is actually an industrial foundation for climate ... ([LinkedIn page](https://www.linkedin.com/company/stackcarbon/))
+- **2026-08-16:** This week saw some huge developments in durable CDR, as Microsoft bought 23,602 t ([LinkedIn page](https://www.linkedin.com/company/stackcarbon/))
+- **2026-08-16:** Abundant feedstock, ideal weather, 1,500+ farmers collaborating and a design that meet ([LinkedIn page](https://www.linkedin.com/company/stackcarbon/))
+- **2026-08-16:** Today marks a definin m ([LinkedIn page](https://www.linkedin.com/company/stackcarbon/))
+- **2026-08-08:** Today marks a defining milestone for STACK CARBON We are proud to announce that we hav ([LinkedIn page](https://www.linkedin.com/company/stackcarbon/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-03:</strong> Uganda's Stack Carbon signs major carbon credits deal | Latest Market News (<a href="https://www.argusmedia.com/en/news-and-insights/latest-market-news/2860077-uganda-s-stack-carbon-signs-major-carbon-credits-deal" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-01:</strong> Stack Carbon: Frontier has announced an additional $915 mi (<a href="https://www.linkedin.com/company/stackcarbon/#post-0e0c867695aa" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-03:</strong> Uganda's Stack Carbon signs major carbon credits deal | Latest Market News (<a href="https://www.argusmedia.com/en/news-and-insights/latest-market-news/2860077-uganda-s-stack-carbon-signs-major-carbon-credits-deal" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-01:</strong> Frontier has announced an additional $915 mi (<a href="https://www.linkedin.com/company/stackcarbon/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

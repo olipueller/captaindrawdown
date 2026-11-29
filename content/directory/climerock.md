@@ -14,7 +14,7 @@ company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-08</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-08 (&quot;Notre projet &#x27;Rock net Zéro&#x27; parmi les lauréats de la Fondation d&#x27;entreprise FEREC en …&quot;).</span> <a href="https://www.linkedin.com/company/climerock/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://climerock.com/" target="_blank" rel="noopener">climerock.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climerock/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -42,24 +42,10 @@ ClimeRock is a French startup that spreads basalt rock powder onto farming field
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
 - **2026-11-28:** Method set to Cropland rock application ([source](https://climerock.com/))
 - **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://climerock.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-09-07:** ClimeRock: Notre projet "Rock net Zéro" parmi les lauréats de la Fondation d'entreprise FEREC en ... ([source](https://www.linkedin.com/company/climerock/#post-4abb1a620dd2))
-- **2026-08-23:** ClimeRock: Heureux d’annoncer que le projet RockNetZero, porté par ClimeRock avec notre ... ([source](https://www.linkedin.com/company/climerock/#post-5f456fc64ac2))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolysis of green/wood waste produces biochar for soil amendment plus syngas, which is biologically methanated by methanogenic microorganisms into grid-injectable biomethane."
 url: "/directory/terrawatt/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "TerraWatt: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://terrawatt.earth/"
 company_linkedin: "https://www.linkedin.com/company/terrawatt-sas/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://terrawatt.earth/" target="_blank" rel="noopener">terrawatt.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terrawatt-sas/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "France"
 
 ## About
 
-TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-Maine) developing a coupled pyrolysis + biological methanation process that converts non-fermentable biomass — green waste, wood waste and compost residues — into biochar and renewable biomethane. The biochar is sold as a long-term soil amendment (sequestering carbon for centuries) while the syngas is converted by methanogenic bacteria into grid-quality biogas. The company participates in EU-funded projects SEMPRE-BIO and FENIX and received a Clean Cities ClimAccelerator grant in 2024.
+TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-Maine) developing a coupled pyrolysis + biological methanation process that converts non-fermentable biomass, green waste, wood waste and compost residues, into biochar and renewable biomethane. The biochar is sold as a long-term soil amendment (sequestering carbon for centuries) while the syngas is converted by methanogenic bacteria into grid-quality biogas. The company participates in EU-funded projects SEMPRE-BIO and FENIX and received a Clean Cities ClimAccelerator grant in 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/terrawatt.png" alt="Homepage of TerraWatt" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +47,7 @@ TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-M
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://terrawatt.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://terrawatt.earth/en/our-technology/))
@@ -57,7 +58,7 @@ TerraWatt SAS is a French technology startup (founded 2014, based in Meslay-du-M
 
 ### News that name the company
 
-- **2026-07-27:** TerraWatt: After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE ... ([source](https://www.linkedin.com/company/terrawatt-sas/#post-b6a8f9aef9ca))
+- **2026-07-27:** After years of hard work, we are so proud to announce the launch of CARBON-4-LIFE Project ([LinkedIn page](https://www.linkedin.com/company/terrawatt-sas/))
 
 </div>
 </div>

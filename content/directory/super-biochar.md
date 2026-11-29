@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a public mention on 2026-10-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-22 (&quot;Biochar’s next rulebook runs on proof. The U.S. Department of Agriculture pays farmers to …&quot;).</span> <a href="https://www.linkedin.com/company/superbiochar/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.superbiochar.com/" target="_blank" rel="noopener">superbiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/superbiochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,11 +58,11 @@ Super Biochar is a South Norwalk, Connecticut-based climate-tech startup founded
 
 ### News that name the company
 
-- **2026-10-22:** Super Biochar: Biochar’s next rulebook runs on proof. The U.S. Department of Agriculture pays ... ([source](https://www.linkedin.com/company/superbiochar/#post-e839c6b14c8a))
-- **2026-08-24:** Super Biochar: Weekly Carbon Removal Bulletin Here’s your roundup of top #CarbonDioxideRemoval ... ([source](https://www.linkedin.com/company/superbiochar/#post-357b843f1897))
-- **2026-08-17:** Super Biochar: The 2025 biochar market reports landed this month, and the numbers are worth ... ([source](https://www.linkedin.com/company/superbiochar/#post-7bfe626f877e))
+- **2026-10-22:** Biochar’s next rulebook runs on proof. The U.S. Department of Agriculture pays farmer ([LinkedIn page](https://www.linkedin.com/company/superbiochar/))
+- **2026-08-24:** Weekly Carbon Removal Bulletin Here’s your roundup of top #CarbonDioxideRemoval upd ([LinkedIn page](https://www.linkedin.com/company/superbiochar/))
+- **2026-08-17:** The 2025 biochar market reports landed this month, and the numbers are worth reflecti ([LinkedIn page](https://www.linkedin.com/company/superbiochar/))
 - **2026-08-03:** Super Biochar Launch of the Super Biochar India Foundation Expands Soil Restoration and ... ([source](https://biochartoday.com/news/super-biochar-launch-of-the-super-biochar-india-foundation-expands-soil-restoration-and-decarbonization-initiatives/))
-- **2026-07-26:** Super Biochar: Biochar production in the United States increased from nearly 87 thousand metric ... ([source](https://www.linkedin.com/company/superbiochar/#post-3498fe76075f))
+- **2026-07-26:** Biochar production in the United States increased from nearly 87 thousand metric to ([LinkedIn page](https://www.linkedin.com/company/superbiochar/))
 
 </div>
 </div>

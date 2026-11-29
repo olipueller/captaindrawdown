@@ -14,7 +14,7 @@ company_country: "Namibia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a public mention on 2026-11-17 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-17 (&quot;👏 Congratulations to Tivano , an UPortunity - the ETH Start-up Accelerator fellow alumni …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/tivano-carbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.tivano-carbon.com/" target="_blank" rel="noopener">tivano-carbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tivano-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,8 +56,8 @@ Tivano Carbon restores Namibia's savanna rangelands by converting invasive encro
 
 ### News that name the company
 
-- **2026-11-17:** Tivano Carbon: Congratulations to Tivano , an UPortunity - the ETH Start-up Accelerator fellow ... ([source](https://www.linkedin.com/company/tivano-carbon/#post-9ef682014388))
-- **2026-10-16:** Tivano Carbon: Tivano applies Swiss expertise to carbon dioxide removal (CDR) and underground ... ([source](https://www.linkedin.com/company/tivano-carbon/#post-68db978754a5))
+- **2026-11-17:** Congratulations to Tivano , an UPortunity - the ETH Start-up Accelerator fellow ... ([LinkedIn page](https://www.linkedin.com/company/tivano-carbon/))
+- **2026-10-16:** Tivano applies Swiss expertise to carbon dioxide removal (CDR) and underground biomas ([LinkedIn page](https://www.linkedin.com/company/tivano-carbon/))
 
 </div>
 </div>

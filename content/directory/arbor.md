@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Arbor is a US-based BECCS startup founded in 2022 that converts waste biomass into syngas, burns it with pure oxygen in an oxycombustor, and uses the resulting supercritical CO2 to drive a turbine—generating clean electricity while capturing over 99% of the CO2 for permanent underground storage. In July 2025 Arbor signed a $41M offtake with the Frontier coalition to deliver 116,000 tons of CDR between 2028-2030, anchoring construction of its first commercial-scale facility near Lake Charles, Louisiana.
+Arbor is a US-based BECCS startup founded in 2022 that converts waste biomass into syngas, burns it with pure oxygen in an oxycombustor, and uses the resulting supercritical CO2 to drive a turbine, generating clean electricity while capturing over 99% of the CO2 for permanent underground storage. In July 2025 Arbor signed a $41M offtake with the Frontier coalition to deliver 116,000 tons of CDR between 2028-2030, anchoring construction of its first commercial-scale facility near Lake Charles, Louisiana.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/arbor.png" alt="Homepage of Arbor" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,9 +58,8 @@ Arbor is a US-based BECCS startup founded in 2022 that converts waste biomass in
 
 ### News that name the company
 
-- **2026-11-22:** Arbor: Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical ... ([source](https://www.linkedin.com/company/arborenergy/#post-651bad31fd94))
-- **2026-10-17:** Arbor: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy and ... ([source](https://www.linkedin.com/company/arborenergy/#post-ca945c4828c3))
-- **2026-10-17:** Arbor Energy: MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy ... ([source](https://www.linkedin.com/company/arbor-energy-resources/#post-b50205c17bc4))
+- **2026-11-22:** Last month, the turbine inside ATLAS, our 1 MW pilot system, ran at supercritical ... ([LinkedIn page](https://www.linkedin.com/company/arborenergy/))
+- **2026-10-17:** MAJOR COMPANY ANNOUNCEMENT: Arbor Energy just demonstrated a world first in energy and ... ([LinkedIn page](https://www.linkedin.com/company/arborenergy/))
 
 </div>
 </div>

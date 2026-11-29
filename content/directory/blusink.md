@@ -2,27 +2,26 @@
 title: "Blusink"
 layout: "single"
 type: "directory"
-description: "Blusink places waste-based ceramic pebbles on the seafloor to raise ocean alkalinity and help coralline algae grow, selling carbon offsets and restoration."
+description: "Blusink places waste-based ceramic pebbles on the seafloor to raise ocean alkalinity, and sells carbon offsets and marine habitat restoration."
 url: "/directory/blusink/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Blusink: ocean CDR company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.blusink.com/"
 company_linkedin: "https://www.linkedin.com/company/blusink/"
 company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 removed through alkalinity enhancement by the pebbles, and any durable carbonate formation that is measured and verified, counts as removal here. The quantity is not yet established beyond early site results. Habitat restoration and biodiversity services are not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 taken up from seawater through the alkalinity the pebbles add counts as removal here. Habitat restoration and biodiversity services do not count, and neither does the calcium carbonate built by coralline algae, since calcification releases CO2 rather than removing it.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-16 (&quot;Environmental standard Cercarbono launched the final version of its biodiversity credit …&quot;).</span> <a href="https://www.linkedin.com/company/blusink/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.blusink.com/" target="_blank" rel="noopener">blusink.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/blusink/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Ocean alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -35,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Blusink is a London company that makes apple-sized ceramic pebbles, called Blusinkies, from more than 95% industrial and agricultural waste and places them on the seafloor. The pebbles react with seawater to raise local alkalinity and pH, and they serve as a base for native coralline algae (rhodoliths) that store carbon as calcium carbonate. The company sells ocean-based carbon offsets, restoration-as-a-service and marine net gain projects to businesses. It reports lower dissolved inorganic carbon and higher pH at early deployment sites, including a case study in Madeira.
+Blusink is a London company that makes apple-sized ceramic pebbles, called Blusinkies, from more than 95% waste material from brick and ceramic factories, farming and other industries, and places them on the seafloor. The pebbles react with seawater to raise local alkalinity and pH, and they serve as a base for native seafloor species, mainly coralline algae (rhodoliths). The company sells ocean-based carbon offsets, restoration-as-a-service, Marine Net Gain projects and co-sponsored carbon projects to businesses. It reports lower dissolved inorganic carbon and higher pH at early deployment sites, including a case study in Madeira.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/blusink.png" alt="Homepage of Blusink" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,8 +59,8 @@ Blusink is a London company that makes apple-sized ceramic pebbles, called Blusi
 
 ### News that name the company
 
-- **2026-11-16:** Blusink: Environmental standard Cercarbono launched the final version of its biodiversity credit ... ([source](https://www.linkedin.com/company/blusink/#post-2445ac90ca78))
-- **2026-10-15:** Blusink: A major shift for Colombia’s carbon market. The country’s newly appointed ... ([source](https://www.linkedin.com/company/blusink/#post-8dab68615db9))
+- **2026-11-16:** Environmental standard Cercarbono launched the final version of its biodiversity credit ... ([LinkedIn page](https://www.linkedin.com/company/blusink/))
+- **2026-10-15:** A major shift for Colombia’s carbon market. The country’s newly appointed ... ([LinkedIn page](https://www.linkedin.com/company/blusink/))
 
 </div>
 </div>

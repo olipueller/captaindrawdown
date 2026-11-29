@@ -2,7 +2,7 @@
 title: "Söderenergi"
 layout: "single"
 type: "directory"
-description: "Planned post-combustion capture of biogenic CO2 from the Igelsta biomass CHP plant with shipping to geological storage — project paused Feb 2026."
+description: "Planned post-combustion capture of biogenic CO2 from the Igelsta biomass CHP plant with shipping to geological storage, project paused Feb 2026."
 url: "/directory/soderenergi/"
 pathway: "BECCS"
 liveliness: "Suspect"

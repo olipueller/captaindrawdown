@@ -22,6 +22,7 @@ aliases: ["/directory/woodtek-biochar/"]
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Method</th><td>Pyrolysis equipment</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/carbon-hill/">Carbon Hill</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Pyrolysis equipment.</strong> Builds pyrolysis or carbonization plants and kilns for biochar producers.</p></details>

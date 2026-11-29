@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Durable removal here is the carbon in biochar that ends up permanently in soils, concrete or similar materials. The heat and electricity Inkoh supplies to regional networks are energy co-products, not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-13</span> <span class="why">Rests on a public mention on 2026-10-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-11</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-10-11 (&quot;Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart …&quot;).</span> <a href="https://www.linkedin.com/company/cula-technologies/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://inkoh.swiss/" target="_blank" rel="noopener">inkoh.swiss <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/inkoh-biochar-and-beyond/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,13 +59,9 @@ Inkoh AG is a Swiss biochar producer with its head office in Landquart and produ
 
 ### News that name the company
 
-- **2026-10-13:** Inkoh: Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart ... ([source](https://www.linkedin.com/company/inkoh-biochar-and-beyond/#post-04a6f1b63e4e))
-- **2026-10-11:** Cula: Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart ... ([source](https://www.linkedin.com/company/cula-technologies/#post-01ddd67b2dca))
+- **2026-10-11:** Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart ... (found in the feed of Cula) ([LinkedIn page](https://www.linkedin.com/company/cula-technologies/))
 - **2026-10-06:** Inkoh Opens New Biochar HQ In Switzerland, Supported By Cula & Next Generation Elements ... ([source](https://carbonherald.com/inkoh-opens-new-biochar-hq-in-switzerland-supported-by-cula-next-generation-elements-tech/))
-- **2026-08-30:** CarStorConTechnologies: Mit Holcims Einstieg bei Inkoh wird BCR für die Bauwirtschaft strategisch! ([source](https://www.linkedin.com/company/carstorcon-technologies/#post-dacc971960cc))
-- **2026-08-23:** Inkoh: Drei starke Partner beteiligen sich an der Inkoh AG Wir freuen uns, einen wichtigen ... ([source](https://www.linkedin.com/company/inkoh-biochar-and-beyond/#post-9852bceaf97f))
-
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-08-23:</strong> CarStorCon: Gemeinsam für die CO2-Entnahme in der Schweiz: Holcim investiert in die Inkoh AG Wir ... (<a href="https://www.linkedin.com/company/carstorcon-technologies/#post-6cdeea8de3be" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-23:</strong> CarStorCon: Mit Holcims Einstieg bei Inkoh wird BCR für die Bauwirtschaft strategisch! Wir ... (<a href="https://www.linkedin.com/company/carstorcon-technologies/#post-4a391685f756" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-22:</strong> The Swiss Carbon Removal Platform: Drei starke Partner beteiligen sich an der Inkoh AG Wir freuen ... (<a href="https://www.linkedin.com/company/swiss-carbon-removal-platform/#post-20523ea64a10" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-05:</strong> Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... (<a href="https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-05-05:** Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... ([source](https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/))
 
 </div>
 </div>

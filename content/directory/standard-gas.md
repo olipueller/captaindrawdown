@@ -2,12 +2,12 @@
 title: "Standard Gas"
 layout: "single"
 type: "directory"
-description: "Standard Gas turns non-recyclable waste into syngas for energy and into biochar that it offers as carbon removal through its Carbon Char Store."
+description: "Standard Gas builds SG100 plants that turn non-recyclable waste into syngas for energy and into biochar for soil and concrete."
 url: "/directory/standard-gas/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Standard Gas: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://standardgas.com/"
 company_linkedin: "https://www.linkedin.com/company/standardgas/"
 company_country: "United Kingdom"
@@ -15,9 +15,9 @@ aliases: ["/directory/carbon-char-store/", "/directory/standard-gascarbon-char-s
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and stored in soil or building materials counts as durable removal. The syngas, the main product, is used as fuel or energy, and char from fossil-derived residual waste does not remove carbon from the atmosphere.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and stored in soil, cement or concrete counts as removal here. The syngas is used for power, fuel, hydrogen or chemicals, and char from fossil-based residual waste removes no carbon from the air.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-22</span> <span class="why">Rests on a public mention on 2026-09-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://standardgas.com/" target="_blank" rel="noopener">standardgas.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/standardgas/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +35,7 @@ aliases: ["/directory/carbon-char-store/", "/directory/standard-gascarbon-char-s
 
 ## About
 
-Standard Gas (Standard Gas Technologies Limited) is a London-based company that has developed the SG100, a plant that combines pyrolysis and gas cracking to treat biogenic and residual non-recyclable waste without burning it. Each SG100 is designed to process up to 48,000 tonnes of waste a year into syngas, used for power, transport fuel, hydrogen or chemicals, and into biochar, which makes up 10 to 15% of the output and is meant for soil applications and for cement and concrete. The company offers this biochar as carbon removal through its Carbon Char Store. Its syngas holds End of Waste certification from the UK Environment Agency, and its website quotes Munich Re as having visited its demonstration plant.
+Standard Gas (Standard Gas Technologies Limited) is a London-based company that has developed the SG100, a plant that combines pyrolysis and gas cracking to treat biogenic and residual non-recyclable waste without burning it. Each SG100 is designed to process up to 48,000 tonnes of waste a year into syngas for power, transport fuel, hydrogen or chemicals, and into biochar. The biochar makes up 10 to 15% of the output and is meant for soil applications and for cement and concrete. The syngas holds End of Waste certification from the UK Environment Agency, and Munich Re has visited the company's demonstration plant.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/standard-gas.png" alt="Homepage of Standard Gas" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +47,7 @@ Standard Gas (Standard Gas Technologies Limited) is a London-based company that 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Name changed from "Standard Gas (Carbon Char Store)" to "Standard Gas"
 - **2026-11-28:** Merged with a duplicate entry: Carbon Char Store
 - **2026-11-28:** Method set to Biochar as a co-product ([source](https://standardgas.com/))

@@ -2,12 +2,12 @@
 title: "Oraquel"
 layout: "single"
 type: "directory"
-description: "Oraquel builds modular, solar-powered Hi-DAC reactors that capture CO2 via patented replaceable sorbent filters containing a mix of eight natural absorbent/adsorbent substances."
+description: "Oraquel develops sorbent-based direct air capture reactors in Poland and Switzerland and plans a pilot in Kielce with storage in former mines."
 url: "/directory/oraquel/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Oraquel: direct air capture company, Poland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oraquel.com/"
 company_country: "Poland"
 ---
@@ -30,7 +30,7 @@ company_country: "Poland"
 
 ## About
 
-Oraquel S.A. is a Warsaw-based direct air capture developer that designs modular, solar-powered DAC reactors using patented replaceable sorbent filters. In September 2025 Oraquel signed a partnership with the city of Kielce to deploy Poland's first DAC pilot facility (~500 tCO2/year), with Oraquel covering the ~1.4 million zloty construction cost and installation targeted for end of 2025.
+Oraquel is a direct air capture developer with offices in Warsaw, Poland and Cham, Switzerland. Its reactors pass air through a proprietary, patented sorbent and release the CO2 with heat at 80 to 120 °C. The CO2 is meant for storage in former mines and deep saline formations. The company plans a first pilot reactor in Kielce, Poland, for July 2026, which it rates at up to 500 tonnes of CO2 a year. It takes reservations for pre-credits that are not yet certified by any standard.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/oraquel.png" alt="Homepage of Oraquel" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

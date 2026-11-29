@@ -2,12 +2,12 @@
 title: "Biochar Innovations"
 layout: "single"
 type: "directory"
-description: "Turns agricultural residues into biochar and blends it into a carbon-negative fertiliser that stores carbon in soil."
+description: "Develops and licenses a patented biochar-based, nitrogen-free fertiliser for arable farming that places biochar carbon in the soil."
 url: "/directory/biochar-innovations/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Biochar Innovations: biochar services, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.biocharinnovations.co.uk"
 company_country: "United Kingdom"
 aliases: ["/directory/biochar-innovations-limited/"]
@@ -31,7 +31,7 @@ aliases: ["/directory/biochar-innovations-limited/"]
 
 ## About
 
-Biochar Innovations Limited is a small UK startup founded in 2022 (Companies House no. 14173416, registered in Halifax, England), with ties to North Berwick, Scotland. With Innovate UK support and the University of Edinburgh's School of Geosciences, it has developed a biochar-based, carbon-negative fertiliser. In 2023 it raised about £116k from Apollo investors, matched by a £316k Innovate UK grant.
+Biochar Innovations is a company founded in 2022 with its registered office in Halifax, England. It has developed ReCharge, a granulated, nitrogen-free fertiliser for arable farming. The fertiliser is made from biochar of pyrolysed wheat straw and other biogenic ingredients, and is meant to replace autumn top dressing so that the biochar's carbon stays in the soil. The product holds UK patent GB2638451 and was developed with Innovate UK support and the University of Edinburgh's School of Geosciences, with field trials on winter wheat in 2024; the company seeks partners to license it.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/biochar-innovations.png" alt="Homepage of Biochar Innovations" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

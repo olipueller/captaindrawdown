@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a public mention on 2026-11-02 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-11-08</span> <span class="why">Rests on a post dated 2025-11-08 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.equatic.tech/" target="_blank" rel="noopener">equatic.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/equatic-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,7 +57,7 @@ Equatic is a carbon removal company combining carbon dioxide removal and green h
 
 ### News that name the company
 
-- **2026-11-02:** Equatic: Equatic's Singapore demonstration plant, Equatic-1, has been endorsed as a UN Ocean ... ([source](https://www.linkedin.com/company/equatic-tech/#post-8c1b62fb1374))
+- **2026-07-23:** Equatic's Singapore demonstration plant, Equatic-1, has been endorsed as a UN Ocean ... ([LinkedIn page](https://www.linkedin.com/company/equatic-tech/))
 
 </div>
 </div>

@@ -7,7 +7,7 @@ url: "/directory/liquid-trees/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Liquid Trees: ocean CDR services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.liquidtrees.org/"
 company_linkedin: "https://www.linkedin.com/company/liquidtrees/"
 company_country: "United States"
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Liquid Trees is a San Francisco-based company that researches ocean iron fertilisation (OIF), the addition of trace iron to high-nutrient, low-chlorophyll ocean waters to stimulate phytoplankton growth and move carbon into the deep ocean. Its website presents a proposed Southern Ocean OIF research programme and a public research portal. The portal covers carbon fate, measurement, ecological risks and governance, and draws on past field experiments such as SERIES, SEEDS and EIFEX. The company states that field research should only proceed once additional net removal, durability, ecological safety and lawful governance can be established.
+Liquid Trees is a US-based company that researches ocean iron fertilisation (OIF), the addition of trace iron to high-nutrient, low-chlorophyll ocean waters to stimulate phytoplankton growth and move carbon into the deep ocean. It proposes a Southern Ocean OIF research programme and runs a public research portal on carbon fate, measurement, ecological risks and governance, drawing on past field experiments such as SERIES, SEEDS and EIFEX. Its position is that field research should proceed only once additional net removal, durability, ecological safety and lawful governance can be established.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/liquid-trees.png" alt="Homepage of Liquid Trees" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

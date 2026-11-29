@@ -2,40 +2,40 @@
 title: "CyanoCapture"
 layout: "single"
 type: "directory"
-description: "Engineers genetically modified fast-growing cyanobacteria strains that fix CO2 from industrial point-source emissions, with pathways including geological biomass burial, bioprecipitation of calcium carbonates, and CO2-to-biomanufactured products (insulin, graphite, recombinant proteins)."
+description: "Engineers cyanobacteria that fix CO2 from industrial flue gas and buries the biomass underground or turns it into carbonates and other products."
 url: "/directory/cyanocapture/"
-pathway: "BECCS"
-liveliness: "Suspect"
-seo_title: "CyanoCapture: BECCS company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+pathway: "Biomass Burial"
+liveliness: "Likely dead"
+seo_title: "CyanoCapture: biomass burial company, United Kingdom | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://cyanocapture.com/"
 company_linkedin: "https://www.linkedin.com/company/cyanocapture/"
 company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic or atmospheric CO2 that CyanoCapture's cyanobacteria fix and that is stored durably counts as removal, either as biomass buried in geological facilities or as calcium carbonate in mineral products; fossil point-source CO2 and carbon that goes into products such as insulin or proteins do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CO2 taken from industrial point sources is mostly fossil, so burying the biomass made from it stores fossil carbon rather than removing carbon from the air. Insulin, proteins and other short-lived products store nothing. Only atmospheric or biogenic carbon kept durably underground or in carbonate would count as removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2025-12-17</span> <span class="why">Has a registry entry of 2025-12-17, but its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://cyanocapture.com/" target="_blank" rel="noopener">cyanocapture.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cyanocapture/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
-  <tr><th>Pathway</th><td>BECCS</td></tr>
+  <tr><th>Pathway</th><td>Biomass Burial</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Secondary pathways</th><td>Mineralization, Biochar</td></tr>
-  <tr><th>Method</th><td>Project developer</td></tr>
+  <tr><th>Method</th><td>Biomass burial on land</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Project developer.</strong> Develops BECCS projects at plants it does not own or that are not built yet, and plans to sell the removals.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass burial on land.</strong> Buries or vaults wood or other biomass so that it does not decay.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-CyanoCapture is a UK biotech founded in January 2021 by David Kim and Samir Chitnavis, spun out of the University of Oxford, that uses genetically modified cyanobacteria for industrial-scale carbon capture. The company buries excess biomass and bioproduct deep underground in approved geological facilities and also pursues bioprecipitation of calcium carbonates for sustainable mineral manufacturing, targeting carbon-negative fillers for construction, alongside CO2-to-insulin and CO2-to-graphite biomanufacturing pathways.
+CyanoCapture is a UK biotech company, founded in January 2021 as a spin-out of the University of Oxford, that engineers fast-growing cyanobacteria to fix CO2 from industrial point-source emissions. It buries the surplus biomass and bioproducts deep underground in approved geological facilities. It also works on bioprecipitation of calcium carbonate for carbon-negative construction fillers, and on turning CO2 into products such as insulin, graphite and recombinant proteins.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/cyanocapture.png" alt="Homepage of CyanoCapture" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,7 +47,10 @@ CyanoCapture is a UK biotech founded in January 2021 by David Kim and Samir Chit
 
 ### The entry
 
-- **2026-11-28:** Method set to Capture technology and project development ([source](https://cyanocapture.com/))
+- **2026-11-29:** Status: Suspect → Likely dead. No dated sign of activity in the last 12 months, and its website returns not found (2026-11-28)
+- **2026-11-29:** Method set to Biomass burial on land ([source](https://cyanocapture.com/))
+- **2026-11-29:** Pathway set to Biomass Burial ([source](https://cyanocapture.com/))
+- **2026-11-29:** Role set to supplier ([source](https://cyanocapture.com/))
 - **2026-11-28:** Status: Active → Suspect. Has a registry entry of 2025-12-17, but its website returns not found (2026-11-28) ([the rule](/data/companies/#status))
 - **2026-04-19:** Pathway changed from Biomass Burial to BECCS, supplier ([source](https://www.cyanocapture.com/))
 - **2026-04-18:** Classified as Biomass Burial ([source](https://www.cipa.org.uk/earthshot/capturing-co2-with-supercharged-bacteria/))

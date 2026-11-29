@@ -2,17 +2,19 @@
 title: "Pathway Energy"
 layout: "single"
 type: "directory"
-description: "Integrated biomass gasification + Fischer-Tropsch SAF plant with BECCS capturing and geologically storing CO2 from the biomass power/gasification streams to produce carbon-negative jet fuel."
+description: "Develops a Texas plant that turns wood pellets into aviation fuel and stores the CO2 captured in gasification and biomass power underground."
 url: "/directory/pathway-energy/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Pathway Energy: BECCS company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://pathwayenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/pathway-energy/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The aviation fuel is burned and releases its carbon again, so it is not removal. Only the biogenic CO2 captured from gasification, Fischer-Tropsch conversion and biomass power and stored underground counts as durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://pathwayenergy.com/" target="_blank" rel="noopener">pathwayenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/pathway-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biomass to hydrogen or fuels with CCS</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass to hydrogen or fuels with CCS.</strong> Gasifies or converts biomass into hydrogen or fuels and stores the CO2 of the process.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Pathway Energy is a Houston-based developer of carbon-negative sustainable aviation fuel facilities, launched in December 2024 as a wholly-owned subsidiary of Nexus Holdings. Its flagship $2B Port Arthur, Texas project pairs biomass gasification and Fischer-Tropsch SAF production with a BECCS system intended to remove ~1.9 million tonnes of CO2 annually, targeting construction start in early 2026 and commercial operations in 2029. Drax has agreed heads of terms to supply over 1 million tonnes of wood pellets per year and may take a convertible loan note stake.
+Pathway Energy is a Houston-based developer of biomass-to-fuel plants with carbon capture and storage, set up in December 2024 as a subsidiary of Nexus Holdings. Its GT Project in Port Arthur, Texas, combines biomass gasification and Fischer-Tropsch synthesis with a biomass power plant. It would make about 33 million gallons a year of synthetic aviation fuel and capture and store about 1.3 million tonnes of CO2 a year underground, with commercial operation planned for 2029. Drax has agreed heads of terms to supply more than 1 million tonnes of wood pellets a year to the project.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pathway-energy.png" alt="Homepage of Pathway Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

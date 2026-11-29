@@ -5,9 +5,9 @@ type: "directory"
 description: "Mining company that spreads ferronickel slag from its Brazilian nickel operations on farmland for enhanced rock weathering through Project Earthstone."
 url: "/directory/anglo-american/"
 pathway: "Enhanced Weathering"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Anglo American: enhanced weathering as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.angloamerican.com"
 company_linkedin: "https://www.linkedin.com/company/anglo-american/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Project Earthstone, the enhanced weathering of ferronickel slag on Brazilian farmland, counts as durable carbon removal here. Anglo American's mining business, including steelmaking coal, does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.angloamerican.com" target="_blank" rel="noopener">angloamerican.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/anglo-american/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +35,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Anglo American is a mining company headquartered in the United Kingdom that produces copper, iron ore, nickel, crop nutrients, diamonds, steelmaking coal and manganese. Through Project Earthstone in Brazil, it spreads magnesium-rich ferronickel slag from its Barro Alto and Codemin nickel operations on farmland so that the rock weathers and binds CO2. In September 2025 it partnered with Isometric as registry and ZeroEx for measurement and verification. The project is listed in the Isometric registry.
+Anglo American is a mining company headquartered in the United Kingdom that produces copper, iron ore, nickel, crop nutrients, diamonds, steelmaking coal and manganese. Through Project Earthstone in Brazil, it spreads magnesium-rich ferronickel slag from its Barro Alto and Codemin nickel operations on farmland so that the rock weathers and binds CO2. In September 2025 it chose Isometric as registry and ZeroEx for measurement and verification, and the project is registered with Isometric.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/anglo-american.png" alt="Homepage of Anglo American" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -54,6 +54,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Cropland rock application ([source](https://www.angloamerican.com))
 - **2026-04-19:** Now listed as side business ([source](https://isometric.com/writing-articles/isometric-partners-with-anglo-american-and-zeroex-to-issue-high-quality-cdr-credits))
 - **2026-04-18:** Classified as Enhanced Weathering, division of a larger company ([source](https://isometric.com/writing-articles/isometric-partners-with-anglo-american-and-zeroex-to-issue-high-quality-cdr-credits))

@@ -2,12 +2,12 @@
 title: "Ecologi"
 layout: "single"
 type: "directory"
-description: "UK climate action platform where businesses measure and report their emissions and buy carbon avoidance, removal and tree-planting credits."
+description: "UK climate platform where businesses measure and report emissions and fund avoidance credits, some removal credits and tree planting."
 url: "/directory/ecologi/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Ecologi: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://ecologi.com/"
 company_linkedin: "https://www.linkedin.com/company/ecologihq/"
 company_country: "United Kingdom"
@@ -15,13 +15,14 @@ aliases: ["/directory/ecologi-action-ltd/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-11</span> <span class="why">Rests on a public mention on 2026-08-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the removal credits Ecologi sells on behalf of other projects count as enabling durable carbon removal, and by its own figures they are a small share next to avoidance credits. Tree planting, habitat restoration and the carbon accounting software are not durable removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-11</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-08-11 (&quot;🗞️ New Greenprint Alert! Another busy fortnight with a new rulebook, new market rails …&quot;).</span> <a href="https://www.linkedin.com/company/offset-earth/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ecologi.com/" target="_blank" rel="noopener">ecologi.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ecologihq/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar, Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
@@ -34,7 +35,7 @@ aliases: ["/directory/ecologi-action-ltd/"]
 
 ## About
 
-Ecologi Action Ltd, trading as Ecologi, is a UK company founded in 2019 that runs an online climate action platform for businesses. Its software measures Scope 1, 2 and 3 emissions, builds reduction plans and supports reporting under schemes such as SECR, CSRD, SBTi and PPN 006. Customers can also fund verified carbon credits and nature restoration through the platform, an API or a Shopify app. Ecologi says it works with more than 16,000 businesses and reports 4.1m tCO₂e avoided, 61k tCO₂e removed and 95m trees funded.
+Ecologi is a UK company that runs an online climate platform for businesses. Its software measures Scope 1, 2 and 3 emissions, builds reduction plans and supports reporting under schemes such as SECR, CSRD, SBTi, PPN 006 and B Corp. Customers also fund verified carbon credits, tree planting and habitat restoration through the platform, an API or a Shopify app. Ecologi works with more than 16,000 businesses and reports 4.1m tCO₂e avoided, 61k tCO₂e removed and 95m trees funded.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ecologi.png" alt="Homepage of Ecologi" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -63,8 +64,8 @@ Ecologi Action Ltd, trading as Ecologi, is a UK company founded in 2019 that run
 
 ### News that name the company
 
-- **2026-08-11:** Ecologi Action Ltd: ISO 14060 is the new draft ISO standard for organisational net-zero. It sets ... ([source](https://www.linkedin.com/company/offset-earth/#post-461f4ea6be4a))
-- **2026-08-11:** Ecologi Action Ltd: New Greenprint Alert! Another busy fortnight with a new rulebook, new ... ([source](https://www.linkedin.com/company/offset-earth/#post-938231a83929))
+- **2026-08-11:** New Greenprint Alert! Another busy fortnight with a new rulebook, new market (found in the feed of Ecologi Action Ltd) ([LinkedIn page](https://www.linkedin.com/company/offset-earth/))
+- **2026-08-11:** ISO 14060 is the new draft ISO standard for organisational net-zero. It sets o (found in the feed of Ecologi Action Ltd) ([LinkedIn page](https://www.linkedin.com/company/offset-earth/))
 
 </div>
 </div>

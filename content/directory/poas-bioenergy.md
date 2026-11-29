@@ -15,7 +15,7 @@ aliases: ["/directory/poás-bioenergy/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-07</span> <span class="why">Rests on a public mention on 2026-10-07 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-09</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-09 (&quot;Biochar hits pineapple fields in Costa Rica Our CEO Jose Alfaro visited NICOVERDE SA last …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/po%c3%a1s-bioenergy/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.poasbioenergy.com/" target="_blank" rel="noopener">poasbioenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/po%C3%A1s-bioenergy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,9 +57,9 @@ Poás Bioenergy is a University of Michigan spinout (founded 2021, HQ Ann Arbor,
 
 ### News that name the company
 
-- **2026-10-07:** Poás Bioenergy: We are excited to announce that we signed a carbon removal funding agreement with ... ([source](https://www.linkedin.com/company/po%C3%A1s-bioenergy/#post-76712a089b66))
-- **2026-08-09:** Poás Bioenergy: Biochar hits pineapple fields in Costa Rica Our CEO Jose Alfaro visited NICOVERDE ... ([source](https://www.linkedin.com/company/po%c3%a1s-bioenergy/#post-7f461ce00701))
-- **2026-08-02:** Poás Bioenergy: We are excited to announ ([source](https://www.linkedin.com/company/po%c3%a1s-bioenergy/#post-18869c8cd623))
+- **2026-08-09:** Biochar hits pineapple fields in Costa Rica Our CEO Jose Alfaro visited NICOVERDE SA ([LinkedIn page](https://www.linkedin.com/company/po%c3%a1s-bioenergy/))
+- **2026-08-02:** We are excited to announ ([LinkedIn page](https://www.linkedin.com/company/po%c3%a1s-bioenergy/))
+- **2026-07-25:** We are excited to announce that we signed a carbon removal funding agreement with at ([LinkedIn page](https://www.linkedin.com/company/po%c3%a1s-bioenergy/))
 
 </div>
 </div>

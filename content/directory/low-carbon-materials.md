@@ -2,25 +2,24 @@
 title: "Low Carbon Materials"
 layout: "single"
 type: "directory"
-description: "Manufactures biochar-mineral matrix aggregates (OSTO® for concrete, ACLA® for asphalt) that embed biogenic carbon permanently into construction materials as a drop-in replacement for traditional aggregates."
+description: "Makes biochar-mineral aggregates and additives for asphalt and concrete that store carbon permanently in roads and buildings."
 url: "/directory/low-carbon-materials/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Low Carbon Materials: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.lowcarbonmaterials.com/"
 company_linkedin: "https://www.linkedin.com/company/lowcarbonmaterials/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-29 (&quot;🏡 ACLA® has been used to enable net zero asphalt to surface the roads of a housing …&quot;).</span> <a href="https://www.linkedin.com/company/lowcarbonmaterials/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.lowcarbonmaterials.com/" target="_blank" rel="noopener">lowcarbonmaterials.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lowcarbonmaterials/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar in materials</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Low Carbon Materials (LCM) is a Durham University spin-out based in Seaham, UK, that manufactures carbon-negative aggregates — OSTO® for concrete and ACLA® for asphalt — using a proprietary biochar-mineral matrix that locks biogenic carbon permanently into construction materials. ACLA has an EPD-verified GWP of -798 kg CO2e/t and has been deployed on UK motorways (M11, A64, A30) and over 40 infrastructure projects. The company won the BE100 SCALE award at Blue Earth Summit 2025.
+Low Carbon Materials (LCM) makes carbon-negative additives for asphalt and concrete in Durham, UK. Its main product, ACLA®, is a biochar-mineral aggregate that replaces part of the conventional aggregate and stores carbon permanently in the material, and OSTO® is a second product for concrete. ACLA® is in the asphalt at Amazon's Stockton-on-Tees delivery station and a Bellway housing development, and more than 20 resurfacing projects in North East England with MGL Group's Rainton Construction have used it. LCM's lightweight aggregate went into concrete blockwork for Duchy of Cornwall homes in Nansledan, and the company closed a £3M funding round led by Ada Ventures.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/low-carbon-materials.png" alt="Homepage of Low Carbon Materials" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,8 +59,8 @@ Low Carbon Materials (LCM) is a Durham University spin-out based in Seaham, UK, 
 
 ### News that name the company
 
-- **2026-10-29:** Low Carbon Materials: ACLA® has been used to enable net zero asphalt to surface the roads of a ... ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-4ce840250044))
-- **2026-09-22:** Low Carbon Materials: 2 more projects out the door. We sold out in 2025. Every tonne we ... ([source](https://www.linkedin.com/company/lowcarbonmaterials/#post-476f30025cd6))
+- **2026-10-29:** ACLA® has been used to enable net zero asphalt to surface the roads of a hou ([LinkedIn page](https://www.linkedin.com/company/lowcarbonmaterials/))
+- **2026-09-22:** 2 more projects out the door. We sold out in 2025. Every tonne we produce ([LinkedIn page](https://www.linkedin.com/company/lowcarbonmaterials/))
 
 </div>
 </div>

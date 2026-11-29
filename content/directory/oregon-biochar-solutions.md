@@ -2,19 +2,19 @@
 title: "Oregon Biochar Solutions"
 layout: "single"
 type: "directory"
-description: "Operates an industrial-scale pyrolysis facility in White City, Oregon, producing Rogue Biochar from Pacific Northwest wood/logging residuals, sold as a soil amendment and generating Puro.earth biochar CORCs."
+description: "Produces biochar from Pacific Northwest wood residuals at a pyrolysis plant in White City, Oregon, and sells the char and Puro.earth removal credits."
 url: "/directory/oregon-biochar-solutions/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Oregon Biochar Solutions: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.chardirect.com/"
 company_linkedin: "https://www.linkedin.com/company/oregon-biochar-solutions/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-23</span> <span class="why">Rests on a public mention on 2026-08-23 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-20</span> <span class="why">Rests on dated evidence of 2026-02-20.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.chardirect.com/" target="_blank" rel="noopener">chardirect.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/oregon-biochar-solutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Oregon Biochar Solutions (OBS) is a biochar producer that was the first CDR project in the Americas to transact credits in 2021 and the first industrial-scale project in America certified under the Puro.earth standard. The company produces biochar at industrial volume, 24 hours a day, 7 days a week, 10 months per year, to meet demand from large consumers. In March 2024, OBS partnered with Oka, The Carbon Insurance Company, to bring world-first invalidation-insured biochar credits to the voluntary carbon market.
+Oregon Biochar Solutions makes biochar by pyrolysis at a plant in White City, Oregon, from wood feedstock that comes mostly from logging residuals in the Pacific Northwest. The plant runs year-round at industrial volume, and excess energy from the pyrolysis process generates more than 25 MW of electricity for Southern Oregon. The company sells its char, including the Rogue Biochar line, for soil amendment products, and it also markets it for water filtration and environmental remediation. It has a biochar project registered under the Puro.earth standard since 2022, and in March 2024 it partnered with the carbon insurer Oka to offer insured biochar credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/oregon-biochar-solutions.png" alt="Homepage of Oregon Biochar Solutions" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -64,7 +64,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-07-25:** Oregon Biochar Solutions: Roads that remove carbon? That future is closer. Verde Resources Inc. ... ([source](https://www.linkedin.com/company/oregon-biochar-solutions/#post-2f24e6aab591))
+- **2026-07-25:** Roads that remove carbon? That future is closer. Verde Resources Inc. ha ([LinkedIn page](https://www.linkedin.com/company/oregon-biochar-solutions/))
 
 </div>
 </div>

@@ -2,12 +2,12 @@
 title: "Preterra"
 layout: "single"
 type: "directory"
-description: "Operates mobile SP-SC pyrolysis retorts on Salt Spring Island to convert BC wood-waste biomass into biochar for soil amendment and concrete admixture applications."
+description: "Makes biochar from British Columbia wood waste in mobile pyrolysis kilns for use in soils and as a concrete admixture."
 url: "/directory/preterra/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Preterra: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://preterra.ca/"
 company_linkedin: "https://www.linkedin.com/company/preterra-biocarbon-solutions-ltd/"
 company_country: "Canada"
@@ -20,7 +20,6 @@ company_country: "Canada"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Canada"
 
 ## About
 
-Preterra BioCarbon Solutions Ltd. is a Salt Spring Island, BC-based biochar producer founded in 2022 that uses German SP-SC pyrolysis retort technology to convert BC wood waste (sawmill residues, forest thinning slash) into high-carbon biochar. The biochar is sold as a soil amendment (including via Amazon.ca) and is being developed as a concrete admixture for long-term carbon storage in building materials.
+Preterra BioCarbon Solutions is based on Salt Spring Island, British Columbia, and makes biochar from wood waste, mainly slash from forest thinning done for wildfire resilience. It uses small mobile pyrolysis kilns of a proven European design that need no water or power and produce char with more than 90% carbon. The company sells the biochar as a soil amendment and has developed a concrete admixture based on Canadian biochar that stores the carbon in building materials.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/preterra.png" alt="Homepage of Preterra" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

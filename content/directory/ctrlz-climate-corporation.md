@@ -2,19 +2,19 @@
 title: "CtrlZ Climate Corporation"
 layout: "single"
 type: "directory"
-description: "California startup developing distributed capture of CO2 from the air handled by commercial building HVAC systems, with the product not yet launched."
+description: "California startup developing distributed direct air capture that draws CO2 from the air in commercial building HVAC systems, with no product launched yet."
 url: "/directory/ctrlz-climate-corporation/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "CtrlZ Climate Corporation: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://ctrlzclimate.com/"
 company_linkedin: "https://www.linkedin.com/company/ctrlz-climate/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> CO2 captured from building air counts as durable removal only if it is stored permanently. The company does not disclose its storage route, and capture used only to cut a building's emissions or for reuse would not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Captured CO2 counts as durable removal only once it is stored permanently, and no storage route has been published yet.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ctrlzclimate.com/" target="_blank" rel="noopener">ctrlzclimate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ctrlz-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-CtrlZ Climate Corporation is a California-based startup developing a distributed direct air capture approach that, according to its record, captures CO2 from the HVAC systems of commercial buildings. Its website describes a carbon removal and storage solution built on existing infrastructure and a proprietary mix of chemical, engineering, logistical and business model methods, and lists the product as launching soon. The company was spun out of Stanford's TomKat Center and founded by Amit Bharti and Ananya Jain. It does not state how or where the captured CO2 is stored.
+CtrlZ Climate Corporation is a California startup developing a distributed direct air capture approach that captures CO2 from the HVAC systems of commercial buildings. It aims to combine chemical, engineering, logistical and business model methods into a carbon removal and storage solution built on existing infrastructure, and its product has not yet launched. The company was spun out of Stanford's TomKat Center and founded by Amit Bharti and Ananya Jain. It has not published how or where the captured CO2 will be stored.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ctrlz-climate-corporation.png" alt="Homepage of CtrlZ Climate Corporation" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

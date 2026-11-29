@@ -2,38 +2,38 @@
 title: "MARINIX Ocean Tech"
 layout: "single"
 type: "directory"
-description: "Norwegian concept-stage company developing light and sensor technology to increase marine snow and sink organic carbon into deep-sea sediments."
+description: "Norwegian company developing light and sensor technology to increase marine snow so that more organic carbon sinks into deep-sea sediments."
 url: "/directory/marinix-ocean-tech/"
 pathway: "Ocean CDR"
 liveliness: "No recent evidence"
 seo_title: "MARINIX Ocean Tech: ocean CDR company, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://marinix.org/"
-company_linkedin: "https://www.linkedin.com/company/gea-carbon-capture/"
 company_country: "Norway"
 aliases: ["/directory/marinix-ocean-tech-as/"]
 ---
 
 
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The marine snow method is a concept and has removed no carbon so far. Any removal depends on carbon reaching and staying in deep-sea sediments, which has not been demonstrated.</p></div>
+
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://marinix.org/" target="_blank" rel="noopener">marinix.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gea-carbon-capture/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://marinix.org/" target="_blank" rel="noopener">marinix.org <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Method</th><td>Other</td></tr>
+  <tr><th>Method</th><td>Ocean fertilization</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Other.</strong> No method of the list fits; the company page says what it does.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Ocean fertilization.</strong> Adds nutrients such as iron so that plankton growth carries carbon to depth.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-MARINIX Ocean Tech AS is a Norwegian company developing a method to stimulate the formation of marine snow, the organic particles that sink through the ocean, so that more carbon settles into deep-sea sediments. The approach uses light and sensor technology and is at the concept stage, with no plant or field deployment described. According to a 2025 white paper, the company plans to fund development through a tokenized fundraising campaign and to sell blockchain-tokenized carbon credits, with a commercial launch targeted for 2029.
+MARINIX Ocean Tech AS is a Norwegian company developing a method to stimulate the formation of marine snow, the organic particles that sink through the ocean, so that more carbon settles in deep-sea sediments. The method uses light and sensor technology and is at the concept stage, with no plant or field deployment yet. The company plans to fund development through a tokenized fundraising campaign and to sell carbon credits as blockchain tokens, with a commercial launch targeted for 2029.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/marinix-ocean-tech.png" alt="Homepage of MARINIX Ocean Tech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,8 +45,11 @@ MARINIX Ocean Tech AS is a Norwegian company developing a method to stimulate th
 
 ### The entry
 
+- **2026-11-29:** Method set to Ocean fertilization ([source](https://marinix.org/))
+- **2026-11-29:** Pathway set to Ocean CDR ([source](https://marinix.org/))
+- **2026-11-29:** Role set to supplier ([source](https://marinix.org/))
+- **2026-11-29:** LinkedIn link removed: gea-carbon-capture is the page of another organisation; the size class read from it goes with it
 - **2026-11-28:** Name changed from "MARINIX Ocean Tech AS" to "MARINIX Ocean Tech"
-- **2026-11-28:** Method set to Other ([source](https://marinix.org/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://marinix.org/wp-content/uploads/2025/02/TWP2025.pdf))
 - **2026-04-18:** Added to the directory ([source](https://marinix.org/))

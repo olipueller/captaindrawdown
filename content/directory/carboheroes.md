@@ -2,12 +2,12 @@
 title: "CarboHeroes"
 layout: "single"
 type: "directory"
-description: "Develops pyrolysis-based biochar projects using agricultural residues in Costa Rica and Latin America, applying biochar to agricultural soils and generating CORC credits via Puro.earth."
+description: "Develops biochar projects in Costa Rica and Latin America that turn crop and wood residues into biochar for farm soils, funded by carbon removal credits."
 url: "/directory/carboheroes/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "CarboHeroes: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carboheroes.com/"
 company_linkedin: "https://www.linkedin.com/company/carboheroes/"
 company_country: "Germany"
@@ -32,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-CarboHeroes GmbH is a Berlin-based biochar project developer running pilot pyrolysis projects in Costa Rica with plans to scale across Latin America. The company is listed on Puro.earth as "Costa Rica 1" and is funded through CORC carbon-removal credits, with biochar incorporated into agricultural soils for co-benefits. The Puro listing shows the project in early development stage with feasibility study ongoing and no CORCs issued.
+CarboHeroes is a Berlin-based company that develops biochar projects in Latin America. It makes biochar by pyrolysis of agricultural and wood residues such as sugar cane, pineapple, nutshells and coffee cascara, and plans to fund the work with carbon removal credits so that farmers receive the char at cost or free for their soils. Its first project, in Costa Rica, is in development under the Puro.earth standard and has not yet issued credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carboheroes.png" alt="Homepage of CarboHeroes" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

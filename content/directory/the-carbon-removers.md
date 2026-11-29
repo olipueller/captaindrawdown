@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-06</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-06 (&quot;Great to see The Carbon Removers featured in The Herald Scotland this week talking about …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/thecarbonremovers/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://thecarbonremovers.com/" target="_blank" rel="noopener">thecarbonremovers.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/thecarbonremovers/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,9 +60,7 @@ The Carbon Removers (formerly Carbon Capture Scotland) is a Scottish CDR company
 
 ### News that name the company
 
-- **2026-08-13:** The Carbon Removers: Hos Sunstones er vi glade og stolte over at være en del af LOCASH-projektet ... ([source](https://www.linkedin.com/company/thecarbonremovers/#post-30168dd4f8eb))
-- **2026-08-06:** The Carbon Removers: Great to see The Carbon Removers featured in The Herald Scotland this week ... ([source](https://www.linkedin.com/company/thecarbonremovers/#post-299adcdf6b36))
-- **2026-07-23:** The Carbon Removers Limited: Hos Sunstones er vi glade og stolte over at være en del af ... ([source](https://www.linkedin.com/company/thecarbonremovers/#post-d142c2d1bf5f))
+- **2026-08-06:** Great to see The Carbon Removers featured in The Herald Scotland this week talk ([LinkedIn page](https://www.linkedin.com/company/thecarbonremovers/))
 
 </div>
 </div>

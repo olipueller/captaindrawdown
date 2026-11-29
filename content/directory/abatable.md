@@ -58,13 +58,13 @@ Abatable is a UK-based procurement, market intelligence and advisory platform fo
 
 ### News that name the company
 
-- **2026-11-07:** Abatable: Total retirements in the voluntary carbon market have held at around 180mn tonnes a year ... ([source](https://www.linkedin.com/company/abatable/#post-fec846b3fe5e))
-- **2026-10-01:** Abatable: The EU's Empowering Consumers for the Green Transition Directive came into force over ... ([source](https://www.linkedin.com/company/abatable/#post-7381730c31e5))
+- **2026-11-07:** Total retirements in the voluntary carbon market have held at around 180mn tonnes a year ... ([LinkedIn page](https://www.linkedin.com/company/abatable/))
+- **2026-10-01:** The EU's Empowering Consumers for the Green Transition Directive came into force over ... ([LinkedIn page](https://www.linkedin.com/company/abatable/))
 - **2026-08-15:** VodafoneThree Partners with Abatable to Launch Carbon Removal RFP Sourcing 24,000 Tonnes ... ([source](https://biochartoday.com/news/vodafonethree-partners-with-abatable-to-launch-carbon-removal-rfp-sourcing-24000-tonnes/))
 - **2026-08-13:** In A New RFP, VodafoneThree Is Seeking UK Tech And Nature-Based Removals Via Abatable ([source](https://carbonherald.com/in-a-new-rfp-vodafonethree-is-seeking-uk-tech-and-nature-based-removals-via-abatable/))
-- **2026-08-12:** Blog / VodafoneThree launches UK carbon removals RFP with Abatable / Abatable ([source](https://abatable.com/blog/vodafonethree-partners-with-abatable))
+- **2026-08-12:** The Science Based Targets initiative just quietly created a guaranteed carbon ([LinkedIn page](https://www.linkedin.com/company/abatable/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-12:</strong> Zero Imprint Limited: The Science Based Targets initiative just quietly created a guaranteed ... (<a href="https://www.linkedin.com/company/abatable/#post-9a007cb6e0ea" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Blog | EU ETS reform: carbon removals and Article 6 credits | Abatable (<a href="https://abatable.com/blog/what-do-the-eu-ets-reforms-mean-for-carbon-credit-markets" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-12:</strong> Blog | VodafoneThree launches UK carbon removals RFP with Abatable | Abatable (<a href="https://abatable.com/blog/vodafonethree-partners-with-abatable" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Blog | EU ETS reform: carbon removals and Article 6 credits | Abatable (<a href="https://abatable.com/blog/what-do-the-eu-ets-reforms-mean-for-carbon-credit-markets" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

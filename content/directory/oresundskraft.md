@@ -5,9 +5,9 @@ type: "directory"
 description: "Swedish municipal energy utility building carbon capture at its waste-fired heat and power plant in Helsingborg, with CO2 stored through Northern Lights."
 url: "/directory/oresundskraft/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Öresundskraft: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.oresundskraft.se/"
 company_linkedin: "https://www.linkedin.com/company/oresundskraft/"
 company_country: "Sweden"
@@ -17,7 +17,7 @@ aliases: ["/directory/öresundskraft/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the captured and stored CO2 from the biogenic share of the waste counts as durable removal. Stored CO2 from the fossil share of the waste and the utility's energy, gas and fiber businesses are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.oresundskraft.se/" target="_blank" rel="noopener">oresundskraft.se <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/oresundskraft/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -50,6 +50,7 @@ aliases: ["/directory/öresundskraft/"]
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Waste-to-energy with CCS ([source](https://www.oresundskraft.se/))
 - **2026-04-19:** Now listed as side business ([source](https://bioenergyinternational.com/oresundskraft-secures-sek-228m-grant-for-filbornaverket-ccs-project/))
 - **2026-04-19:** Merged with a duplicate entry: Öresundskraft AB
@@ -63,11 +64,8 @@ aliases: ["/directory/öresundskraft/"]
 
 - **2026-11-16:** Öresundskraft Reaches FID To Scale Bioenergy Carbon Capture ([source](https://carbonherald.com/oresundskraft-reaches-fid-to-scale-bioenergy-carbon-capture/))
 - **2026-10-14:** Northern Lights Signs 200,000-Ton CCS Agreement With Öresundskraft ([source](https://carbonherald.com/northern-lights-signs-200000-ton-ccs-agreement-with-oresundskraft/))
-- **2026-10-08:** Öresundskraft AB: Sveriges första kommersiella mellanlager för infångad koldioxid etableras i ... ([source](https://www.linkedin.com/company/oresundskraft-ab/#post-6bc74ed0ea05))
-- **2026-10-06:** Öresundskraft: Sveriges första kommersiella mellanlager för infångad koldioxid etableras i ... ([source](https://www.linkedin.com/company/oresundskraft/#post-759079a3257f))
-- **2026-09-03:** Öresundskraft AB: Vi är så stolta över att ta ännu ett viktigt steg för negativa utsläpp i Sverige! ([source](https://www.linkedin.com/company/oresundskraft-ab/#post-e5f5e80dcd9b))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-27:</strong> Öresundskraft: Vi är så stolta över att ta ännu ett viktigt steg för negativa utsläpp i Sverige! ... (<a href="https://www.linkedin.com/company/oresundskraft-ab/#post-d1a2a11245a2" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-10-06:** Sveriges första kommersiella mellanlager för infångad koldioxid etableras i Hallands ([LinkedIn page](https://www.linkedin.com/company/oresundskraft/))
+- **2026-08-27:** Vi är så stolta över att ta ännu ett viktigt steg för negativa utsläpp i Sverige! Hög ([LinkedIn page](https://www.linkedin.com/company/oresundskraft-ab/))
 
 </div>
 </div>

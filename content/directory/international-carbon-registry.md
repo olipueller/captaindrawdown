@@ -2,18 +2,20 @@
 title: "International Carbon Registry"
 layout: "single"
 type: "directory"
-description: "ISO 14064-2-aligned carbon crediting program and digital registry platform for issuing, tracking, and retiring carbon credits (ICCs), with blockchain-based serialization."
+description: "Runs an ISO-aligned greenhouse gas crediting program and registry platform that issues, tracks and retires carbon credits for reduction and removal projects."
 url: "/directory/international-carbon-registry/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "International Carbon Registry: carbon removal services across pathways, Iceland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonregistry.com/"
 company_linkedin: "https://www.linkedin.com/company/international-carbon-registry/"
 company_country: "Iceland"
 aliases: ["/directory/international-carbon-registry-icr/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The registry issues credits for emission reduction projects as well as for carbon removals. Only its work for durable removal projects counts as enabling carbon removal here.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonregistry.com/" target="_blank" rel="noopener">carbonregistry.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/international-carbon-registry/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ aliases: ["/directory/international-carbon-registry-icr/"]
 
 ## About
 
-International Carbon Registry (ICR) is an Iceland-based ISO-aligned GHG program and carbon credit registry platform that registers climate projects and issues, tracks, and retires carbon credits (including removals). It operates as a registry/standards body in the voluntary carbon market and does not itself remove CO2, nor operate a marketplace.
+International Carbon Registry is an Iceland-based ISO-aligned greenhouse gas program with its own digital registry platform. Project developers register climate projects on it, and the platform handles the issuance, trading, transfer and retirement of carbon credits for both emission reductions and removals. ICROA endorses the program, it is a member of the International Emissions Trading Association, and its registry shows MSCI ratings and Kita risk assessments for listed projects.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/international-carbon-registry.png" alt="Homepage of International Carbon Registry" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -5,9 +5,9 @@ type: "directory"
 description: "Swiss foundation offering climate advisory, carbon accounting and claim verification to members, and developing a biochar carbon removal project in Ghana."
 url: "/directory/pond-foundation/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Pond Foundation: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.pond.foundation/"
 company_linkedin: "https://www.linkedin.com/company/my-carbon-zero/"
 company_country: "Switzerland"
@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The Ghana biochar project and the carbon removal projects offered to members count as carbon removal. Emissions accounting, advisory, claim verification, supply chain work and forest protection do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-24</span> <span class="why">Rests on a public mention on 2026-07-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.pond.foundation/" target="_blank" rel="noopener">pond.foundation <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/my-carbon-zero/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -50,6 +50,7 @@ Pond Foundation is a Switzerland-based organisation whose members receive climat
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.pond.foundation/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Advisory and project development ([source](https://www.pond.foundation/))
@@ -63,7 +64,7 @@ Pond Foundation is a Switzerland-based organisation whose members receive climat
 
 ### News that name the company
 
-- **2026-07-24:** Pond Foundation: We're proud to share a meaningful milestone in our climate work. Guardian Capital ... ([source](https://www.linkedin.com/company/my-carbon-zero/#post-181fb3795854))
+- **2026-07-24:** We're proud to share a meaningful milestone in our climate work. Guardian Capital G ([LinkedIn page](https://www.linkedin.com/company/my-carbon-zero/))
 
 </div>
 </div>

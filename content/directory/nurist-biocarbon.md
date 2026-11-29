@@ -2,12 +2,12 @@
 title: "Nurist Biocarbon"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes crop residue, dung, and invasive Prosopis juliflora biomass into biochar applied to degraded arid soils in Rajasthan."
+description: "Pyrolyzes crop residue, dung and invasive Prosopis juliflora biomass into biochar applied to degraded arid soils in Rajasthan."
 url: "/directory/nurist-biocarbon/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Nurist Biocarbon: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://nuristbiocarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/nurist-biocarbon/"
 company_country: "India"
@@ -32,7 +32,7 @@ company_country: "India"
 
 ## About
 
-Nurist Biocarbon Private Limited is an early-stage Indian biochar producer based in Didwana, Nagaur district, Rajasthan. It converts crop residues and invasive Prosopis juliflora into biochar used as a soil amendment on degraded arid land, claiming a partnership with CAZRI and a pilot that reclaimed 50 acres in Barmer. Biochar production and sale of associated carbon credits is the company's core business.
+Nurist Biocarbon Private Limited is a biochar producer based in Didwana, in the Nagaur district of Rajasthan, India. It turns crop residues and the invasive shrub Prosopis juliflora into biochar by pyrolysis and applies it as a soil amendment on degraded arid land. The company names a partnership with the Central Arid Zone Research Institute (CAZRI) and a pilot that reclaimed 50 acres in Barmer. It sells the biochar and the carbon credits tied to it.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nurist-biocarbon.png" alt="Homepage of Nurist Biocarbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

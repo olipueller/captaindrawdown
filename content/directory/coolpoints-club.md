@@ -2,19 +2,17 @@
 title: "Coolpoints Club"
 layout: "single"
 type: "directory"
-description: "Former Australian consumer brand that sold Instagram subscriptions and NFTs to fund carbon removal by third-party partners."
+description: "Australian consumer climate brand that sells Instagram subscriptions, NFTs and brand campaigns to fund carbon removal by partner projects."
 url: "/directory/coolpoints-club/"
 closed: "true"
-seo_title: "Coolpoints Club: carbon removal services across pathways, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://coolpoints.club/"
+seo_title: "Coolpoints Club (closed): former carbon removal services across pathways, Australia | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "Australia"
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The company's website now presents online casino content alongside leftover Cool Points Club pages, and the directory record found no product, partner or hiring news after 2021–2022. (<a href="https://coolpoints.club/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The domain now shows online casino content beside leftover pages of the Cool Points Club; no product, partner or hiring news appeared after 2022. (<a href="https://coolpoints.club/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://coolpoints.club/" target="_blank" rel="noopener">coolpoints.club <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -28,7 +26,7 @@ company_country: "Australia"
 
 ## About
 
-Cool Points Club was a consumer climate brand from Australia, co-founded by Leanne Bats and Jussara Bierman, that sold carbon removal to individuals and brands. Its Cool Gram subscription cost $5 a month to make an Instagram account carbon negative. Its Islands of Cool NFT collection and tailored digital campaigns for brands also funded removal. The revenue went to emerging carbon removal technologies run by third-party partners, and the company did not operate removal itself.
+Cool Points Club is a consumer climate brand from Australia, co-founded by Leanne Bats and Jussara Bierman, that sells carbon removal to individuals and brands. Its Cool Gram subscription costs $5 a month to make an Instagram account carbon negative. It also offers the Islands of Cool NFT collection and tailored digital campaigns for brands. The revenue goes to emerging carbon removal technologies run by partner projects, which the company funds rather than operates.
 
 
 

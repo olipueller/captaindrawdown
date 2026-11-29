@@ -5,16 +5,16 @@ type: "directory"
 description: "Stiesdal SkyClean designs and operates 20 MW updraft pyrolysis plants that convert agricultural and forestry residues into biochar (permanent CO2 storage) plus bio-oil and syngas for energy/Power-to-X use."
 url: "/directory/stiesdal/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Stiesdal: biochar division, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.stiesdal.com/skyclean/"
 company_linkedin: "https://www.linkedin.com/company/stiesdal/"
 company_country: "Denmark"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-26</span> <span class="why">Rests on a public mention on 2026-08-26.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.stiesdal.com/skyclean/" target="_blank" rel="noopener">stiesdal.com/skyclean <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/stiesdal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ Stiesdal SkyClean A/S is the biochar/pyrolysis subsidiary of Danish climate-tech
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Biochar production ([source](https://www.stiesdal.com/skyclean/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, division of a larger company ([source](https://www.stiesdal.com/skyclean/))
@@ -58,8 +59,8 @@ Stiesdal SkyClean A/S is the biochar/pyrolysis subsidiary of Danish climate-tech
 
 ### News that name the company
 
-- **2026-08-26:** Stiesdal: The Stiesdal Offshore team is officially kicking off a great H2 2026 for floating ... ([source](https://www.linkedin.com/company/stiesdal/#post-6eebdcc028b0))
-- **2026-08-05:** Stiesdal: We are pleased to introduce our new 6.5 MW HydroGen Electrolyser. The new unit nearly ... ([source](https://www.linkedin.com/company/stiesdal/#post-9c494754d652))
+- **2026-08-26:** The Stiesdal Offshore team is officially kicking off a great H2 2026 for floating ... ([LinkedIn page](https://www.linkedin.com/company/stiesdal/))
+- **2026-08-05:** We are pleased to introduce our new 6.5 MW HydroGen Electrolyser. The new unit nearly ... ([LinkedIn page](https://www.linkedin.com/company/stiesdal/))
 
 </div>
 </div>

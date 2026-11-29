@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2031-05-10 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2031-05-10 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbonlockdown.net/" target="_blank" rel="noopener">carbonlockdown.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-lockdown/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -64,7 +64,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-21:** Carbon Lockdown: Tour of Europe, July 2, near Rotterdam, the Netherlands 26% of the Netherlands ... ([source](https://www.linkedin.com/company/carbon-lockdown/#post-4f2376789ae5))
+- **2026-09-21:** Tour of Europe, July 2, near Rotterdam, the Netherlands 26% of the Netherlands i ([LinkedIn page](https://www.linkedin.com/company/carbon-lockdown/))
 
 </div>
 </div>

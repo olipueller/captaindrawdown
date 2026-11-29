@@ -14,7 +14,7 @@ hideMeta: true
 <li><b>457 of the 612 researchers</b> who published in 2025 had not published on BECCS before. <a href="/cdr-researcher-census/pathways/beccs/#researchers">researchers per year →</a></li>
 <li><b>2 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (342 works with an abstract). <a href="#evidence">evidence →</a></li>
 <li><b>45 % of the funded works</b> since 2021 name a funder from the EU or one of its member states (455 works name a funder). <a href="/cdr-researcher-census/pathways/beccs/#funders">funders →</a></li>
-<li><b>83 suppliers</b> and 8 enabling companies are listed; the most common method is fermentation CO2 with storage (22). <a href="#companies">companies →</a></li>
+<li><b>76 suppliers</b> and 11 enabling companies are listed; the most common method is fermentation CO2 with storage (21). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>
@@ -61,17 +61,17 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 91</span></h2></summary>
+<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 87</span></h2></summary>
 
 <ul class="cd-rank plain">
 <li><span class="t"><a href="/directory/arbor/">Arbor</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass power and heat with CCS · United States</span></li>
 <li><span class="t"><a href="/directory/reverion/">Reverion</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biogas and biomethane with CCS · Germany</span></li>
 <li><span class="t"><a href="/directory/svante/">Svante</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Project developer · Canada</span></li>
 <li><span class="t"><a href="/directory/drax/">Drax</a></span><span class="v">evidence of 27 Nov 2026</span><span class="m">Biomass power and heat with CCS · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/aemetis/">Aemetis</a></span><span class="v">evidence of 25 Nov 2026</span><span class="m">Fermentation CO2 with storage · United States</span></li>
+<li><span class="t"><a href="/directory/evero-energy/">Evero Energy</a></span><span class="v">evidence of 23 Nov 2026</span><span class="m">Biomass power and heat with CCS · United Kingdom</span></li>
 </ul>
 
-<p class="cd-more"><a href="/directory/beccs/">All 91 companies →</a></p>
+<p class="cd-more"><a href="/directory/beccs/">All 87 companies →</a></p>
 
 </details>
 

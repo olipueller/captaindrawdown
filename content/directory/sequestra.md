@@ -7,16 +7,16 @@ url: "/directory/sequestra/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Sequestra: mineralization company, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://sequestra.tech/"
 company_linkedin: "https://www.linkedin.com/company/sequestra-tech/"
 company_country: "Austria"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The process binds CO2 from industrial gas streams at the residue owner's site. It counts as durable removal only where that CO2 is biogenic or taken from the air. Mineralising fossil or process CO2 is permanent storage of emissions, not removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The process binds CO2 from industrial gas streams at the residue owner's site, so it counts as durable removal only where that CO2 is biogenic or taken from the air. Mineralising fossil or process CO2 is permanent storage of emissions, not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-12</span> <span class="why">Rests on a public mention on 2026-10-12.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-08</span> <span class="why">Rests on a public mention on 2026-10-08 (&quot;sequestra Welcomes Robert Pachler As New Chief Commercial Officer&quot;).</span> <a href="https://carbonherald.com/sequestra-welcomes-robert-pachler-as-new-chief-commercial-officer/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=sequestra-welcomes-robert-pachler-as-new-chief-commercial-officer" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://sequestra.tech/" target="_blank" rel="noopener">sequestra.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sequestra-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +35,7 @@ company_country: "Austria"
 
 ## About
 
-Sequestra is a Vienna-based company, founded in 2024, that develops accelerated carbonation, in which CO2 reacts with alkaline industrial residues such as steel slag, combustion ash, refractory materials and construction waste to form stable carbonates. It runs a carbonation laboratory in Vienna, opened in September 2026, and a 100 kg/h continuous pre-industrial plant at its technology centre in Attnang-Puchheim, where it offers residue owners material testing, techno-economic screening and demonstration trials. The company plans a 1,000 kg/h plant at partner sites for 2027, according to its website, and is developing measurement, reporting and verification for mineralisation. It closed a €3M seed round led by VSE Beteiligungs-GmbH in March 2026.
+Sequestra is a Vienna-based company, founded in 2024, that develops accelerated carbonation, in which CO2 reacts with alkaline industrial residues such as steel slag, combustion ash, refractory materials and construction waste to form stable carbonates. It runs a carbonation laboratory in Vienna, opened in September 2026, and a 100 kg/h continuous pre-industrial plant at its technology centre in Attnang-Puchheim, where it offers residue owners material testing, techno-economic screening and demonstration trials. The company plans a 1,000 kg/h plant at partner sites for 2027 and is developing measurement, reporting and verification for mineralisation. It closed a €3M seed round led by VSE Beteiligungs-GmbH in March 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sequestra.png" alt="Homepage of Sequestra" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -59,11 +59,11 @@ Sequestra is a Vienna-based company, founded in 2024, that develops accelerated 
 
 ### News that name the company
 
-- **2026-10-12:** Sequestra: sequestra opens the world's first laboratory for carbonation analytics in Vienna. We ... ([source](https://www.linkedin.com/company/sequestra-tech/#post-e9c0150e34cb))
 - **2026-10-08:** sequestra Welcomes Robert Pachler As New Chief Commercial Officer ([source](https://carbonherald.com/sequestra-welcomes-robert-pachler-as-new-chief-commercial-officer/))
 - **2026-09-09:** sequestra Opens The World’s First Carbonation Analytics Laboratory In Vienna ([source](https://carbonherald.com/sequestra-opens-the-worlds-first-carbonation-analytics-laboratory-in-vienna/))
+- **2026-09-06:** sequestra opens the world's first laboratory for carbonation analytics in Vienna. We ar ([LinkedIn page](https://www.linkedin.com/company/sequestra-tech/))
 - **2026-09-04:** Sequestra advances measurement of permanent CO2 mineralisation - CO2 Value Europe ([source](https://co2value.eu/sequestra-advances-measurement-of-permanent-co%e2%82%82-mineralisation/))
-- **2026-08-21:** Sequestra: Funding news! We are thrilled to announce that sequestra has been awarded a ... ([source](https://www.linkedin.com/company/sequestra-tech/#post-24e97b993297))
+- **2026-07-28:** Funding news! We are thrilled to announce that sequestra has been awarded a substantial ([LinkedIn page](https://www.linkedin.com/company/sequestra-tech/))
 
 </div>
 </div>

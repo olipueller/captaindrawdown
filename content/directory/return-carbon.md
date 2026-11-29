@@ -14,7 +14,7 @@ company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-29</span> <span class="why">Rests on a public mention on 2026-09-29 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-20</span> <span class="why">Rests on a post dated 2026-09-20 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://returncarbon.nl/" target="_blank" rel="noopener">returncarbon.nl <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/returncarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,7 +58,7 @@ Return Carbon B.V. is a Dutch CDR project developer that integrates capture tech
 
 ### News that name the company
 
-- **2026-09-07:** Return Carbon: Return Carbon and the Permian Energy Development Lab (PEDL) just announced the ... ([source](https://www.linkedin.com/company/returncarbon/#post-99a9453e1574))
+- **2026-07-25:** Return Carbon and the Permian Energy Development Lab (PEDL) just announced the Trinit ([LinkedIn page](https://www.linkedin.com/company/returncarbon/))
 
 </div>
 </div>

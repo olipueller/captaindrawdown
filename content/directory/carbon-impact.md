@@ -14,7 +14,7 @@ company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a public mention on 2026-11-16 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-01</span> <span class="why">Rests on a post dated 2026-11-01 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbon-impact.net/" target="_blank" rel="noopener">carbon-impact.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-impact-france/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -42,9 +42,6 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
 - **2026-11-28:** Method set to Project developer ([source](https://www.carbon-impact.net/credits-carbone/))
@@ -53,21 +50,5 @@ Carbon Impact is a French carbon removal project developer, co-founded by energy
 - **2026-04-19:** Website address added
 - **2026-04-18:** Classified as BECCS, supplier ([source](https://www.carbon-impact.net/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-09-06:** Carbon Impact SAS: Les émissions négatives et en particulier le BioCCS progressent en Europe ! ([source](https://www.linkedin.com/company/carbon-impact-france/#post-563bb58451de))
-- **2026-09-06:** Carbon Impact: Ein entscheidender Meilenstein für unser BECCS-Projekt: Die gesamte Prozesskette ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-734a9121c854))
-- **2026-09-06:** Carbon Impact: Les émissions négatives et en particulier le BioCCS progressent en Europe ! ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-9803a6bd555a))
-- **2026-08-23:** Carbon Impact SAS: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-ddf7d4961605))
-- **2026-08-23:** Carbon Impact SAS: Un nouveau levier climatique pour les municipalités françaises ? Le 25 mai ... ([source](https://www.linkedin.com/company/carbon-impact-france/#post-70f43983599f))
-
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-16:</strong> Carbon Impact: “Le pipeline, ce sera peut-être dans dix ans. Mais nous, on peut faire des projets ... (<a href="https://www.linkedin.com/company/carbon-impact-france/#post-89cacd4a6cf2" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-01:</strong> Carbon Impact: Les 16 et 17 juillet, deux textes ont rapproché le BioCCS de son déploiement à ... (<a href="https://www.linkedin.com/company/carbon-impact-france/#post-764911e3fcde" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Carbon Impact: Et si le Grand Est devenait le premier territoire français à structurer une filière ... (<a href="https://www.linkedin.com/company/carbon-impact-france/#post-9ab28330edb1" rel="noopener nofollow">source</a>)</li></ul></details>
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

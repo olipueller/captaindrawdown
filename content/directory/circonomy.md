@@ -59,9 +59,8 @@ Circonomy is a Singapore-based climate tech startup specialized in carbon remova
 
 ### News that name the company
 
-- **2026-11-26:** Circonomy: Introducing the first biochar standard with real-time digital monitoring. Today, Carbon ... ([source](https://www.linkedin.com/company/circonomy/#post-dad7580b9d9b))
-- **2026-08-21:** Circonomy Pte. Ltd.: The Kongolo Biochar Project in Kenya is officially certified. We built this ... ([source](https://www.linkedin.com/company/circonomy/#post-6ee9d68c358b))
-- **2026-08-14:** Circonomy: The Kongolo Biochar Project in Kenya is officially certified. We built this with our ... ([source](https://www.linkedin.com/company/circonomy/#post-d87258ea63c4))
+- **2026-10-26:** Introducing the first biochar standard with real-time digital monitoring. Today, Carbon S ([LinkedIn page](https://www.linkedin.com/company/circonomy/))
+- **2026-08-14:** The Kongolo Biochar Project in Kenya is officially certified. We built this with our part ([LinkedIn page](https://www.linkedin.com/company/circonomy/))
 
 </div>
 </div>

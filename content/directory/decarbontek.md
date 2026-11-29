@@ -60,8 +60,8 @@ Decarbontek, Inc. is a Woburn, Massachusetts company that makes solid carbon cap
 
 ### News that name the company
 
-- **2026-11-05:** Decarbon: Another milestone reached! Decarbontek has successfully completed parametric testing ... ([source](https://www.linkedin.com/company/decarbontek/#post-ac6a1076e07b))
-- **2026-08-15:** Decarbon: A significant milestone for our team. We’re at the National Carbon Capture Center ... ([source](https://www.linkedin.com/company/decarbontek/#post-518b81487b4f))
+- **2026-09-28:** Another milestone reached! Decarbontek has successfully completed parametric testing of ([LinkedIn page](https://www.linkedin.com/company/decarbontek/))
+- **2026-08-15:** A significant milestone for our team. We’re at the National Carbon Capture Center ... ([LinkedIn page](https://www.linkedin.com/company/decarbontek/))
 
 </div>
 </div>

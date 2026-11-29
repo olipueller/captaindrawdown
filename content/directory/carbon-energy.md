@@ -5,16 +5,16 @@ type: "directory"
 description: "Electrochemical direct air capture (EC-DAC) using a metal-air cell reaction that turns atmospheric CO2 into sodium carbonate while producing electricity; the carbonate is being developed into a cement/construction material for storage."
 url: "/directory/carbon-energy/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbon Energy: direct air capture company, South Korea | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "http://www.carbonenergy.ai/"
 company_linkedin: "https://www.linkedin.com/company/carbonenergy/"
 company_country: "South Korea"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a public mention on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="http://www.carbonenergy.ai/" target="_blank" rel="noopener">carbonenergy.ai <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonenergy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -41,6 +41,7 @@ CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. I
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Electrochemical ([source](http://www.carbonenergy.ai/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Reactivated: website answers again
@@ -55,7 +56,7 @@ CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. I
 
 ### News that name the company
 
-- **2026-11-28:** Carbon Energy: We're excited to share an important milestone for Carbon Energy! Our Direct Air ... ([source](https://www.linkedin.com/company/carbonenergy/#post-f1e2a296d04e))
+- **2026-11-28:** We're excited to share an important milestone for Carbon Energy! Our Direct Air ... ([LinkedIn page](https://www.linkedin.com/company/carbonenergy/))
 
 </div>
 </div>

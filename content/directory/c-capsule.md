@@ -2,19 +2,19 @@
 title: "C-Capsule"
 layout: "single"
 type: "directory"
-description: "Registry and certification service issuing Carbon Removal Units (CRUs) for durable CDR, operated by Evident and aligned with the Absolute Carbon Standard."
+description: "Registry and certification service run by Evident that issues Carbon Removal Units for verified, durable CO2 removal."
 url: "/directory/c-capsule/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "C-Capsule: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://c-capsule.com/"
 company_linkedin: "https://www.linkedin.com/company/c-capsule/"
 company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-30</span> <span class="why">Rests on a public mention on 2026-07-30 (&quot;C-Capsule Registry - Xpansiv&quot;).</span> <a href="https://www.xpansiv.com/registries/c-capsule" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://c-capsule.com/" target="_blank" rel="noopener">c-capsule.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/c-capsule/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Netherlands"
 
 ## About
 
-C-Capsule is a carbon removal certification and registry service operated by Evident (the registry provider behind International Renewable Energy Certificates / I-RECs). It issues Carbon Removal Units (CRUs) — tradeable certificates representing verified, durable CO2 removal — and in 2024 partnered with Absolute Climate to adopt the Absolute Carbon Standard. C-Capsule itself does not remove CO2; it provides MRV/registry infrastructure to the CDR market.
+C-Capsule is a carbon removal certification and registry service operated by Evident, the registry provider behind International Renewable Energy Certificates (I-RECs). It issues Carbon Removal Units (CRUs), tradeable certificates that each stand for verified, durable CO2 removal. In 2024 it partnered with Absolute Climate to adopt the Absolute Carbon Standard.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/c-capsule.png" alt="Homepage of C-Capsule" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,8 +61,8 @@ C-Capsule is a carbon removal certification and registry service operated by Evi
 
 ### News that name the company
 
-- **2026-09-07:** C-Capsule: We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... ([source](https://www.linkedin.com/company/c-capsule/#post-97784a80b61f))
-- **2026-08-30:** C-Capsule: Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to ... ([source](https://www.linkedin.com/company/c-capsule/#post-c510d507effe))
+- **2026-08-01:** We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for high ([LinkedIn page](https://www.linkedin.com/company/c-capsule/))
+- **2026-07-25:** Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to brin ([LinkedIn page](https://www.linkedin.com/company/c-capsule/))
 
 </div>
 </div>

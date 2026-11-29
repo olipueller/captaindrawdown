@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-23 (&quot;🚀 Another win for Arca and carbon removal! The Government of Canada has awarded Arca a …&quot;).</span> <a href="https://www.linkedin.com/company/cdrjobs/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cdrjobs.earth" target="_blank" rel="noopener">cdrjobs.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cdrjobs/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,11 +60,11 @@ CDRjobs is a dedicated jobs board and industry-insights platform for the carbon 
 
 ### News that name the company
 
-- **2026-11-23:** CDRjobs: Another win for Arca and carbon removal! The Government of Canada has awarded Arca a ... ([source](https://www.linkedin.com/company/cdrjobs/#post-77b2f34f4b1f))
-- **2026-10-24:** CDRjobs: Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million ... ([source](https://www.linkedin.com/company/cdrjobs/#post-fa41c9f39f1d))
-- **2026-09-10:** CDRjobs: We're excited to announce our partnership with atmosfair gGmbH This marks Atmosfair's ... ([source](https://www.linkedin.com/company/cdrjobs/#post-cb9a19e874cc))
-- **2026-08-06:** CDRjobs: Today, we’re excited to announce that the European Innovation Council has selected Paebbl ... ([source](https://www.linkedin.com/company/cdrjobs/#post-4ecf1d949537))
-- **2026-08-06:** CDRjobs: Congratulations to Paebbl ! Paebbl has been selected by the European Innovation Council ... ([source](https://www.linkedin.com/company/cdrjobs/#post-fce70b881854))
+- **2026-11-23:** Another win for Arca and carbon removal! The Government of Canada has awarded Arca a ... ([LinkedIn page](https://www.linkedin.com/company/cdrjobs/))
+- **2026-10-24:** Mineralization had a pretty good week last week Frontier buyers signed an $11.7 million ... ([LinkedIn page](https://www.linkedin.com/company/cdrjobs/))
+- **2026-09-10:** We're excited to announce our partnership with atmosfair gGmbH This marks Atmosfair's ... ([LinkedIn page](https://www.linkedin.com/company/cdrjobs/))
+- **2026-08-06:** Congratulations to Paebbl ! Paebbl has been selected by the European Innovation Council ... ([LinkedIn page](https://www.linkedin.com/company/cdrjobs/))
+- **2026-08-06:** Today, we’re excited to announce that the European Innovation Council has selected Paebbl ... ([LinkedIn page](https://www.linkedin.com/company/cdrjobs/))
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-15</span> <span class="why">Rests on a public mention on 2026-10-15.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-07 (&quot;Carbon Yards is featured in a recent Quantum Commodity Intelligence interview, where our …&quot;).</span> <a href="https://www.linkedin.com/company/tau-carbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.taucarbon.com/" target="_blank" rel="noopener">taucarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tau-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,13 +57,13 @@ Tau Carbon was founded by John Lin and Dr. Amber Janda, who developed the idea o
 
 ### News that name the company
 
-- **2026-10-15:** Tau Carbon: The cheapest carbon removal in the West may already be sitting in slash piles. ... ([source](https://www.linkedin.com/company/tau-carbon/#post-b28c0c183dac))
-- **2026-09-07:** Tau Carbon: Carbon Yards is featured in a recent Quantum Commodity Intelligence interview, where ... ([source](https://www.linkedin.com/company/tau-carbon/#post-ca129e94854f))
-- **2026-08-24:** Tau Carbon: 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon ... ([source](https://www.linkedin.com/company/tau-carbon/#post-58910dc2de57))
-- **2026-08-16:** Tau Carbon: Congratulations to Sequest , which has successfully completed the Puro.earth ... ([source](https://www.linkedin.com/company/tau-carbon/#post-3ce8e30755ed))
-- **2026-08-09:** Tau Carbon: Excited to share this report from RMI , the Beyond Alliance , and American Forest ... ([source](https://www.linkedin.com/company/tau-carbon/#post-2a09b9c5c4f4))
+- **2026-09-07:** Carbon Yards is featured in a recent Quantum Commodity Intelligence interview, where our ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
+- **2026-08-31:** The cheapest carbon removal in the West may already be sitting in slash piles. Wildfi ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
+- **2026-08-24:** 50,000 tonnes of permanent carbon removal. A major step for biomass storage carbon remov ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
+- **2026-08-16:** Congratulations to Sequest , which has successfully completed the Puro.earth Preliminary ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
+- **2026-08-09:** Excited to share this report from RMI , the Beyond Alliance , and American Forest Founda ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-02:</strong> Tau Carbon: Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain ... (<a href="https://www.linkedin.com/company/tau-carbon/#post-1ba07a1544b4" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Tau Carbon: Sumitomo Corporation to Participate in CDR Project Through Joint Venture with ... (<a href="https://www.linkedin.com/company/tau-carbon/#post-e5f54f46f2d9" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-02:</strong> Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain &amp;amp (<a href="https://www.linkedin.com/company/tau-carbon/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-25:</strong> Sumitomo Corporation to Participate in CDR Project Through Joint Venture with Graphyte (<a href="https://www.linkedin.com/company/tau-carbon/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

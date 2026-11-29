@@ -2,18 +2,20 @@
 title: "Climate Impact X"
 layout: "single"
 type: "directory"
-description: "Operates a carbon credit exchange, auction house, and project marketplace for voluntary carbon credits (including carbon removals contracts) and environmental commodities."
+description: "Runs a carbon credit exchange, auctions and a project marketplace in Singapore, including a contract series for carbon removals."
 url: "/directory/climate-impact-x/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Climate Impact X: carbon removal services across pathways, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.climateimpactx.com/"
 company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-27</span> <span class="why">Rests on a public mention on 2026-08-27.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the trading of durable carbon removal credits, such as those in its removals contract series, supports durable removal. Most of its trading covers other carbon credits and environmental commodities that are not durable removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-27</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-08-27 (&quot;Two of the most institutionally backed platforms in carbon markets are merging: Climate …&quot;).</span> <a href="https://www.linkedin.com/company/carbonmeld/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.climateimpactx.com/" target="_blank" rel="noopener">climateimpactx.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -21,6 +23,7 @@ company_country: "Singapore"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/carbonplace/">Carbonplace</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Marketplace and broker.</strong> Sells or brokers removal credits from several suppliers.</p></details>
@@ -30,7 +33,7 @@ company_country: "Singapore"
 
 ## About
 
-Climate Impact X (CIX) is a Singapore-headquartered global carbon exchange and marketplace for verified carbon credits and environmental commodities, with offices in London. It was jointly founded by DBS Bank, GenZero (Temasek), Standard Chartered, Mizuho, and Singapore Exchange (SGX), and operates spot trading, auctions, and a project marketplace including a carbon removals contract series.
+Climate Impact X (CIX) runs a global exchange and marketplace for verified carbon credits and environmental commodities from its head office in Singapore, with an office in London. DBS Bank, GenZero (Temasek), Standard Chartered, Mizuho and Singapore Exchange (SGX) founded it together. It offers spot trading, auctions and a project marketplace that includes a carbon removals contract series. In August 2026 Climate Impact X and Carbonplace announced that they will merge.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/climate-impact-x.png" alt="Homepage of Climate Impact X" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,8 +61,8 @@ Climate Impact X (CIX) is a Singapore-headquartered global carbon exchange and m
 
 ### News that name the company
 
-- **2026-08-27:** Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale - Carbon ... ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
-- **2026-08-27:** Carbonplace: We announced a significant milestone today. Climate Impact X and Carbonplace ... ([source](https://www.linkedin.com/company/carbonplace/#post-ed1b00fcd4ff))
+- **2026-08-27:** We announced a significant milestone today. Climate Impact X and Carbonplace announce (found in the feed of Carbonplace) ([LinkedIn page](https://www.linkedin.com/company/carbonplace/))
+- **2026-08-27:** Climate Impact X, Carbonplace To Merge As Carbon Markets Seek Greater Scale ([source](https://carbonherald.com/climate-impact-x-and-carbonplace-to-merge-as-carbon-markets-seek-greater-scale/))
 
 </div>
 </div>

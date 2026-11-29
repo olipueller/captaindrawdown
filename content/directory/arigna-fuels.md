@@ -2,18 +2,18 @@
 title: "Arigna Fuels"
 layout: "single"
 type: "directory"
-description: "Operates a ~70,000 tpa pyrolysis plant in Co."
+description: "Irish maker of smokeless coal and the Harvest Flame biomass fuel that also sells biochar from its own roasting process."
 url: "/directory/arigna-fuels/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Arigna Fuels: biochar as a side business, Ireland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://arignafuels.ie/"
 company_country: "Ireland"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar Arigna Fuels sells for soil and other non-fuel uses counts as carbon removal; its Harvest Flame biomass fuel and its Ecobrite and Cosyglo smokeless coal are burned and do not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar Arigna Fuels sells for soil and other non-fuel uses counts as carbon removal. Its Harvest Flame biomass fuel and its Ecobrite and Cosyglo smokeless coal are burned and do not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://arignafuels.ie/" target="_blank" rel="noopener">arignafuels.ie <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "Ireland"
 
 ## About
 
-Arigna Fuels is a fifth-generation Irish family-run solid fuel manufacturer (part of Arigna Group) historically known for smokeless coal brands Ecobrite and Cosyglo. In 2023 they commissioned one of Europe's largest biochar plants in Co. Roscommon, using pyrolysis to produce biochar for agriculture, carbon sequestration, and as feedstock for their Harvest Flame renewable biomass heating product. Solid fuel remains a core business alongside the biochar activities.
+Arigna Fuels is a family-owned solid fuel maker in Arigna, County Roscommon, Ireland, run by the Layden family since the 1870s. It makes the smokeless coal brands Ecobrite and Cosyglo and Harvest Flame, a biomass fuel made with its own torrefaction-based process that roasts biomass without air. The same process makes biochar, which the company also sells as a product for uses such as soil improvement and carbon sequestration, and it works with partners to develop the biochar market.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/arigna-fuels.png" alt="Homepage of Arigna Fuels" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

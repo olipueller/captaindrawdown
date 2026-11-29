@@ -5,16 +5,16 @@ type: "directory"
 description: "Brisbane company that turns forestry residues into biochar with a mobile pyrolysis unit and sells it as a soil amendment."
 url: "/directory/carbonchip/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "CarbonChip: biochar company, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonchip.com.au/"
 company_linkedin: "https://www.linkedin.com/company/carbonchip-pty-ltd/"
 company_country: "Australia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a public mention on 2026-08-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonchip.com.au/" target="_blank" rel="noopener">carbonchip.com.au <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonchip-pty-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ CarbonChip makes biochar from forestry residues in Australia, heating the wood i
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://www.carbonchip.com.au/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.biocareprojects.com/post/biocare-biochar-portfolio-turning-waste-into-climate-solutions))
@@ -57,7 +58,7 @@ CarbonChip makes biochar from forestry residues in Australia, heating the wood i
 
 ### News that name the company
 
-- **2026-08-30:** Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
+- **2026-07-25:** At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... (found in the feed of Biocare) ([LinkedIn page](https://www.linkedin.com/company/biocare-projects/))
 
 </div>
 </div>

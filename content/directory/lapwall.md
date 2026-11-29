@@ -2,19 +2,19 @@
 title: "LapWall"
 layout: "single"
 type: "directory"
-description: "Finnish maker of prefabricated wooden roof and wall elements that also sells certificates for the biogenic carbon stored in them through Puro.earth."
+description: "Finnish maker of prefabricated wooden roof, wall and facade elements for industrial buildings, airports and data centers."
 url: "/directory/lapwall/"
 pathway: "Biomass Burial"
 liveliness: "No recent evidence"
 seo_title: "LapWall: biomass burial as a side business, Finland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://lapwall.fi/en/"
 company_country: "Finland"
 aliases: ["/directory/lapwall-oyj/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic carbon stored in the wood of its building elements, as certified by Puro.earth, counts as removal here, and it stays stored only for the life of the building. The manufacture and sale of construction elements is not carbon removal in itself.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic carbon held in the wood of its building elements could count as removal here, and it stays stored only for the life of the building. Its Puro.earth projects expired in 2022, and the manufacture and sale of construction elements is not carbon removal in itself.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://lapwall.fi/en/" target="_blank" rel="noopener">lapwall.fi/en <span aria-hidden="true">↗</span></a></p>
@@ -31,7 +31,7 @@ aliases: ["/directory/lapwall-oyj/"]
 
 ## About
 
-LapWall Oyj is a Finnish manufacturer of prefabricated wooden roof, wall and facade elements, founded in 2011 and listed on the Helsinki stock exchange, with five production plants in Pyhäntä, Pälkäne and Veteli. Its elements are made mainly from wood and other renewable materials and supply industrial buildings, airports and data centers such as the XTX Kajaani Data Center Campus. Two of its projects are registered with Puro.earth under the Wooden Building Elements method, which credits the biogenic carbon stored in the wood of its elements. Construction elements are its main business, and carbon removal certificates are a side activity.
+LapWall Oyj is a Finnish manufacturer of prefabricated roof, wall and facade elements made mainly from wood, founded in 2011 and listed on the Helsinki stock exchange. It runs five production plants in Pyhäntä, Pälkäne and Veteli and supplies industrial buildings, airports and data centers, among them the XTX Kajaani Data Center Campus and Terminal T2 at Helsinki-Vantaa Airport. Two of its projects were registered with Puro.earth under the Wooden Building Elements method, which credited the biogenic carbon stored in the wood of its elements, until they expired in March 2022.
 
 ## Registry Activity
 

@@ -14,7 +14,7 @@ company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-19</span> <span class="why">Rests on a registry entry of 2025-12-19.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carboneers.earth/" target="_blank" rel="noopener">carboneers.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carboneersunitedbv/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -64,9 +64,9 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-26:** Carboneers: We celebrate the start of a new coalition: Biochar4All. Together with Ndugu Coffee and ... ([source](https://www.linkedin.com/company/carboneersunitedbv/#post-0536d1dafa0f))
-- **2026-08-07:** Carboneers: Carbon credits are now firmly part of the EU’s path to a 90% emissions reduction by ... ([source](https://www.linkedin.com/company/ipcita/#post-311a6c4f5a98))
-- **2026-07-25:** CAWA: New offtake announcement: IMC x Cawa IMC Trading has just secured 4,000 tonnes of Carboneers ... ([source](https://www.linkedin.com/company/cawa-tech/#post-3407f9d64c77))
+- **2026-08-22:** We celebrate the start of a new coalition: Biochar4All. Together with Ndugu Coffee and E ([LinkedIn page](https://www.linkedin.com/company/carboneersunitedbv/))
+- **2026-07-25:** New offtake announcement: IMC x Cawa IMC Trading has just secured 4,000 tonnes of Carboneers ... (found in the feed of CAWA) ([LinkedIn page](https://www.linkedin.com/company/cawa-tech/))
+- **2026-07-23:** Carbon credits are now firmly part of the EU’s path to a 90% emissions reduction by 2040 ([LinkedIn page](https://www.linkedin.com/company/ipcita/))
 
 </div>
 </div>

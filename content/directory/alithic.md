@@ -5,16 +5,16 @@ type: "directory"
 description: "Solvent-based direct air capture coupled with mineralization of industrial wastes (fly ash, slag, mine tailings) to produce a supplementary cementitious material (SCM) that permanently stores CO2."
 url: "/directory/alithic/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Alithic: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://alithic.com/"
 company_linkedin: "https://www.linkedin.com/company/alithic/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-30</span> <span class="why">Rests on a public mention on 2026-10-30.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://alithic.com/" target="_blank" rel="noopener">alithic.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/alithic/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ Alithic (formerly Earth RepAIR) is a University of Wisconsin–Madison spinout c
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Liquid solvent ([source](https://alithic.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Merged with a duplicate entry: Earth Repair Global
@@ -60,8 +61,8 @@ Alithic (formerly Earth RepAIR) is a University of Wisconsin–Madison spinout c
 
 ### News that name the company
 
-- **2026-10-30:** Alithic: A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That ... ([source](https://www.linkedin.com/company/alithic/#post-e14b14926baa))
-- **2026-08-23:** Alithic: Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity of 50 ... ([source](https://www.linkedin.com/company/alithic/#post-68f159b5c647))
+- **2026-08-23:** Our one-year-old eats mineral waste, stores CO2, and has a nameplate capacity of 50 ... ([LinkedIn page](https://www.linkedin.com/company/alithic/))
+- **2026-08-01:** A year ago, we commissioned Alithic's demonstration facility in Madison, Wisconsin. That ... ([LinkedIn page](https://www.linkedin.com/company/earth-repair/))
 
 </div>
 </div>

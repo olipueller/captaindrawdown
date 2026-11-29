@@ -2,16 +2,18 @@
 title: "Regen Agri-Source"
 layout: "single"
 type: "directory"
-description: "Sells high-grade biochar and biochar/poultry-litter pellets as agricultural soil amendments alongside a microbial/enzyme product line, without issuing verified carbon removal credits."
+description: "Missouri maker of soil microbes and enzyme products that also sells biochar, plain or inoculated with microbes, as a soil amendment."
 url: "/directory/regen-agri-source/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Regen Agri-Source: biochar services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ragris.com/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar line relates to durable carbon removal, and the company sells it as a soil product rather than as removal. Its microbe, enzyme, soil stabilizer and water treatment products are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ragris.com/" target="_blank" rel="noopener">ragris.com <span aria-hidden="true">↗</span></a></p>
@@ -30,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Regen Agri-Source is a small Missouri-based agricultural retailer in Stover, MO selling high-grade biochar (82%+ fixed carbon) alongside its flagship BLOOMFIELD microbial and enzyme soil-health product line and CharLit biochar/poultry-litter pellets. They market biochar primarily for soil improvement, odor sequestration, and plant health rather than issuing verified carbon removal credits. The company's main business is regenerative-ag soil products, with biochar as one product line.
+Regen Agri-Source makes biological farm and soil products in Stover, Missouri, and operates under Renew Enterprises. Its range includes the BLOOMFIELD live microbe line, enzyme-based soil stabilizers for unpaved and paved roads, a microbe system for water and waste treatment and a concrete admixture. It also sells biochar as a soil amendment in agricultural grades by the truckload, super sack or small retail pack. One of these is LiveCarbon, a biochar inoculated with the company's own soil microbe strains.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/regen-agri-source.png" alt="Homepage of Regen Agri-Source" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

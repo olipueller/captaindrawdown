@@ -14,7 +14,7 @@ company_country: "Norway"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a public mention on 2026-11-21.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-29 (&quot;The European CCS market continues to progress 🇪🇺 Last week, Sweden announced SEK 9.3 …&quot;).</span> <a href="https://www.linkedin.com/company/northern-lights-jv/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://norlights.com" target="_blank" rel="noopener">norlights.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/northern-lights-jv/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -24,6 +24,7 @@ company_country: "Norway"
   <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/equinor/">Equinor</a>, <a href="/directory/shell/">Shell</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>
@@ -49,7 +50,6 @@ Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEne
 ### The entry
 
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://norlights.com))
 - **2026-04-19:** Now listed as division of a larger company ([source](https://norlights.com/news/green-light-for-co2-injection-and-storage/))
 - **2026-04-19:** Classified as BECCS, supplier ([source](https://norlights.com/news/northern-lights-jv-has-successfully-stored-first-co%E2%82%82/))
 - **2026-04-18:** Added to the directory ([source](https://www.carboncapturejournal.com/news/third-co2-vessels-added-to-northern-lights-fleet/7212.aspx))
@@ -59,13 +59,13 @@ Northern Lights is a joint venture equally owned by Equinor, Shell, and TotalEne
 
 ### News that name the company
 
-- **2026-10-29:** Northern Lights: The European CCS market continues to progress Last week, Sweden announced ... ([source](https://www.linkedin.com/company/northern-lights-jv/#post-f1f230625716))
+- **2026-10-29:** The European CCS market continues to progress Last week, Sweden announced SEK ([LinkedIn page](https://www.linkedin.com/company/northern-lights-jv/))
 - **2026-10-14:** Northern Lights Signs 200,000-Ton CCS Agreement With Öresundskraft ([source](https://carbonherald.com/northern-lights-signs-200000-ton-ccs-agreement-with-oresundskraft/))
-- **2026-09-23:** Northern Lights: Phase 2 update! Both Integrated Satellite Structures (ISS) for our Phase 2 ... ([source](https://www.linkedin.com/company/northern-lights-jv/#post-01410c533921))
-- **2026-08-19:** Northern Lights: Two new subsea satellite structures for Northern Lights are ready to leave Aker ... ([source](https://www.linkedin.com/company/northern-lights-jv/#post-2edd0005770a))
-- **2026-08-05:** Northern Lights: The CO2 carrier Northern Purpose has arrived in Norway! With the arrival we have ... ([source](https://www.linkedin.com/company/northern-lights-jv/#post-9d6a225b80d5))
+- **2026-09-23:** Phase 2 update! Both Integrated Satellite Structures (ISS) for our Phase 2 expansio ([LinkedIn page](https://www.linkedin.com/company/northern-lights-jv/))
+- **2026-08-19:** Two new subsea satellite structures for Northern Lights are ready to leave Aker Sol ([LinkedIn page](https://www.linkedin.com/company/northern-lights-jv/))
+- **2026-08-05:** The CO2 carrier Northern Purpose has arrived in Norway! With the arrival we have co ([LinkedIn page](https://www.linkedin.com/company/northern-lights-jv/))
 
-<details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-07-29:</strong> Northern Lights: A pleasure to welcome CINEA to Øygarden! Just over a year after Northern Lights ... (<a href="https://www.linkedin.com/company/northern-lights-jv/#post-ba76027e3acb" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-29:</strong> Northern Lights: Today, Northern Lights is permanently storing CO2 captured by Heidelberg ... (<a href="https://www.linkedin.com/company/northern-lights-jv/#post-41d9cb53a855" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-27:</strong> Inherit: We have delivered 1,000 tonnes of CO2 to Northern Lights JV for permanent storage under ... (<a href="https://www.linkedin.com/company/agero-carbon-solutions/#post-95c1548d5aa9" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Northern Lights: This short timelapse captures the progress of Northern Lights Phase 2 in Øygarden. (<a href="https://www.linkedin.com/company/northern-lights-jv/#post-6fdc01174fbb" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-04:</strong> MISC And K LINE Secure Second Northern Lights Charter For CO2 Carrier (<a href="https://carbonherald.com/misc-and-k-line-secure-second-northern-lights-charter-for-co2-carrier/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> Northern Lights Expands CO2 Shipping Fleet With Third Carrier (<a href="https://carbonherald.com/northern-lights-expands-co2-shipping-fleet-with-third-carrier/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-07-29:</strong> Today, Northern Lights is permanently storing CO2 captured by Heidelberg Materials (<a href="https://www.linkedin.com/company/northern-lights-jv/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-29:</strong> A pleasure to welcome CINEA to Øygarden! Just over a year after Northern Lights was (<a href="https://www.linkedin.com/company/northern-lights-jv/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-27:</strong> We have delivered 1,000 tonnes of CO2 to Northern Lights JV for permanent storage under ... (found in the feed of Inherit) (<a href="https://www.linkedin.com/company/agero-carbon-solutions/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-21:</strong> This short timelapse captures the progress of Northern Lights Phase 2 in Øygarden. (<a href="https://www.linkedin.com/company/northern-lights-jv/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-06-04:</strong> MISC And K LINE Secure Second Northern Lights Charter For CO2 Carrier (<a href="https://carbonherald.com/misc-and-k-line-secure-second-northern-lights-charter-for-co2-carrier/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> Northern Lights Expands CO2 Shipping Fleet With Third Carrier (<a href="https://carbonherald.com/northern-lights-expands-co2-shipping-fleet-with-third-carrier/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

@@ -2,19 +2,21 @@
 title: "Toucan"
 layout: "single"
 type: "directory"
-description: "Tokenizes carbon credits on-chain (Polygon/Base) via bridges to registries like Verra and Puro.earth, and operates liquidity pools such as CHAR for biochar CDR credits."
+description: "Builds blockchain infrastructure for trading and retiring carbon credits, including CHAR, a liquid pool of Puro.earth biochar removal credits."
 url: "/directory/toucan/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Toucan: carbon removal services across pathways, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://toucan.earth"
 company_linkedin: "https://www.linkedin.com/company/toucan-protocol/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The CHAR pool and the Puro.earth bridge handle durable removal credits. Toucan's earlier tokenization covered about 20 million credits from more than 50 climate projects, much of which was not durable removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://toucan.earth" target="_blank" rel="noopener">toucan.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/toucan-protocol/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +35,7 @@ company_country: "Germany"
 
 ## About
 
-Toucan is a blockchain-based carbon market infrastructure provider that tokenizes carbon credits (including biochar CDR credits via Puro.earth) to enable on-chain trading, retirement, and transparency. In May 2025 the company announced Toucan Protocol would become open-source and community-driven, while spinning out Cedar — a separate venture building AI agents for sustainability teams — which also absorbed the acquired Neutral team. Toucan itself is an enabling-tech/marketplace layer for the voluntary carbon market, not a CDR supplier.
+Toucan builds blockchain infrastructure for buying, selling and retiring carbon credits. Its two-way bridge to the Puro.earth registry, live since October 2023, settles engineered removal credits on-chain. Its CHAR pool, launched in March 2024 on the Celo network with Neutral, gathers Puro-verified biochar credits from suppliers such as Exomad, American BioCarbon, BC Biocarbon and GECA Environment. In May 2025 the company announced that Toucan Protocol would become open-source and community-driven, and it spun out Cedar, a separate venture building AI agents for sustainability teams.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/toucan.png" alt="Homepage of Toucan" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,6 +47,7 @@ Toucan is a blockchain-based carbon market infrastructure provider that tokenize
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://toucan.earth))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Marketplace and broker ([source](https://toucan.earth))

@@ -2,17 +2,19 @@
 title: "Ucaneo"
 layout: "single"
 type: "directory"
-description: "Electrochemical direct air capture using a biomimetic solvent that mimics the human lung to remove CO2 from ambient air at room temperature."
+description: "Ucaneo runs electrochemical direct air capture plants in Berlin that supply carbon removal and high-purity CO2 for industry."
 url: "/directory/ucaneo/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Ucaneo: direct air capture company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.ucaneo.com/"
 company_linkedin: "https://www.linkedin.com/company/ucaneo/"
 company_country: "Germany"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 that Ucaneo captures and stores permanently counts as durable carbon removal. CO2 sold as feedstock for fuels, chemicals or materials is released again or not durably stored and does not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 5 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ucaneo.com/" target="_blank" rel="noopener">ucaneo.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ucaneo/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -24,7 +26,7 @@ company_country: "Germany"
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Electrochemical.</strong> Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</p></details>
 
@@ -33,7 +35,7 @@ company_country: "Germany"
 
 ## About
 
-Ucaneo is a Berlin-based direct air capture startup developing a biomimetic electrochemical DAC technology that uses a specialized solvent to remove atmospheric CO2 at room temperature, producing industrial-grade CO2 and integrating with renewable energy sources. In Q2 2026, Ucaneo plans to commission one of Germany's largest industrial DAC plants in Berlin (~150 tCO2/year) and is advancing the design of a first-of-a-kind facility in the 1,000-1,500 tCO2/year range. The company raised €6.75M seed in September 2024 and received follow-on investment from Aramco Ventures in March 2025.
+Ucaneo is a Berlin-based company that captures CO2 directly from the air with a liquid electrochemical process inspired by the human lung, using electricity rather than heat to capture and release the CO2. Its facility in Berlin, which it describes as Germany's largest direct air capture plant, began operating in July 2026. Ucaneo offers both durable carbon removal and high-purity CO2 as an industrial feedstock for fuels, chemicals and materials, and works with Siemens on optimising operations at its plants. It raised a €6.75M seed round in September 2024 and received investment from Aramco Ventures in March 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ucaneo.png" alt="Homepage of Ucaneo" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,13 +59,13 @@ Ucaneo is a Berlin-based direct air capture startup developing a biomimetic elec
 
 ### News that name the company
 
-- **2026-09-25:** Ucaneo: Our CEO & Co-Founder Florian Tiller spoke to Sophie Gregory from gasworld about what ... ([source](https://www.linkedin.com/company/ucaneo/#post-95614e29c79e))
-- **2026-07-30:** Ucaneo: Welcome to the CO2 Store of the Future. The world's first place where you can experience ... ([source](https://www.linkedin.com/company/ucaneo/#post-85d8f4875d15))
-- **2026-07-23:** Ucaneo: The EU just signed up to help us build the carbon economy of the future. The European ... ([source](https://www.linkedin.com/company/ucaneo/#post-e343b65c3abf))
+- **2026-08-20:** Our CEO & Co-Founder Florian Tiller spoke to Sophie Gregory from gasworld about what c ([LinkedIn page](https://www.linkedin.com/company/ucaneo/))
+- **2026-07-30:** Welcome to the CO2 Store of the Future. The world's first place where you can experience ... ([LinkedIn page](https://www.linkedin.com/company/ucaneo/))
+- **2026-07-23:** The EU just signed up to help us build the carbon economy of the future. The European ... ([LinkedIn page](https://www.linkedin.com/company/ucaneo/))
 - **2026-07-09:** Ucaneo Inaugurates Germany's Largest DAC Facility ([source](https://www.process-worldwide.com/ucaneo-inaugurates-germanys-largest-dac-facility-a-91443e483c1f5e73a90a0052f81d4a75/))
 - **2026-07-03:** Ucaneo Inaugurates Germany’s Largest Direct Air Capture Facility • CHEManager is the ... ([source](https://chemanager-online.com/en/news/inauguration-of-germanys-largest-direct-air-capture-facility))
 
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-07-02:</strong> Siemens und Ucaneo bringen Direct Air Capture auf kommerzielles Niveau (<a href="https://prozesstechnik.industrie.de/dekarbonisierung/siemens-und-ucaneo-bringen-direct-air-capture-auf-kommerzielles-niveau/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-02:</strong> Ucaneo Opens Germany’s Largest DAC Plant (<a href="https://carbonherald.com/ucaneo-opens-germanys-largest-dac-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-26:</strong> Siemens and Ucaneo Partnership to Scale Direct Air Capture (<a href="https://www.ien.eu/article/siemens-and-ucaneo-partnership-to-scale-direct-air-capture/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-25:</strong> Siemens and Ucaneo partner to scale direct air capture | Press | Company | Siemens (<a href="https://press.siemens.com/global/en/pressrelease/siemens-and-ucaneo-partner-scale-direct-air-capture" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-07-02:</strong> Ucaneo Opens Germany’s Largest DAC Plant (<a href="https://carbonherald.com/ucaneo-opens-germanys-largest-dac-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-02:</strong> Siemens und Ucaneo bringen Direct Air Capture auf kommerzielles Niveau (<a href="https://prozesstechnik.industrie.de/dekarbonisierung/siemens-und-ucaneo-bringen-direct-air-capture-auf-kommerzielles-niveau/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-26:</strong> Siemens and Ucaneo Partnership to Scale Direct Air Capture (<a href="https://www.ien.eu/article/siemens-and-ucaneo-partnership-to-scale-direct-air-capture/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-25:</strong> Siemens and Ucaneo partner to scale direct air capture | Press | Company | Siemens (<a href="https://press.siemens.com/global/en/pressrelease/siemens-and-ucaneo-partner-scale-direct-air-capture" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

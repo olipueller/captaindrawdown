@@ -14,7 +14,7 @@ company_country: "China"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-27</span> <span class="why">Rests on a public mention on 2026-08-27 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-04-23</span> <span class="why">Rests on a post dated 2026-04-23 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.pyrogreen-energy.com/" target="_blank" rel="noopener">pyrogreen-energy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,8 +61,7 @@ Pyrogreen Energy is the biochar brand of Wuxi Powermax Renewable Energy Technolo
 
 ### News that name the company
 
-- **2026-08-27:** Pyrogreen Energy: Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project ... ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-f7a7b7fae063))
-- **2026-08-27:** Pyrogreen: Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project Officially ... ([source](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/#post-92df3b3165af))
+- **2026-08-27:** Identity Upgrade! Pyrogreen’s First Self-Developed Carbon Credit Project Officially Kicks ([LinkedIn page](https://www.linkedin.com/company/wuxi-pyrogreen-energy-technology-co-ltd/))
 
 </div>
 </div>

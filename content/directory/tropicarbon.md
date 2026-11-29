@@ -5,16 +5,16 @@ type: "directory"
 description: "Tropicarbon spreads silicate rock on Colombian farmland to remove CO2 through enhanced rock weathering and measures the removal for credits."
 url: "/directory/tropicarbon/"
 pathway: "Enhanced Weathering"
-liveliness: "Suspect"
+liveliness: "Likely dead"
 seo_title: "Tropicarbon: enhanced weathering company, Colombia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.tropicarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/tropicarbon/"
 company_country: "Colombia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-06-26</span> <span class="why">Has a public mention on 2026-06-26, but its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.tropicarbon.com/" target="_blank" rel="noopener">tropicarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tropicarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -45,6 +45,7 @@ Tropicarbon is a Colombian company, founded in 2023, that spreads crushed silica
 
 ### The entry
 
+- **2026-11-29:** Status: Suspect → Likely dead. No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28)
 - **2026-11-28:** Method set to Cropland rock application ([source](https://www.tropicarbon.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.tropicarbon.com/enhanced-weathering))

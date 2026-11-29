@@ -2,12 +2,12 @@
 title: "SoilLogia"
 layout: "single"
 type: "directory"
-description: "Pyrolysis of waste biomass (sewage sludge, invasive species, municipal organics) into biochar applied to soil for durable carbon storage and regenerative agriculture."
+description: "Turns sewage sludge, municipal organics and invasive plant biomass into biochar by pyrolysis and applies it to soil to store carbon."
 url: "/directory/soillogia/"
 pathway: "Biochar"
 liveliness: "Likely dead"
 seo_title: "SoilLogia: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://soillogia.com/"
 company_linkedin: "https://www.linkedin.com/company/soillogia-llc/"
 company_country: "United States"
@@ -33,7 +33,7 @@ aliases: ["/directory/soillogia-llc/"]
 
 ## About
 
-SoilLogia LLC is a Delaware-based climate-tech startup that converts organic waste streams — including sewage sludge, municipal waste, and invasive plant biomass — into biochar via pyrolysis for soil health and carbon sequestration. The small team, led by founder/CEO Antonio Timoteo, Ph.D., is developing biochar carbon removal projects in the U.S. and South Africa.
+SoilLogia LLC is a Delaware-based company that converts organic waste streams, including sewage sludge, municipal waste and invasive plant biomass, into biochar by pyrolysis for soil health and carbon storage. Led by founder and CEO Antonio Timoteo, Ph.D., it develops biochar carbon removal projects in the United States and South Africa.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/soillogia.png" alt="Homepage of SoilLogia" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

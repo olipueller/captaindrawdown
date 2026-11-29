@@ -2,12 +2,12 @@
 title: "Ephemeral"
 layout: "single"
 type: "directory"
-description: "Developing coastal ocean alkalinity enhancement by adding ground silicate minerals (\"sand\") to seawater, speeding up rock weathering so that CO2 is converted into dissolved carbonates."
+description: "Develops coastal ocean alkalinity enhancement by adding ground silicate minerals to seawater so that CO2 is turned into dissolved carbonates."
 url: "/directory/ephemeral/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Ephemeral: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://ephemeralcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ephemeral-carbon/"
 company_country: "United States"
@@ -30,7 +30,7 @@ company_country: "United States"
 
 ## About
 
-Ephemeral Carbon Inc. is an early-stage marine CDR startup in Santa Clara, California. Josh Perfetto, who also co-founded OpenPCR and Chai, started it in 2023. It works on oceanic enhanced weathering with silicate minerals, has raised no outside funding and has no registry issuances.
+Ephemeral Carbon Inc. is an early-stage company in Santa Clara, California, that develops coastal ocean alkalinity enhancement. It adds ground silicate minerals to seawater so that the rock weathers faster and CO2 is converted into dissolved carbonates. Josh Perfetto, who also co-founded OpenPCR and Chai, started the company in 2023.
 
 
 

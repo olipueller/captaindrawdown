@@ -5,16 +5,16 @@ type: "directory"
 description: "Developing conversion of the 73-MW TES Filer City coal plant to biomass fuel with B&W SolveBright post-combustion amine capture for permanent geologic CO2 storage."
 url: "/directory/northstar-clean-energy/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "NorthStar Clean Energy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://northstarcleanenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/northstarcleanenergy/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-17</span> <span class="why">Rests on a registry entry of 2026-02-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://northstarcleanenergy.com/" target="_blank" rel="noopener">northstarcleanenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/northstarcleanenergy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -44,6 +44,7 @@ NorthStar Clean Energy is a wholly owned unregulated subsidiary of CMS Energy (N
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://northstarcleanenergy.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://northstarcleanenergy.com/))

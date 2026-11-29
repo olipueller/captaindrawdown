@@ -2,12 +2,12 @@
 title: "Cool Effect"
 layout: "single"
 type: "directory"
-description: "Nonprofit online platform that sells carbon credits from third-party projects, mostly emission reductions plus some biochar and nature-based removals."
+description: "Nonprofit online platform that sells carbon credits from third-party projects, mostly emission reductions plus one biochar project and nature-based credits."
 url: "/directory/cool-effect/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Cool Effect: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.cooleffect.org/"
 company_linkedin: "https://www.linkedin.com/company/cool-effect-carbon-offset/"
 company_country: "United States"
@@ -15,9 +15,9 @@ aliases: ["/directory/cool-effect-inc/"]
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only credits from durable removal projects, such as the Bavarian biochar project, count as durable carbon removal here. The cookstove, renewable energy, methane capture and ODS projects are emission reductions, and the forestry, soil and blue carbon projects are nature-based removals with shorter storage.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only credits from the Bavarian biochar project count as durable carbon removal here. The cookstove, renewable energy, methane capture and ODS projects are emission reductions, and the forestry, soil carbon, tree planting and blue carbon projects are not counted as durable removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a public mention on 2026-10-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-12</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-09-12 (&quot;I’m thrilled to share that Google has signed its largest superpollutant deal to date with …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/cool-effect/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cooleffect.org/" target="_blank" rel="noopener">cooleffect.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cool-effect-carbon-offset/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -36,7 +36,7 @@ aliases: ["/directory/cool-effect-inc/"]
 
 ## About
 
-Cool Effect is a US-based 501(c)(3) nonprofit that sells carbon credits from third-party projects to individuals and businesses through its online platform. Most of the projects it offers are emission reductions, such as cookstoves in Honduras, renewable energy in India, methane capture in Brazil and Mauritius, and ozone-depleting substance destruction in Ohio. Its removal projects include a biochar project in Bavaria, Germany, as well as soil carbon, forestry, tree planting and blue carbon projects. The organization launched at the Paris COP in 2015, grew out of a cookstove project begun in 1998, and names Salesforce and American Airlines as partners.
+Cool Effect is a US-based 501(c)(3) nonprofit that sells carbon credits from projects run by others to individuals and businesses through its online platform. Most of its projects are emission reductions, such as cookstoves in Honduras, renewable energy in India, methane capture in Brazil and Mauritius, and destruction of ozone-depleting substances in Ohio. Its one technology-based removal project is a biochar project in Bavaria, Germany, alongside soil carbon, forestry, tree planting and blue carbon projects. The organization launched at the Paris COP in 2015, grew out of a cookstove project begun in 1998, and works with Salesforce and American Airlines as partners.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/cool-effect.png" alt="Homepage of Cool Effect" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -64,10 +64,10 @@ Cool Effect is a US-based 501(c)(3) nonprofit that sells carbon credits from thi
 
 ### News that name the company
 
-- **2026-10-22:** Cool Effect Inc: Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in ... ([source](https://www.linkedin.com/company/cool-effect-carbon-offset/#post-18ccff9e558e))
-- **2026-09-12:** Cool Effect Inc: I’m thrilled to share that Google has signed its largest superpollutant deal to ... ([source](https://www.linkedin.com/company/cool-effect/#post-421f9093e2fc))
-- **2026-08-07:** Cool Effect Inc: We have closed our Series A: $9.5M, led by Aramco Ventures, their first ... ([source](https://www.linkedin.com/company/cool-effect/#post-24217cd36188))
-- **2026-07-24:** Cool Effect Inc: I posted about Google’s rising emissions earlier this week. Despite the Good and ... ([source](https://www.linkedin.com/company/cool-effect/#post-867d4b48070e))
+- **2026-10-22:** Mitti Labs has received an 'A' rating from BeZero Carbon , placing the project in t ([LinkedIn page](https://www.linkedin.com/company/cool-effect-carbon-offset/))
+- **2026-09-12:** I’m thrilled to share that Google has signed its largest superpollutant deal to d (found in the feed of Cool Effect Inc) ([LinkedIn page](https://www.linkedin.com/company/cool-effect/))
+- **2026-08-07:** We have closed our Series A: $9.5M, led by Aramco Ventures, their first investment (found in the feed of Cool Effect Inc) ([LinkedIn page](https://www.linkedin.com/company/cool-effect/))
+- **2026-07-24:** I posted about Google’s rising emissions earlier this week. Despite the Good and th (found in the feed of Cool Effect Inc) ([LinkedIn page](https://www.linkedin.com/company/cool-effect/))
 
 </div>
 </div>

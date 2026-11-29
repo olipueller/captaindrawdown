@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a public mention on 2026-08-30 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-30</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-30 (&quot;We have finalized a new BiCRS module: Marine Sub-Sediment Burial (MSSB). The module was …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/sinkco-labs/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.sinkcolabs.com/" target="_blank" rel="noopener">sinkcolabs.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sinkco-labs/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Sinkco Labs is a US-based marine CDR startup developing a micro-injection system
 
 ### News that name the company
 
-- **2026-08-30:** Sinkco Labs: We have finalized a new BiCRS module: Marine Sub-Sediment Burial (MSSB). The module ... ([source](https://www.linkedin.com/company/sinkco-labs/#post-84030ff87fcd))
-- **2026-08-23:** Sinkco Labs: I’m incredibly proud to share that Sinkco Labs has been selected as the winner of the ... ([source](https://www.linkedin.com/company/sinkco-labs/#post-b9a3192f4355))
+- **2026-08-30:** We have finalized a new BiCRS module: Marine Sub-Sediment Burial (MSSB). The module was ([LinkedIn page](https://www.linkedin.com/company/sinkco-labs/))
+- **2026-08-23:** I’m incredibly proud to share that Sinkco Labs has been selected as the winner of the S ([LinkedIn page](https://www.linkedin.com/company/sinkco-labs/))
 
 </div>
 </div>

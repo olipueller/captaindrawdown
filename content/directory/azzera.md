@@ -5,16 +5,16 @@ type: "directory"
 description: "Carbon offset broker/marketplace and ETS/CORSIA compliance services for business aviation, reselling third-party avoidance and removal credits."
 url: "/directory/azzera/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Azzera: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://azzera.com"
 company_linkedin: "https://www.linkedin.com/company/azzera/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-10</span> <span class="why">Rests on a public mention on 2026-11-10.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://azzera.com" target="_blank" rel="noopener">azzera.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/azzera/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Azzera is a carbon offset marketplace and aviation compliance services provider,
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://azzera.com))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Listed as side business: Azzera's carbon credit portfolio is mostly avoidance and nature-based, but it also includes biochar removal projects (Carbon Emergente BioChar in Spain and Black Bear Biochar Production in … ([source](https://azzera.com/carbon-credits))
@@ -60,7 +61,7 @@ Azzera is a carbon offset marketplace and aviation compliance services provider,
 
 ### News that name the company
 
-- **2026-11-10:** Azzera: The 2025 CORSIA Sector’s Growth Factor is out. Here is what airlines need to know. On 31 ... ([source](https://www.linkedin.com/company/azzera/#post-8369fb09279d))
+- **2026-11-10:** The 2025 CORSIA Sector’s Growth Factor is out. Here is what airlines need to know. On 31 ... ([LinkedIn page](https://www.linkedin.com/company/azzera/))
 
 </div>
 </div>

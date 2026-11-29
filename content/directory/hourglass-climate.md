@@ -2,24 +2,23 @@
 title: "Hourglass Climate"
 layout: "single"
 type: "directory"
-description: "Runs independent field monitoring, MRV and environmental-safety research on mineral-based ocean alkalinity enhancement deployments, such as Vesta's olivine project."
+description: "Nonprofit that runs field trials and builds open-source models to test the safety and efficacy of mineral-based ocean alkalinity enhancement."
 url: "/directory/hourglass-climate/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Hourglass Climate: ocean CDR services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.hourglassclimate.org"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.hourglassclimate.org" target="_blank" rel="noopener">hourglassclimate.org <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
@@ -32,7 +31,7 @@ company_country: "United States"
 
 ## About
 
-Hourglass Climate is a US nonprofit that studies how safe and effective mineral-based ocean alkalinity enhancement (OAE) is as a way to remove carbon. It ran the independent multi-year monitoring program for Vesta's coastal enhanced weathering pilot in Duck, North Carolina, and contributes to OAE field-research frameworks. It does not remove or sell carbon itself.
+Hourglass Climate is a US nonprofit research organization that studies how safely and effectively mineral-based ocean alkalinity enhancement (OAE) can remove carbon, using alkaline rocks such as olivine, basalt and carbonate. It builds open-source models for OAE project planning, permitting and MRV, and runs field trials that test the safety and efficacy of OAE techniques. It ran the independent monitoring program for Vesta's coastal olivine pilot in Duck, North Carolina, and publishes all of its work.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/hourglass-climate.png" alt="Homepage of Hourglass Climate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,7 +56,7 @@ Hourglass Climate is a US nonprofit that studies how safe and effective mineral-
 
 ### News that name the company
 
-- **2026-11-25:** Project Vesta: This brand new preprint publication from Hourglass Climate on our field trial in ... ([source](https://www.linkedin.com/company/projectvesta/#post-d96226a91b37))
+- **2026-11-25:** This brand new preprint publication from Hourglass Climate on our field trial in ... (found in the feed of Project Vesta) ([LinkedIn page](https://www.linkedin.com/company/projectvesta/))
 
 </div>
 </div>

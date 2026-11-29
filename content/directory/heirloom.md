@@ -7,7 +7,7 @@ url: "/directory/heirloom/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Heirloom: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.heirloomcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/heirloom-carbon/"
 company_country: "United States"
@@ -33,7 +33,7 @@ company_country: "United States"
 
 ## About
 
-Heirloom is a US company that removes CO2 from the air with direct air capture based on limestone. It heats limestone in a renewable-powered kiln to release CO2, then spreads the resulting lime on stacked trays where it absorbs CO2 from the air in under three days, and loops the material back through the process. Its 1,000-ton-per-year facility in Tracy, California, has operated since 2023, with the captured CO2 stored permanently in concrete through its partner CarbonCure to fulfil customer removal purchases. Heirloom is building two facilities at the Port of Caddo-Bossier in Northwest Louisiana with a combined planned capacity of up to 320,000 tons per year, according to its website, and the larger one is its part of Project Cypress, a DAC hub supported by the US Department of Energy.
+Heirloom is a US company that removes CO2 from the air with direct air capture based on limestone. It heats limestone in a renewable-powered kiln to release CO2, which partners store underground or in concrete. It then spreads the resulting lime on stacked trays, where the lime takes up CO2 from the air in less than three days, and loops the material back through the process. Its 1,000-ton-per-year facility in Tracy, California, has operated since 2023, embedding the CO2 in concrete with its partner CarbonCure to fulfil customer removal purchases, and at the Port of Caddo-Bossier in Louisiana it is building a 17,000-ton facility due online in 2026 and a 100,000-ton facility planned for 2027 as its part of the Department of Energy supported Project Cypress DAC hub.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/heirloom.png" alt="Homepage of Heirloom" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,10 +57,10 @@ Heirloom is a US company that removes CO2 from the air with direct air capture b
 
 ### News that name the company
 
-- **2026-11-06:** Heirloom: ETH: How cement plants can remove CO2 from the atmosphere ETH Zürich researchers show ... ([source](https://www.linkedin.com/company/heirloom-carbon/#post-9be40016ce85))
-- **2026-07-28:** Heirloom: Congratulations to our partners at TKMS on their successful bid to deliver Canada's ... ([source](https://www.linkedin.com/company/heirloom-carbon/#post-ee1243450353))
-- **2026-07-21:** Heirloom: TKMS , Heirloom Carbon Technologies and thyssenkrupp Calvion signed two Memorandums of ... ([source](https://www.linkedin.com/company/heirloom-carbon/#post-9fe62f057777))
-- **2026-07-21:** Heirloom: Carbon removal is entering its compliance era! Today, the European Commission proposed ... ([source](https://www.linkedin.com/company/heirloom-carbon/#post-66a96e7e6880))
+- **2026-08-26:** ETH: How cement plants can remove CO2 from the atmosphere ETH Zürich researchers show ... ([LinkedIn page](https://www.linkedin.com/company/heirloom-carbon/))
+- **2026-07-28:** Congratulations to our partners at TKMS on their successful bid to deliver Canada's ... ([LinkedIn page](https://www.linkedin.com/company/heirloom-carbon/))
+- **2026-07-21:** Carbon removal is entering its compliance era! Today, the European Commission proposed ... ([LinkedIn page](https://www.linkedin.com/company/heirloom-carbon/))
+- **2026-07-21:** TKMS , Heirloom Carbon Technologies and thyssenkrupp Calvion signed two Memorandums of ... ([LinkedIn page](https://www.linkedin.com/company/heirloom-carbon/))
 - **2026-07-18:** Heirloom Blog - Carbon removal is entering the compliance era ([source](https://www.heirloomcarbon.com/news/carbon-removal-is-entering-the-compliance-era))
 
 </div>

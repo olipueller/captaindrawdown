@@ -2,7 +2,7 @@
 title: "Japan CDR Coalition"
 layout: "single"
 type: "directory"
-description: "Industry coalition/platform coordinating CDR policy proposals, research, training and stakeholder collaboration in Japan — not a removal operator."
+description: "Industry coalition/platform coordinating CDR policy proposals, research, training and stakeholder collaboration in Japan, not a removal operator."
 url: "/directory/japan-cdr-coalition/"
 pathway: "CDR in general"
 liveliness: "Active"

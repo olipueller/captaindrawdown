@@ -5,16 +5,16 @@ type: "directory"
 description: "Converts waste biomass into biochar via proprietary advanced pyrolysis (thermo-chemical conversion) technology and generates biochar carbon removal credits."
 url: "/directory/bluefield-renewable-energy/"
 pathway: "Biochar"
-liveliness: "Suspect"
+liveliness: "Likely dead"
 seo_title: "Bluefield Renewable Energy: biochar company, Singapore | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bluefieldrenewable.com/"
 company_linkedin: "https://www.linkedin.com/company/bluefieldrenewable/"
 company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-08-01</span> <span class="why">Has a public mention on 2026-08-01, but its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://bluefieldrenewable.com/" target="_blank" rel="noopener">bluefieldrenewable.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bluefieldrenewable/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Bluefield Renewable Energy (BRE) was founded in 2014 and is headquartered in Sin
 
 ### The entry
 
+- **2026-11-29:** Status: Suspect → Likely dead. No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28)
 - **2026-11-28:** Method set to Biochar production ([source](https://bluefieldrenewable.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://bluefieldrenewable.com/))
@@ -57,7 +58,7 @@ Bluefield Renewable Energy (BRE) was founded in 2014 and is headquartered in Sin
 
 ### News that name the company
 
-- **2026-08-01:** Bluefield Renewable Energy: https://lnkd.in/gcAZQQRT We can surely use feed grade biochar for all ... ([source](https://www.linkedin.com/company/bluefieldrenewable/#post-d20b1de985da))
+- **2026-08-01:** https://lnkd.in/gcAZQQRT We can surely use feed grade biochar for all as ([LinkedIn page](https://www.linkedin.com/company/bluefieldrenewable/))
 
 </div>
 </div>

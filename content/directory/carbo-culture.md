@@ -14,7 +14,7 @@ company_country: "Finland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-11-30 (registry read 2026-11-16) and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-11-30 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboculture.com/" target="_blank" rel="noopener">carboculture.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbo-culture/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -64,8 +64,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-10-23:** Carbo Culture: The European Parliament ’s rapporteur on the EU ETS review just told us he wants ... ([source](https://www.linkedin.com/company/carbo-culture/#post-efcf74c3984e))
-- **2026-09-17:** Carbo Culture: Impact Loop dove into Carbo Culture 's first of a kind 'ARC' in Middenmeer, NL ... ([source](https://www.linkedin.com/company/carbo-culture/#post-686817ed0340))
+- **2026-10-23:** The European Parliament ’s rapporteur on the EU ETS review just told us he wants n ([LinkedIn page](https://www.linkedin.com/company/carbo-culture/))
+- **2026-09-17:** Impact Loop dove into Carbo Culture 's first of a kind 'ARC' in Middenmeer, NL where ([LinkedIn page](https://www.linkedin.com/company/carbo-culture/))
 
 </div>
 </div>

@@ -2,18 +2,18 @@
 title: "Azure Engineering"
 layout: "single"
 type: "directory"
-description: "US engineering consultancy that designs biomass energy, pyrolysis and other industrial plants, including systems that can produce biochar."
+description: "US engineering consultancy that designs biomass energy, pyrolysis and other industrial plants for energy, utility and industrial clients."
 url: "/directory/azure-engineering/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Azure Engineering: biochar services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://azure-eng.com/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only its engineering work on pyrolysis systems that make biochar for long-term storage relates to carbon removal. Most of the business is engineering for biomass and renewable natural gas power, utilities and other industries, which is not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only its engineering for pyrolysis plants whose biochar is stored durably, and for capture and storage of biogenic CO2, would support carbon removal. Most of its work is engineering for biomass power, renewable natural gas, utilities and other industries, which is not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://azure-eng.com/" target="_blank" rel="noopener">azure-eng.com <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Azure Engineering LLC is a US engineering consultancy that designs and supports projects in the energy, industrial and utility sectors. Its work covers biomass energy systems, combustion, gasification, torrefaction and pyrolysis, as well as electrical, structural, piping, process and SCADA engineering. Its capabilities include pyrolysis and carbon capture and sequestration, which links it to biochar production. Project work listed for the firm includes Project Azure in Costa Rica and a pyrolysis facility at a sawmill in Wyoming.
+Azure Engineering LLC is a US engineering consultancy that designs and supports projects for the energy, industrial and utility sectors, with a focus on biomass energy systems. Its services include process, mechanical, electrical, structural, piping and SCADA engineering, and its thermal work covers combustion, gasification, torrefaction and pyrolysis. It also offers engineering for pyrolysis and for carbon capture and sequestration. Its project work includes a pyrolysis facility at a sawmill in Wyoming.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/azure-engineering.png" alt="Homepage of Azure Engineering" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

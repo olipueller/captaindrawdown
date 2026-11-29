@@ -2,21 +2,21 @@
 title: "TerraNova Energy"
 layout: "single"
 type: "directory"
-description: "Licenses HTC \"wet pyrolysis\" technology that carbonizes dewatered sewage sludge and biowaste at ~180–200°C and 20+ bar into lignite-like hydrochar, storing >90% of feedstock carbon in a form claimed to be stable for centuries."
+description: "Designs and licenses hydrothermal carbonization plants that turn sewage sludge and biowaste into hydrochar for fuel, fertilizer or carbon storage."
 url: "/directory/terranova-energy/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "TerraNova Energy: biochar equipment and inputs, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.terranova-energy.com/"
 company_linkedin: "https://www.linkedin.com/company/terranova-energy/"
 company_country: "Germany"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Hydrochar from TerraNova®ultra plants that goes into soil or permanent carbon storage counts as removal; hydrochar burned as fuel in power plants, cement kilns or incinerators does not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only plants whose hydrochar is kept in soil or permanent storage serve carbon removal. Hydrochar burned in power plants, cement kilns or incinerators does not count, and neither do the hydrolysis, phosphorus and nitrogen recovery processes.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-31</span> <span class="why">Rests on a public mention on 2026-08-31.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-16</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-16 (&quot;How can we transform the waste from one of the world&#x27;s largest landfills - from an …&quot;).</span> <a href="https://www.linkedin.com/company/terranova-energy/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.terranova-energy.com/" target="_blank" rel="noopener">terranova-energy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terranova-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "Germany"
 
 ## About
 
-TerraNova Energy is a Düsseldorf-based technology provider and licensor that builds Hydrothermal Carbonization (HTC) and Thermal Hydrolysis (THP) plants, converting wet organic waste streams such as sewage sludge and biowaste into stable hydrochar. The company markets its TerraNova®ultra "wet pyrolysis" process as a permanent carbon removal pathway under EU Regulation 2024/3012 (CRCF), with industrial installations in Jining (China), Pau-Lescar (France, with Suez), Mexico City, and a plant under construction in Turkey.
+TerraNova Energy is a Düsseldorf company that designs and licenses hydrothermal carbonization (HTC) plants, which turn wet sewage sludge and biowaste into hydrochar at 180–200 °C and 20–35 bar without prior drying. Its customers operate the plants, and the hydrochar is used as fuel, as soil improver or fertilizer, or for carbon storage. The company also offers thermal pressure hydrolysis to raise biogas yields, plus phosphorus and nitrogen recovery from sludge. Reference plants run in Mexico City on municipal biowaste and in Fuji, Japan, where the plant built with Kobelco Eco-Solutions received Japan Sewage Works Agency certification in July 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/terranova-energy.png" alt="Homepage of TerraNova Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,9 +60,9 @@ TerraNova Energy is a Düsseldorf-based technology provider and licensor that bu
 
 ### News that name the company
 
-- **2026-08-31:** TerraNova Energy: TerraNova®ultra HTC plant receives Japanese JS certification for sewage ... ([source](https://www.linkedin.com/company/terranova-energy/#post-bdce17702e6c))
-- **2026-08-31:** TerraNova Energy: Sewage sludge reaches End-of-Waste status in Poland after TerraNova®ultra ... ([source](https://www.linkedin.com/company/terranova-energy/#post-1ef75b2fa217))
-- **2026-08-16:** TerraNova Energy: How can we transform the waste from one of the world's largest landfills - from ... ([source](https://www.linkedin.com/company/terranova-energy/#post-8f5068c9dabf))
+- **2026-08-16:** How can we transform the waste from one of the world's largest landfills - from an ([LinkedIn page](https://www.linkedin.com/company/terranova-energy/))
+- **2026-08-01:** Sewage sludge reaches End-of-Waste status in Poland after TerraNova®ultra process ([LinkedIn page](https://www.linkedin.com/company/terranova-energy/))
+- **2026-07-25:** TerraNova®ultra HTC plant receives Japanese JS certification for sewage sludge t ([LinkedIn page](https://www.linkedin.com/company/terranova-energy/))
 
 </div>
 </div>

@@ -34,7 +34,7 @@ aliases: ["/directory/earthcare-solutions/"]
 
 ## About
 
-Earthcare LLC is a US-based biochar producer that deploys patented gasification systems to convert high-ash organic waste streams — including biosolids, manure, food waste, and MSW digestate — into biochar ("Ecochar"). Projects are certified under Puro.earth and the company sells carbon removal credits alongside the biochar product. As of mid-2025 the company had 12 operational gasifiers with a 13th coming online at Minnich Eggs.
+Earthcare LLC is a US-based biochar producer that deploys patented gasification systems to convert high-ash organic waste streams, including biosolids, manure, food waste, and MSW digestate, into biochar ("Ecochar"). Projects are certified under Puro.earth and the company sells carbon removal credits alongside the biochar product. As of mid-2025 the company had 12 operational gasifiers with a 13th coming online at Minnich Eggs.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/earthcare.png" alt="Homepage of Earthcare" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

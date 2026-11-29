@@ -2,19 +2,19 @@
 title: "Counteract"
 layout: "single"
 type: "directory"
-description: "Specialist venture capital fund providing pre-seed and seed stage financing to early-stage carbon removal startups across all CDR pathways."
+description: "London venture capital firm making pre-seed and seed investments in carbon removal startups across all removal pathways worldwide."
 url: "/directory/counteract/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Counteract: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://counteract.vc/"
 company_linkedin: "https://www.linkedin.com/company/wecounteract/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a public mention on 2026-10-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-28</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-28 (&quot;We&#x27;re delighted to officially announce our investment in Mafix ! If you spoke to us a …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/wecounteract/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://counteract.vc/" target="_blank" rel="noopener">counteract.vc <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/wecounteract/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Counteract is a London-based venture capital fund dedicated exclusively to carbon dioxide removal (CDR) startups. Its inaugural Counteract One fund targeted ~£35M/$42M and invests across all CDR pathways including DAC, mineralisation, biomass, enhanced weathering, soil carbon and forestry. The firm does not remove CO2 itself but finances and supports CDR supplier companies.
+Counteract is a London-based venture capital firm that invests only in carbon removal startups at pre-seed and seed stage, with typical first tickets of $250k to $1m. Its first fund, Counteract One, targets about £35M and backs founders worldwide across all removal pathways, from direct air capture and mineralisation to enhanced weathering, ocean alkalinity and biomass burial. The portfolio includes Phlair, Parallel Carbon, RepAir, Vesta, Alithic, CREW Carbon, Magrathea and Mafix.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/counteract.png" alt="Homepage of Counteract" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,10 +60,9 @@ Counteract is a London-based venture capital fund dedicated exclusively to carbo
 
 ### News that name the company
 
-- **2026-10-18:** Counteract: We're delighted to officially announce our investment in Mafix ! If you spoke to us a ... ([source](https://www.linkedin.com/company/wecounteract/#post-d95f466f3bfe))
-- **2026-07-27:** EXCLUSIVE: Carbon Removal Is Ready For Institutional Capital, Counteract Says ([source](https://carbonherald.com/exclusive-carbon-removal-ready-for-institutional-capital-counteract/))
-- **2026-07-23:** Counteract: We are excited to announce that we have raised $25M of funding to scale our dual ... ([source](https://www.linkedin.com/company/wecounteract/#post-6207143b6c96))
-- **2026-07-23:** Counteract: Magrathea and TETRA Technologies, Inc. Achieve Technical Breakthrough in Production of ... ([source](https://www.linkedin.com/company/wecounteract/#post-6e42102378be))
+- **2026-08-28:** We're delighted to officially announce our investment in Mafix ! If you spoke to us a ye ([LinkedIn page](https://www.linkedin.com/company/wecounteract/))
+- **2026-07-23:** Magrathea and TETRA Technologies, Inc. Achieve Technical Breakthrough in Production of M ([LinkedIn page](https://www.linkedin.com/company/wecounteract/))
+- **2026-07-23:** We are excited to announce that we have raised $25M of funding to scale our dual solutio ([LinkedIn page](https://www.linkedin.com/company/wecounteract/))
 
 </div>
 </div>

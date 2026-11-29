@@ -5,9 +5,9 @@ type: "directory"
 description: "Japanese engineering group that builds amine-based carbon capture systems for waste-to-energy plants through its subsidiary Kanadevia Inova."
 url: "/directory/kanadevia/"
 pathway: "BECCS"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Kanadevia: BECCS equipment and inputs, Japan | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.kanadevia.com/english/"
 company_linkedin: "https://www.linkedin.com/company/kanadevia/"
 company_country: "Japan"
@@ -16,13 +16,12 @@ company_country: "Japan"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Capture at waste-to-energy plants collects both biogenic and fossil CO2, and only the stored biogenic share counts as carbon removal. The group's other businesses, such as machinery, water treatment and methanation, are not carbon removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.kanadevia.com/english/" target="_blank" rel="noopener">kanadevia.com/english <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/kanadevia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
-  <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Capture technology</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
@@ -36,7 +35,7 @@ company_country: "Japan"
 
 ## About
 
-Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering company based in Osaka whose businesses include environmental systems, waste-to-energy plants, energy, water treatment, machinery and carbon neutral solutions. Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon capture systems as an engineering, procurement and construction contractor for waste-to-energy plants. This includes the carbon capture project at the Protos Energy Recovery Facility in the United Kingdom, which received notice to proceed in October 2025, with the captured CO2 intended for permanent geological storage.
+Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering group based in Osaka. Its businesses include environmental systems, energy, water treatment, machinery, methanation and carbon neutral solutions. Through its Swiss subsidiary Kanadevia Inova, it supplies amine-scrubbing carbon capture systems as an engineering, procurement and construction contractor for waste-to-energy plants. One example is the carbon capture project at the Protos Energy Recovery Facility in the United Kingdom, which received notice to proceed in October 2025 and is designed to send the captured CO2 to permanent geological storage.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/kanadevia.png" alt="Homepage of Kanadevia" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -51,6 +50,7 @@ Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering company
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.kanadevia.com/english/))
 - **2026-11-28:** Method set to Capture technology ([source](https://kanadevia-inova.com/discover/news/encyclis-green-lights-kanadevia-inova-to-build-uks-first-full-scale-carbon-capture-facility-at-protos))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -65,7 +65,7 @@ Kanadevia Corporation, formerly Hitachi Zosen, is a Japanese engineering company
 
 ### News that name the company
 
-- **2026-09-01:** Kanadevia Inova: We competed on a landfill tender with a Waste-to-X solution, and we won on price. ... ([source](https://www.linkedin.com/company/kanadevia-inova/#post-8750bb8ab464))
+- **2026-09-01:** We competed on a landfill tender with a Waste-to-X solution, and we won on price. O (found in the feed of Kanadevia Inova) ([LinkedIn page](https://www.linkedin.com/company/kanadevia-inova/))
 
 </div>
 </div>

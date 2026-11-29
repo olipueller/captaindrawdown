@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-29</span> <span class="why">Rests on a public mention on 2026-08-29.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-08</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-08 (&quot;A couple of weeks ago, we went public with Restord’s £1m financing deal. This week on …&quot;).</span> <a href="https://www.linkedin.com/company/restord-earth/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.restord.earth/" target="_blank" rel="noopener">restord.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/restord-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,11 +56,11 @@ Restord is a Cornwall-based UK biochar startup founded by Tom Previte that conve
 
 ### News that name the company
 
-- **2026-08-29:** Restord: A couple of weeks ago, we went public with Restord’s £1m financing deal. This week on ... ([source](https://www.linkedin.com/company/restord-earth/#post-109679f8ba79))
-- **2026-08-15:** Restord: Restord Secures irst-of ([source](https://www.linkedin.com/company/restord-earth/#post-9f21c0b106cc))
-- **2026-08-15:** Restord: How a $200,000 pre-purchase helped unlock a £1m bank loan. Terraset have written the ... ([source](https://www.linkedin.com/company/restord-earth/#post-c1b6e8aba318))
-- **2026-08-08:** Restord: Something significant happened for UK carbon removal this week. The UK currently supplies ... ([source](https://www.linkedin.com/company/restord-earth/#post-823c835e4bb5))
-- **2026-07-24:** Restord: Restord Secures First-of-a-Kind £1 Million Financing for UK biochar Big News! We are ... ([source](https://www.linkedin.com/company/restord-earth/#post-ef27972e8af0))
+- **2026-08-15:** Restord Secures irst-of ([LinkedIn page](https://www.linkedin.com/company/restord-earth/))
+- **2026-08-08:** A couple of weeks ago, we went public with Restord’s £1m financing deal. This week on ... ([LinkedIn page](https://www.linkedin.com/company/restord-earth/))
+- **2026-08-08:** Something significant happened for UK carbon removal this week. The UK currently supplies ... ([LinkedIn page](https://www.linkedin.com/company/restord-earth/))
+- **2026-07-31:** How a $200,000 pre-purchase helped unlock a £1m bank loan. Terraset have written the ... ([LinkedIn page](https://www.linkedin.com/company/restord-earth/))
+- **2026-07-24:** Restord Secures First-of-a-Kind £1 Million Financing for UK biochar Big News! We are ... ([LinkedIn page](https://www.linkedin.com/company/restord-earth/))
 
 </div>
 </div>

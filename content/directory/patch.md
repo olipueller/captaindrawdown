@@ -2,19 +2,21 @@
 title: "Patch"
 layout: "single"
 type: "directory"
-description: "Software platform and expert services aggregating carbon credit project data across registries to streamline buyer sourcing, diligence, procurement, and portfolio management."
+description: "Patch helps companies plan, source, vet, buy and manage carbon removal and other environmental credits and certificates through software and expert strategists."
 url: "/directory/patch/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Patch: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.patch.io/"
 company_linkedin: "https://www.linkedin.com/company/usepatch/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 5 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Brokering and procuring carbon removal credits counts as enabling durable removal. Avoidance credits, renewable energy certificates, fuel and materials certificates, and nature-based credits do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 5 open roles on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.patch.io/" target="_blank" rel="noopener">patch.io <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/usepatch/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-Patch is a San Francisco-based carbon credit platform that combines software, data, and climate-expert services to help corporate buyers source, diligence, purchase, and manage voluntary carbon market credits (including CDR). It launched a relaunched, AI-powered platform in April 2025 aggregating 25,000+ projects across ICROA-endorsed registries. Patch is part of the CDR ecosystem as a marketplace/platform, not a physical CO2 remover.
+Patch is a San Francisco company, with offices in London and Singapore, that helps large companies buy environmental credits and certificates. Its AI-based platform and embedded climate strategists handle strategy, sourcing, diligence, purchase, delivery, retirement and portfolio tracking. It covers carbon removal and emissions avoidance credits, sustainable aviation and maritime fuel certificates, renewable energy certificates and materials certificates. Patch does not own the credits it sources, and its customers include Workday, Swiss Re, Autodesk and Deutsche Telekom.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/patch.png" alt="Homepage of Patch" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,8 +60,7 @@ Patch is a San Francisco-based carbon credit platform that combines software, da
 
 ### News that name the company
 
-- **2026-11-06:** Patch: Supply says 6%. Buyers say 92%. That's the gap I keep coming back to in our 2026 data ... ([source](https://www.linkedin.com/company/usepatch/#post-0b7ef5b4594b))
-- **2026-10-29:** A patch of the Gulf of Maine turned hot pink: scientists poured 16,500 gallons of lye into the sea ... ([source](https://www.futura-sciences.com/en/a-patch-of-the-gulf-of-maine-turned-hot-pink-scientists-poured-16500-gallons-of-lye-into-the-sea-to-help-it-absorb-co2_901932/))
+- **2026-11-06:** Supply says 6%. Buyers say 92%. That's the gap I keep coming back to in our 2026 data ... ([LinkedIn page](https://www.linkedin.com/company/usepatch/))
 
 </div>
 </div>

@@ -2,19 +2,21 @@
 title: "Residual Carbon"
 layout: "single"
 type: "directory"
-description: "Carbon project developer that designs, structures, and documents biochar and BECCS carbon removal projects for industrial biomass asset owners, handling methodology, MRV, ratings readiness, and buyer matchmaking — without operating removal hardware itself."
+description: "Develops and structures carbon credit projects with industrial partners, from feasibility and design to verification and credit sales."
 url: "/directory/residual-carbon/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Residual Carbon: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.residualcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/residualcarbon/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its biochar and BECCS projects count as enabling durable carbon removal. Its afforestation, reforestation and methane projects do not count as durable removal.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-18 (&quot;The UK government just told companies which carbon credits to buy....but not that they …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/residualcarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.residualcarbon.com/" target="_blank" rel="noopener">residualcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/residualcarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +35,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Residual is a UK-based carbon project developer that partners with industrials to design carbon projects that meet the bar for financiers, ratings, insurance, and offtake. It focuses on designing the methodology, MRV, and documentation needed to issue carbon credits that can generate revenue for biochar and BECCS projects using crop residues and mill waste. The firm sits in the CDR ecosystem as a project developer/structurer rather than operating removal technology directly.
+Residual is a carbon project developer that works with industrial companies to design carbon credit projects that meet the requirements of financiers, ratings agencies, insurers and buyers. It covers feasibility, project design, methodology, measurement and verification, registry work and credit sales for biochar and BECCS projects, including biochar made from crop residues and mill waste. It also develops afforestation and methane projects. Its online platform lets project owners present data and documents to buyers and investors and track their projects.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/residual-carbon.png" alt="Homepage of Residual Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -49,7 +51,6 @@ Residual is a UK-based carbon project developer that partners with industrials t
 ### The entry
 
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Pathway changed from Biochar to Enabling Tech; Method set to Advisory and project development ([source](https://www.residualcarbon.com/))
 - **2026-04-18:** Classified as Biochar, enabling company ([source](https://www.residualcarbon.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
@@ -58,9 +59,9 @@ Residual is a UK-based carbon project developer that partners with industrials t
 
 ### News that name the company
 
-- **2026-11-18:** Residual Carbon: The UK government just told companies which carbon credits to buy....but not that ... ([source](https://www.linkedin.com/company/residualcarbon/#post-b7ede5950bb2))
+- **2026-11-18:** The UK government just told companies which carbon credits to buy....but not that ... ([LinkedIn page](https://www.linkedin.com/company/residualcarbon/))
 - **2026-10-06:** Residual Opens Carbon Removal Buyer Portal With 25 Major Buyers Signed Up ([source](https://carbonherald.com/residual-opens-carbon-removal-buyer-portal-with-25-major-buyers-signed-up/))
-- **2026-09-12:** Residual Carbon: Our second Residual quality framework is out - this time for ARR, following our ... ([source](https://www.linkedin.com/company/residualcarbon/#post-ad600515d117))
+- **2026-09-12:** Our second Residual quality framework is out - this time for ARR, following our bio ([LinkedIn page](https://www.linkedin.com/company/residualcarbon/))
 
 </div>
 </div>

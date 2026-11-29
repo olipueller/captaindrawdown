@@ -5,16 +5,16 @@ type: "directory"
 description: "Pyrolyzes agricultural waste into biochar and applies it to soil, with sensor-based MRV tracking H/C and O/C ratios and soil monitoring to validate durable carbon storage."
 url: "/directory/tupana/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Tupana: biochar company, Brazil | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.tupana.earth/"
 company_linkedin: "https://www.linkedin.com/company/tupana-earth/"
 company_country: "Brazil"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-15</span> <span class="why">Rests on a public mention on 2026-09-15.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.tupana.earth/" target="_blank" rel="noopener">tupana.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tupana-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Tupana (Tupana RGN) is a Brazilian climate-tech startup producing biochar from a
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tupana.earth/))
 - **2026-11-28:** Method set to Biochar production ([source](https://www.tupana.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -59,7 +60,7 @@ Tupana (Tupana RGN) is a Brazilian climate-tech startup producing biochar from a
 
 ### News that name the company
 
-- **2026-09-15:** Tupana: Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon ... ([source](https://www.linkedin.com/company/tupana-earth/#post-85daa4504bd9))
+- **2026-09-15:** Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon ... ([LinkedIn page](https://www.linkedin.com/company/tupana-earth/))
 
 </div>
 </div>

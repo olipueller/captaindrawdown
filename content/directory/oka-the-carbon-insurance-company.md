@@ -2,16 +2,18 @@
 title: "Oka, The Carbon Insurance Company"
 layout: "single"
 type: "directory"
-description: "Writes insurance products (invalidation, delivery and Article 6 corresponding-adjustment cover) for carbon credits, including CDR credits such as biochar, through a Lloyd's service company and syndicate structure."
+description: "Insures carbon credits against reversal, invalidation and corresponding adjustment risk, and covers clean-energy project loans, underwriting through Lloyd's."
 url: "/directory/oka-the-carbon-insurance-company/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Oka, The Carbon Insurance Company: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carboninsurance.co"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its cover for carbon removal credits such as biochar supports durable removal. Its insurance for avoidance credits such as cookstove projects and for clean-energy loans does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a post dated 2026-11-17 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboninsurance.co" target="_blank" rel="noopener">carboninsurance.co <span aria-hidden="true">↗</span></a></p>
@@ -30,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Oka, The Carbon Insurance Company is a carbon-credit insurer that sells cover to buyers and sellers in voluntary and compliance carbon markets. It has partnered with Cloverly, the Argentinian carbon exchange BACX, 1089 and Oregon Biochar Solutions, and in 2025 added green credit insurance. It does not remove carbon itself.
+Oka, The Carbon Insurance Company, is a US insurer that underwrites risks in carbon markets and clean-energy finance through Lloyd's. It offers registry-approved corresponding adjustment cover for CORSIA-eligible credits and reversal and invalidation cover that pays credit holders when issued credits are cancelled. It also offers non-payment cover for project loans. In October 2026 it placed the first Verra durability insurance together with CarbonPool, and it has partnered with Cloverly, the Argentinian exchange BACX, 1089 and Oregon Biochar Solutions.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/oka-the-carbon-insurance-company.png" alt="Homepage of Oka, The Carbon Insurance Company" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

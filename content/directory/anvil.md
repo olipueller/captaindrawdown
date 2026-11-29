@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.anvilcarbon.com" target="_blank" rel="noopener">anvilcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/anvil-capture-systems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,8 +60,7 @@ Anvil Capture Systems is a CDR company focused on developing and scaling the CO2
 
 ### News that name the company
 
-- **2026-10-23:** Anvil: Anvil Capture Systems is thrilled to announce an AmplifyMass award from Massachusetts Clean ... ([source](https://www.linkedin.com/company/anvil-capture-systems/#post-d0846f89b6a1))
-- **2026-09-07:** Anvil Capture Systems: Anvil Capture Systems is thrilled to announce an AmplifyMass award from ... ([source](https://www.linkedin.com/company/anvil-capture-systems/#post-fc165ab049cc))
+- **2026-09-07:** Anvil Capture Systems is thrilled to announce an AmplifyMass award from Massa ([LinkedIn page](https://www.linkedin.com/company/anvil-capture-systems/))
 
 </div>
 </div>

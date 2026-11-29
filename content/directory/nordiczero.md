@@ -7,7 +7,7 @@ url: "/directory/nordiczero/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Nordiczero: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://nordiczero.com/en/"
 company_linkedin: "https://www.linkedin.com/company/nordiczero/"
 company_country: "Sweden"
@@ -20,7 +20,6 @@ company_country: "Sweden"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "Sweden"
 
 ## About
 
-Nordiczero is a Swedish company that supplies certified biochar (EBC Agro and EBC Urban) for soils and landscaping, for stabilising contaminated soil and stormwater filters, and for construction materials such as concrete. It sells Biochar Carbon Removal credits that count only the fraction of carbon expected to persist for more than 1,000 years. Its case studies include biochar in a building foundation in Stockholm in 2025 and a geobarrier in Östersund, and it works with Remichar, The Carbon Labs and Nordicgray. Nordiczero is part of Navigent Group, an industrial group active in bioenergy, biochar and hydrogen.
+Nordiczero is a Swedish company that supplies certified biochar (EBC Agro and EBC Urban) for soils and landscaping, for stabilising contaminated soil and stormwater filters, and for construction materials such as concrete. It sells Biochar Carbon Removal credits that count only the fraction of carbon expected to persist for more than 1,000 years, after deducting value chain emissions. Its case studies include biochar in a building foundation in Stockholm in 2025, peat-free rooftop planting in Stockholm and a geobarrier in Östersund. It works with Remichar on remediation testing, The Carbon Labs on soil products and Nordicgray on concrete products, and is part of Navigent Group, an industrial group in bioenergy, biochar and hydrogen.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/nordiczero.png" alt="Homepage of Nordiczero" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -15,7 +15,7 @@ aliases: ["/directory/ocean/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a public mention on 2026-11-27 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-21</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-21 (&quot;Tomorrow at #COP31 , the Ocean-Climate Innovation Hub Kenya and partners will launch the …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/ocean-visions/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://oceanvisions.org/" target="_blank" rel="noopener">oceanvisions.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ocean-visions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,7 +56,7 @@ Ocean Visions is a US nonprofit that builds the knowledge base for marine carbon
 
 ### News that name the company
 
-- **2026-11-21:** Ocean: Tomorrow at #COP31 , the Ocean-Climate Innovation Hub Kenya and partners will launch the ... ([source](https://www.linkedin.com/company/ocean-visions/#post-5f50e4c90c0a))
+- **2026-11-21:** Tomorrow at #COP31 , the Ocean-Climate Innovation Hub Kenya and partners will launch the ... ([LinkedIn page](https://www.linkedin.com/company/ocean-visions/))
 - **2026-11-09:** Ocean Visions Launches Comprehensive Knowledge Platform on mCDR to Advance Information Access and ... ([source](https://oceanvisions.org/news/ocean-visions-launches-comprehensive-knowledge-platform-on-mcdr-to-advance-information-access-and-transparency))
 
 </div>

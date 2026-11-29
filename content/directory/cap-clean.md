@@ -2,19 +2,19 @@
 title: "Cap Clean"
 layout: "single"
 type: "directory"
-description: "Plans to produce SAF and renewable diesel from crop residues via Raven SR's Steam/CO2 Reforming (non-combustion) process, with integrated carbon capture and storage of biogenic CO2."
+description: "Calgary developer of biomass-to-fuel and oxy-fuel energy plants that plans to capture the CO2 and store it underground."
 url: "/directory/cap-clean/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Cap Clean: BECCS as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://capclean.com/"
 company_linkedin: "https://www.linkedin.com/company/cap-clean/"
 company_country: "Canada"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 from Cap Clean's planned biomass-to-fuel facilities that is captured and stored in geological formations counts as removal; the sustainable aviation fuel and renewable diesel it plans to sell, and any CO2 used in products, do not.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic CO2 from biomass that is captured and stored in geological formations would count as removal, and no such storage operates yet. The fuels it plans to sell, CO2 from natural gas, and CO2 used in products or for enhanced oil recovery do not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://capclean.com/" target="_blank" rel="noopener">capclean.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cap-clean/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "Canada"
 
 ## About
 
-Cap Clean Energy Corp. is a Calgary, Alberta-based clean energy development startup planning modular biofuel facilities that convert cereal crop residues and other biomass into sustainable aviation fuel (SAF) and renewable diesel, with integrated CCUS. The company has signed MOUs with Raven SR (2023, Steam/CO2 Reforming technology) and ABB (2024, automation/electrification), and in May 2025 announced acquisition of a 40-acre site in Beaver County, Alberta for its first facility. It is listed on LinkedIn as a subsidiary of Aether Catalyst (ATHR.cn).
+Cap Clean Energy Corp. is a Calgary, Alberta company developing low-carbon energy facilities with carbon capture and storage, including modular plants that would turn cereal crop residues and other biomass into sustainable aviation fuel and renewable diesel. Its technology centres on oxy-fuel combustion of natural gas or biomass, which yields a pure CO2 stream for geologic storage or use, and it also pursues pore space ownership and CCS as a service. It signed memoranda of understanding with Raven SR in 2023 for steam/CO2 reforming and with ABB in 2024 for automation and electrification, and in May 2025 announced the purchase of a 40-acre site in Beaver County, Alberta for its first facility. It is a subsidiary of Aether Catalyst.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/cap-clean.png" alt="Homepage of Cap Clean" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -6,30 +6,30 @@ description: "Wisconsin environmental-solutions firm that sells biochar for soil
 url: "/directory/groh-land-air-water/"
 pathway: "Biochar"
 liveliness: "Suspect"
-seo_title: "Groh Land Air & Water: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "Groh Land Air & Water: biochar services, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://www.grohusa.com/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar line can count as carbon removal, and only where the biochar is applied to soil or otherwise kept from burning. The microbes, biopolymers, nanobubble water treatment and bio-dredging services are not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar sales relate to carbon removal, and only as a product sold to others, with no credits or quantified removal. The microbes, biopolymers, nanobubble water treatment and bio-dredging services are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.grohusa.com/" target="_blank" rel="noopener">grohusa.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
-  <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Method</th><td>Biochar production</td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Biochar products</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Carbon removal is</th><td>a side business</td></tr>
+  <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Biochar products.</strong> Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</p></details>
 
 ## About
 
-Groh Land, Air & Water LLC is an environmental-solutions company based in Waukesha, Wisconsin. It sells biochar for soil amendment, water filtration and green infrastructure, and presents carbon sequestration as a co-benefit of these uses. Its other product lines include beneficial microbes, biopolymers, nanobubble water treatment and bio-dredging services.
+Groh Land, Air & Water LLC is an environmental-solutions company based in Waukesha, Wisconsin. It sells biochar for soil amendment, water filtration and green infrastructure and presents carbon sequestration as a co-benefit of these uses. Its other product lines include beneficial microbes, biopolymers, nanobubble water treatment and bio-dredging services. It sells no carbon removal credits and holds no certification for its biochar.
 
 
 
@@ -37,7 +37,9 @@ Groh Land, Air & Water LLC is an environmental-solutions company based in Waukes
 
 ### The entry
 
-- **2026-11-28:** Method set to Biochar production ([source](https://www.grohusa.com/))
+- **2026-11-29:** Method set to Biochar products ([source](https://www.grohusa.com/))
+- **2026-11-29:** Pathway set to Biochar ([source](https://www.grohusa.com/))
+- **2026-11-29:** Role set to enabling ([source](https://www.grohusa.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Now listed as side business ([source](https://www.grohusa.com/))
 - **2026-11-16:** Reactivated: website answers again

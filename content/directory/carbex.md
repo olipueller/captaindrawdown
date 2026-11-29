@@ -2,12 +2,12 @@
 title: "Carbex"
 layout: "single"
 type: "directory"
-description: "Produces EBC-certified biochar and biochar-based products for agriculture, livestock, construction, and filtration applications."
+description: "Makes biochar from residual plant biomass and sells it for soils, livestock feed, filtration and industrial uses in Germany."
 url: "/directory/carbex/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Carbex: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbex.one/"
 company_linkedin: "https://www.linkedin.com/company/carbex-gmbh/"
 company_country: "Germany"
@@ -31,7 +31,7 @@ company_country: "Germany"
 
 ## About
 
-Carbex GmbH is a German biochar producer based in Dischingen, Baden-Württemberg, founded in 2021. The company manufactures a range of EBC-certified biochar products for agriculture, livestock, construction, and filtration, and is listed as a member of the German biochar producer ecosystem. Its corporate purpose includes biochar R&D, production, trade, and emissions trading.
+Carbex GmbH, founded in 2021 and based in Dischingen, Baden-Württemberg, makes biochar by carbonizing residual plant biomass in plants that are monitored and documented around the clock. It sells EBC-certified biochar as a soil additive, as feed charcoal for livestock, for filtration and as an industrial replacement for raw materials such as lignite and hard coal. Products are sold directly, including through its own online shop.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbex.png" alt="Homepage of Carbex" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

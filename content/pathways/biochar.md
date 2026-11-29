@@ -14,7 +14,7 @@ hideMeta: true
 <li><b>1,885 of the 2,360 researchers</b> who published in 2025 had not published on biochar carbon removal before. <a href="/cdr-researcher-census/pathways/biochar/#researchers">researchers per year →</a></li>
 <li><b>21 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (1,014 works with an abstract). <a href="#evidence">evidence →</a></li>
 <li><b>45 % of the funded works</b> since 2021 name a funder from China (1,227 works name a funder). <a href="/cdr-researcher-census/pathways/biochar/#funders">funders →</a></li>
-<li><b>357 suppliers</b> and 64 enabling companies are listed; the most common method is biochar production (292). <a href="#companies">companies →</a></li>
+<li><b>357 suppliers</b> and 64 enabling companies are listed; the most common method is biochar production (293). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>

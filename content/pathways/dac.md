@@ -14,7 +14,7 @@ hideMeta: true
 <li><b>1,352 of the 1,912 researchers</b> who published in 2025 had not published on direct air capture before. <a href="/cdr-researcher-census/pathways/dac/#researchers">researchers per year →</a></li>
 <li><b>1 % of the works</b> of 2023 to 2025 report removal measured in the field or in a plant (1,066 works with an abstract). <a href="#evidence">evidence →</a></li>
 <li><b>37 % of the funded works</b> since 2021 name a funder from the United States (1,341 works name a funder). <a href="/cdr-researcher-census/pathways/dac/#funders">funders →</a></li>
-<li><b>96 suppliers</b> and 18 enabling companies are listed; the most common method is solid sorbent (49). <a href="#companies">companies →</a></li>
+<li><b>85 suppliers</b> and 27 enabling companies are listed; the most common method is solid sorbent (42). <a href="#companies">companies →</a></li>
 </ul>
 
 <details class="cd-sec" open>
@@ -61,7 +61,7 @@ hideMeta: true
 <div class="cd-two">
 
 <details class="cd-sec" open>
-<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 114</span></h2></summary>
+<summary><h2 id="companies">Companies with the newest evidence <span class="cd-n">of 112</span></h2></summary>
 
 <ul class="cd-rank plain">
 <li><span class="t"><a href="/directory/280-earth/">280 Earth</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
@@ -71,7 +71,7 @@ hideMeta: true
 <li><span class="t"><a href="/directory/capture6/">Capture6</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Liquid solvent · United States</span></li>
 </ul>
 
-<p class="cd-more"><a href="/directory/dac/">All 114 companies →</a></p>
+<p class="cd-more"><a href="/directory/dac/">All 112 companies →</a></p>
 
 </details>
 

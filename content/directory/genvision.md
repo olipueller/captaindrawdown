@@ -7,14 +7,14 @@ url: "/directory/genvision/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Genvision: carbon removal services across pathways, Belgium | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://genvision.com/"
 company_linkedin: "https://www.linkedin.com/company/genvision-ai/"
 company_country: "Belgium"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Genvision sells software to carbon projects of all kinds, many of them forestry and land-use projects that are not durable removal. Its link to durable removal is its use by biochar and other removal project developers preparing documentation, for example for Isometric.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Genvision's software serves carbon projects of all types, many of them forestry and land-use projects that are not durable removal. Only its work for biochar and other durable removal developers, such as document checks for projects submitted to Isometric, counts here.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://genvision.com/" target="_blank" rel="noopener">genvision.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/genvision-ai/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "Belgium"
 
 ## About
 
-Genvision is a Belgian company that builds AI software to help carbon project developers prepare and check their project documentation. Its platform drafts project design documents, monitoring reports, verifier templates and RFP responses, checks projects against 20 standards and 788 methodologies, and analyses Earth observation data for land-use and biomass estimates. Users named on its website include Latin American project developer EcoGaia, Continuum Carbon and Astra Carbon, which used it to check a biochar project document before submission to Isometric.
+Genvision is a Belgian company that builds AI software for carbon project developers. Its platform drafts project design documents, monitoring reports, verifier templates and RFP responses, and checks projects against 20 standards and 788 methodologies. It also analyses Earth observation data for deforestation, land-use change and biomass estimates. Users include Latin American project developer EcoGaia, Continuum Carbon and Astra Carbon, which used it to check a biochar project document before submission to Isometric.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/genvision.png" alt="Homepage of Genvision" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

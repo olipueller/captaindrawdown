@@ -128,7 +128,7 @@
     if (pw) params.set('pathway', pw);
     if (me) params.set('method', me);
     if (co) params.set('country', co);
-    if (st) params.set('status', st);
+    if (st) params.set('status', st === 'moderate' ? 'no-recent-evidence' : st);
     if (sz) params.set('size', sz);
     if (region) params.set('region', region);
     const qs = params.toString();
@@ -238,7 +238,8 @@
   methodGroups();
   if (selMethod && init.get('method')) { selMethod.value = init.get('method'); if (!init.get('role')) roleOfMethod(); }
   if (selCountry && init.get('country')) selCountry.value = init.get('country');
-  if (selStatus && init.get('status')) selStatus.value = init.get('status');
+  // ?status=no-recent-evidence is the public name; the stored key "moderate" keeps working in old links
+  if (selStatus && init.get('status')) selStatus.value = init.get('status') === 'no-recent-evidence' ? 'moderate' : init.get('status');
   if (selSize && init.get('size')) selSize.value = init.get('size');
   if (init.get('region')) region = init.get('region');
   touched = Array.from(init.keys()).length > 0;

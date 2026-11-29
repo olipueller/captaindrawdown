@@ -14,7 +14,7 @@ company_country: "Australia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-03-31 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-03-31 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.biocareprojects.com/" target="_blank" rel="noopener">biocareprojects.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biocare-projects/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -64,9 +64,9 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-06:** Biocare: I’m proud to share our new publication, Quantifying Inertinite Carbon in Biochar ... ([source](https://www.linkedin.com/company/biocare-projects/#post-50041fc3192d))
-- **2026-08-30:** Biocare: At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... ([source](https://www.linkedin.com/company/biocare-projects/#post-1f5c7fc08580))
-- **2026-07-25:** Biocare: Advancing Climate Solutions in Argentina Biocare Projects, in partnership with GMF ... ([source](https://www.linkedin.com/company/biocare-projects/#post-214ddba4f507))
+- **2026-07-25:** Advancing Climate Solutions in Argentina Biocare Projects, in partnership with GMF ... ([LinkedIn page](https://www.linkedin.com/company/biocare-projects/))
+- **2026-07-25:** I’m proud to share our new publication, Quantifying Inertinite Carbon in Biochar ... ([LinkedIn page](https://www.linkedin.com/company/biocare-projects/))
+- **2026-07-25:** At Biocare , we are proud to be working on Project Carbonchip: a pioneering initiative in ... ([LinkedIn page](https://www.linkedin.com/company/biocare-projects/))
 
 </div>
 </div>

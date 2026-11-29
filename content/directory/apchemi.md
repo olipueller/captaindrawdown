@@ -5,16 +5,16 @@ type: "directory"
 description: "Designs and supplies pyrolysis plants (plastics, tires, and biomass) including biomass-to-biochar systems targeting CDR carbon credits and industrial decarbonization."
 url: "/directory/apchemi/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "APChemi: biochar equipment and inputs, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.apchemi.com/"
 company_linkedin: "https://www.linkedin.com/company/apchemi/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-19</span> <span class="why">Rests on a public mention on 2026-09-19.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.apchemi.com/" target="_blank" rel="noopener">apchemi.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/apchemi/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ APChemi is a Navi Mumbai-based pyrolysis technology company that designs and del
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Pyrolysis equipment ([source](https://www.apchemi.com/))
 - **2026-04-19:** Now listed as side business ([source](https://www.apchemi.com/))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://www.apchemi.com/biomass-pyrolysis-biochar))
@@ -57,7 +58,7 @@ APChemi is a Navi Mumbai-based pyrolysis technology company that designs and del
 
 ### News that name the company
 
-- **2026-09-19:** APChemi: Driving #CircularInnovation : reinforcing DRIIV’s commitment to bridge innovators ... ([source](https://www.linkedin.com/company/apchemi/#post-ab00236c6110))
+- **2026-09-19:** Driving #CircularInnovation : reinforcing DRIIV’s commitment to bridge innovators ... ([LinkedIn page](https://www.linkedin.com/company/apchemi/))
 
 </div>
 </div>

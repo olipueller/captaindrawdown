@@ -14,7 +14,7 @@ company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-24 (&quot;BREAKING: The Government of Canada has just announced that Arca has been awarded a …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/arcaclimate/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://arcaclimate.com/" target="_blank" rel="noopener">arcaclimate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/arcaclimate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,11 +57,8 @@ Arca Climate Technologies is a UBC spin-off based in Vancouver that works in par
 
 ### News that name the company
 
-- **2026-11-24:** Arca: BREAKING: The Government of Canada has just announced that Arca has been awarded a standing ... ([source](https://www.linkedin.com/company/arcaclimate/#post-3aa944f6ab66))
-- **2026-11-23:** CDRjobs: Another win for Arca and carbon removal! The Government of Canada has awarded Arca a ... ([source](https://www.linkedin.com/company/cdrjobs/#post-77b2f34f4b1f))
-- **2026-09-11:** Arca: 1 tonne of mineralized CO2 ≠ 1 tonne of carbon removal. This distinction is what Isometric ... ([source](https://www.linkedin.com/company/arcaclimate/#post-5650d2d43864))
-- **2026-04-28:** Carbon Direct and Arca announce collaboration on Industrial Mineralization technology / Carbon ... ([source](https://www.carbon-direct.com/press/carbon-direct-and-arca-announce-collaboration-on-industrial-mineralization-technology))
-- **2026-04-28:** Arca And Carbon Direct Team Up On Scaling Industrial Mineralization ([source](https://carbonherald.com/arca-and-carbon-direct-team-up-on-scaling-industrial-mineralization/))
+- **2026-11-24:** BREAKING: The Government of Canada has just announced that Arca has been awarded a standing ... ([LinkedIn page](https://www.linkedin.com/company/arcaclimate/))
+- **2026-09-11:** 1 tonne of mineralized CO2 ≠ 1 tonne of carbon removal. This distinction is what Isometric ... ([LinkedIn page](https://www.linkedin.com/company/arcaclimate/))
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-17</span> <span class="why">Rests on a public mention on 2026-10-17.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-01</span> <span class="why">Rests on a public mention on 2026-09-01 (&quot;IDH, reVive, and BioFlux Publish Report on In-Setting Biochar Applications Across …&quot;).</span> <a href="https://biochartoday.com/news/idh-revive-and-bioflux-publish-report-on-in-setting-biochar-applications-across-agricultural-supply-chains/?utm_source=bluesky&amp;utm_medium=jetpack_social" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.bioflux.earth/" target="_blank" rel="noopener">bioflux.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bioflux-eu/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

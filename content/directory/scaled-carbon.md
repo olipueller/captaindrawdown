@@ -7,7 +7,7 @@ url: "/directory/scaled-carbon/"
 pathway: "Ocean CDR"
 liveliness: "No recent evidence"
 seo_title: "Scaled Carbon: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://scaledcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/scaled-carbon/"
 company_country: "United States"
@@ -20,7 +20,6 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Enhanced Weathering</td></tr>
   <tr><th>Method</th><td>Ocean alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Scaled Carbon is a United States company developing oceanic enhanced weathering, a form of ocean alkalinity enhancement in which rock is ground into sand and added to the ocean to speed up natural weathering and the uptake of CO2. It has developed a tracer-based method for monitoring, reporting and verification that is meant to quantify the removal and track environmental effects without adding much cost or complexity, and it offers a white paper on request. According to its website, the company is fundraising and working toward an in-ocean pilot deployment.
+Scaled Carbon is a United States company developing oceanic enhanced weathering, a form of ocean alkalinity enhancement in which rock is ground into sand and added to the ocean to speed up natural weathering and the uptake of CO2. It has developed a tracer-based method for monitoring, reporting and verification. The method is meant to quantify the removal and track environmental effects without much added cost or complexity, and a white paper on it is available on request. The company is raising funds to develop the approach.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/scaled-carbon.png" alt="Homepage of Scaled Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

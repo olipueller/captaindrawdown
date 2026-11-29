@@ -2,18 +2,20 @@
 title: "Atmosfuture"
 layout: "single"
 type: "directory"
-description: "Atmosfuture develops containerised units that liquefy ambient air to capture CO2 and generate baseload power for data centres and other energy-intensive industries."
+description: "Atmosfuture develops containerised units that liquefy ambient air to separate CO2 and markets them as a power source for data centres."
 url: "/directory/atmosfuture/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Atmosfuture: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.atmosfuture.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/atmosfutureltd/"
 company_country: "United Kingdom"
 aliases: ["/directory/atmosfuture-limited/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only captured CO2 that goes to permanent storage would count as durable removal. CO2 sold as food-grade gas for resale or utilisation, and the power and cooling business, do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-03</span> <span class="why">Rests on a dated post of 2026-03-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.atmosfuture.co.uk/" target="_blank" rel="noopener">atmosfuture.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/atmosfutureltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -24,7 +26,7 @@ aliases: ["/directory/atmosfuture-limited/"]
   <tr><th>Method</th><td>Cryogenic</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cryogenic.</strong> CO2 is frozen out of cold air.</p></details>
 
@@ -33,7 +35,7 @@ aliases: ["/directory/atmosfuture-limited/"]
 
 ## About
 
-Atmosfuture Limited is a London-based company developing REVFRACC, a patented reverse-fractionation system that super-cools and liquefies ambient air without fans to separate CO2 at high purity, while the remaining gases drive a turbine that produces electricity for data centres and other energy-intensive sites. The captured CO2 is offered for resale, utilisation or permanent storage. A pilot run with Enigmasoft Technologies and Cranfield University validated the process, according to the company, which lists pilot and demonstration projects at the Eden Campus of St Andrews University in Scotland, in Poznan in Poland, and at a data centre in the Middle East. The company was selected for Remove's Europe CDR accelerator in February 2025.
+Atmosfuture Limited is a London company developing REVFRACC, a patented containerised system that super-cools and liquefies ambient air, without fans, to separate CO2 at 99.2% purity. The company markets the units to data centres and other energy-intensive sites as a source of off-grid baseload electricity, with the remaining gases driving a turbine on recovered waste heat. That net power claim is the company's own and is physically doubtful, since liquefying air takes more energy than such a turbine returns. The company names a pilot with Enigmasoft Technologies and Cranfield University and lists pilot and demonstration projects at the Eden Campus of St Andrews University in Scotland, in Poznan in Poland, and at a data centre in the Middle East.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/atmosfuture.png" alt="Homepage of Atmosfuture" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -7,14 +7,16 @@ url: "/directory/avnos/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Avnos: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.avnos.com/"
 company_linkedin: "https://www.linkedin.com/company/avnos-inc/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-10</span> <span class="why">Rests on a public mention on 2026-10-10 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Captured CO2 that is injected into geologic storage counts as durable removal. CO2 supplied for e-fuels, SAF, chemicals, food, beverages or greenhouses is released again and does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-10</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-10 (&quot;🌍 Avnos has introduced its Avnos HDACTM Module, its first standardized, factory-built …&quot;) and 2 more dated signs.</span> <a href="https://www.linkedin.com/company/avnos-inc/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.avnos.com/" target="_blank" rel="noopener">avnos.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/avnos-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Avnos is a US company that builds modular, factory-built Hybrid Direct Air Capture (HDAC) units. The units use low-grade waste heat, for example from data centers, to capture CO2 from the air while producing clean water. Its demonstration unit at Project Brighton in Bridgewater, New Jersey, built with the U.S. Office of Naval Research, is operating. Its Project Cedar facility, financed with up to $17 million from Shell and Mitsubishi Corporation, is designed to capture 3,000 tonnes of CO2 a year, with construction due to finish by the end of 2026 according to its website.
+Avnos is a US company that builds modular, factory-built Hybrid Direct Air Capture (HDAC) units. The units use low-grade waste heat, for example from data centers, to capture CO2 from the air while also producing clean water and supporting cooling. Its demonstration unit at Project Brighton in Bridgewater, New Jersey, built with the U.S. Navy's Office of Naval Research, is operating. It is building Project Cedar, a facility designed to capture 3,000 tonnes of CO2 a year, with up to $17 million in financing from Shell and Mitsubishi Corporation.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/avnos.png" alt="Homepage of Avnos" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,13 +59,13 @@ Avnos is a US company that builds modular, factory-built Hybrid Direct Air Captu
 
 ### News that name the company
 
-- **2026-10-10:** Avnos: Avnos has introduced its Avnos HDACTM Module, its first standardized, factory-built ... ([source](https://www.linkedin.com/company/avnos-inc/#post-af673869a703))
+- **2026-10-10:** Avnos has introduced its Avnos HDACTM Module, its first standardized, factory-built ... ([LinkedIn page](https://www.linkedin.com/company/avnos-inc/))
 - **2026-09-17:** Exclusive: Avnos Introduces the Avnos HDACTM Module, Its First Factory-Built Product Line ([source](https://carbonherald.com/exclusive-avnos-introduces-the-avnos-hdac-module-its-first-factory-built-product-line/))
-- **2026-09-05:** Carbon Removal Alliance: Congratulations to our member company Avnos for beginning operations on ... ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-9d84135b7098))
-- **2026-09-04:** Carbon Capture Coalition: Congratulations to Carbon Capture Coalition member Avnos on the ... ([source](https://www.linkedin.com/company/carbon-capture-coalition/#post-d9919cf71346))
-- **2026-09-04:** Avnos: Avnos has launched operations at Project Brighton in New Jersey, its largest Hybrid ... ([source](https://www.linkedin.com/company/avnos-inc/#post-21c0e0bfbc10))
+- **2026-09-05:** Congratulations to our member company Avnos for beginning operations on the (found in the feed of Carbon Removal Alliance) ([LinkedIn page](https://www.linkedin.com/company/carbon-removal-alliance/))
+- **2026-09-04:** Avnos has launched operations at Project Brighton in New Jersey, its largest Hybrid ... ([LinkedIn page](https://www.linkedin.com/company/avnos-inc/))
+- **2026-09-04:** Congratulations to Carbon Capture Coalition member Avnos on the operationa (found in the feed of Carbon Capture Coalition) ([LinkedIn page](https://www.linkedin.com/company/carbon-capture-coalition/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-09-03:</strong> Avnos’ HDAC technology produces water while capturing CO2. It integrates with data centers ... (<a href="https://bsky.app/profile/kevinleecaster.bsky.social/post/3mummqjtqw22j" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> In 2026, Avnos Predicts A Strong Hybrid DAC Demand Driven By AI Data Centers And Industrial ... (<a href="https://carbonherald.com/in-2026-avnos-predicts-a-strong-hybrid-dac-demand-driven-by-ai-data-centers-and-industrial-decarbonization/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> Exclusive: Avnos Launches Hybrid DAC Operations At Project Brighton (<a href="https://carbonherald.com/exclusive-avnos-launches-hybrid-dac-operations-at-project-brighton/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-09-03:</strong> Avnos’ HDAC technology produces water while capturing CO2. It integrates with data centers ... (<a href="https://bsky.app/profile/kevinleecaster.bsky.social/post/3mummqjtqw22j" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> Exclusive: Avnos Launches Hybrid DAC Operations At Project Brighton (<a href="https://carbonherald.com/exclusive-avnos-launches-hybrid-dac-operations-at-project-brighton/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> In 2026, Avnos Predicts A Strong Hybrid DAC Demand Driven By AI Data Centers And Industrial ... (<a href="https://carbonherald.com/in-2026-avnos-predicts-a-strong-hybrid-dac-demand-driven-by-ai-data-centers-and-industrial-decarbonization/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

@@ -2,18 +2,20 @@
 title: "Sirius Regenerative Solutions"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes biomass into biochar and blends it with compost and beneficial microorganisms to sell as regenerative agriculture soil amendments."
+description: "Pyrolyzes oil palm kernel shells into biochar in Meta, Colombia, and blends it with beneficial microbes into custom soil inputs for farmers."
 url: "/directory/sirius-regenerative-solutions/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Sirius Regenerative Solutions: biochar company, Colombia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.siriusregenerative.co/"
 company_country: "Colombia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-08-28 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar it produces and applies to soil counts as durable carbon removal. Its microbial bioinputs and advisory work do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-08-28 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.siriusregenerative.co/" target="_blank" rel="noopener">siriusregenerative.co <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -21,7 +23,7 @@ company_country: "Colombia"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Colombia</td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth <small>(Puro.earth crediting period runs until 2029-08-28)</small></td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
@@ -31,7 +33,7 @@ company_country: "Colombia"
 
 ## About
 
-Sirius Regenerative is a Colombian biochar producer based in Meta that operates a pyrolysis "BioFábrica" converting biomass into biochar, wood vinegar, and syngas. They sell biochar-based bioinputs (biochar blended with compost and beneficial microorganisms like Trichoderma) to farmers for soil regeneration and long-term carbon sequestration. The company sponsored the ECI Biochar IV Conference in Santa Marta in 2025.
+Sirius Regenerative makes biochar by controlled pyrolysis of oil palm kernel shells, a residue of the palm industry, at its biofactory in Barranca de Upía, Meta, Colombia. It has designed and operated its own pyrolysis plants since 2018: a founding plant, Eureka, and Rafaela, a reactor of its own design. Since 2020 it has also produced beneficial bacteria and fungi by fermentation. It combines these with biochar in custom formulations for farmers and records its operations with its own AI tools, Piroliapp and Alma.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sirius-regenerative-solutions.png" alt="Homepage of Sirius Regenerative Solutions" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

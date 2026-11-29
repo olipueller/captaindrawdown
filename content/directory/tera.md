@@ -14,7 +14,7 @@ company_country: "Kenya"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-22</span> <span class="why">Rests on a public mention on 2026-08-22.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-08</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-08 (&quot;High-integrity biochar carbon removal is selling out fast. 🌱 That’s why we’re proud to …&quot;).</span> <a href="https://www.linkedin.com/company/teracarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.teracarbon.earth/" target="_blank" rel="noopener">teracarbon.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/teracarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,10 +60,8 @@ Tera (Tera Carbon) is a Kenyan climate-tech startup that converts sugarcane baga
 
 ### News that name the company
 
-- **2026-08-22:** Tera Carbon Pte Ltd: High-integrity biochar carbon removal is selling out fast. That’s why ... ([source](https://www.linkedin.com/company/teracarbon/#post-12d45456cceb))
-- **2026-08-08:** Tera: High-integrity biochar carbon removal is selling out fast. That’s why we’re proud to share ... ([source](https://www.linkedin.com/company/teracarbon/#post-660d3236cf2a))
-- **2026-07-31:** Tera Carbon Pte Ltd: An exciting update as we focus on transparency and quality as an impact ... ([source](https://www.linkedin.com/company/teracarbon/#post-9db35c156663))
-- **2026-07-24:** Tera: An exciting update as we focus on transparency and quality as an impact focused business ... ([source](https://www.linkedin.com/company/teracarbon/#post-541ff6bde1b3))
+- **2026-08-08:** High-integrity biochar carbon removal is selling out fast. That’s why we’re proud to share ... ([LinkedIn page](https://www.linkedin.com/company/teracarbon/))
+- **2026-07-24:** An exciting update as we focus on transparency and quality as an impact focused business ... ([LinkedIn page](https://www.linkedin.com/company/teracarbon/))
 
 </div>
 </div>

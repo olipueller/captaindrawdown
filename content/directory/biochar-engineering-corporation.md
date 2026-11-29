@@ -2,19 +2,17 @@
 title: "Biochar Engineering Corporation"
 layout: "single"
 type: "directory"
-description: "Former Colorado company that designed and built mobile pyrolysis units turning biomass into biochar for soil use and carbon storage."
+description: "Colorado company founded in 2009 that designed and built mobile pyrolysis units turning biomass into biochar for soil use and carbon storage."
 url: "/directory/biochar-engineering-corporation/"
 closed: "true"
-seo_title: "Biochar Engineering Corporation: biochar equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://www.forsale.dynadot.com/biocharengineering.com"
+seo_title: "Biochar Engineering Corporation (closed): former biochar equipment and inputs, United States | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to the directory record, the company's domain is now offered for sale and no public activity has been found since about 2009–2010; the founder lists the company as a past role. (<a href="https://www.forsale.dynadot.com/biocharengineering.com" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The domain is for sale and nothing public has appeared since about 2010; the founder lists the company as a past role. (<a href="https://www.forsale.dynadot.com/biocharengineering.com" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.forsale.dynadot.com/biocharengineering.com" target="_blank" rel="noopener">forsale.dynadot.com/biocharengineering.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -27,7 +25,7 @@ company_country: "United States"
 
 ## About
 
-Biochar Engineering Corporation was a biochar equipment company founded in 2009 in Golden, Colorado, by Jim Fournier. It designed and built mobile pyrolysis units that turned biomass into biochar for soil use and carbon storage, and it listed biochar in the USDA BioPreferred catalog. It was named a finalist in the Virgin Earth Challenge. The company is no longer active.
+Biochar Engineering Corporation was founded in 2009 in Golden, Colorado, by Jim Fournier. It designed and built mobile pyrolysis units that turned biomass into biochar for soil use and carbon storage, and it listed biochar in the USDA BioPreferred catalog. It was named a finalist in the Virgin Earth Challenge.
 
 
 

@@ -2,18 +2,20 @@
 title: "Viktor Goes Green"
 layout: "single"
 type: "directory"
-description: "Designs and sells biomass gasification/pyrolysis equipment that produces biochar alongside syngas/green gas, with deployments in Belgium and Benin."
+description: "Belgian green-energy firm that builds biomass gasification plants and biochar equipment and runs the Ghent boiler maker Blockdias."
 url: "/directory/viktor-goes-green/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Viktor Goes Green: biochar equipment and inputs, Belgium | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.viktorgoesgreen.be/"
 company_linkedin: "https://www.linkedin.com/company/viktor-goes-green.be/"
 company_country: "Belgium"
 aliases: ["/directory/viktor-gbv/"]
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar equipment and kilns, whose char can store carbon durably, enable removal. Gasification of wood into green gas, boiler building and other energy services are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.viktorgoesgreen.be/" target="_blank" rel="noopener">viktorgoesgreen.be <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/viktor-goes-green.be/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -33,7 +35,7 @@ aliases: ["/directory/viktor-gbv/"]
 
 ## About
 
-Viktor Goes Green is a Belgian green-energy company founded in 2011/2015 by Marc Moons, based in the Antwerp area, that provides consulting and installations for horticulture and industry including E-boilers, biomass gasification, and biochar production equipment. Their CDR-relevant work includes biochar production and deployments of small-scale biochar/charcoal kilns in Benin plus a first industrial installation sold, while the business also covers non-CDR green-energy services such as E-boiler installations for greenhouses and biomethanol R&D.
+Viktor Goes Green is a green-energy company in Reet near Antwerp, Belgium, that builds biomass installations and biochar production equipment. It runs a reactor that gasifies wood residues into green gas in Belgium and the Netherlands, and it has deployed small biochar kilns in Benin. The company also manages Blockdias, a boiler-building firm in Ghent that it took over to bring green energy into the boiler industry.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/viktor-goes-green.png" alt="Homepage of Viktor Goes Green" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -5,17 +5,14 @@ type: "directory"
 description: "Thalo Labs makes sensor and AI tools for HVAC contractors and earlier developed indoor direct air capture units."
 url: "/directory/thalo-labs/"
 closed: "true"
-seo_title: "Thalo Labs: direct air capture as a side business, United States | Captain Drawdown"
+seo_title: "Thalo Labs (closed): former direct air capture as a side business, United States | Captain Drawdown"
 lastmod: "2026-11-28"
-company_url: "https://thalolabs.com/"
-company_linkedin: "https://www.linkedin.com/company/thalo-labs/"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> As of 2026, the Thalo Labs website describes the company as an NYC-based technology company building sensor and AI tools for HVAC companies, and presents no carbon removal product. (<a href="https://thalolabs.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://thalolabs.com/" target="_blank" rel="noopener">thalolabs.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/thalo-labs/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

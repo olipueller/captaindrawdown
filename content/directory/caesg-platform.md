@@ -2,12 +2,12 @@
 title: "CAESG Platform"
 layout: "single"
 type: "directory"
-description: "Plans to turn cotton-stalk agricultural residue into biochar through continuous pyrolysis, apply it to degraded land and sell it as verified carbon removal."
+description: "Develops a biochar project in Kazakhstan's Turkestan Region that would turn cotton-stalk residue into biochar and sell it as carbon removal."
 url: "/directory/caesg-platform/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "CAESG Platform: biochar company, Kazakhstan | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://caesg.com"
 company_country: "Kazakhstan"
 ---
@@ -30,7 +30,7 @@ company_country: "Kazakhstan"
 
 ## About
 
-CAESG (Central Asia ESG Platform) is an early-stage biochar carbon removal developer that targets cotton-stalk residue in Kazakhstan's Turkestan Region. It recently registered an operating company in Turkestan and presented the project to the regional investment council for the Turan special economic zone. Its plant has not been built yet and it has produced no removals so far.
+CAESG (Central Asia ESG Platform) develops a biochar carbon removal project in Kazakhstan's Turkestan Region that is to turn cotton-stalk residue into biochar by continuous pyrolysis. It has registered an operating company in Turkestan and has presented the project to the regional investment council for the Turan special economic zone. It has not built a plant and has produced no removals.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/caesg-platform.png" alt="Homepage of CAESG Platform" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

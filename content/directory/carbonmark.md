@@ -2,17 +2,19 @@
 title: "Carbonmark"
 layout: "single"
 type: "directory"
-description: "Blockchain-based open marketplace and API for issuing, buying, selling, and retiring carbon credits, including a Carbonmark Direct on-chain issuance pathway for novel CDR methodologies (DAC, BECCS, ERW, OAE)."
+description: "Runs a blockchain-based marketplace and API for buying, selling and retiring carbon credits, including some carbon removal credits."
 url: "/directory/carbonmark/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbonmark: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonmark.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonmarkcom/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only its trade in removal credits, such as ocean alkalinity enhancement and biochar, counts as enabling durable carbon removal. Most of its listings are renewable energy, forestry, agriculture and other avoidance or nature-based credits, which do not count as removal here.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a post dated 2026-11-24 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonmark.com/" target="_blank" rel="noopener">carbonmark.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonmarkcom/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Carbonmark is a global carbon credits marketplace that connects project developers and buyers via an open, blockchain-based platform with zero-commission trading, APIs, and instant on-chain retirement. It lists credits from a wide range of methodologies (nature-based, renewable energy, and CDR pathways like DAC, BECCS, biochar, and ocean alkalinity) and also operates Carbonmark Direct to help emerging CDR project developers issue credits on-chain. It is an ecosystem/infrastructure player (marketplace), not a physical carbon remover.
+Carbonmark runs an online marketplace where companies and individuals buy, hold, resell and retire carbon credits from supported registries. Retirements are recorded on a public blockchain, and payment works by card, bank transfer or the USDC stablecoin. Most listings are renewable energy and forestry credits, and the removal credits on offer include ocean alkalinity enhancement by Limenet in Italy and biochar credits issued under Puro.earth. Carbonmark also issues credits in its own CMARK registry, offers a REST API and an endpoint through which AI agents can retire credits, and is connected to EcoRegistry.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonmark.png" alt="Homepage of Carbonmark" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,9 +62,9 @@ Carbonmark is a global carbon credits marketplace that connects project develope
 
 ### News that name the company
 
-- **2026-10-19:** Carbonmark: Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono ... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-82e025ba879d))
-- **2026-08-22:** Carbonmark: Software tools, and their friendly AI agent counterparts, can now retire carbon ... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-d6b1b7c1c6e8))
-- **2026-07-24:** Carbonmark: AI agents just learned how to pay. One of the first real things they can buy? Verified ... ([source](https://www.linkedin.com/company/carbonmarkcom/#post-9ebd71bdced4))
+- **2026-10-19:** Carbonmark and EcoRegistry are now connected. Credits certified under the Cercarbono sta ([LinkedIn page](https://www.linkedin.com/company/carbonmarkcom/))
+- **2026-08-22:** Software tools, and their friendly AI agent counterparts, can now retire carbon credits ([LinkedIn page](https://www.linkedin.com/company/carbonmarkcom/))
+- **2026-07-24:** AI agents just learned how to pay. One of the first real things they can buy? Verified c ([LinkedIn page](https://www.linkedin.com/company/carbonmarkcom/))
 - **2026-05-14:** Carbonmark's API for Key Processes Automation ([source](https://www.carbonmark.com/api-and-integrations))
 
 </div>

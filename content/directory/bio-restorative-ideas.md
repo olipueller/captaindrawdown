@@ -7,7 +7,7 @@ url: "/directory/bio-restorative-ideas/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Bio-Restorative Ideas: biochar company, Puerto Rico | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bri.earth/"
 company_linkedin: "https://www.linkedin.com/company/bio-restorative-ideas-llc/"
 company_country: "Puerto Rico"
@@ -32,7 +32,7 @@ company_country: "Puerto Rico"
 
 ## About
 
-Bio-Restorative Ideas (BRi) is a Puerto Rico company that turns bamboo residues into biochar, which is applied to soil to store the carbon. It runs ARTi pyrolysis equipment, installed in 2023, at the Antigua Central Eureka site in Hormigueros. The project is developed with the carbon project developer GECA Environnement. According to its website, BRi measures how much carbon each batch stores and offers credits both to the biomass producers and to the end customers who apply the biochar.
+Bio-Restorative Ideas (BRi) is a Puerto Rico company that turns bamboo residues into biochar, which is applied to soil to store the carbon. It runs ARTi pyrolysis equipment, installed in 2023, at the Antigua Central Eureka site in Hormigueros. The project is developed with the carbon project developer GECA Environnement. BRi quantifies how much carbon is stored and offers credits both to the biomass producers and to the end customers who apply the biochar.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/bio-restorative-ideas.png" alt="Homepage of Bio-Restorative Ideas" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

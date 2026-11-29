@@ -2,19 +2,21 @@
 title: "ecoX"
 layout: "single"
 type: "directory"
-description: "Texas-based developer of biochar projects for carbon removal credits, paired with community development and African Savanna rewilding."
+description: "Texas-based developer of biochar projects for carbon removal credits, combined with community development and African Savanna rewilding."
 url: "/directory/ecox/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "ecoX: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://eco-x.com/"
 company_linkedin: "https://www.linkedin.com/company/eco-x-llc/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-10</span> <span class="why">Rests on a public mention on 2026-08-10.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar production counts as durable carbon removal here. The savanna rewilding and community programmes do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://eco-x.com/" target="_blank" rel="noopener">eco-x.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/eco-x-llc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-ecoX, LLC is a biochar project developer based in Fort Worth, Texas, that aims to generate carbon dioxide removal credits from biochar production. Its website says every project is meant to include a "Poverty Eradication Franchise" for local communities, covering clean water, food, electricity, healthcare, education and jobs, along with rewilding of the African Savanna and eco-literacy teaching. In August 2026 the company unveiled its biochar production facility at USBI in Minneapolis, according to news reports.
+ecoX, LLC is a biochar project developer based in Fort Worth, Texas, that aims to generate carbon dioxide removal credits from biochar production. Each ecoX development is planned to include a "Poverty Eradication Franchise" offering local communities clean water, food, electricity, healthcare, education and jobs. Its projects also pair rewilding of the African Savanna with eco-literacy teaching for surrounding communities. No operating plant, registry listing or issued credits are named.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ecox.png" alt="Homepage of ecoX" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -47,6 +49,7 @@ ecoX, LLC is a biochar project developer based in Fort Worth, Texas, that aims t
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production ([source](https://eco-x.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://eco-x.com/))
@@ -57,7 +60,7 @@ ecoX, LLC is a biochar project developer based in Fort Worth, Texas, that aims t
 
 ### News that name the company
 
-- **2026-08-10:** ecoX: This week eco-x.com unveils its Biochar Production Facility in Minneapolis at USBI and then ... ([source](https://www.linkedin.com/company/eco-x-llc/#post-1d74a3c111f2))
+- **2026-08-10:** This week eco-x.com unveils its Biochar Production Facility in Minneapolis at USBI and then ... ([LinkedIn page](https://www.linkedin.com/company/eco-x-llc/))
 
 </div>
 </div>

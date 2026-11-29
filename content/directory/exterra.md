@@ -5,16 +5,16 @@ type: "directory"
 description: "Uses a proprietary hydrometallurgical LOW™ process to extract reactive metal oxides from asbestos mine tailings, and a ROC™ process that reacts those oxides with CO2 to form stable magnesium/calcium carbonates in a single step without separate carbon capture."
 url: "/directory/exterra/"
 pathway: "Mineralization"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Exterra: mineralization as a side business, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://exterratechnologies.com/"
 company_linkedin: "https://www.linkedin.com/company/exterratechnologies/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-05</span> <span class="why">Rests on a public mention on 2026-09-05.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://exterratechnologies.com/" target="_blank" rel="noopener">exterratechnologies.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/exterratechnologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Exterra Technologies (formerly Exterra Carbon Solutions, rebranded February 2026
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://exterratechnologies.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://exterratechnologies.com/news/exterra-carbon-solutions-becomes-exterra-technologies))
@@ -60,10 +61,8 @@ Exterra Technologies (formerly Exterra Carbon Solutions, rebranded February 2026
 
 ### News that name the company
 
-- **2026-09-05:** Exterra Carbon Solutions: Proud to formalize our strategic collaboration with SGS to accelerate ... ([source](https://www.linkedin.com/company/esgnr/#post-6562348b19b4))
-- **2026-08-29:** Exterra: We're in. Exterra got picked for the inaugural MaRS Discovery District First-of-a-Kind ... ([source](https://www.linkedin.com/company/exterratechnologies/#post-5386da66a545))
-- **2026-08-07:** Exterra: Proud to formalize our strategic collaboration with SGS to accelerate the validation and ... ([source](https://www.linkedin.com/company/esgnr/#post-3ecdc57c178d))
-- **2026-07-24:** Exterra Carbon Solutions: We're in. Exterra got picked for the inaugural MaRS Discovery District ... ([source](https://www.linkedin.com/company/esgnr/#post-66e583bb13ac))
+- **2026-07-31:** Proud to formalize our strategic collaboration with SGS to accelerate the (found in the feed of Exterra Carbon Solutions) ([LinkedIn page](https://www.linkedin.com/company/esgnr/))
+- **2026-07-24:** We're in. Exterra got picked for the inaugural MaRS Discovery District Fir (found in the feed of Exterra Carbon Solutions) ([LinkedIn page](https://www.linkedin.com/company/esgnr/))
 
 </div>
 </div>

@@ -2,12 +2,12 @@
 title: "Thanks-A-Ton"
 layout: "single"
 type: "directory"
-description: "Consumer-facing greeting-card gifting platform that resells bundled CDR credits across multiple pathways, with supply sourced from external removal providers."
+description: "Thanks a Ton sells greeting cards bundled with carbon dioxide removal and runs a blog that explains carbon removal to consumers."
 url: "/directory/thanks-a-ton/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Thanks-A-Ton: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://thanksaton.earth/"
 company_linkedin: "https://www.linkedin.com/company/thanks-a-ton/"
 company_country: "United States"
@@ -20,7 +20,6 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
-  <tr><th>Secondary pathways</th><td>DAC, Biochar, Mineralization, Ocean CDR</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Thanks a Ton is a B2C/B2B platform that pairs custom digital greeting cards with bundled carbon dioxide removal credits sourced from vetted third-party CDR suppliers (Climeworks, Charm Industrial, CarbonCure, Living Carbon, Nori, SeaGen, and others). The company does not itself remove CO2; it is a retail reseller/marketplace channel aimed at making CDR accessible to consumers and small businesses through gifting.
+Thanks a Ton sells carbon removal greeting cards, which pair a card for a personal occasion with carbon dioxide removal. Three AirMiners founded it to crowdsource the removal of carbon dioxide one ton at a time and to make the topic approachable for consumers. It also publishes a subscription blog and explainers on carbon removal methods and decarbonization.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/thanks-a-ton.png" alt="Homepage of Thanks-A-Ton" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

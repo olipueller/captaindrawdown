@@ -14,7 +14,7 @@ company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a public mention on 2026-11-13 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-13 (&quot;Construction has started! 🚧🌱💧 We’re building a 500 m2 pilot plant at the …&quot;).</span> <a href="https://www.linkedin.com/company/arrhenius-ag/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://arrhenius.com/" target="_blank" rel="noopener">arrhenius.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/arrhenius-ag/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,10 +57,10 @@ Arrhenius AG is a Swiss HSLU (Lucerne University of Applied Sciences and Arts) s
 
 ### News that name the company
 
-- **2026-11-13:** Arrhenius: Construction has started! We’re building a 500 m2 pilot plant at the ... ([source](https://www.linkedin.com/company/arrhenius-ag/#post-205ff7abc9a6))
-- **2026-09-06:** Arrhenius: We are pleased to announce the successful closing of our seed funding round. This ... ([source](https://www.linkedin.com/company/arrhenius-ag/#post-39082e928d5e))
-- **2026-07-13:** Arrhenius AG successfully closed a seed funding round which will help the company scale its carbon ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mqjrfpqfuk2k))
+- **2026-11-13:** Construction has started! We’re building a 500 m2 pilot plant at the ... ([LinkedIn page](https://www.linkedin.com/company/arrhenius-ag/))
+- **2026-09-06:** We are pleased to announce the successful closing of our seed funding round. This investm ([LinkedIn page](https://www.linkedin.com/company/arrhenius-ag/))
 - **2026-07-13:** Arrhenius AG To Scale Microalage-Centered BiCRS With New Seed Funding ([source](https://carbonherald.com/arrhenius-ag-to-scale-microalage-centered-bicrs-with-new-seed-funding/))
+- **2026-07-13:** Arrhenius AG successfully closed a seed funding round which will help the company scale its carbon ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mqjrfpqfuk2k))
 
 </div>
 </div>

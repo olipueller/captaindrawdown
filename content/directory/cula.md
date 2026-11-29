@@ -2,12 +2,12 @@
 title: "Cula"
 layout: "single"
 type: "directory"
-description: "Digital MRV software platform that ingests machine, sensor and IoT data from CDR plants (primarily biochar pyrolysis) and streams it via API into registries like Puro.earth and CSI for automated credit issuance."
+description: "Builds MRV software that captures live machine and sensor data from carbon removal sites and prepares it for verification and credit issuance."
 url: "/directory/cula/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Cula: carbon removal services across pathways, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.cula.tech/"
 company_linkedin: "https://www.linkedin.com/company/cula-technologies/"
 company_country: "Germany"
@@ -34,7 +34,7 @@ company_country: "Germany"
 
 ## About
 
-Cula Technologies is a digital MRV (Monitoring, Reporting and Verification) software provider for carbon removal projects, founded in 2023 by Hasso-Plattner-Institut and HHL Leipzig alumni. The platform integrates machine, IoT, and sensor data from CDR producers—primarily biochar, with BECCS and DAC support—and automates credit issuance into registries such as Puro.earth and Carbon Standards International. Cula itself does not remove CO2 but provides the digital infrastructure that enables verification of removals.
+Cula is a German software company that builds MRV software for carbon removal operations. Its platform connects to sensors, meters and machines on site and records production, material flows, quality parameters and deliveries for verification and credit issuance. It works mainly with biochar producers, such as Inkoh in Maienfeld, Switzerland, and Bioenergie Ralph Grauel in Mayen. It is a partner of Puro.earth and has partnered with Supercritical since 2024.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/cula.png" alt="Homepage of Cula" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -59,13 +59,13 @@ Cula Technologies is a digital MRV (Monitoring, Reporting and Verification) soft
 
 ### News that name the company
 
-- **2026-11-18:** Cula: 7,142 credits issued for Graphyte Isometric has certified 7,142 carbon removal certificates ... ([source](https://www.linkedin.com/company/cula-technologies/#post-874a534d341b))
-- **2026-10-11:** Cula: Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart ... ([source](https://www.linkedin.com/company/cula-technologies/#post-01ddd67b2dca))
+- **2026-11-18:** 7,142 credits issued for Graphyte Isometric has certified 7,142 carbon removal certificates ... ([LinkedIn page](https://www.linkedin.com/company/cula-technologies/))
+- **2026-10-11:** Fifth site, different equipment manufacturers, same software stack Inkoh opened Landquart ... ([LinkedIn page](https://www.linkedin.com/company/cula-technologies/))
 - **2026-10-06:** Inkoh Opens New Biochar HQ In Switzerland, Supported By Cula & Next Generation Elements ... ([source](https://carbonherald.com/inkoh-opens-new-biochar-hq-in-switzerland-supported-by-cula-next-generation-elements-tech/))
-- **2026-08-22:** Cula: Last week we cut the ribbon on the first CF-1000. A big thank you to CO2-Sync and ... ([source](https://www.linkedin.com/company/cula-technologies/#post-48d8b8954751))
-- **2026-08-06:** Syncraft: Welcoming Bioenergie Ralph Grauel to the Cula platform! A founder-led operation in ... ([source](https://www.linkedin.com/company/syncraft/#post-db194c10dd15))
+- **2026-08-22:** Last week we cut the ribbon on the first CF-1000. A big thank you to CO2-Sync and ... ([LinkedIn page](https://www.linkedin.com/company/cula-technologies/))
+- **2026-08-06:** Welcoming Bioenergie Ralph Grauel to the Cula platform! A founder-led operation in Mayen, (found in the feed of Syncraft) ([LinkedIn page](https://www.linkedin.com/company/syncraft/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-07-31:</strong> Cula: First credits issued! Isometric has certified 2,821 carbon removal certificates for Biochar ... (<a href="https://www.linkedin.com/company/cula-technologies/#post-3fc5e9092baa" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> We're happy to announce that Cula Technologies is a Carbon Removal Leader partner at the ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7457750344320684033/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-05:</strong> Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... (<a href="https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-07-31:</strong> First credits issued! Isometric has certified 2,821 carbon removal certificates for Biochar ... (<a href="https://www.linkedin.com/company/cula-technologies/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-05-12:</strong> We're happy to announce that Cula Technologies is a Carbon Removal Leader partner at the ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7457750344320684033/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-05:</strong> Inkoh, Puro.earth, Cula, and First Climate Demonstrate Scalable Carbon Removal at Climate Week ... (<a href="https://biochartoday.com/news/inkoh-puro-earth-cula-and-first-climate-demonstrate-scalable-carbon-removal-at-climate-week-zurich/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

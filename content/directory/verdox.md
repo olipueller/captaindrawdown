@@ -5,9 +5,9 @@ type: "directory"
 description: "Verdox develops an all-electric electrochemical (electro-swing adsorption) CO2 capture system that binds and releases CO2 with small voltage swings instead of heat or pressure, applicable to both dilute point sources and direct air capture."
 url: "/directory/verdox/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Verdox: direct air capture equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://verdox.com/"
 company_linkedin: "https://www.linkedin.com/company/verdox/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Verdox's capture technology counts as carbon removal where it is used for direct air capture with durable storage, as in its XPRIZE Carbon Removal entry with Carbfix; its main business, capturing CO2 from industrial point sources such as aluminium smelters, does not count as removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-29</span> <span class="why">Rests on a public mention on 2026-09-29 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://verdox.com/" target="_blank" rel="noopener">verdox.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/verdox/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -49,6 +49,7 @@ Founded in 2019 out of MIT, Verdox delivers electrochemical carbon capture techn
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Capture units ([source](https://verdox.com/technology))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://verdox.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -58,7 +59,7 @@ Founded in 2019 out of MIT, Verdox delivers electrochemical carbon capture techn
 
 ### News that name the company
 
-- **2026-08-28:** Verdox: Verdox Commissions Its First Electrochemical Carbon Capture Pilot We are excited to ... ([source](https://www.linkedin.com/company/verdox/#post-b7c1c00ba053))
+- **2026-07-23:** Verdox Commissions Its First Electrochemical Carbon Capture Pilot We are excited to ... ([LinkedIn page](https://www.linkedin.com/company/verdox/))
 
 </div>
 </div>

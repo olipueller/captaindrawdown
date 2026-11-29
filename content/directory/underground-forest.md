@@ -14,7 +14,7 @@ company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-11-23 (&quot;The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was …&quot;).</span> <a href="https://www.linkedin.com/company/scature/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.undergroundforest.nl" target="_blank" rel="noopener">undergroundforest.nl <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/underground-forest-b-v/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,13 +57,13 @@ Underground Forest BV is a Rotterdam-based CDR company founded in 2023 by Kees d
 
 ### News that name the company
 
-- **2026-11-23:** Scature: The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was ... ([source](https://www.linkedin.com/company/scature/#post-d708045def65))
+- **2026-11-23:** The Royal Palace in Amsterdam stands on 13,000+ wooden piles. Underground Forest was ... (found in the feed of Scature) ([LinkedIn page](https://www.linkedin.com/company/scature/))
 - **2026-11-10:** Underground Forest has issued 3,249 carbon removal credits under Rainbow’s biobased construction ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525844725141020673/))
-- **2026-11-04:** Underground Forest: What if one of the most valuable climate assets in a city is the part nobody ... ([source](https://www.linkedin.com/company/underground-forest-b-v/#post-78d031c9a57d))
-- **2026-10-03:** Underground Forest: Underground Forest is working on a Rainbow certification, under the Biobased ... ([source](https://www.linkedin.com/company/underground-forest-b-v/#post-1b9e564ef7c6))
-- **2026-09-01:** Underground Forest: SOLD OUT: All carbon credits from our Bergambacht Hospice building project ... ([source](https://www.linkedin.com/company/underground-forest-b-v/#post-714cfbb89599))
+- **2026-11-04:** What if one of the most valuable climate assets in a city is the part nobody eve ([LinkedIn page](https://www.linkedin.com/company/underground-forest-b-v/))
+- **2026-10-03:** Underground Forest is working on a Rainbow certification, under the Biobased Con ([LinkedIn page](https://www.linkedin.com/company/underground-forest-b-v/))
+- **2026-09-01:** SOLD OUT: All carbon credits from our Bergambacht Hospice building project We ([LinkedIn page](https://www.linkedin.com/company/underground-forest-b-v/))
 
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-03:</strong> Underground Forest: 20 tonnes of CO2 permanently stored in buildings. Earlier this month, we ... (<a href="https://www.linkedin.com/company/underground-forest-b-v/#post-917801f7aa43" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-03:</strong> 20 tonnes of CO2 permanently stored in buildings. Earlier this month, we reached (<a href="https://www.linkedin.com/company/underground-forest-b-v/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

@@ -2,21 +2,21 @@
 title: "Compensate"
 layout: "single"
 type: "directory"
-description: "Compensate is a Finnish carbon credit retailer that vets third-party carbon projects and sells them as its own Compensate Credit."
+description: "Compensate is a Finnish carbon credit retailer that screens third-party projects and sells their credits as its own Compensate Credit."
 url: "/directory/compensate/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Compensate: carbon removal services across pathways, Finland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.compensate.com/"
 company_linkedin: "https://www.linkedin.com/company/compensate-foundation/"
 company_country: "Finland"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Compensate brokers credits and does not remove carbon itself. Its portfolio is mostly nature-based projects, and only its engineered share, such as biochar, is likely to count as durable removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar and other engineered removal credits in Compensate's portfolio count as durable carbon removal. The nature-based credits that make up most of its sales do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-14</span> <span class="why">Rests on a public mention on 2026-10-14.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.compensate.com/" target="_blank" rel="noopener">compensate.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/compensate-foundation/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +35,7 @@ company_country: "Finland"
 
 ## About
 
-Compensate is a Helsinki-based company that sells carbon credits from third-party projects to businesses and individuals as its own "Compensate Credit". It does not develop or operate projects itself. It screens projects against its own criteria, which build on the Gold Standard and Verra standards, and adds over-compensation to each purchase. It also offers emission calculation, reporting and communication services.
+Compensate is a Helsinki-based company that sells carbon credits from third-party projects to businesses and individuals under its own name, the Compensate Credit. It screens projects against its own criteria, which build on the Gold Standard and Verra standards, and adds over-compensation to each purchase. Its portfolio is mostly nature-based and also includes engineered removal such as biochar. The company also offers emission calculation, reporting and communication services.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/compensate.png" alt="Homepage of Compensate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -45,11 +45,9 @@ Compensate is a Helsinki-based company that sells carbon credits from third-part
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.compensate.com/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Marketplace and broker ([source](https://www.compensate.com/))
@@ -57,17 +55,5 @@ Compensate is a Helsinki-based company that sells carbon credits from third-part
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.compensate.com/about-us/))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-10-14:** Can Seaweed Farming Compensate for Kelp Forest Losses? ([source](https://biochartoday.com/news/university-of-western-australia-and-bedford-institute-of-oceanography-researchers-evaluate-seaweed-carbon-removal-limits-against-climate-driven-kelp-loss/))
-- **2026-09-29:** Novocarbo: European cities are counting on carbon removal #CDR to compensate for a fifth of their ... ([source](https://www.linkedin.com/company/novocarbo/#post-801575a0833b))
-- **2026-08-14:** European cities plan to compensate for a fifth of their emissions through carbon removal, few have ... ([source](https://www.pik-potsdam.de/en/news/latest-news/european-cities-plan-to-compensate-for-a-fifth-of-their-emissions-through-carbon-removal-few-have-thought-through-how))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -15,7 +15,7 @@ aliases: ["/directory/aspiradaccorporate-carbon/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a public mention on 2026-11-09.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-09</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-09 (&quot;Isometric has certified the Savanna Fire Management (SFM) Protocol, following a 30-day …&quot;).</span> <a href="https://www.linkedin.com/company/aspiradac/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.aspiradac.com/" target="_blank" rel="noopener">aspiradac.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aspiradac/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,9 +60,9 @@ AspiraDAC is an Australian company, part of Corporate Carbon Group, that is deve
 
 ### News that name the company
 
-- **2026-11-09:** AspiraDAC/Corporate Carbon: Isometric has certified the Savanna Fire Management (SFM) Protocol ... ([source](https://www.linkedin.com/company/aspiradac/#post-230b014e2142))
-- **2026-10-08:** AspiraDAC/Corporate Carbon: Savanna fire management is going global. In less than a year, four ... ([source](https://www.linkedin.com/company/aspiradac/#post-ca7ec40215d1))
-- **2026-08-24:** AspiraDAC/Corporate Carbon: An Australian-pioneered approach to savanna fire management is gaining ... ([source](https://www.linkedin.com/company/aspiradac/#post-2dddd0fa7b65))
+- **2026-11-09:** Isometric has certified the Savanna Fire Management (SFM) Protocol ... ([LinkedIn page](https://www.linkedin.com/company/aspiradac/))
+- **2026-10-08:** Savanna fire management is going global. In less than a year, four major ([LinkedIn page](https://www.linkedin.com/company/aspiradac/))
+- **2026-08-24:** An Australian-pioneered approach to savanna fire management is gaining g ([LinkedIn page](https://www.linkedin.com/company/aspiradac/))
 
 </div>
 </div>

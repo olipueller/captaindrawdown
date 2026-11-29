@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-25</span> <span class="why">Rests on a public mention on 2026-10-25 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-25</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-25 (&quot;Developing ocean carbon removal approaches alongside emissions reduction pathways is …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/gigabluecarbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.gigablue.co/" target="_blank" rel="noopener">gigablue.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gigabluecarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,9 +56,9 @@ Founded in 2022, Gigablue develops and deploys a marine carbon removal pathway b
 
 ### News that name the company
 
-- **2026-10-25:** Gigablue: Developing ocean carbon removal approaches alongside emissions reduction pathways is ... ([source](https://www.linkedin.com/company/gigabluecarbon/#post-a3df3e5e9b65))
-- **2026-09-19:** Gigablue: New Zealand's Southern Ocean is one of the most promising places on Earth for marine ... ([source](https://www.linkedin.com/company/gigabluecarbon/#post-fa4932be010d))
-- **2026-07-25:** Alcove Labs: Innovation and scientific rigor don’t have to compete, Gigablue ’s Microalgae Carbon ... ([source](https://www.linkedin.com/company/alcove-io/#post-ea9d152e8ca8))
+- **2026-10-25:** Developing ocean carbon removal approaches alongside emissions reduction pathways is ... ([LinkedIn page](https://www.linkedin.com/company/gigabluecarbon/))
+- **2026-08-15:** New Zealand's Southern Ocean is one of the most promising places on Earth for marine ... ([LinkedIn page](https://www.linkedin.com/company/gigabluecarbon/))
+- **2026-07-25:** Innovation and scientific rigor don’t have to compete, Gigablue ’s Microalgae Carbon F (found in the feed of Alcove Labs) ([LinkedIn page](https://www.linkedin.com/company/alcove-io/))
 
 </div>
 </div>

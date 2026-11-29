@@ -2,17 +2,19 @@
 title: "V-Grid Energy Systems"
 layout: "single"
 type: "directory"
-description: "Mobile, modular biomass gasification units (\"Bioservers\") convert agricultural waste into renewable electricity plus stable biochar, with CORCs issued via Puro.earth."
+description: "Runs mobile biomass gasifiers in California that turn farm waste into electricity and biochar, and sells biochar products and carbon removal credits."
 url: "/directory/v-grid-energy-systems/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "V-Grid Energy Systems: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://vgridenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/vgrid-energy-systems/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar that the gasifiers produce and that is stored in soil or products counts as durable removal. The electricity, bio-liquids and liquid fertilizers do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://vgridenergy.com/" target="_blank" rel="noopener">vgridenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/vgrid-energy-systems/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -23,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
   <tr><th>Listed on registries</th><td>Puro.earth</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar as a co-product.</strong> Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</p></details>
@@ -33,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-VGrid Energy Systems is a California-based clean energy company operating modular "Bioserver" biomass gasification units that convert agricultural waste (primarily pistachio shells) into renewable electricity and biochar. The company is Puro.earth-certified and sells CORCs, with its biochar sequestering ~2.94 tCO2e per ton, and markets retail biochar/bio-liquid products under the Persist and Karrikaid brands.
+V-Grid Energy Systems is a company based in Camarillo, California, that runs trailer-based Bioserver units, which gasify agricultural and forestry waste to generate electricity and produce biochar and bio-liquids as co-products. Its main production site is at South Corner Dairy in Visalia, California, where Bioservers have operated since 2019 and supply power to the dairy and the state grid. The company registered two biochar projects with Puro.earth in 2022 and works with Carbonfuture on carbon removal. It sells its biochar and liquid soil products under the Persist, Karrikaid, GreenBull and ScentAway brands.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/v-grid-energy-systems.png" alt="Homepage of V-Grid Energy Systems" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

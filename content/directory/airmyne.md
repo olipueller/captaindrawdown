@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.airmyne.com/" target="_blank" rel="noopener">airmyne.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airmyne/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,7 +57,7 @@ AirMyne is a Berkeley, California-based Direct Air Capture startup founded in 20
 
 ### News that name the company
 
-- **2026-07-24:** AirMyne: Team Japan keeps showing up in carbon removal. This time: ENEOS Group , through its ... ([source](https://www.linkedin.com/company/airmyne/#post-2ac059f0b458))
+- **2026-07-24:** Team Japan keeps showing up in carbon removal. This time: ENEOS Group , through its ... ([LinkedIn page](https://www.linkedin.com/company/airmyne/))
 
 </div>
 </div>

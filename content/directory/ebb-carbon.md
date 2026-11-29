@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-27</span> <span class="why">Rests on a public mention on 2026-08-27 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-11</span> <span class="why">Rests on a registry entry of 2026-03-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.ebbcarbon.com/" target="_blank" rel="noopener">ebbcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ebb-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,7 +57,7 @@ Ebb Carbon is a US company that works with desalination plants to treat their br
 
 ### News that name the company
 
-- **2026-08-27:** Ebb Carbon: New research in Frontiers in Climate, led by Monash University's Water Studies Centre ... ([source](https://www.linkedin.com/company/ebb-carbon/#post-19ea1d489ee5))
+- **2026-08-27:** New research in Frontiers in Climate, led by Monash University's Water Studies Centre wi ([LinkedIn page](https://www.linkedin.com/company/ebb-carbon/))
 
 </div>
 </div>

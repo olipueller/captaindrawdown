@@ -5,25 +5,25 @@ type: "directory"
 description: "Circle Carbon develops industrial biochar plants in Brazil that turn sawmill residues into biochar for soils and carbon removal credits."
 url: "/directory/circle-carbon/"
 pathway: "Biochar"
-liveliness: "Active"
-seo_title: "Circle Carbon: biochar company, Spain | Captain Drawdown"
-lastmod: "2026-11-28"
+liveliness: "No recent evidence"
+seo_title: "Circle Carbon: biochar company, Brazil | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://circlecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/circlecarbon/"
-company_country: "Spain"
+company_country: "Brazil"
 ---
 
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar applied to soil counts as durable removal here. Byproducts such as wood vinegar and bio-oils are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://circlecarbon.com/" target="_blank" rel="noopener">circlecarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/circlecarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
-  <tr><th>Country</th><td>Spain</td></tr>
+  <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
@@ -49,6 +49,8 @@ Circle Carbon is a biochar project developer, owner and operator that is develop
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
+- **2026-11-29:** Country changed from Spain to Brazil: the company's own website places it there
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://circlecarbon.com/))
 - **2026-11-28:** Method set to Biochar production ([source](https://circlecarbon.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -60,7 +62,7 @@ Circle Carbon is a biochar project developer, owner and operator that is develop
 
 ### News that name the company
 
-- **2026-11-18:** Circle Carbon: Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and ... ([source](https://www.linkedin.com/company/circlecarbon/#post-dea2f83e47a1))
+- **2026-11-18:** Aperam BioEnergia and Circle Carbon partnering to advance circular innovation and ... ([LinkedIn page](https://www.linkedin.com/company/circlecarbon/))
 
 </div>
 </div>

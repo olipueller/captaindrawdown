@@ -2,12 +2,12 @@
 title: "Carbonaires"
 layout: "single"
 type: "directory"
-description: "Carbon asset management firm that invests in and structures finance vehicles for high-integrity carbon removal projects such as biochar."
+description: "London carbon finance firm that structures investment in carbon removal projects and builds and manages removal credit portfolios for companies."
 url: "/directory/carbonaires/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbonaires: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonaires.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonaires/"
 company_country: "United Kingdom"
@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbonaires is a London-based carbon asset management and finance firm that structures investments in high-integrity carbon removal projects. The company has partnered with Klarna and HUSK on a biochar plant in Cambodia and with UBS and The Carbon Removers on a Scotch-whisky-linked CDR finance product. It operates in the CDR ecosystem as a project financier and asset manager rather than a physical CO2 remover.
+Carbonaires is a London-based carbon finance firm that helps organisations plan net-zero pathways, build portfolios of carbon removal credits and finance removal projects through structured instruments such as offtake-backed deals and credit streaming. It also offers Roadmapr, a software agent that drafts decarbonisation plans and prices removal purchases. For the law firm Shoosmiths it bought and retired EBC-certified biochar credits from HUSK in Cambodia and Vietnam for the 2024–2025 financial year, followed by a five-year forward offtake of HUSK biochar removals signed in July 2026.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonaires.png" alt="Homepage of Carbonaires" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -62,13 +62,13 @@ Carbonaires is a London-based carbon asset management and finance firm that stru
 
 ### News that name the company
 
-- **2026-11-25:** Carbonaires Maps Investment Barriers for Carbon Removal / Wisevoter ([source](https://wisevoter.com/world/2026/11/25/carbonaires-carbon-removal-debt-financing-barriers))
 - **2026-11-25:** New Carbonaires Paper Identifies Ways To Overcome CDR Investment Barriers ([source](https://carbonherald.com/new-carbonaires-paper-identifies-ways-to-overcome-cdr-investment-barriers/))
-- **2026-07-29:** Carbonaires: Carbon Pulse covered a deal we're proud to have helped structure. Shoosmiths has ... ([source](https://www.linkedin.com/company/carbonaires/#post-12ae2dbd5497))
-- **2026-07-29:** Carbonaires: An Important Step on the Net Zero Journey: Shoosmiths commits to long term carbon ... ([source](https://www.linkedin.com/company/carbonaires/#post-3edd310c1265))
-- **2026-07-22:** Carbonaires: Carbonaires has signed a five-year forward offtake agreement with Shoosmiths and HUSK  ([source](https://www.linkedin.com/company/carbonaires/#post-c8d95b52ff28))
+- **2026-11-25:** Carbonaires Maps Investment Barriers for Carbon Removal / Wisevoter ([source](https://wisevoter.com/world/2026/11/25/carbonaires-carbon-removal-debt-financing-barriers))
+- **2026-07-29:** An Important Step on the Net Zero Journey: Shoosmiths commits to long term carbon remov ([LinkedIn page](https://www.linkedin.com/company/carbonaires/))
+- **2026-07-29:** Carbon Pulse covered a deal we're proud to have helped structure. Shoosmiths has signed ([LinkedIn page](https://www.linkedin.com/company/carbonaires/))
+- **2026-07-22:** Shoosmiths has signed a five-year agreement with Carbonaires to pre-purchase biochar ca ([LinkedIn page](https://www.linkedin.com/company/carbonaires/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-07-22:</strong> Carbonaires: Shoosmiths has signed a five-year agreement with Carbonaires to pre-purchase biochar ... (<a href="https://www.linkedin.com/company/carbonaires/#post-e0d88d0b6880" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-10:</strong> Shoosmiths To Invest In HUSK Biochar Credits Via Carbonaires (<a href="https://carbonherald.com/shoosmiths-to-invest-in-husk-biochar-credits-via-carbonaires/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-30:</strong> In A New RFP, Carbonaires To Bring Offtake-Backed Financing Into High-Quality Removals (<a href="https://carbonherald.com/in-a-new-rfp-carbonaires-to-bring-offtake-backed-financing-into-high-quality-removals/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-07-22:</strong> Carbonaires has signed a five-year forward offtake agreement with Shoosmiths and HUSK . (<a href="https://www.linkedin.com/company/carbonaires/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-10:</strong> Shoosmiths To Invest In HUSK Biochar Credits Via Carbonaires (<a href="https://carbonherald.com/shoosmiths-to-invest-in-husk-biochar-credits-via-carbonaires/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-30:</strong> In A New RFP, Carbonaires To Bring Offtake-Backed Financing Into High-Quality Removals (<a href="https://carbonherald.com/in-a-new-rfp-carbonaires-to-bring-offtake-backed-financing-into-high-quality-removals/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-20</span> <span class="why">Rests on a public mention on 2026-08-20 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-14</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-14 (&quot;When it comes to direct air capture (DAC), a lot may depend on a small but important …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/sustaera/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.sustaera.com/" target="_blank" rel="noopener">sustaera.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sustaera/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Sustaera is a North Carolina-based Direct Air Capture startup spun out of Susteo
 
 ### News that name the company
 
-- **2026-08-14:** Sustaera: When it comes to direct air capture (DAC), a lot may depend on a small but important ... ([source](https://www.linkedin.com/company/sustaera/#post-c610f18dd9f4))
-- **2026-07-31:** Sustaera: Today is a big day, not just for Sustaera, but for the entire DAC industry. We have ... ([source](https://www.linkedin.com/company/sustaera/#post-a70c43c42e18))
+- **2026-08-14:** When it comes to direct air capture (DAC), a lot may depend on a small but important ... ([LinkedIn page](https://www.linkedin.com/company/sustaera/))
+- **2026-07-31:** Today is a big day, not just for Sustaera, but for the entire DAC industry. We have ... ([LinkedIn page](https://www.linkedin.com/company/sustaera/))
 
 </div>
 </div>

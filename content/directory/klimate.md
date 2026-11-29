@@ -2,17 +2,19 @@
 title: "Klimate"
 layout: "single"
 type: "directory"
-description: "Digital platform and advisory service that builds and manages portfolios of third-party carbon removal projects for corporate buyers."
+description: "Advises companies on carbon removal strategy, procures credits from vetted third-party projects and tracks them on its own reporting platform."
 url: "/directory/klimate/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Klimate: carbon removal services across pathways, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.klimate.co/"
 company_linkedin: "https://www.linkedin.com/company/klimate-co/"
 company_country: "Denmark"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Advising on and procuring durable removals such as biochar counts as enabling carbon removal. Brokering nature-based credits such as forestry does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 2 open roles on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.klimate.co/" target="_blank" rel="noopener">klimate.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/klimate-co/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +36,7 @@ company_country: "Denmark"
 
 ## About
 
-Klimate is a Copenhagen-based carbon asset management platform founded in 2020 that curates vetted carbon removal portfolios (biochar, BECCS, forestry, etc.) for corporate clients. It is a broker/platform connecting buyers to CDR suppliers, not a physical remover itself. The company raised a €3.5M seed round in 2023 and continues to publish project work and partnerships through 2025.
+Klimate is a Copenhagen company, founded in 2020, that helps corporate buyers plan, buy and manage carbon removal. It combines advice on removal strategy, science-based targets and claims with a software platform that tracks credits across registries and produces reports for CSRD and SBTi, and it procures credits from vetted projects ranging from industrial biochar to nature-based removals. Its clients include GN Group and Wieden + Kennedy, and DKSH, Eneco and Evaneos have announced removal purchases or partnerships through Klimate.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/klimate.png" alt="Homepage of Klimate" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,11 +63,11 @@ Klimate is a Copenhagen-based carbon asset management platform founded in 2020 t
 
 - **2026-11-02:** Deal reported between Evaneos and Klimate ([source](https://carbonherald.com/evaneos-to-support-a-portfolio-of-high-quality-cdr-via-klimate))
 - **2026-10-05:** Eneco Expands Its Partnership With Klimate To Explore Carbon Removals ([source](https://carbonherald.com/eneco-expands-its-partnership-with-klimate-to-explore-carbon-removals/))
-- **2026-09-17:** Klimate: We are excited to announce that Evaneos is supporting carbon removal through Klimate. ... ([source](https://www.linkedin.com/company/klimate-co/#post-575f16e9763a))
+- **2026-09-17:** We are excited to announce that Evaneos is supporting carbon removal through Klimate. ... ([LinkedIn page](https://www.linkedin.com/company/klimate-co/))
 - **2026-09-14:** Evaneos To Support A Portfolio Of High-Quality CDR Via Klimate ([source](https://carbonherald.com/evaneos-to-support-a-portfolio-of-high-quality-cdr-via-klimate/))
-- **2026-08-12:** Klimate: The EU Commission published its proposed revision of the Emissions Trading System (ETS) ([source](https://www.linkedin.com/company/klimate-co/#post-b4535fff04e6))
+- **2026-08-05:** The EU Commission published its proposed revision of the Emissions Trading System (ETS) ... ([LinkedIn page](https://www.linkedin.com/company/klimate-co/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-05:</strong> Klimate: 4⃣ 4 things you should do to prep for SBTi’s Net Zero Standard 2.0. SBTi released its ... (<a href="https://www.linkedin.com/company/klimate-co/#post-ad6b76222c0f" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Klimate: A huge step for durable carbon removal (CDR) development On Friday, the EU Commission ... (<a href="https://www.linkedin.com/company/klimate-co/#post-d18690533fe1" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-05:</strong> 4⃣ 4 things you should do to prep for SBTi’s Net Zero Standard 2.0. SBTi released its ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> A huge step for durable carbon removal (CDR) development On Friday, the EU Commission ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

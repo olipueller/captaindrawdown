@@ -2,19 +2,19 @@
 title: "Carbonera"
 layout: "single"
 type: "directory"
-description: "Carbonera eXchange runs an online marketplace for buying and selling registry-verified carbon offset and removal credits."
+description: "Carbonera eXchange runs an online marketplace for buying and selling registry-verified carbon credits, among them biochar credits."
 url: "/directory/carbonera-inc/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Carbonera: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carboneraexchange.com/"
 company_linkedin: "https://www.linkedin.com/company/carboneraexchange2023/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Carbonera does not remove carbon itself. Most credit types on its exchange, such as methane capture, avoided deforestation and well plugging, are emission reductions, and only credits such as biochar and reforestation represent carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar credits traded on the exchange count as durable carbon removal here. Credits from reforestation, avoided deforestation, methane capture and well plugging do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboneraexchange.com/" target="_blank" rel="noopener">carboneraexchange.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carboneraexchange2023/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Carbonera eXchange is a US-based online exchange where companies buy and sell carbon credits validated by registries such as Verra, Gold Standard and ACR. Sellers on the platform offer credits from reforestation, avoided deforestation, methane capture, plugging of orphaned oil wells and biochar production. The company began with compliance-grade credits, including California Air Resources Board credits, and also offers a white-label version of its trading platform.
+Carbonera eXchange is a US-based online exchange where companies buy and sell carbon credits validated by registries such as Verra, Gold Standard and ACR. Sellers on the platform offer credits from reforestation, avoided deforestation, methane capture, plugging of orphaned oil wells and biochar production. The company started with compliance-grade credits, including California Air Resources Board credits, and also offers a white-label version of its trading platform.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbonera-inc.png" alt="Homepage of Carbonera" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

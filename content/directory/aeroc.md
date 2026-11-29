@@ -2,38 +2,38 @@
 title: "AEROC"
 layout: "single"
 type: "directory"
-description: "Spreads crushed basalt rock flour on agricultural fields in Germany to accelerate silicate weathering and permanently sequester atmospheric CO2 as bicarbonates."
+description: "Provides remote-sensing soil intelligence that helps enhanced rock weathering developers pick sites, map rock spreading and cut soil sampling."
 url: "/directory/aeroc/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
-seo_title: "AEROC: enhanced weathering company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+seo_title: "AEROC: enhanced weathering services, Germany | Captain Drawdown"
+lastmod: "2026-11-29"
 company_url: "https://www.aeroc.earth/"
 company_linkedin: "https://www.linkedin.com/company/aerocremotesensing/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-07</span> <span class="why">Rests on a public mention on 2026-08-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-07</span> <span class="why">Rests on a public mention on 2026-08-07 (&quot;Portfolio Spotlight: AEROC — Giving Enhanced Rock Weathering Its Eyes&quot;).</span> <a href="https://carbondrawdown.substack.com/p/portfolio-spotlight-aeroc-giving" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.aeroc.earth/" target="_blank" rel="noopener">aeroc.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aerocremotesensing/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
-  <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Method</th><td>Cropland rock application</td></tr>
+  <tr><th>Role</th><td>Enabling: services</td></tr>
+  <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Works for</th><td>companies on the enhanced weathering pathway</td></tr>
 </table>
-<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
 <div class="cd-cabout">
 <div>
 
 ## About
 
-AEROC (Aeroc GmbH) is a Cologne, Germany-based startup founded in 2024 by Felix Nosske and Georg Sticka that develops Enhanced Rock Weathering carbon-removal projects on agricultural fields. The company manages the full ERW value chain — sourcing and grinding basalt at local quarries, transporting it to farms, and handling MRV via measurement and modelling. As of 2025 the team includes a dedicated isotope geochemist and they have launched their first ERW project in Germany.
+AEROC (Aeroc GmbH) is a Cologne, Germany company that provides remote-sensing soil data to enhanced rock weathering project developers. It combines satellite, drone and ground-truth data to help developers choose project sites, map how spread rock is distributed across a field after deployment, and plan soil sampling with fewer samples. Its outputs feed into developers' measurement, reporting and verification work. The company was co-founded by Felix Noßke and Georg Sticka.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/aeroc.png" alt="Homepage of AEROC" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -48,6 +48,7 @@ AEROC (Aeroc GmbH) is a Cologne, Germany-based startup founded in 2024 by Felix 
 
 ### The entry
 
+- **2026-11-29:** Role set to enabling, method Services and field building: its website offers remote-sensing soil data, site selection and measurement to developers of enhanced weathering projects; it spreads no rock itself ([source](https://www.aeroc.earth/))
 - **2026-11-28:** Method set to Cropland rock application ([source](https://www.aeroc.earth/))
 - **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.aeroc.earth/en))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))

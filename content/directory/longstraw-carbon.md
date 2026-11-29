@@ -14,7 +14,7 @@ company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a public mention on 2026-10-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-26</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-26 (&quot;Our 16th newsletter is live- We have news from the fields. In July and August, Kalahandi …&quot;).</span> <a href="https://www.linkedin.com/company/longstraw-carbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://longstraw.earth/" target="_blank" rel="noopener">longstraw.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/longstraw-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,9 +58,9 @@ Longstraw Carbon is a Delhi, India-based biochar startup founded in 2024 by Utka
 
 ### News that name the company
 
-- **2026-10-26:** Longstraw Carbon: Our 16th newsletter is live- We have news from the fields. In July and August ... ([source](https://www.linkedin.com/company/longstraw-carbon/#post-aa05373e1669))
-- **2026-08-15:** Longstraw Carbon: Drift # 15 - our monthly newsletter is out, and we are thankful to our ... ([source](https://www.linkedin.com/company/longstraw-carbon/#post-25ab1d13533b))
-- **2026-08-07:** Longstraw Carbon: As our followers might be aware by now - At LongStraw Carbon, we're turning rice ... ([source](https://www.linkedin.com/company/longstraw-carbon/#post-9495105190bd))
+- **2026-10-26:** Our 16th newsletter is live- We have news from the fields. In July and August, Kal ([LinkedIn page](https://www.linkedin.com/company/longstraw-carbon/))
+- **2026-08-15:** Drift # 15 - our monthly newsletter is out, and we are thankful to our subscribers ([LinkedIn page](https://www.linkedin.com/company/longstraw-carbon/))
+- **2026-08-07:** As our followers might be aware by now - At LongStraw Carbon, we're turning rice h ([LinkedIn page](https://www.linkedin.com/company/longstraw-carbon/))
 
 </div>
 </div>

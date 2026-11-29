@@ -7,7 +7,7 @@ url: "/directory/brineworks/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Brineworks: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://brineworks.tech"
 company_linkedin: "https://www.linkedin.com/company/brine-works/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO₂ that Brineworks captures and puts into durable storage, such as the tonnes behind the Milkywire pre-purchase, counts as carbon removal here. CO₂ supplied for e-fuels, plastics or other uses where it is released again does not count.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a public mention on 2026-11-03 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-03 (&quot;What happens when you take a DAC system out of the lab and into the real world? 🌍 Four …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/brine-works/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://brineworks.tech" target="_blank" rel="noopener">brineworks.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/brine-works/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "Netherlands"
 
 ## About
 
-Brineworks, based in Amsterdam, builds direct air capture systems around a saltwater electrolyzer that makes an acid and a base. The base captures CO₂ from air, the acid releases it again, and the unit also produces hydrogen. Its demonstration plant at Amsterdam Science Park, rated at up to 100 tonnes of CO₂ a year, opened in June 2026, and the company holds a pre-purchase of 500 tonnes of durable carbon removal through Milkywire, backed by Salesforce. The captured CO₂ is offered for e-fuels such as e-SAF and e-methanol as well as for storage, and a first commercial plant of about 1,000 tonnes a year is planned for 2028, according to its website.
+Brineworks, based in Amsterdam, builds direct air capture systems around a saltwater electrolyzer that makes an acid and a base. The base captures CO₂ from air, the acid releases it again, and the unit also co-produces hydrogen. Its demonstration plant at Amsterdam Science Park, rated at up to 100 tonnes of CO₂ a year, opened in June 2026, and the company holds a Salesforce-backed pre-purchase of 500 tonnes of durable carbon removal through Milkywire. The captured CO₂ is offered for e-fuels such as e-SAF and e-methanol as well as for storage, and a first commercial plant of about 1,000 tonnes a year is planned for 2028.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/brineworks.png" alt="Homepage of Brineworks" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,9 +58,9 @@ Brineworks, based in Amsterdam, builds direct air capture systems around a saltw
 
 ### News that name the company
 
-- **2026-11-03:** Brineworks: What happens when you take a DAC system out of the lab and into the real world? Four ... ([source](https://www.linkedin.com/company/brine-works/#post-912654fd5d3e))
-- **2026-10-04:** Brineworks: We are very proud to be one of the eight suppliers in Milkywire 's latest round of ... ([source](https://www.linkedin.com/company/brine-works/#post-a3b5512cd1af))
-- **2026-08-29:** Brineworks: On June 4, we opened the doors to our Direct Air Capture demonstration plant at ... ([source](https://www.linkedin.com/company/brine-works/#post-fe57669ce1b2))
+- **2026-11-03:** What happens when you take a DAC system out of the lab and into the real world? Four m ([LinkedIn page](https://www.linkedin.com/company/brine-works/))
+- **2026-10-04:** We are very proud to be one of the eight suppliers in Milkywire 's latest round of carbo ([LinkedIn page](https://www.linkedin.com/company/brine-works/))
+- **2026-07-24:** On June 4, we opened the doors to our Direct Air Capture demonstration plant at Amsterda ([LinkedIn page](https://www.linkedin.com/company/brine-works/))
 - **2026-06-08:** Brineworks Opens New Amsterdam DAC Demo Plant, Targeting Sub-$115 CO2 Capture ([source](https://carbonherald.com/brineworks-opens-new-amsterdam-dac-demo-plant-targeting-sub-115-co2-capture/))
 
 </div>

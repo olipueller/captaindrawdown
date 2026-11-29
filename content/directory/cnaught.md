@@ -14,7 +14,7 @@ company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-22</span> <span class="why">Rests on a public mention on 2026-08-22 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06</span> <span class="why">Rests on a post dated 2026-06 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cnaught.com/" target="_blank" rel="noopener">cnaught.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cnaught/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,7 +59,7 @@ CNaught is a US-based carbon credit marketplace and portfolio provider that cura
 
 ### News that name the company
 
-- **2026-08-22:** Cnaught: In May we estimated that AI coding agents emit about 250,000 tonnes of CO2e a year. We’re ... ([source](https://www.linkedin.com/company/cnaught/#post-837f490a7838))
+- **2026-08-22:** In May we estimated that AI coding agents emit about 250,000 tonnes of CO2e a year. We’re ... ([LinkedIn page](https://www.linkedin.com/company/cnaught/))
 
 </div>
 </div>

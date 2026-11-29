@@ -2,19 +2,19 @@
 title: "Sirona Technologies"
 layout: "single"
 type: "directory"
-description: "Modular solid-sorbent Direct Air Capture units, powered by renewable/solar heat, with CO₂ compressed and injected into geological formations for mineralized permanent storage."
+description: "Builds modular solid-sorbent Direct Air Capture machines in Brussels and runs DAC plants whose CO2 partners store permanently underground."
 url: "/directory/sirona-technologies/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Sirona Technologies: direct air capture company, Belgium | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.sirona.tech/"
 company_linkedin: "https://www.linkedin.com/company/sirona-technologies/"
 company_country: "Belgium"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-30</span> <span class="why">Rests on a public mention on 2026-10-30 (&quot;💫 CDR Momentum, Edition IV NEP members are at the heart of this month’s carbon removal …&quot;) and 2 more dated signs.</span> <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7521873958280011776/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.sirona.tech/" target="_blank" rel="noopener">sirona.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sirona-technologies/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +33,7 @@ company_country: "Belgium"
 
 ## About
 
-Sirona Technologies is a Belgium-based Direct Air Capture startup founded in 2023 by a former Tesla engineer and a thermodynamics PhD. The company develops modular solid-sorbent DAC units manufactured in Brussels and deployed globally, with captured CO₂ permanently stored via geological mineralization. Sirona has raised ~€6M seed funding and is building out a pilot plant in Kenya, with first commercial credit deliveries expected in 2026.
+Sirona Technologies, founded in Brussels in 2023, builds modular Direct Air Capture machines as standard containers on its own production line in Brussels. The machines capture CO2 on solid sorbents and release it with steam, heat and vacuum, and partners store it underground, either mineralized in basalt or in the Northern Lights reservoir below the North Sea. It deployed a pilot plant with EDF in Kenya in December 2024 and began operating a 300-tonne-per-year plant in the UAE in October 2025, with certification by Isometric. Its Project Furu at CCB Energy's Energy Park in Øygarden, Norway, received an EU Innovation Fund grant of up to €9.1 million in October 2026 and plans first capture in 2027 and 10,000 tonnes per year from 2029.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sirona-technologies.png" alt="Homepage of Sirona Technologies" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -57,11 +57,11 @@ Sirona Technologies is a Belgium-based Direct Air Capture startup founded in 202
 
 ### News that name the company
 
-- **2026-11-23:** Sirona Technologies: Huge news Project Furu has been selected by the EU Innovation Fund! ... ([source](https://www.linkedin.com/company/sirona-technologies/#post-544cc875e7de))
+- **2026-10-24:** Huge news Project Furu has been selected by the EU Innovation Fund! Toda ([LinkedIn page](https://www.linkedin.com/company/sirona-technologies/))
 - **2026-10-20:** Sirona’s Furu Is Now The First DACCS Project Backed By The EU Innovation Fund ([source](https://carbonherald.com/sironas-furu-is-now-the-first-daccs-project-backed-by-the-eu-innovation-fund/))
 - **2026-09-25:** Sirona Technologies Shifts Focus To DACCS In Norway, Pausing Middle East Project ([source](https://carbonherald.com/sirona-technologies-shifts-focus-to-daccs-in-norway-pausing-middle-east-project/))
-- **2026-09-04:** Sirona Technologies: Big announcement: Sirona Technologies officially unveils Project Furu Today ... ([source](https://www.linkedin.com/company/sirona-technologies/#post-5123ad5ad006))
-- **2026-08-06:** Sirona Technologies: Massive inflection point for our industry The EU just proposed to include ... ([source](https://www.linkedin.com/company/sirona-technologies/#post-0b023009f5e5))
+- **2026-08-06:** Massive inflection point for our industry The EU just proposed to include Di ([LinkedIn page](https://www.linkedin.com/company/sirona-technologies/))
+- **2026-07-22:** Big announcement: Sirona Technologies officially unveils Project Furu Today w ([LinkedIn page](https://www.linkedin.com/company/sirona-technologies/))
 
 <details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-05-27:</strong> Sirona Technologies Launches Furu DACCS Project In Norway (<a href="https://carbonherald.com/sirona-technologies-launches-furu-daccs-project-in-norway/" rel="noopener nofollow">source</a>)</li></ul></details>
 

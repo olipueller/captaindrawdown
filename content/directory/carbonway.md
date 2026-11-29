@@ -58,11 +58,8 @@ Carbonway is a France-based CDR project developer focused on mineralizing biogen
 
 ### News that name the company
 
-- **2026-08-13:** remove: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . At ... ([source](https://www.linkedin.com/company/cdr-accelerator/#post-818d569495e0))
-- **2026-08-09:** Carbonway: Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-9feebbc7ae67))
-- **2026-08-09:** Carbonway: Thrilled to share that remove has signed a pre-purchase agreement for Carbonway’s ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-06f39b1cf783))
-- **2026-07-26:** Carbonway: (Communiqué de presse FR) - Carbonaide et Carbonway ont conclu un partenariat pour ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-588f6dc5efd3))
-- **2026-07-26:** Carbonway: (Industrie) Le rennais Carbonway veut aider les industriels à piéger leurs émissions de ... ([source](https://www.linkedin.com/company/carbonwayorg/#post-ba56b6dfaf36))
+- **2026-08-09:** Thrilled to share that remove has signed a pre-purchase agreement for Carbonway’s carbon ([LinkedIn page](https://www.linkedin.com/company/carbonwayorg/))
+- **2026-08-09:** Pre-purchase announcement: remove has signed a pre-purchase agreement with Carbonway . At ([LinkedIn page](https://www.linkedin.com/company/carbonwayorg/))
 
 </div>
 </div>

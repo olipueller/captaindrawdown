@@ -13,7 +13,7 @@ company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-11-20 (&quot;Fertilizers support the hands that feed the world. The next step is making them work for …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/alcom-pte-ltd/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://alcomcm.com" target="_blank" rel="noopener">alcomcm.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -67,9 +67,9 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-20:** Alcom Carbon Markets: Fertilizers support the hands that feed the world. The next step is making ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-0aa69f489b73))
-- **2026-10-12:** Alcom Carbon Markets: On 3 October 2026, Alcom inaugurated VitaNim, the Philippines' first ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-f12cc4be3039))
-- **2026-09-06:** Alcom Carbon Markets: 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk. ... ([source](https://www.linkedin.com/company/alcom-pte-ltd/#post-60a3eb69c3a4))
+- **2026-11-20:** Fertilizers support the hands that feed the world. The next step is making ... ([LinkedIn page](https://www.linkedin.com/company/alcom-pte-ltd/))
+- **2026-10-12:** On 3 October 2026, Alcom inaugurated VitaNim, the Philippines' first industria ([LinkedIn page](https://www.linkedin.com/company/alcom-pte-ltd/))
+- **2026-09-06:** 1,100+ tonnes of CO2 permanently removed. Every tonne started as rice husk. Al ([LinkedIn page](https://www.linkedin.com/company/alcom-pte-ltd/))
 
 </div>
 </div>

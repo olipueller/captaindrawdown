@@ -2,17 +2,17 @@
 title: "Biocarbon Tech Asia"
 layout: "single"
 type: "directory"
-description: "Biocarbon Tech Asia is developing a biochar facility in Malaysia that seeks carbon removal certificates under the Puro.earth standard."
+description: "Biocarbon Tech Asia is developing a biochar facility in Malaysia and seeks carbon removal certificates under the Puro.earth standard."
 url: "/directory/biocarbon-tech-asia/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Biocarbon Tech Asia: biochar company, Malaysia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_country: "Malaysia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a public mention on 2026-11-25.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -25,7 +25,7 @@ company_country: "Malaysia"
 
 ## About
 
-Biocarbon Tech Asia is developing a biochar facility in Malaysia to produce biochar for long-term carbon storage. The project seeks carbon removal certificates (CORCs) under the Puro.earth standard. As of August 2025 it is in early development, with feasibility work and construction under way and no CORCs issued.
+Biocarbon Tech Asia is developing a biochar facility in Malaysia that will make biochar from biomass by pyrolysis for long-term carbon storage. The project is registered under the Puro.earth standard and seeks carbon removal certificates (CORCs) there. Feasibility work and construction are under way.
 
 
 
@@ -33,6 +33,7 @@ Biocarbon Tech Asia is developing a biochar facility in Malaysia to produce bioc
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Biochar production
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://puro.earth/CORC-co2-removal-certificate/supplier-listing/biocarbon-tech-asia-145))

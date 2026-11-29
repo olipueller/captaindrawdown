@@ -38,7 +38,6 @@ Tallgrass Energy is a Blackstone-backed midstream energy company based in Leawoo
 
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://tallgrass.com))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Pathway changed from BECCS to Enabling Tech; Method set to CO2 transport and storage ([source](https://tallgrass.com))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Classified as BECCS, side business ([source](https://pgjonline.com/news/2025/september/tallgrass-392-mile-trailblazer-pipeline-to-begin-co2-transport-from-nebraska-to-wyoming))
 - **2026-11-16:** Added to the directory

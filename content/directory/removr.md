@@ -2,12 +2,12 @@
 title: "Removr"
 layout: "single"
 type: "directory"
-description: "Solid-sorbent DAC using microporous zeolite molecular sieves; CO2 is adsorbed from ambient air then released via heat for compression and permanent geological storage."
+description: "Norwegian developer of direct air capture plants that use zeolite solid sorbents, with pilots in Norway and a planned commercial plant in Iceland."
 url: "/directory/removr/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Removr: direct air capture company, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.removr.com/"
 company_linkedin: "https://www.linkedin.com/company/removr/"
 company_country: "Norway"
@@ -33,7 +33,7 @@ company_country: "Norway"
 
 ## About
 
-Removr is a Norwegian direct air capture company jointly owned by Vanir Green Industries and GreenCap Solutions, developing zeolite-based solid-sorbent DAC technology. The company is piloting its technology with SINTEF in Oslo and at Technology Centre Mongstad, and is part of the RMI-led Ankeron Carbon Management Hub feasibility consortium in the US Pacific Northwest. Its stated ambition is to build the world's first 1-million-ton solid sorbent DAC plant.
+Removr is an Oslo-based direct air capture developer, founded in 2022 by BR Industrier and Vanir Green Industries, that captures CO2 from air with zeolite solid sorbents regenerated using renewable electricity. It runs a pilot at SINTEF's labs in Oslo and is the DAC partner in the SINTEF-led Sensation and eREGENERATE research projects in Norway and the Netherlands. It plans a 15-tonne demonstrator in 2027-2028 and a 50,000-tonne plant at Hellisheidi, Iceland, for 2028-2030, with storage by Carbfix under 2023 heads of terms.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/removr.png" alt="Homepage of Removr" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -2,12 +2,12 @@
 title: "Climacrux"
 layout: "single"
 type: "directory"
-description: "Swiss broker that resells carbon removal from other suppliers through consumer subscriptions, a developer API and custom portfolios for family offices."
+description: "Swiss broker that sells carbon removal from other suppliers through consumer subscriptions, a developer API and custom portfolios for family offices."
 url: "/directory/climacrux/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Climacrux: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://climacrux.com/"
 company_linkedin: "https://www.linkedin.com/company/carbondashboard/"
 company_country: "Switzerland"
@@ -33,7 +33,7 @@ company_country: "Switzerland"
 
 ## About
 
-Climacrux is a Swiss company, founded in 2020 and based in Kastanienbaum, that resells carbon removal bought from third-party suppliers rather than removing carbon itself. Its Carbon Removed service packages removal into subscriptions and one-time purchases for individuals. Its CDR Platform is an API that lets businesses build carbon removal purchases into their software. It also assembles custom removal portfolios for family offices.
+Climacrux is a Swiss company based in Kastanienbaum that sells carbon removal from other suppliers. Its Carbon Removed service is a negative emissions broker that packages removal into subscriptions and one-time purchases for individuals. Its CDR Platform is an API that lets businesses build CO2 removal purchases into their software. It also assembles fully custom removal portfolios, with carbon removal education, for family offices.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/climacrux.png" alt="Homepage of Climacrux" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

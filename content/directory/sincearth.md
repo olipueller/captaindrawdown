@@ -7,7 +7,7 @@ url: "/directory/sincearth/"
 pathway: "Enhanced Weathering"
 liveliness: "No recent evidence"
 seo_title: "Sinc.Earth: enhanced weathering company, Ghana | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.sinc.earth/"
 company_country: "Ghana"
 ---
@@ -30,7 +30,7 @@ company_country: "Ghana"
 
 ## About
 
-Sinc.Earth works with smallholder farmers in Ghana to restore acidic soils by spreading finely crushed rock from local quarries on their fields, a form of enhanced rock weathering. The application is free for farmers and is meant to be paid for by selling the durable carbon removal, which the company says it measures and verifies. Since April 2026 it runs proof-of-concept trial plots at Kwadaso Agricultural College in Kumasi, with soil, water and crop monitoring, and tests local rock sources against different soils. Its website says first on-farm applications with lead farmers are planned to start in Q2 2027.
+Sinc.Earth works with smallholder farmers in Ghana to restore acidic soils by spreading finely crushed rock from local quarries on their fields, a form of enhanced rock weathering. The application is free for farmers and is paid for by selling the resulting durable carbon removal, which the company measures and verifies. Since April 2026 it has run proof-of-concept trial plots at Kwadaso Agricultural College in Kumasi, with soil, water and crop monitoring, and it tests local rock sources against different soils. First on-farm applications with lead farmers are planned to start in Q2 2027.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/sincearth.png" alt="Homepage of Sinc.Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

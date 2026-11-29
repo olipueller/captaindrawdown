@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the carbon kept in the biochar (Bio-Fly-Ash) can count as removal, and only where its end use keeps the carbon stable. The syngas is burned for energy, and the biosolids disposal and PFAS destruction services are not carbon removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-15</span> <span class="why">Rests on a public mention on 2026-08-15 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-02-24</span> <span class="why">Rests on news about the company of 2026-02-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ariescleantech.com/" target="_blank" rel="noopener">ariescleantech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aries-clean-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -60,7 +60,7 @@ Aries Clean Technologies, based in Franklin, Tennessee, designs, builds, owns an
 
 ### News that name the company
 
-- **2026-08-15:** Aries Clean Technologies: PFAS was detected in biosolids from all 15 states studied. A ... ([source](https://www.linkedin.com/company/aries-clean-tech/#post-369ed21be3f7))
+- **2026-08-15:** PFAS was detected in biosolids from all 15 states studied. A peer-reviewed ([LinkedIn page](https://www.linkedin.com/company/aries-clean-tech/))
 
 </div>
 </div>

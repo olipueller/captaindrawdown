@@ -5,9 +5,9 @@ type: "directory"
 description: "Produces biochar via Kontiki-kiln pyrolysis of bamboo offcuts in central Thailand, applied to rice paddies and bamboo groves, with Planboo providing digital MRV and credit brokerage."
 url: "/directory/wongphai-coltd/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Wongphai: biochar company, Thailand | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.wongphai.com/"
 company_linkedin: "https://www.linkedin.com/company/wongphai/"
 company_country: "Thailand"
@@ -15,7 +15,7 @@ aliases: ["/directory/wongphai/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-07</span> <span class="why">Rests on a public mention on 2026-10-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.wongphai.com/" target="_blank" rel="noopener">wongphai.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/wongphai/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ Wongphai Co., Ltd. is a community-driven initiative in rural Thailand that promo
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.wongphai.com/))
 - **2026-11-28:** Merged with a duplicate entry: Wongphai
 - **2026-11-28:** Method set to Biochar production ([source](https://www.wongphai.com/))
@@ -60,7 +61,7 @@ Wongphai Co., Ltd. is a community-driven initiative in rural Thailand that promo
 
 ### News that name the company
 
-- **2026-10-07:** Wongphai Co.,Ltd: Third-party carbon ratings help credit buyers decide which projects to fund or ... ([source](https://www.linkedin.com/company/wongphai/#post-2b42461a2a19))
+- **2026-08-31:** Third-party carbon ratings help credit buyers decide which projects to fund or not ([LinkedIn page](https://www.linkedin.com/company/wongphai/))
 
 </div>
 </div>

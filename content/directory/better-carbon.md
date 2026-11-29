@@ -7,7 +7,7 @@ url: "/directory/better-carbon/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Better Carbon: biochar company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://bettercarbon.eu/"
 company_linkedin: "https://www.linkedin.com/company/better-carbon/"
 company_country: "Netherlands"
@@ -15,7 +15,7 @@ aliases: ["/directory/better-carbon-bv/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-24 (&quot;A new review in Nature Reviews Earth &amp; Environment pulled together field trials from …&quot;).</span> <a href="https://www.linkedin.com/company/better-carbon/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://bettercarbon.eu/" target="_blank" rel="noopener">bettercarbon.eu <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/better-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,9 +61,9 @@ Better Carbon B.V. is a Netherlands-based small biochar producer that creates bi
 
 ### News that name the company
 
-- **2026-11-24:** Better Carbon BV: A new review in Nature Reviews Earth & Environment pulled together field ... ([source](https://www.linkedin.com/company/better-carbon/#post-d1551bf9c31a))
-- **2026-10-23:** Better Carbon BV: One tonne of #biomass residue, two avenues: biochar or sustainable aviation ... ([source](https://www.linkedin.com/company/better-carbon/#post-9cc760cb7905))
-- **2026-08-04:** Better Carbon BV: Isometric has issued Biochar Solutions LTD ' first 2,821 carbon removal ... ([source](https://www.linkedin.com/company/better-carbon/#post-d4b64d392b90))
+- **2026-11-24:** A new review in Nature Reviews Earth & Environment pulled together field ... ([LinkedIn page](https://www.linkedin.com/company/better-carbon/))
+- **2026-10-23:** One tonne of #biomass residue, two avenues: biochar or sustainable aviation fuel ([LinkedIn page](https://www.linkedin.com/company/better-carbon/))
+- **2026-08-04:** Isometric has issued Biochar Solutions LTD ' first 2,821 carbon removal certificat ([LinkedIn page](https://www.linkedin.com/company/better-carbon/))
 
 </div>
 </div>

@@ -5,17 +5,14 @@ type: "directory"
 description: "Liquid, low-temperature DAC using an amino-acid solvent to absorb CO2 and a guanidine precipitant to regenerate it, allowing CO2 release at ~80-120°C."
 url: "/directory/holocene/"
 closed: "true"
-seo_title: "Holocene: direct air capture division, United States | Captain Drawdown"
+seo_title: "Holocene (closed): former direct air capture division, United States | Captain Drawdown"
 lastmod: "2026-11-28"
-company_url: "https://theholocene.co/"
-company_linkedin: "https://www.linkedin.com/company/holocene-climate/"
 company_country: "United States"
 ---
 
 
 <div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> In April 2025 Holocene was acquired by Oxy Low Carbon Ventures, a subsidiary of Occidental Petroleum, and joined Carbon Engineering in Oxy's direct air capture technology portfolio. (<a href="https://cen.acs.org/environment/greenhouse-gases/Oxy-buys-direct-air-capture/103/web/2025/04" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://theholocene.co/" target="_blank" rel="noopener">theholocene.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/holocene-climate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

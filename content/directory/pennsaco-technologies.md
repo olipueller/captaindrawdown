@@ -2,18 +2,18 @@
 title: "Pennsaco Technologies"
 layout: "single"
 type: "directory"
-description: "Pennsaco Technologies develops a patented process that turns waste into hydrogen fuel, electricity and biochar for soil application."
+description: "Pennsaco Technologies develops a patented waste conversion process that makes hydrogen fuel and electricity, with biochar for soil as a co-product."
 url: "/directory/pennsaco-technologies/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Pennsaco Technologies: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://pennsaco.com/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and applied to soil counts as durable carbon removal. The hydrogen and electricity are energy products, and char made from plastics or tires contains fossil carbon, so neither counts as removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar made from biogenic waste and applied to soil could count as durable carbon removal, and the company names no plant producing it yet. The hydrogen and electricity are energy products, and char made from plastics or tires holds fossil carbon, so neither counts as removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://pennsaco.com/" target="_blank" rel="noopener">pennsaco.com <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Pennsaco Technologies is a Radnor, Pennsylvania company developing a patented thermal conversion process, which it calls the Dual Stream Hydrogen Production System, that turns waste into hydrogen fuel, electricity and biochar. Its feedstocks include agricultural and forestry residues, municipal waste, plastics and tires. The company sells the hydrogen as a transport fuel and the biochar for spreading on farmland and damaged land, where it stores carbon in the soil. Its website does not name an operating plant, a customer or issued carbon credits.
+Pennsaco Technologies is a United States company developing a patented thermal conversion process, the Dual Stream Hydrogen Production System, that turns waste into hydrogen, electricity and biochar. The process is meant to take agricultural and forestry residues, municipal waste, plastics and tires as feedstock. The company markets the hydrogen as a fuel for trucks, trains, ships and planes. It markets the biochar for farmland and land damaged by mining or overuse, where the char stores carbon in the soil.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pennsaco-technologies.png" alt="Homepage of Pennsaco Technologies" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

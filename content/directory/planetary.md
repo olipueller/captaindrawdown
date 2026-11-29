@@ -2,19 +2,19 @@
 title: "Planetary"
 layout: "single"
 type: "directory"
-description: "Planetary doses purified alkaline minerals (e.g. magnesium/calcium oxide) into coastal seawater via existing power-plant and wastewater outfalls, converting dissolved CO2 into stable bicarbonates for long-term ocean storage."
+description: "Planetary adds alkaline minerals recovered from industrial byproducts to coastal seawater through existing outfalls, so the ocean takes up and stores more CO2."
 url: "/directory/planetary/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Planetary: ocean CDR company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.planetarytech.com/"
 company_linkedin: "https://www.linkedin.com/company/planetary-tech/"
 company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-21</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-21 (&quot;BIG MILESTONE ALERT! The complete (and i mean complete) dataset from ourearlier 2026 …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/planetary-tech/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.planetarytech.com/" target="_blank" rel="noopener">planetarytech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/planetary-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "Canada"
 
 ## About
 
-Planetary delivered the first-ever independently verified carbon removal credits from Ocean Alkalinity Enhancement — 625.6 tonnes of CO₂ — at its Halifax, Nova Scotia project site, purchased by Stripe, Shopify, and British Airways. Frontier signed a $31M offtake with Planetary; the process adds dissolved alkaline minerals like CaO or MgO to coastal surface waters, converting CO₂ into bicarbonate durably stored for over 10,000 years. In fall 2025 the company completed the world's first successful dosing pilot in Virginia using a calcium byproduct.
+Planetary Technologies is a Canadian company that removes CO2 by ocean alkalinity enhancement. It recovers alkaline minerals such as calcium and magnesium oxide from industrial byproducts with a patented process and adds them to seawater through the outfalls of existing coastal power plants and wastewater facilities. Its Tufts Cove project at the Tufts Cove Generating Station in Halifax, Nova Scotia, has been dosing since September 2023 with Dalhousie University as a partner. The company reports 8,089 tonnes of CO2 removed, and Isometric has issued credits for 4,853 tonnes.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/planetary.png" alt="Homepage of Planetary" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -66,13 +66,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-11-18:** YCNCC News recently caught up with new YCNCC and Yale University Earth & Planetary ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528816794325815296/))
-- **2026-11-18:** Congratulations to Yale University Earth & Planetary Sciences (EPS) Graduate Student ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528827828558209024/))
-- **2026-11-02:** Planetary Power: Geoengineering and the New Geopolitics of Climate Intervention / Carnegie ... ([source](https://carnegieendowment.org/research/2026/10/planetary-power-geoengineering-and-the-new-geopolitics-of-climate-intervention))
-- **2026-10-21:** Planetary: BIG MILESTONE ALERT! The complete (and i mean complete) dataset from ourearlier 2026 ... ([source](https://www.linkedin.com/company/planetary-tech/#post-f097ebf103a1))
-- **2026-10-07:** Carbon dioxide removal enables climate planetary boundary compliance in cost-effective ... ([source](https://www.researchsquare.com/article/rs-11265299/v1))
-
-<details class="cd-older-news"><summary>Older news (9)</summary><ul><li><strong>2026-09-24:</strong> Planetary Science Institute: When did early Earth become stable enough for life’s chemistry to ... (<a href="https://www.linkedin.com/company/planetary-science-institute/#post-53fff1f8e03b" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-15:</strong> Planetary: Earlier this year, we launched Frontier 's Innovation Program to fund the most ... (<a href="https://www.linkedin.com/company/planetary-tech/#post-9ec7158aa672" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-03:</strong> Planetary: We’re proud to share another important milestone in Planetary’s #PAIR journey. ... (<a href="https://www.linkedin.com/company/planetary-hydrogen/#post-5f5c6a3c64ed" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-27:</strong> Planetary: This paper with Michael Tyka , Bin Wang, and Katja Fennel explores how strongly ... (<a href="https://www.linkedin.com/company/planetary-hydrogen/#post-cd90c898e33e" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-31:</strong> Carbon Removal Alliance: At Tufts Cove in Nova Scotia, Planetary became the first company in the ... (<a href="https://www.linkedin.com/company/carbon-removal-alliance/#post-5c486abcd78a" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Planetary: At Tufts Cove in Nova Scotia, Planetary became the first company in the world to ... (<a href="https://www.linkedin.com/company/planetary-hydrogen/#post-a579e522e538" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Terradot: Scaling Enhanced Rock Weathering to planetary scale depends on scaling how we measure ... (<a href="https://www.linkedin.com/company/terradot/#post-2c19b8e791fc" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-21:</strong> Watershed: At Tufts Cove in Nova Scotia, Planetary became the first company in the world to ... (<a href="https://www.linkedin.com/company/watershedclimate/#post-a5ddf8177df9" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Frontier buyers sign $31M deal with Planetary to advance ocean alkalinity enhancement (<a href="https://frontierclimate.com/writing/planetary" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-10-21:** BIG MILESTONE ALERT! The complete (and i mean complete) dataset from ourearlier 2026 cred ([LinkedIn page](https://www.linkedin.com/company/planetary-tech/))
+- **2026-09-15:** Earlier this year, we launched Frontier 's Innovation Program to fund the most critical, ([LinkedIn page](https://www.linkedin.com/company/planetary-tech/))
 
 </div>
 </div>

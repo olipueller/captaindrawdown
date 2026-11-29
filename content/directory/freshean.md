@@ -7,12 +7,14 @@ url: "/directory/freshean/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Freshean: direct air capture equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.freshean.com/"
 company_linkedin: "https://www.linkedin.com/company/freshean-corp/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The direct air capture sorbent supports durable carbon removal. The indoor air pollution and ethylene removal work for food storage are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-03</span> <span class="why">Rests on a dated post of 2026-03-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.freshean.com/" target="_blank" rel="noopener">freshean.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/freshean-corp/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -20,7 +22,6 @@ company_country: "United States"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Freshean is a nanotechnology company in Scottsdale, Arizona that develops a patented solid-sorbent material for direct air capture of carbon dioxide, built on its proprietary "Nano-in-Nano" platform. It also works on indoor air pollution and on ethylene removal to reduce food spoilage. Co-founder and CEO Dr. Xiwang (Michael) Qi leads the company, which develops all of its technology in-house. Freshean was selected for Cohort 4 of the Venture for ClimateTech program sponsored by the State of New York and for the first DAC Academy run by Cleantech Open and NECEC.
+Freshean is a nanotechnology startup in Scottsdale, Arizona that develops a patented solid-sorbent material for direct air capture of carbon dioxide, designed to address cost, efficiency and scalability. It earlier developed a technology against indoor air pollution and now also works on ethylene removal to reduce food spoilage. Co-founder and CEO Dr. Xiwang (Michael) Qi leads the company, which develops all of its technology in-house. Freshean was selected for Cohort 4 of the Venture for ClimateTech program sponsored by the State of New York and for the inaugural DAC Academy of Cleantech Open and NECEC.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/freshean.png" alt="Homepage of Freshean" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

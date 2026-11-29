@@ -2,21 +2,18 @@
 title: "Néolithe"
 layout: "single"
 type: "directory"
-description: "Shreds non-recyclable mixed waste (plastic, wood, glass wool, etc.) and encapsulates it with a mineral binder under mechanical pressure to produce stable \"Anthropocite\" aggregates that lock biogenic carbon into a cement-like matrix."
+description: "Turns mixed residual waste into particulat®, a secondary raw material that partly replaces wood particles in particle boards."
 url: "/directory/neolithe/"
 closed: "true"
-seo_title: "Néolithe: biomass burial as a side business, France | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://neolithe.com/"
-company_linkedin: "https://www.linkedin.com/company/neolithe/"
+seo_title: "Néolithe (closed): former biomass burial as a side business, France | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "France"
 aliases: ["/directory/néolithe/"]
 ---
 
 
-<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> According to its website, Néolithe now turns mixed residual waste into particulat® to partly replace wood particles in particle boards; a 2026 press item announces this new product, and the website no longer mentions carbon removal. (<a href="https://neolithe.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> Néolithe now turns mixed residual waste into a raw material for particle boards, a product announced in 2026, and no longer mentions carbon removal. (<a href="https://neolithe.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
 
-<p class="cd-cbtns"><a class="cd-btn" href="https://neolithe.com/" target="_blank" rel="noopener">neolithe.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/neolithe/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biomass Burial</td></tr>
@@ -30,7 +27,7 @@ aliases: ["/directory/néolithe/"]
 
 ## About
 
-Néolithe is a French industrial startup founded in 2019 near Angers that manufactures "Fossilizers" — containerized machines that shred non-recyclable waste, mix it with a proprietary binder, and press it into mineral aggregates called Anthropocite for use in non-structural concrete and road base. The company's primary business is waste treatment and construction-aggregate production; carbon storage (claimed at ~337-420 kg CO2e per tonne) is marketed as a co-benefit from avoiding landfill/incineration of biogenic waste fractions.
+Néolithe, founded in 2019 in Anjou, France, turns non-hazardous mixed residual waste into particulat®, a secondary raw material for particle boards. It first sorts out plastics, metals and other materials that can still be recycled, then processes the remaining fraction into a homogeneous material that can replace 5 to 15 percent of the wood particles in the core of particle boards. The company runs an industrial pilot near Angers and plans its first industrial plant for 2027.
 
 
 
@@ -38,6 +35,7 @@ Néolithe is a French industrial startup founded in 2019 near Angers that manufa
 
 ### The entry
 
+- **2026-11-29:** Back to its place on the list of closed companies: the entry was closed already
 - **2026-11-28:** Marked as closed: According to its website, Néolithe now turns mixed residual waste into particulat® to partly replace wood particles in particle boards; ([source](https://neolithe.com/))
 - **2026-11-28:** Method set to Biomass in building materials ([source](https://neolithe.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))

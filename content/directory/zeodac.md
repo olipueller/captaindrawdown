@@ -5,16 +5,16 @@ type: "directory"
 description: "Amine-free solid-sorbent DAC using metal-containing MOR-type and mazzite zeolites via temperature-vacuum swing adsorption, co-producing water."
 url: "/directory/zeodac/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "ZeoDAC: direct air capture company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.zeodac.com/"
 company_linkedin: "https://www.linkedin.com/company/zeodac-inc/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-25</span> <span class="why">Rests on a public mention on 2026-07-25.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.zeodac.com/" target="_blank" rel="noopener">zeodac.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/zeodac-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ ZeoDAC is a Caltech/Georgia Tech spinout founded in June 2023 by Professors Chri
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Solid sorbent ([source](https://www.zeodac.com/))
 - **2026-04-18:** Classified as DAC, supplier ([source](https://www.zeodac.com/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -56,7 +57,7 @@ ZeoDAC is a Caltech/Georgia Tech spinout founded in June 2023 by Professors Chri
 
 ### News that name the company
 
-- **2026-07-25:** ZeoDAC: We are proud to share that ZeoDAC has been issued two new U.S. patents protecting our ... ([source](https://www.linkedin.com/company/zeodac-inc/#post-e1d8c3614fd2))
+- **2026-07-25:** We are proud to share that ZeoDAC has been issued two new U.S. patents protecting our ... ([LinkedIn page](https://www.linkedin.com/company/zeodac-inc/))
 
 </div>
 </div>

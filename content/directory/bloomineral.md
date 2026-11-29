@@ -59,7 +59,7 @@ Bloomineral is a French climate deeptech startup spun out of Marble studio and h
 
 ### News that name the company
 
-- **2026-10-27:** Bloomineral: Great things come in waves. For months, we've been building: growing our algae ... ([source](https://www.linkedin.com/company/bloomineral/#post-761d5b3df9d4))
+- **2026-09-21:** Great things come in waves. For months, we've been building: growing our algae, validat ([LinkedIn page](https://www.linkedin.com/company/bloomineral/))
 - **2026-09-16:** One of our recent CDR portfolio investments, Bloomineral, combines CO2 from the atmosphere or from ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7505886170460045312/))
 
 </div>

@@ -66,13 +66,10 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-09-29:** Novocarbo: European cities are counting on carbon removal #CDR to compensate for a fifth of their ... ([source](https://www.linkedin.com/company/novocarbo/#post-801575a0833b))
-- **2026-08-05:** Novocarbo: A year ago, we shared insights from our first collaborations testing biochar in asphalt ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-761801bb416b))
-- **2026-07-29:** Novocarbo: Böden rücken als Kohlenstoffspeicher zunehmend in den klimapolitischen Fokus. Je nach ... ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-e5cd3168fea1))
-- **2026-07-22:** Novocarbo: !! Just a few moments ago, the European Commission took a major step towards a ... ([source](https://www.linkedin.com/company/carbo3-gmbh/#post-266cf5372549))
-- **2026-06-10:** #cdr #bmukn #lne #germanbiochar #novocarbo #carbonfuture #dvne #klimaschutz / German Biochar e.V. ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7470107511908614144/))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-06-02:</strong> Novocarbo Rhine - Puro.earth (<a href="https://puro.earth/cdr-credit-suppliers/facilities/novocarbo-rhine/" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-09-29:** European cities are counting on carbon removal #CDR to compensate for a fifth of their em ([LinkedIn page](https://www.linkedin.com/company/novocarbo/))
+- **2026-08-05:** A year ago, we shared insights from our first collaborations testing biochar in asphalt ([LinkedIn page](https://www.linkedin.com/company/carbo3-gmbh/))
+- **2026-07-22:** !! Just a few moments ago, the European Commission took a major step towards a competitiv ([LinkedIn page](https://www.linkedin.com/company/carbo3-gmbh/))
+- **2026-06-02:** Novocarbo Rhine - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/novocarbo-rhine/))
 
 </div>
 </div>

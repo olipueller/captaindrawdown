@@ -2,19 +2,21 @@
 title: "Rubicon Carbon"
 layout: "single"
 type: "directory"
-description: "Carbon credit portfolio manager and offtaker that finances and aggregates high-integrity avoidance and removal credits (biochar, DAC, enhanced weathering, nature-based) for enterprise buyers."
+description: "Builds and sells portfolios of avoidance and removal carbon credits to corporate buyers and invests in carbon projects, including biochar, DAC and enhanced weathering."
 url: "/directory/rubicon-carbon/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Rubicon Carbon: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://rubiconcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/rubicon-carbon/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the removal credits it buys and sells, such as biomass injection, biochar, direct air capture and enhanced weathering, count as durable carbon removal. Its forest, peatland, mangrove, methane and HFC credits do not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://rubiconcarbon.com/" target="_blank" rel="noopener">rubiconcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/rubicon-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +36,7 @@ company_country: "United States"
 
 ## About
 
-Rubicon Carbon is a US-based carbon credit management and investment platform backed by TPG Rise Climate Fund, headquartered in Marina del Rey, California. The company curates risk-adjusted carbon credit portfolios (Rubicon Carbon Tonne, Rubicon Rated Tonne) combining avoidance and removal credits for corporate buyers, and signs multi-year offtake agreements with CDR developers such as Terradot (enhanced weathering), Bio-Logical (biochar), and Deep Sky (DAC). It is a financier/aggregator in the CDR ecosystem rather than a physical removal operator.
+Rubicon Carbon is a carbon credit portfolio and investment company based in Marina del Rey, California, with an office in Singapore, backed by TPG Rise Climate Fund. It sells curated portfolios of avoidance and removal credits to corporate buyers, including the Rubicon Carbon Tonne and the Rubicon Rated Tonne rated by BeZero Carbon, and invests in carbon projects. Its removal portfolio includes Vaulted Deep's biomass slurry injection in the Great Plains, and it has multi-year offtake agreements with Terradot (enhanced weathering), Bio-Logical (biochar) and Deep Sky (direct air capture). ByteDance bought more than 100,000 units of the Rubicon Carbon Tonne in June 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/rubicon-carbon.png" alt="Homepage of Rubicon Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -60,7 +62,7 @@ Rubicon Carbon is a US-based carbon credit management and investment platform ba
 
 ### News that name the company
 
-- **2026-09-10:** Rubicon Carbon: Some organizations need more than a supplier's word on carbon credit quality. ... ([source](https://www.linkedin.com/company/rubicon-carbon/#post-4e71ebf208f8))
+- **2026-09-10:** Some organizations need more than a supplier's word on carbon credit quality. Procur ([LinkedIn page](https://www.linkedin.com/company/rubicon-carbon/))
 
 </div>
 </div>

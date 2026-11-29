@@ -7,7 +7,7 @@ url: "/directory/1pointfive/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "1PointFive: direct air capture division, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.1pointfive.com/"
 company_linkedin: "https://www.linkedin.com/company/1pointfive/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 taken from the air by its direct air capture plants and stored underground counts as carbon removal. Storing CO2 captured from industrial facilities' own emissions does not count, and neither do its Air to Fuels activities.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-11</span> <span class="why">Rests on a public mention on 2026-11-11.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-02</span> <span class="why">Rests on a public mention on 2026-10-02 (&quot;1PointFive Sells Over 15k Tonnes Of CDR Credits Through Channel Partners&quot;).</span> <a href="https://carbonherald.com/1pointfive-sells-over-15k-tonnes-of-cdr-credits-through-channel-partners/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=1pointfive-sells-over-15k-tonnes-of-cdr-credits-through-channel-partners" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.1pointfive.com/" target="_blank" rel="noopener">1pointfive.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/1pointfive/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +35,7 @@ company_country: "United States"
 
 ## About
 
-1PointFive, a subsidiary of Occidental, is building STRATOS, a direct air capture plant in Ector County in the Texas Permian Basin. The plant uses Carbon Engineering's liquid solvent technology and is designed to capture up to 500,000 tonnes of CO2 a year for storage deep underground. The company also develops geologic storage hubs on the U.S. Gulf Coast that take CO2 from its own DAC plants and from industrial facilities that capture their emissions at the source. Buyers of its removal credits include Microsoft (500,000 tonnes), Amazon (250,000 tonnes), All Nippon Airways, the Houston Texans and the Houston Astros, and its South Texas DAC hub has been awarded up to $500 million in U.S. Department of Energy funding.
+1PointFive, a subsidiary of Occidental, is building STRATOS, a direct air capture plant in Ector County in the Texas Permian Basin that uses Carbon Engineering's liquid solvent technology and is designed to capture up to 500,000 tonnes of CO2 a year for storage deep underground. The company also develops geologic storage hubs in Louisiana and Texas on the U.S. Gulf Coast for CO2 from its own direct air capture plants and from industrial facilities that capture their own emissions. It pre-sells removal credits from STRATOS to buyers including Microsoft (500,000 tonnes), Amazon (250,000 tonnes), All Nippon Airways, the Houston Texans and the Houston Astros. Its South Texas direct air capture hub has been awarded up to $500 million in U.S. Department of Energy funding.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/1pointfive.png" alt="Homepage of 1PointFive" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,10 +61,10 @@ company_country: "United States"
 ### News that name the company
 
 - **2026-11-03:** Deal reported between Liverpool FC and 1PointFive ([source](https://www.1pointfive.com/news/lfc-and-1pointfive-extend-pioneering-product-collaboration-for-fans))
-- **2026-10-02:** In terms of scaling up CDR, the DAC company, 1PointFive has sold a little over 15,000 tonnes of ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mwvropr2g22a))
 - **2026-10-02:** 1PointFive Sells Over 15k Tonnes Of CDR Credits Through Channel Partners ([source](https://carbonherald.com/1pointfive-sells-over-15k-tonnes-of-cdr-credits-through-channel-partners/))
-- **2026-09-02:** 1PointFive: This morning marked a significant milestone for CF Industries and our partners, JERA Co ([source](https://www.linkedin.com/company/1pointfive/#post-ba755a082389))
-- **2026-08-26:** 1PointFive: Fantastic to see the release of the 2026 Sustainable Aviation Decarbonisation Roadmap. ... ([source](https://www.linkedin.com/company/1pointfive/#post-f2465e97f50b))
+- **2026-10-02:** In terms of scaling up CDR, the DAC company, 1PointFive has sold a little over 15,000 tonnes of ... ([source](https://bsky.app/profile/kevinleecaster.bsky.social/post/3mwvropr2g22a))
+- **2026-09-02:** This morning marked a significant milestone for CF Industries and our partners, JERA Co ([LinkedIn page](https://www.linkedin.com/company/1pointfive/))
+- **2026-08-26:** Fantastic to see the release of the 2026 Sustainable Aviation Decarbonisation Roadmap. h ([LinkedIn page](https://www.linkedin.com/company/1pointfive/))
 
 </div>
 </div>

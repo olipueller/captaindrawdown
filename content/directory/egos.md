@@ -2,28 +2,28 @@
 title: "EGoS"
 layout: "single"
 type: "directory"
-description: "Operates a BImSchG-permitted pyrolysis plant converting biomass into biochar, feed charcoal and Terra Preta, with syngas-based CO2-negative power and heat cogeneration."
+description: "Makes biochar by pyrolysis in Bottrop and sells it as soil biochar, feed charcoal and Terra Preta through its own online shop."
 url: "/directory/egos/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "EGoS: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.pflanzenkohle24.de/"
-company_linkedin: "https://www.linkedin.com/company/3-1-2-egos-productions/"
 company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-05-10</span> <span class="why">Rests on a public mention on 2026-05-10.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.pflanzenkohle24.de/" target="_blank" rel="noopener">pflanzenkohle24.de <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/3-1-2-egos-productions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar the company makes and sells for soil and feed counts as removal. Its trade in rock dusts, zeolite, kieselguhr and fertilisers does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.pflanzenkohle24.de/" target="_blank" rel="noopener">pflanzenkohle24.de <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+  <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
@@ -32,7 +32,7 @@ company_country: "Germany"
 
 ## About
 
-EGoS was founded in 2002 by Theo Houy and has been based at its current site in Bottrop-Kirchhellen since 2005, trading its biochar, feed charcoal and Terra Preta products through the Pflanzenkohle24.de online shop. The BImSchG-permitted plant produces around 22,000 L/day of high-porosity biochar (500 m²/g) along with roughly 13,000 kWh of green electricity and 19,200 kWh of heat, and the company reports absorbing around 10,000 tonnes of CO2 per year as fixed carbon. Theo Houy retired in July 2025 and Thomas Krause took over as successor.
+EGoS makes biochar by pyrolysis of biomass at a permitted plant in Bottrop-Kirchhellen, Germany, and uses the gas from the process to generate electricity and heat. It sells the char as PremiumPlus biochar approved for organic farming, as feed charcoal for livestock, and blended into Terra Preta and mulch through its online shop Pflanzenkohle24.de. The shop also sells rock dusts, zeolite, kieselguhr and organic fertilisers. Thomas Krause took over from founder Theo Houy in July 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/egos.png" alt="Homepage of EGoS" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +44,8 @@ EGoS was founded in 2002 by Theo Houy and has been based at its current site in 
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
+- **2026-11-29:** LinkedIn link removed: 3-1-2-egos-productions is the page of another organisation; the size class read from it goes with it
 - **2026-11-28:** Method set to Biochar production ([source](https://www.pflanzenkohle24.de/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.pflanzenkohle24.de/))

@@ -14,7 +14,7 @@ company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-15</span> <span class="why">Rests on a public mention on 2026-11-15.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-15</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-15 (&quot;📄 Pioneering new paper out in Nature Climate Change! Carbon markets need a common …&quot;).</span> <a href="https://www.linkedin.com/company/kitaearth/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.kita.earth/" target="_blank" rel="noopener">kita.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/kitaearth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,13 +59,13 @@ Kita is a UK-based Lloyd's of London coverholder and carbon insurance specialist
 
 ### News that name the company
 
-- **2026-11-15:** Kita: Pioneering new paper out in Nature Climate Change! Carbon markets need a common language ... ([source](https://www.linkedin.com/company/kitaearth/#post-a5e27177a414))
-- **2026-10-16:** Kita.Earth: New paper announcement: Reframing Permanence for Natural Climate Solutions in Article 6 ([source](https://www.linkedin.com/company/kitaearth/#post-fcac7f5391aa))
-- **2026-08-20:** Kita.Earth: We are pleased to formally announce a strategic investment from the Tokio Marine Group ... ([source](https://www.linkedin.com/company/kitaearth/#post-07bf417d221b))
-- **2026-08-12:** Kita: For most of the voluntary carbon market's history, buyers faced a quiet problem: two credits ... ([source](https://www.linkedin.com/company/kitaearth/#post-4f1cf04be667))
+- **2026-11-15:** Pioneering new paper out in Nature Climate Change! Carbon markets need a common language ... ([LinkedIn page](https://www.linkedin.com/company/kitaearth/))
+- **2026-10-16:** New paper announcement: Reframing Permanence for Natural Climate Solutions in Article 6 ([LinkedIn page](https://www.linkedin.com/company/kitaearth/))
+- **2026-08-12:** For most of the voluntary carbon market's history, buyers faced a quiet problem: two credits ... ([LinkedIn page](https://www.linkedin.com/company/kitaearth/))
 - **2026-08-06:** Tokio Marine Backs Kita To Scale Carbon Market Insurance ([source](https://carbonherald.com/tokio-marine-backs-kita-to-scale-carbon-market-insurance/))
+- **2026-08-05:** We are pleased to formally announce a strategic investment from the Tokio Marine Group * ... ([LinkedIn page](https://www.linkedin.com/company/kitaearth/))
 
-<details class="cd-older-news"><summary>Older news (5)</summary><ul><li><strong>2026-08-05:</strong> Kita.Earth: Kita is proud to have supported the AfricaGoGreen Fund with a collaborative carbon ... (<a href="https://www.linkedin.com/company/kitaearth/#post-86a158667ccb" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Kita: We are proud to provide the insurance-grade risk assessment for projects on International ... (<a href="https://www.linkedin.com/company/kitaearth/#post-6428452dbf67" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-05:</strong> Kita: We are pleased to formally announce a strategic investment from the Tokio Marine Group * ... (<a href="https://www.linkedin.com/company/kitaearth/#post-80db5c79adee" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-22:</strong> Kita: Kita is proud to have supported the AfricaGoGreen Fund with a collaborative carbon insurance ... (<a href="https://www.linkedin.com/company/kitaearth/#post-09a66e7d3235" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-28:</strong> Gallagher Аnd Kita Target Carbon Removal Uncertainty With Data Heavy Consulting Service (<a href="https://carbonherald.com/gallagher-%d0%b0nd-kita-target-carbon-removal-uncertainty-with-data-heavy-consulting-service/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-05:</strong> We are proud to provide the insurance-grade risk assessment for projects on International ... (<a href="https://www.linkedin.com/company/kitaearth/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> Kita is proud to have supported the AfricaGoGreen Fund with a collaborative carbon insurance ... (<a href="https://www.linkedin.com/company/kitaearth/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-04-28:</strong> Gallagher Аnd Kita Target Carbon Removal Uncertainty With Data Heavy Consulting Service (<a href="https://carbonherald.com/gallagher-%d0%b0nd-kita-target-carbon-removal-uncertainty-with-data-heavy-consulting-service/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

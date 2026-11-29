@@ -14,7 +14,7 @@ company_country: "Australia"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a public mention on 2026-11-17 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-03-16</span> <span class="why">Rests on a post dated 2026-03-16 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://acvault.au" target="_blank" rel="noopener">acvault.au <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/australian-carbon-vault/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -49,7 +49,6 @@ Australian Carbon Vault Pty Ltd is an Adelaide-based company, registered in 2023
 ### The entry
 
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Pathway changed from DAC to Enabling Tech; Method set to CO2 transport and storage ([source](https://acvault.au))
 - **2026-11-16:** Classified as DAC, supplier ([source](https://acvault.au/about-us/))
 - **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/carbonnet-limited/))
 
@@ -58,7 +57,7 @@ Australian Carbon Vault Pty Ltd is an Adelaide-based company, registered in 2023
 
 ### News that name the company
 
-- **2026-11-17:** Australian Carbon Vault: Big news! Australian Carbon Vault (ACV) has been awarded a $10m grant ... ([source](https://www.linkedin.com/company/australian-carbon-vault/#post-47715be2577f))
+- **2026-11-17:** Big news! Australian Carbon Vault (ACV) has been awarded a $10m grant ... ([LinkedIn page](https://www.linkedin.com/company/australian-carbon-vault/))
 
 </div>
 </div>

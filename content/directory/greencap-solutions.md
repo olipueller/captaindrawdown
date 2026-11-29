@@ -5,9 +5,9 @@ type: "directory"
 description: "Patented zeolite solid-sorbent adsorption DAC with physical (non-chemical) CO₂ capture, using dehumidified air and heat-driven desorption, applied to greenhouses, industrial CO₂-free air, and low-concentration point sources."
 url: "/directory/greencap-solutions/"
 pathway: "DAC"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "GreenCap Solutions: direct air capture equipment and inputs, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://greencap-solutions.com/"
 company_linkedin: "https://www.linkedin.com/company/greencap-solutions-as/"
 company_country: "Norway"
@@ -16,7 +16,7 @@ company_country: "Norway"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> GreenCap's direct air capture technology, supplied to removal projects such as Removr where the CO2 is meant for permanent storage, serves carbon removal; its CO2-free air units, greenhouse CO2 use and point-source capture at an aluminium smelter do not count as removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-07</span> <span class="why">Rests on a public mention on 2026-08-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://greencap-solutions.com/" target="_blank" rel="noopener">greencap-solutions.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/greencap-solutions-as/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -50,6 +50,7 @@ GreenCap Solutions AS is a Norwegian environmental technology company developing
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Capture units)
 - **2026-11-28:** Method set to Capture units ([source](https://greencap-solutions.com/projects/))
 - **2026-04-19:** Merged with a duplicate entry: GreenCap Solutions AS
@@ -62,7 +63,7 @@ GreenCap Solutions AS is a Norwegian environmental technology company developing
 
 ### News that name the company
 
-- **2026-08-07:** GreenCap Solutions AS: Off we go into the outside world! GreenCap Solutions AS Solutions ... ([source](https://www.linkedin.com/company/greencap-solutions-as/#post-2e19614d0558))
+- **2026-07-24:** Off we go into the outside world! GreenCap Solutions AS Solutions has suc ([LinkedIn page](https://www.linkedin.com/company/greencap-solutions-as/))
 
 </div>
 </div>

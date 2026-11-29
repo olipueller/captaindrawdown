@@ -7,14 +7,14 @@ url: "/directory/orsted/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Ørsted: BECCS as a side business, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://orsted.com/"
 company_linkedin: "https://www.linkedin.com/company/orsted/"
 company_country: "Denmark"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 captured at the Asnæs and Avedøre plants and stored via Northern Lights counts as durable removal. Ørsted's wind, solar, bioenergy power generation and energy trading are not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 captured at the Asnæs and Avedøre plants and stored via Northern Lights counts as durable removal. Ørsted's wind, solar and bioenergy power generation and its energy trading are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://orsted.com/" target="_blank" rel="noopener">orsted.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/orsted/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -34,7 +34,7 @@ company_country: "Denmark"
 
 ## About
 
-Ørsted is a Danish energy company based in Fredericia that builds and operates offshore wind farms and also runs onshore wind, solar and bioenergy assets. Its carbon removal work is the Ørsted Kalundborg CO2 Hub, a project to capture about 430,000 tonnes a year of biogenic CO2 from the wood-chip-fired Asnæs and straw-fired Avedøre combined heat and power plants. The CO2 is shipped to Northern Lights for permanent storage under the North Sea. The project is backed by a 20-year subsidy from the Danish Energy Agency and an agreement to deliver 3.67 million tonnes of removals to Microsoft.
+Ørsted is a Danish energy company based in Fredericia that builds and operates offshore wind farms and also runs onshore wind, solar and bioenergy assets and an energy trading business. Its carbon removal work is the Ørsted Kalundborg CO2 Hub, a project to capture about 430,000 tonnes a year of biogenic CO2 from the wood-chip-fired Asnæs and straw-fired Avedøre combined heat and power plants. The CO2 is to be shipped to Northern Lights for permanent storage under the North Sea. The project is backed by a 20-year subsidy from the Danish Energy Agency and an agreement to deliver removals to Microsoft.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/orsted.png" alt="Homepage of Ørsted" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

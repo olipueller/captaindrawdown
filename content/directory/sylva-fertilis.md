@@ -14,7 +14,7 @@ company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-18</span> <span class="why">Rests on a public mention on 2026-11-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-13</span> <span class="why">Rests on a public mention on 2026-08-13 (&quot;Sylva Fertilis, Argentan, FR - Puro.earth&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://terrafertilis.com/" target="_blank" rel="noopener">terrafertilis.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -62,7 +62,6 @@ Sylva Fertilis is a French biochar producer based in Argentan, Normandy, operati
 
 ### News that name the company
 
-- **2026-11-18:** Sylva Fertilis: ’ADEME vient de publier son avis d’experts sur les biochars. Voici ce qu’il faut en ... ([source](https://www.linkedin.com/company/terra-fertilis/#post-7995b128d3e6))
 - **2026-08-13:** Sylva Fertilis, Argentan, FR - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/))
 
 </div>

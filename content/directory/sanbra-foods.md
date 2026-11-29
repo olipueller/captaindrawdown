@@ -16,7 +16,7 @@ company_country: "Ghana"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from agricultural residues and applied to soils counts as durable carbon removal here. Rice farming, commodity sourcing and farmer training are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-13</span> <span class="why">Rests on a public mention on 2026-10-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-13</span> <span class="why">Rests on a public mention on 2026-10-13 (&quot;Sanbra Foods Biochar - Puro.earth&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/sanbra-foods-biochar/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://sanbrafoods-ghana.com/" target="_blank" rel="noopener">sanbrafoods-ghana.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/sanbrafoods/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,7 +61,7 @@ Sanbra Foods and Commodities is a Ghanaian agriculture and trade company with of
 ### News that name the company
 
 - **2026-10-13:** Sanbra Foods Biochar - Puro.earth ([source](https://puro.earth/cdr-credit-suppliers/facilities/sanbra-foods-biochar/))
-- **2026-07-27:** Sanbra Foods: A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is ... ([source](https://www.linkedin.com/company/sanbrafoods/#post-f788c2bc9d89))
+- **2026-07-27:** A quick look at the EcoFix Kenya Ltd (EFK) biochar facility as commissioning is offici ([LinkedIn page](https://www.linkedin.com/company/sanbrafoods/))
 
 </div>
 </div>

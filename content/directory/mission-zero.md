@@ -58,13 +58,13 @@ Mission Zero Technologies is a UK-based company that develops electrochemical di
 
 ### News that name the company
 
-- **2026-09-15:** Mission Zero: Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper Wong , on the ... ([source](https://www.linkedin.com/company/missionzerotech/#post-c98522899895))
-- **2026-09-05:** Airhive: We’re joining Progressive Energy and Mission Zero Technologies to form UnionDAC - a ... ([source](https://www.linkedin.com/company/carbonnet-limited/#post-d2dee555d4ee))
-- **2026-08-27:** Mission Zero Technologies: Mission Zero, Airhive And Progressive Energy Partner On Major UK DAC ... ([source](https://www.linkedin.com/company/mission-zero/#post-a791c567416b))
-- **2026-08-19:** Mission Zero Technologies: An exciting step forward for carbon removal in the UK CCSA member ... ([source](https://www.linkedin.com/company/mission-zero/#post-ff664054fa30))
-- **2026-08-12:** Mission Zero: Last Friday, we held our official launch event at Middlesbrough College in Teesside ... ([source](https://www.linkedin.com/company/mission-zero/#post-4de13edfacb6))
+- **2026-08-27:** Mission Zero, Airhive And Progressive Energy Partner On Major UK DAC Proj (found in the feed of Mission Zero Technologies) ([LinkedIn page](https://www.linkedin.com/company/mission-zero/))
+- **2026-08-19:** An exciting step forward for carbon removal in the UK CCSA member Progr (found in the feed of Mission Zero Technologies) ([LinkedIn page](https://www.linkedin.com/company/mission-zero/))
+- **2026-08-12:** Last Friday, we held our official launch event at Middlesbrough College in Teesside to ([LinkedIn page](https://www.linkedin.com/company/mission-zero/))
+- **2026-07-24:** We’re joining Progressive Energy and Mission Zero Technologies to form UnionDAC - a ... (found in the feed of Airhive) ([LinkedIn page](https://www.linkedin.com/company/carbonnet-limited/))
+- **2026-07-22:** Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper Wong , on the laun ([LinkedIn page](https://www.linkedin.com/company/mission-zero/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-29:</strong> Mission Zero Technologies: Huge congratulations to our PhD alumni, Shiladitya Ghosh and Jasper ... (<a href="https://www.linkedin.com/company/mission-zero/#post-c98522899895" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-11:</strong> Mission Zero, Airhive, Progressive Energy To Build World-Class DAC Plant In The UK (<a href="https://carbonherald.com/mission-zero-airhive-progressive-energy-to-build-world-class-dac-plant-in-the-uk/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-06-11:</strong> Mission Zero, Airhive, Progressive Energy To Build World-Class DAC Plant In The UK (<a href="https://carbonherald.com/mission-zero-airhive-progressive-energy-to-build-world-class-dac-plant-in-the-uk/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

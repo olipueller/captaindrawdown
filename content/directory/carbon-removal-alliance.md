@@ -2,19 +2,19 @@
 title: "Carbon Removal Alliance"
 layout: "single"
 type: "directory"
-description: "Policy advocacy and trade-association coalition for permanent carbon removal companies, focused on US federal policy, procurement, and MRV standards."
+description: "US nonprofit coalition of carbon removal companies and buyers that advocates for policies supporting permanent carbon removal."
 url: "/directory/carbon-removal-alliance/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Removal Alliance: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbonremovalalliance.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-removal-alliance/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-10</span> <span class="why">Rests on a public mention on 2026-11-10 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-10</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-10 (&quot;We’re thrilled that the Carbon Removal Institute, the 501(c)(3) arm of the Carbon Removal …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/carbon-removal-alliance/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonremovalalliance.org/" target="_blank" rel="noopener">carbonremovalalliance.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-removal-alliance/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Carbon Removal Alliance (CRA) is a US-based policy advocacy coalition founded in 2023 that represents 20+ permanent carbon removal companies. It lobbies Congress and federal agencies on CDR tax credits, procurement (e.g. the CDR Purchase Pilot Prize), MRV standards, and market infrastructure. CRA does not itself remove CO2; it is an industry trade/advocacy organization within the CDR ecosystem.
+Carbon Removal Alliance is a US nonprofit coalition that advocates for permanent carbon removal in federal and regional policymaking. Its members are more than 20 carbon removal companies and buyers, among them Climeworks, Heirloom, Charm Industrial, Equatic, Ebb Carbon, Vaulted Deep, CarbFix and Avnos. It drafts policy proposals, organises site visits and local campaigns for policymakers, and publishes the newsletter 'On The Air'. Its focus is removal with storage of a thousand years or more.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-removal-alliance.png" alt="Homepage of Carbon Removal Alliance" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -59,13 +59,13 @@ Carbon Removal Alliance (CRA) is a US-based policy advocacy coalition founded in
 
 ### News that name the company
 
-- **2026-11-10:** Carbon Removal Alliance: We’re thrilled that the Carbon Removal Institute, the 501(c)(3) arm of the ... ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-2971fb9d4aea))
+- **2026-11-10:** We’re thrilled that the Carbon Removal Institute, the 501(c)(3) arm of the ... ([LinkedIn page](https://www.linkedin.com/company/carbon-removal-alliance/))
 - **2026-11-05:** Carbon Removal Alliance: US CDR Industry Ready To Deliver Jobs And Innovation After Midterm ... ([source](https://carbonherald.com/carbon-removal-alliance-us-cdr-industry-ready-to-deliver-jobs-and-innovation-after-midterm-elections/))
-- **2026-10-10:** Carbon Removal Alliance: BIG News! Today Terradot and Google are announcing the world’s first ... ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-271059d94826))
-- **2026-09-05:** Carbon Removal Alliance: Congratulations to our member company Avnos for beginning operations on ... ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-9d84135b7098))
-- **2026-09-05:** Carbon Removal Alliance: Carba is excited to share a carbon removal first with U.S. Bank . We are ... ([source](https://www.linkedin.com/company/carbon-removal-alliance/#post-e22be91dfa15))
+- **2026-10-10:** BIG News! Today Terradot and Google are announcing the world’s first megato ([LinkedIn page](https://www.linkedin.com/company/carbon-removal-alliance/))
+- **2026-09-05:** Carba is excited to share a carbon removal first with U.S. Bank . We are tr ([LinkedIn page](https://www.linkedin.com/company/carbon-removal-alliance/))
+- **2026-09-05:** Congratulations to our member company Avnos for beginning operations on the ([LinkedIn page](https://www.linkedin.com/company/carbon-removal-alliance/))
 
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-08-07:</strong> Carbon Removal Alliance: CREW has signed a long-term CO2 removal offtake agreement with Microsoft ! (<a href="https://www.linkedin.com/company/carbon-removal-alliance/#post-6efaf88068c2" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-07:</strong> Carbon Removal Alliance: CREW is working with Microsoft on our latest carbon removal offtake ... (<a href="https://www.linkedin.com/company/carbon-removal-alliance/#post-c0aeedb271f8" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-31:</strong> Carbon Removal Alliance: U.S. mines produce more than 1.8 billion tons of waste every year. With ... (<a href="https://www.linkedin.com/company/carbon-removal-alliance/#post-26ba708a33a7" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-31:</strong> Carbon Removal Alliance: At Tufts Cove in Nova Scotia, Planetary became the first company in the ... (<a href="https://www.linkedin.com/company/carbon-removal-alliance/#post-5c486abcd78a" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-08-07:</strong> CREW is working with Microsoft on our latest carbon removal offtake, announ (<a href="https://www.linkedin.com/company/carbon-removal-alliance/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-08-07:</strong> CREW has signed a long-term CO2 removal offtake agreement with Microsoft ! (<a href="https://www.linkedin.com/company/carbon-removal-alliance/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-31:</strong> At Tufts Cove in Nova Scotia, Planetary became the first company in the wor (<a href="https://www.linkedin.com/company/carbon-removal-alliance/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-31:</strong> U.S. mines produce more than 1.8 billion tons of waste every year. With the (<a href="https://www.linkedin.com/company/carbon-removal-alliance/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

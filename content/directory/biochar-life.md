@@ -14,7 +14,7 @@ company_country: "Thailand"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a public mention on 2026-11-02.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-02</span> <span class="why">Rests on a public mention on 2026-11-02 (&quot;Biochar Life Updates, Team, and Funding Progress | Wefunder, Home of the Community Round&quot;).</span> <a href="https://wefunder.com/biocharlife" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://biochar.life/" target="_blank" rel="noopener">biochar.life <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biochar-life/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -58,8 +58,8 @@ Biochar Life is a Delaware Public Benefit Corporation and impact venture of the 
 ### News that name the company
 
 - **2026-11-02:** Biochar Life Updates, Team, and Funding Progress / Wefunder, Home of the Community Round ([source](https://wefunder.com/biocharlife))
-- **2026-09-04:** Biochar Life: (BREAKING) European Union set to create >€50,000,000,000 compliance market for ... ([source](https://www.linkedin.com/company/biochar-life/#post-b8b26e6485af))
-- **2026-08-06:** Biochar Life: A new look for Carbon Standards. Today we're introducing our new brand – Carbon ... ([source](https://www.linkedin.com/company/biochar-life/#post-5c4c9ed61b98))
+- **2026-08-06:** A new look for Carbon Standards. Today we're introducing our new brand – Carbon Stan ([LinkedIn page](https://www.linkedin.com/company/biochar-life/))
+- **2026-07-23:** (BREAKING) European Union set to create >€50,000,000,000 compliance market fo ([LinkedIn page](https://www.linkedin.com/company/biochar-life/))
 
 </div>
 </div>

@@ -2,19 +2,19 @@
 title: "Carbony"
 layout: "single"
 type: "directory"
-description: "Spreads finely ground silicate rock in managed forest soils in Central/Eastern Europe to accelerate weathering reactions that convert atmospheric CO2 into stable bicarbonate/carbonate minerals."
+description: "Spreads ground dunite rock on European forest and other non-farmland soils to remove CO2 by enhanced weathering and sells the credits."
 url: "/directory/carbony/"
 pathway: "Enhanced Weathering"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Carbony: enhanced weathering company, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.carbony.earth/"
 company_linkedin: "https://www.linkedin.com/company/carbony/"
 company_country: "Austria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbony.earth/" target="_blank" rel="noopener">carbony.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbony/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -32,7 +32,7 @@ company_country: "Austria"
 
 ## About
 
-Carbony is an Austria-based CDR project developer focused on Enhanced Rock Weathering in managed forests across Central and Eastern Europe, differentiating itself from the more common cropland-based ERW approach. It is a member of the Enhanced Weathering Alliance and has corporate partnerships including with Refurbed.
+Carbony GmbH is an enhanced rock weathering project developer based in Steyr, Austria. It spreads finely ground dunite rock dust on non-farmland plots in Europe, mainly managed forest soils, where the rock reacts with CO2 and rainwater to form bicarbonate and carbonate. The company runs current forest projects, monitors soil and ecosystem health, and offers companies funded projects with certified European ERW credits. It is a member of the Enhanced Weathering Alliance.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbony.png" alt="Homepage of Carbony" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -44,6 +44,7 @@ Carbony is an Austria-based CDR project developer focused on Enhanced Rock Weath
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Cropland rock application ([source](https://www.carbony.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enhanced Weathering, supplier ([source](https://www.carbony.earth/))

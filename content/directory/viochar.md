@@ -14,7 +14,7 @@ company_country: "Denmark"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a public mention on 2026-09-07 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-07</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-07 (&quot;We are launching a new pyrolysis reactor. Say hi to the PBR-1400! We&#x27;re currently putting …&quot;) and 2 more dated signs.</span> <a href="https://www.linkedin.com/company/viochar/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://viochar.com/" target="_blank" rel="noopener">viochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/viochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,8 +56,8 @@ Viochar is a Danish biochar startup producing biochar via pyrolysis for carbon r
 
 ### News that name the company
 
-- **2026-09-07:** Viochar: We are launching a new pyrolysis reactor. Say hi to the PBR-1400! We're currently putting ... ([source](https://www.linkedin.com/company/viochar/#post-60ecba5e17e6))
-- **2026-07-25:** Viochar: How long does biochar actually store carbon? For years, the standard answer was "100+ ... ([source](https://www.linkedin.com/company/viochar/#post-e7720d9c43f9))
+- **2026-09-07:** We are launching a new pyrolysis reactor. Say hi to the PBR-1400! We're currently putting ... ([LinkedIn page](https://www.linkedin.com/company/viochar/))
+- **2026-07-25:** How long does biochar actually store carbon? For years, the standard answer was "100+ ... ([LinkedIn page](https://www.linkedin.com/company/viochar/))
 
 </div>
 </div>

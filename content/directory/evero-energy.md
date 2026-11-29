@@ -7,16 +7,16 @@ url: "/directory/evero-energy/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Evero Energy: BECCS as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://evero.energy/"
 company_linkedin: "https://www.linkedin.com/company/everoenergy/"
 company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 that will be captured from burning waste wood and stored geologically through HyNet counts as durable removal. The electricity generation the company runs today removes no carbon on its own.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic CO2 to be captured at the Ince and Mersey plants and stored geologically through HyNet counts as durable removal. The electricity generation the company runs today removes no carbon on its own.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a public mention on 2026-11-23 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-23</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-11-23 (&quot;An important update for the UK’s emerging greenhouse gas removal industry. InBECCS has …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/bioenergy-infrastructure-limited/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://evero.energy/" target="_blank" rel="noopener">evero.energy <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/everoenergy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Evero Energy, formerly Bioenergy Infrastructure Group, is a London-based company that runs three UK power plants burning waste wood that would otherwise go to landfill. It plans to add carbon capture to its Ince and Mersey plants using Mitsubishi Heavy Industries' technology and send the biogenic CO2 through the HyNet cluster to depleted gas fields in the Irish Sea. According to its website, the InBECCS project at Ince will start operating in 2030 and capture up to 250,000 tonnes a year, and the Mersey project will capture up to 200,000 tonnes a year. InBECCS is listed on the Puro.earth Future Facilities registry, and a planning application for it was submitted in May 2026.
+Evero Energy, formerly Bioenergy Infrastructure Group, is a London-based company that runs three UK power plants burning grade-C waste wood that would otherwise go to landfill. It plans to fit its Ince and Mersey plants with carbon capture by 2029, using Mitsubishi Heavy Industries technology, and send the biogenic CO2 through the HyNet cluster to depleted gas fields in the Irish Sea. The InBECCS project at Ince is listed on the Puro.earth Future Facilities registry, had its planning application submitted in May 2026, and is planned to start in 2030 with capture of up to 250,000 tonnes a year. The Mersey project is planned to capture up to 200,000 tonnes a year.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/evero-energy.png" alt="Homepage of Evero Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -62,10 +62,9 @@ Evero Energy, formerly Bioenergy Infrastructure Group, is a London-based company
 
 ### News that name the company
 
-- **2026-11-23:** Evero Energy Group Limited: An important update for the UK’s emerging greenhouse gas removal ... ([source](https://www.linkedin.com/company/bioenergy-infrastructure-limited/#post-ca8e94a07f5f))
-- **2026-11-23:** Evero Energy: An important update for the UK’s emerging greenhouse gas removal industry. InBECCS ... ([source](https://www.linkedin.com/company/everoenergy/#post-ca8e94a07f5f))
-- **2026-07-29:** Evero Energy: Today we’re announcing that Frontier has raised an additional $915M for carbon ... ([source](https://www.linkedin.com/company/bioenergy-infrastructure-limited/#post-e06a045ec830))
+- **2026-11-23:** An important update for the UK’s emerging greenhouse gas removal industry. InBECCS ... ([LinkedIn page](https://www.linkedin.com/company/everoenergy/))
 - **2026-07-24:** Evero Files Planning Proposal For UK’s First BECCS Plant ([source](https://carbonherald.com/evero-files-planning-proposal-for-uks-first-beccs-plant/))
+- **2026-07-22:** Today we’re announcing that Frontier has raised an additional $915M for carbon removal ([LinkedIn page](https://www.linkedin.com/company/bioenergy-infrastructure-limited/))
 
 </div>
 </div>

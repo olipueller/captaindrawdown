@@ -58,8 +58,8 @@ Atoco is a California-based deep-tech company founded in 2020 by Professor Omar 
 
 ### News that name the company
 
+- **2026-07-22:** Atoco's carbon capture technology featured in Global CCS Institute ’s 2026 Technology ... ([LinkedIn page](https://www.linkedin.com/company/atoco/))
 - **2026-07-22:** Built-In Direct Air Capture: The Data Center Opportunity / Atoco ([source](https://atoco.com/white-papers/built-in-direct-air-capture-the-data-center-opportunity/))
-- **2026-07-22:** Atoco: Atoco's carbon capture technology featured in Global CCS Institute ’s 2026 Technology ... ([source](https://www.linkedin.com/company/atoco/#post-9e567e1d16ca))
 
 </div>
 </div>

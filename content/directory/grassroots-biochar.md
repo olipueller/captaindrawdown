@@ -2,12 +2,12 @@
 title: "Grassroots Biochar"
 layout: "single"
 type: "directory"
-description: "Kon-Tiki flame-curtain pyrolysis of biomass producing EBC-certified biochar for Swedish agriculture, horticulture, and soil management."
+description: "Makes biochar from its own forest biomass on Öland and sells it as a charged soil amendment for gardens and growers in Sweden."
 url: "/directory/grassroots-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Grassroots Biochar: biochar company, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://grassrootsbiochar.nu/"
 company_linkedin: "https://www.linkedin.com/company/grassroots-biochar-ab/"
 company_country: "Sweden"
@@ -32,7 +32,7 @@ company_country: "Sweden"
 
 ## About
 
-Grassroots Biochar AB is a small Swedish biochar producer based on Öland/Kalmar that makes and refines biochar products for agricultural, horticultural and soil-management uses. The company is a production company of biochar-based products located in Kalmar, Sweden, using the Kon-Tiki burning method, focused on the agricultural sector. Their products are reported to be EBC certified.
+Grassroots Biochar AB is a Swedish biochar producer with its office in Kalmar and its production site in Hässleby on Öland. It makes biochar by hand with the Kon-Tiki method from biomass grown in its own forest. It then charges the char with topsoil, nutrients and minerals to make a ready-to-use soil product called odlingskol, which it sells online in bags for gardens and growers. The company was founded by Jonas Hansson and Salah Al Abedallah.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/grassroots-biochar.png" alt="Homepage of Grassroots Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

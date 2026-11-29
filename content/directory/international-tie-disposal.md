@@ -2,18 +2,18 @@
 title: "International Tie Disposal"
 layout: "single"
 type: "directory"
-description: "Pyrolyzes legacy creosote-treated railroad ties into biochar using Biochar Now kiln technology at a Hamlet, NC facility."
+description: "Collects used creosote-treated railroad ties and turns them into biochar by slow pyrolysis at a site in Hamlet, North Carolina."
 url: "/directory/international-tie-disposal/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "International Tie Disposal: biochar division, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://tiedisposal.com/"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar from International Tie Disposal's Hamlet, NC facility counts as removal when it goes into soil or long-lived materials; char sold for industrial uses in which it is burned does not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biochar that goes into soil or long-lived materials can count as removal. Ties resold for reuse or landscaping and char burned in industry do not count, and no credits from this site are on record.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://tiedisposal.com/" target="_blank" rel="noopener">tiedisposal.com <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-International Tie Disposal (ITD) is a subsidiary of Polivka International, a North Carolina railroad-services company, created to convert discarded creosote-treated railroad ties into biochar via pyrolysis at a Hamlet, NC facility using 426 kilns supplied by Biochar Now of Colorado. The project has faced years of litigation that reached the NC Supreme Court and community opposition over air/water pollution, but received its synthetic minor air quality permit from NCDEQ in late 2024.
+International Tie Disposal (ITD) collects used creosote-treated railroad ties by rail and truck and sorts them into reusable ties, landscape ties and junk ties at a site in Hamlet, North Carolina, with its office in Weddington, North Carolina. Junk ties are shredded and turned into biochar by slow pyrolysis at about 700 °C in kilns from Biochar Now, for industrial, agricultural and horticultural uses. ITD belongs to Polivka International, a railroad-services company. The Hamlet site is permitted for 2 million ties per year and received its air quality permit from the North Carolina Department of Environmental Quality in late 2024, after years of litigation and local opposition.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/international-tie-disposal.png" alt="Homepage of International Tie Disposal" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

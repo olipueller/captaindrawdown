@@ -5,16 +5,16 @@ type: "directory"
 description: "Spreads crushed basalt rock powder on African farmland (Kenya, with expansion to Cameroon and Nigeria) to accelerate silicate weathering and permanently sequester CO2 while boosting maize yields."
 url: "/directory/flux/"
 pathway: "Enhanced Weathering"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Flux: enhanced weathering company, Kenya | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.fluxcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/flux-carbon/"
 company_country: "Kenya"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-07</span> <span class="why">Rests on a public mention on 2026-11-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.fluxcarbon.earth/" target="_blank" rel="noopener">fluxcarbon.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/flux-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -49,6 +49,7 @@ Flux is a Nairobi-based enhanced rock weathering startup spreading crushed basal
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Cropland rock application ([source](https://www.fluxcarbon.earth/))
 - **2026-04-19:** Merged with a duplicate entry: Flux Carbon
 - **2026-04-19:** Website address added
@@ -60,13 +61,9 @@ Flux is a Nairobi-based enhanced rock weathering startup spreading crushed basal
 
 ### News that name the company
 
-- **2026-10-10:** Flux: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its ... ([source](https://www.linkedin.com/company/flux-carbon/#post-275de1ef31e9))
-- **2026-10-05:** Flux Carbon: Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners ... ([source](https://www.linkedin.com/company/flux-earth/#post-275de1ef31e9))
-- **2026-08-29:** Flux: Year-on-year improvements in crop yields for smallholder farmers In 2024, Flux applied ... ([source](https://www.linkedin.com/company/flux-carbon/#post-e5a8e4834581))
-- **2026-08-29:** Flux: Big things are happening across the Global South. In the past week alone: Kenya's ... ([source](https://www.linkedin.com/company/flux-carbon/#post-52e2184f265a))
-- **2026-08-26:** Flux Carbon: Excited to announce that Flux has signed as a carbon removal supplier with ... ([source](https://www.linkedin.com/company/flux-earth/#post-6a1ed2446405))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-10:</strong> Flux: Isometric has reached a major milestone, signing our 100th carbon removal supplier, Flux . ... (<a href="https://www.linkedin.com/company/flux-earth/#post-a3091f3c0857" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-08-29:** Big things are happening across the Global South. In the past week alone: Kenya's ... ([LinkedIn page](https://www.linkedin.com/company/flux-carbon/))
+- **2026-08-29:** Direct Air Capture (DAC) wins big for Kenya!! Tencent has announced the winners of its ... ([LinkedIn page](https://www.linkedin.com/company/flux-carbon/))
+- **2026-08-29:** Year-on-year improvements in crop yields for smallholder farmers In 2024, Flux applied ... ([LinkedIn page](https://www.linkedin.com/company/flux-carbon/))
 
 </div>
 </div>

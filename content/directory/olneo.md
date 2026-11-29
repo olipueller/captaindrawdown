@@ -5,16 +5,16 @@ type: "directory"
 description: "Converts agricultural residues into certified biochar via pyrolysis for durable carbon sequestration, paired with soil-restoration benefits and digital MRV."
 url: "/directory/olneo/"
 pathway: "Biochar"
-liveliness: "Suspect"
+liveliness: "Likely dead"
 seo_title: "OLNEO: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.olneo.green/"
 company_linkedin: "https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-07-27</span> <span class="why">Has a public mention on 2026-07-27, but its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.olneo.green/" target="_blank" rel="noopener">olneo.green <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -42,24 +42,12 @@ OLNEO is a Paris-based climate deeptech startup developing biochar carbon remova
 
 ## History
 
-<div class="cd-two">
-<div>
-
 ### The entry
 
+- **2026-11-29:** Status: Suspect → Likely dead. No dated sign of activity in the last 12 months, and its website returns not found (2026-11-28)
 - **2026-11-28:** Method set to Biochar production ([source](https://www.olneo.green/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Suspect). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Biochar, supplier ([source](https://olneo.green/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
-
-</div>
-<div>
-
-### News that name the company
-
-- **2026-07-27:** OLNEO: Annonce Officielle – OLNEO entre dans une nouvelle dimension Depuis notre création, nous ... ([source](https://www.linkedin.com/company/olneo-%e2%80%a2-biochar-carbone/#post-b97a2207e05c))
-
-</div>
-</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -2,17 +2,19 @@
 title: "Marquis Energy"
 layout: "single"
 type: "directory"
-description: "Captures biogenic CO2 from corn ethanol fermentation at the Hennepin, IL industrial complex and injects it into the Mt. Simon saline formation via a Class VI well."
+description: "Ethanol producer in Hennepin, Illinois developing a project to store biogenic fermentation CO2 in the Mt. Simon saline formation through a Class VI well."
 url: "/directory/marquis-energy/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Marquis Energy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://marquisinc.com/"
 company_linkedin: "https://www.linkedin.com/company/marquis-inc/"
 company_country: "United States"
 ---
 
+
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the planned capture and underground storage of biogenic fermentation CO2 would count as durable removal. The ethanol, DDGS and corn oil the company sells are not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://marquisinc.com/" target="_blank" rel="noopener">marquisinc.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/marquis-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-Marquis Energy operates the world's largest dry-mill ethanol plant in Hennepin, Illinois, producing ~395 million gallons of ethanol plus DDGS and corn oil. Through its subsidiary Marquis Carbon Injection LLC, it is developing a BECCS project to sequester over 1 million tons/year of biogenic CO2 in the Mt. Simon formation beneath the site, with a draft EPA Class VI well permit issued in September 2025 and a final permit expected in February 2026.
+Marquis Energy runs a dry-mill ethanol plant in Hennepin, Illinois, with a capacity of about 395 million gallons of ethanol, along with distillers grains (DDGS) and corn oil. Through its subsidiary Marquis Carbon Injection LLC, it is developing a project to capture over 1 million tons per year of biogenic CO2 from fermentation and inject it into the Mt. Simon saline formation beneath the site. The US EPA issued a draft Class VI well permit for the project in September 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/marquis-energy.png" alt="Homepage of Marquis Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

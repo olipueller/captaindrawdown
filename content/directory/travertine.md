@@ -2,12 +2,12 @@
 title: "Travertine"
 layout: "single"
 type: "directory"
-description: "Electrochemical process that upcycles sulfate waste (e.g. phosphogypsum, mine tailings) while absorbing CO2 from air into stable calcium/magnesium carbonate minerals, co-producing sulfuric acid and green hydrogen."
+description: "Makes phosphoric and sulfuric acid electrochemically and turns the sulfate into carbonate minerals for cement, binding CO2 and selling removal credits."
 url: "/directory/travertine/"
 pathway: "Mineralization"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Travertine: mineralization as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://travertinetech.com/"
 company_linkedin: "https://www.linkedin.com/company/travertine/"
 company_country: "United States"
@@ -15,7 +15,9 @@ aliases: ["/directory/travertine-technologies/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-06</span> <span class="why">Rests on a public mention on 2026-10-06.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 taken from the air and mineralized as carbonate counts as durable removal. The phosphoric acid, sulfuric acid and electrochemical equipment are not removal, and CO2 bound from point sources would not count.</p></div>
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://travertinetech.com/" target="_blank" rel="noopener">travertinetech.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/travertine/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -35,7 +37,7 @@ aliases: ["/directory/travertine-technologies/"]
 
 ## About
 
-Travertine Technologies is a Boulder, Colorado-based CDR company that spun out of Laura Lammers' lab at UC Berkeley in 2022 and received one of the first pre-purchases of CDR credits from the Frontier Climate Fund. Its electrochemical process combines sulfate-rich mining waste containing calcium, magnesium, or phosphogypsum with hydroxyl ions from water electrolysis, absorbing CO2 from air or point sources to form carbonate materials sold to the construction industry. The company closed an $8.5 million financing co-led by Holcim MAQER Ventures with Grantham Foundation, Clean Energy Ventures, and Bidra Innovation Ventures to commercialize the platform.
+Travertine is a Boulder, Colorado company with an electrochemical process for making purified phosphoric acid and sulfuric acid from phosphate ore without leaving gypsum waste. The process converts the sulfate into calcium carbonate or slaked lime for concrete and cement, mineralizing about 0.75 tonnes of CO2 per tonne of phosphoric acid, and the company sells carbon removal credits alongside its chemicals and its BMED electrochemical stacks. It runs a demonstration plant in Rochester, New York, and lists Project Yellowstone in Louisiana and Project Greystone in Quebec. Frontier made a pre-purchase of its removal credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/travertine.png" alt="Homepage of Travertine" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -50,6 +52,7 @@ Travertine Technologies is a Boulder, Colorado-based CDR company that spun out o
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Listed as side business: Demonstration Plant, Rochester, New York (company website); Carbon Removal Credits product listing (company website); Frontier pre-purchase of removal credits (directory record) ([source](https://travertinetech.com/))
 - **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://travertinetech.com/))
 - **2026-04-19:** Classified as Mineralization, supplier ([source](https://travertinetech.com/about/))
@@ -60,7 +63,7 @@ Travertine Technologies is a Boulder, Colorado-based CDR company that spun out o
 
 ### News that name the company
 
-- **2026-10-06:** Travertine: NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric ... ([source](https://www.linkedin.com/company/travertine/#post-917e551bd6ec))
+- **2026-07-30:** NEWS RELEASE: Arianne Phosphate has completed the production of purified phosphoric ac ([LinkedIn page](https://www.linkedin.com/company/travertine-tech/))
 
 </div>
 </div>

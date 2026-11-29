@@ -16,7 +16,7 @@ company_country: "Switzerland"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar placed in soils, substrates and building materials counts as durable carbon removal here. The electricity and heat the plant produces are renewable energy, not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a public mention on 2026-11-13.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-13</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-13 (&quot;🥇 More than 70% of all biochar carbon removal delivered worldwide in October came from …&quot;).</span> <a href="https://www.linkedin.com/company/bioenergie-frauenfeld/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.bioenergie-frauenfeld.ch/" target="_blank" rel="noopener">bioenergie-frauenfeld.ch <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bioenergie-frauenfeld/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,13 +61,10 @@ Bioenergie Frauenfeld AG runs a wood-fired combined heat and power plant in Frau
 
 ### News that name the company
 
-- **2026-11-13:** Bioenergie Frauenfeld: More than 70% of all biochar carbon removal delivered worldwide in October ... ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-542926d6ae99))
-- **2026-10-12:** Bioenergie Frauenfeld: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We ... ([source](https://www.linkedin.com/company/bioenergie-frauenfeld/#post-d3b934415a1f))
-- **2026-08-12:** Isometric: Isometric has certified its first carbon removal project in Switzerland. Bioenergie ... ([source](https://www.linkedin.com/company/exponential-hq/#post-7fb5e90ba3e3))
-- **2026-08-06:** Syncraft: Bioenergie Frauenfeld AG issues first Credits into Isometric registry We are proud to ... ([source](https://www.linkedin.com/company/syncraft/#post-4dc6624172c8))
+- **2026-11-13:** More than 70% of all biochar carbon removal delivered worldwide in October ... ([LinkedIn page](https://www.linkedin.com/company/bioenergie-frauenfeld/))
+- **2026-08-12:** Isometric has certified its first carbon removal project in Switzerland. Bioenergie Fraue (found in the feed of Isometric) ([LinkedIn page](https://www.linkedin.com/company/exponential-hq/))
 - **2026-08-06:** Isometric Issues First Swiss Biochar Certificates to Bioenergie Frauenfeld AG – Biochar ... ([source](https://biochartoday.com/news/isometric-issues-first-swiss-biochar-certificates-to-bioenergie-frauenfeld-ag/))
-
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-05-06:</strong> #climateweekzurich #bioenergie #carbonremoval #cdr #klimapositiveenergie ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7457433884553576448/" rel="noopener nofollow">source</a>)</li></ul></details>
+- **2026-08-06:** Bioenergie Frauenfeld AG issues first Credits into Isometric registry We are proud to ... (found in the feed of Syncraft) ([LinkedIn page](https://www.linkedin.com/company/syncraft/))
 
 </div>
 </div>

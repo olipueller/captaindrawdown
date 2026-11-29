@@ -2,12 +2,12 @@
 title: "CO2Zero"
 layout: "single"
 type: "directory"
-description: "Develops fully electric, water-producing solid sorbent direct air capture units designed for desert sites with cheap solar power."
+description: "Develops fully electric, water-producing sorbent direct air capture units designed for desert sites with cheap solar power."
 url: "/directory/co2zero/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "CO2Zero: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://co2zero.online/"
 company_linkedin: "https://www.linkedin.com/company/co%E2%82%82zero/"
 company_country: "Netherlands"
@@ -32,7 +32,7 @@ company_country: "Netherlands"
 
 ## About
 
-CO2Zero is a Dutch company based in Eindhoven that develops direct air capture units using a solid sorbent heated by electricity alone. The units are designed to run on cheap solar power in deserts and to produce clean water while they capture CO₂. Its modular Oasis unit is built to accept new sorbents and components from other developers, and an international patent is pending. The company built a first prototype in 2025 and a second prototype of its reactor in 2026, and it plans a first Oasis unit capturing 100 tonnes a year in the fourth quarter of 2027, according to its website.
+CO2Zero is a Dutch company based in Eindhoven that develops direct air capture units in which a sorbent is heated by electricity alone. Its modular Oasis unit is designed to run on cheap solar power in deserts and to make clean water from the air while it captures CO₂, and it accepts new sorbents and components from other developers. The company built a first prototype in 2025 and a second prototype of its reactor in 2026, and an international patent is pending. It plans a first Oasis unit capturing 100 tonnes a year in the fourth quarter of 2027 and offers removal from its facilities as well as complete facilities for project developers.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/co2zero.png" alt="Homepage of CO2Zero" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

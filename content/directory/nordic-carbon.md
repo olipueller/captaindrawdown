@@ -58,9 +58,9 @@ Nordic Carbon is a Danish biochar developer that sources biomass residues and de
 ### News that name the company
 
 - **2026-11-25:** Nordic Carbon Launches Biochar Production In Ghana ([source](https://carbonherald.com/nordic-carbon-launches-biochar-production-in-ghana/))
-- **2026-09-28:** Nordic Carbon: We're preparing to commission our project in Ghana. Once operational, the facility ... ([source](https://www.linkedin.com/company/nordic-carbon/#post-1b430fa45953))
-- **2026-08-16:** Nordic Carbon: From delivery to deployment, installation underway in Drobonso! Our pyrolysis ... ([source](https://www.linkedin.com/company/nordic-carbon/#post-1fa605783dc0))
-- **2026-08-02:** Nordic Carbon: Transparency is foundational to credible carbon removal, which is why the public ... ([source](https://www.linkedin.com/company/nordic-carbon/#post-24933099e92b))
+- **2026-09-28:** We're preparing to commission our project in Ghana. Once operational, the facility is ([LinkedIn page](https://www.linkedin.com/company/nordic-carbon/))
+- **2026-07-25:** Transparency is foundational to credible carbon removal, which is why the public c ([LinkedIn page](https://www.linkedin.com/company/nordic-carbon/))
+- **2026-07-25:** From delivery to deployment, installation underway in Drobonso! Our pyrolysis ([LinkedIn page](https://www.linkedin.com/company/nordic-carbon/))
 
 </div>
 </div>

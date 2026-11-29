@@ -5,18 +5,18 @@ type: "directory"
 description: "Intercepts and stores Sargassum seaweed at sea in the Caribbean and supplies it as feedstock for biostimulants, biomaterials and biochar for concrete."
 url: "/directory/seafields/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Seafields: biochar services, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.seafields.eco"
 company_linkedin: "https://www.linkedin.com/company/seafieldssl/"
 company_country: "United Kingdom"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Sargassum pulp that goes into biochar for cement and concrete relates to durable carbon removal. The coastal Sargassum management, the biostimulants and the biomaterials do not count.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Sargassum pulp that partners turn into biochar for cement and concrete relates to durable carbon removal, and Seafields makes no biochar itself. The coastal Sargassum management, the biostimulants and the biomaterials are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-07</span> <span class="why">Rests on a public mention on 2026-08-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.seafields.eco" target="_blank" rel="noopener">seafields.eco <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/seafieldssl/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Seafields Solutions Ltd, based in Stalybridge, England, intercepts drifting Sargassum seaweed near the coasts of Mexico and the Caribbean with SeaShield barriers before it reaches the beach. The seaweed is kept alive in its AlgaePonix in-water paddocks, then harvested and split into a liquid fraction for biostimulants and a solid pulp. The pulp is a feedstock for biomaterials and for biochar used in cement and concrete. The company runs an aquaculture site in St Vincent that is the subject of a peer-reviewed study in Frontiers in Marine Science.
+Seafields Solutions Ltd, based in Stalybridge, England, intercepts drifting Sargassum seaweed near the coasts of Mexico and the Caribbean with SeaShield barriers before it reaches the beach. The seaweed is kept alive in its AlgaePonix in-water paddocks, then harvested and split into a liquid fraction for biostimulants and a solid pulp. The pulp is a feedstock for biomaterials and for biochar used in cement and concrete, which downstream partners produce. A peer-reviewed study in Frontiers in Marine Science covers its aquaculture site in St Vincent.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/seafields.png" alt="Homepage of Seafields" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -49,6 +49,7 @@ Seafields Solutions Ltd, based in Stalybridge, England, intercepts drifting Sarg
 
 ### The entry
 
+- **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Pathway changed from Ocean CDR to Biochar; Method changed from Other to Biochar products ([source](https://www.seafields.eco))
 - **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Other)
 - **2026-11-28:** Method set to Other ([source](https://www.seafields.eco))
@@ -63,10 +64,8 @@ Seafields Solutions Ltd, based in Stalybridge, England, intercepts drifting Sarg
 
 ### News that name the company
 
-- **2026-08-07:** Seafields Solutions Limited: We've been looking forward to sharing this news for quite some ... ([source](https://www.linkedin.com/company/seafieldssl/#post-0930e2933591))
-- **2026-07-31:** Seafields Solutions Limited: Big milestone for Seafields The first scientific paper ... ([source](https://www.linkedin.com/company/seafieldssl/#post-0a2dc617ee8e))
-- **2026-07-24:** Seafields: Big milestone for Seafields The first scientific paper featuring research from our ... ([source](https://www.linkedin.com/company/seafieldssl/#post-58938bb0f628))
-- **2026-07-24:** Seafields: We've been looking forward to sharing this news for quite some time. We are proud ... ([source](https://www.linkedin.com/company/seafieldssl/#post-2989aedb236c))
+- **2026-07-24:** We've been looking forward to sharing this news for quite some time. We are proud to ([LinkedIn page](https://www.linkedin.com/company/seafieldssl/))
+- **2026-07-24:** Big milestone for Seafields The first scientific paper featuring research from our Aqu ([LinkedIn page](https://www.linkedin.com/company/seafieldssl/))
 
 </div>
 </div>

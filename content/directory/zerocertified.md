@@ -2,39 +2,30 @@
 title: "ZEROCertified"
 layout: "single"
 type: "directory"
-description: "VCM consultancy and methodology-development firm that supported carbon-removal project developers with certification, financing and credit trading."
+description: "Dutch carbon market consultancy that helped project developers, including carbon removal projects, with methodologies, certification, financing and credit trading."
 url: "/directory/zerocertified/"
-pathway: "CDR in general"
-liveliness: "No recent evidence"
-seo_title: "ZEROCertified: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
-company_url: "https://zerocertified.com/"
+closed: "true"
+seo_title: "ZEROCertified (closed): former carbon removal services across pathways, Netherlands | Captain Drawdown"
+lastmod: "2026-11-29"
 company_country: "Netherlands"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://zerocertified.com/" target="_blank" rel="noopener">zerocertified.com <span aria-hidden="true">↗</span></a></p>
+<div class="cd-notice cd-notice--closed"><p><strong>Closed.</strong> The founders stepped back in 2024/2025 and the consultancy no longer takes on work. (<a href="https://zerocertified.com/" rel="noopener nofollow">source</a>) This page is kept as a record of what the company did; it is on no active list of the directory. <a href="/directory/closed/">All closed companies</a>.</p></div>
+
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Advisory and project development</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
-  <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
+  <tr><th>Status</th><td>Closed</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Advisory and project development.</strong> Advises buyers or suppliers, or develops projects across several pathways.</p></details>
 
-<div class="cd-cabout">
-<div>
-
 ## About
 
-ZEROCertified was a Netherlands-based voluntary carbon market consultancy and methodology developer that helped project developers enter and scale in the VCM, including carbon-negative/removal projects (e.g. partnership with STERCORE on bio-based carbon). It provided services spanning project assessment, methodology development, certification, financing via pre-purchase agreements, and credit trading. In 2024/2025 the founders announced they are stepping back from ZEROCertified and redirecting their focus elsewhere.
-
-</div>
-<figure class="cd-cshot"><img src="/screenshots/zerocertified.png" alt="Homepage of ZEROCertified" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
-</div>
+ZEROCertified was a voluntary carbon market consultancy and methodology developer based in the Netherlands. It helped project developers enter and scale in the voluntary carbon market, including carbon removal projects such as bio-based carbon work in partnership with STERCORE. Its services covered project assessment, methodology development, certification, financing through pre-purchase agreements and credit trading. The founders announced in 2024 or 2025 that they were stepping back from the company to focus elsewhere.
 
 
 
@@ -42,6 +33,7 @@ ZEROCertified was a Netherlands-based voluntary carbon market consultancy and me
 
 ### The entry
 
+- **2026-11-29:** Closed: wound down. The founders stepped back in 2024/2025 and the consultancy no longer takes on work ([source](https://zerocertified.com/))
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://zerocertified.com/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Advisory and project development ([source](https://zerocertified.com/))

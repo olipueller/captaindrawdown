@@ -67,8 +67,8 @@ hideMeta: true
 <li><span class="t"><a href="/directory/captura/">Captura</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Direct ocean removal · United States</span></li>
 <li><span class="t"><a href="/directory/carbon-time/">Carbon Time</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Ocean alkalinity enhancement · France</span></li>
 <li><span class="t"><a href="/directory/ephemeral/">Ephemeral</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
-<li><span class="t"><a href="/directory/planetary/">Planetary</a></span><span class="v">evidence of 26 Nov 2026</span><span class="m">Ocean alkalinity enhancement · Canada</span></li>
-<li><span class="t"><a href="/directory/vesta/">Vesta</a></span><span class="v">evidence of 25 Nov 2026</span><span class="m">Ocean alkalinity enhancement · United States</span></li>
+<li><span class="t"><a href="/directory/blusink/">Blusink</a></span><span class="v">evidence of 16 Nov 2026</span><span class="m">Ocean alkalinity enhancement · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/limenet/">Limenet</a></span><span class="v">evidence of 9 Nov 2026</span><span class="m">Ocean alkalinity enhancement · Italy</span></li>
 </ul>
 
 <p class="cd-more"><a href="/directory/ocean-cdr/">All 35 companies →</a></p>

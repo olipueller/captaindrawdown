@@ -7,13 +7,13 @@ url: "/directory/pca/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "PCA: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.packagingcorp.com"
 company_country: "United States"
 ---
 
 
-<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic CO2 captured at its mills and permanently stored would count as durable removal, and the sources describe a pilot and a study, not ongoing storage. The containerboard and packaging business itself is not carbon removal.</p></div>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only biogenic CO2 captured at its mills and stored permanently underground would count as durable removal, and so far there is a pilot and a study but no storage. Its containerboard and packaging business and its tree planting with the Arbor Day Foundation are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.packagingcorp.com" target="_blank" rel="noopener">packagingcorp.com <span aria-hidden="true">↗</span></a></p>
@@ -32,7 +32,7 @@ company_country: "United States"
 
 ## About
 
-Packaging Corporation of America (PCA) makes containerboard and corrugated packaging and is headquartered in Lake Forest, Illinois. Its 2024 sustainability report describes a carbon capture pilot at one of its southern U.S. mills and a follow-on study on capturing and storing CO2. According to that report, PCA targets capturing and permanently storing 1.75 million tonnes of biogenic CO2 per year by 2040. Packaging remains its core business.
+Packaging Corporation of America (PCA) makes containerboard and corrugated packaging and is headquartered in Lake Forest, Illinois. It has piloted the capture of biogenic CO2 at one of its paper mills in the southern United States and is studying permanent geological storage of that CO2. PCA targets capturing and permanently storing 1.75 million tonnes of biogenic CO2 per year by 2040.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/pca.png" alt="Homepage of PCA" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -7,7 +7,7 @@ url: "/directory/climefi/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "ClimeFi: carbon removal services across pathways, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.climefi.com/"
 company_linkedin: "https://www.linkedin.com/company/climefigroup/"
 company_country: "France"
@@ -15,7 +15,9 @@ aliases: ["/directory/carbonx-sas/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-15</span> <span class="why">Rests on a public mention on 2026-11-15.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Planning, procuring and managing durable carbon removal credits for buyers counts as enabling removal. Its work with sustainable aviation fuel certificates, environmental attribute certificates and Article 6 units does not.</p></div>
+
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-15</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-15 (&quot;Carbon removal prices are hard to find and harder to compare. Suppliers quote on …&quot;).</span> <a href="https://www.linkedin.com/company/climefigroup/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.climefi.com/" target="_blank" rel="noopener">climefi.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climefigroup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -33,7 +35,7 @@ aliases: ["/directory/carbonx-sas/"]
 
 ## About
 
-ClimeFi is a Paris-based company that works only for corporate buyers, helping them plan, source, check and manage portfolios of durable carbon removal credits and other market-based climate instruments. It also handles sustainable aviation fuel certificates, energy attribute certificates and Article 6 and CRCF credits, and publishes a quarterly carbon removal price index. According to its website, it has secured more than 700,000 tonnes of carbon removal for clients and delivered more than 70,000 tonnes. Named clients include the LEGO Group, BCG and Whirlpool Corporation, whose portfolio spans CREW Carbon, Gevo, InPlanet and Liferaft.
+ClimeFi is a France-based portfolio manager that works only for corporate buyers, helping them plan, source, check and manage portfolios of durable carbon removal credits. It also procures sustainable aviation fuel certificates, environmental attribute certificates and Article 6 and CRCF credits, and publishes a quarterly carbon removal price index by pathway. It has secured more than 700,000 tonnes of carbon removal for clients and delivered more than 70,000 tonnes. Clients include the LEGO Group, BCG and Whirlpool Corporation, whose portfolio covers CREW Carbon, Gevo, InPlanet and Liferaft.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/climefi.png" alt="Homepage of ClimeFi" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -61,8 +63,8 @@ ClimeFi is a Paris-based company that works only for corporate buyers, helping t
 
 ### News that name the company
 
-- **2026-11-15:** Carbonx SAS: Carbon removal prices are hard to find and harder to compare. Suppliers quote on ... ([source](https://www.linkedin.com/company/climefigroup/#post-39fc2e8bafaf))
-- **2026-10-15:** Carbonx SAS: ClimeFi is pleased to share that it has published its CDR Market Review for Q3 2026. ... ([source](https://www.linkedin.com/company/climefigroup/#post-a29af66abf42))
+- **2026-11-15:** Carbon removal prices are hard to find and harder to compare. Suppliers quote on ... ([LinkedIn page](https://www.linkedin.com/company/climefigroup/))
+- **2026-07-29:** ClimeFi is pleased to share that it has published its CDR Market Review for Q2 2026. Mi (found in the feed of Carbonx SAS) ([LinkedIn page](https://www.linkedin.com/company/carbonx-world/))
 
 </div>
 </div>

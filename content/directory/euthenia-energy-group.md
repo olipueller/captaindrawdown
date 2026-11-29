@@ -14,7 +14,7 @@ company_country: "Spain"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-02-28 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-02-28 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.euthenia-energy.com" target="_blank" rel="noopener">euthenia-energy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/euthenia-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -66,7 +66,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
-- **2026-08-30:** Euthenia Energy Group: Big milestone for Euthenia! We’re proud to announce the successful launch ... ([source](https://www.linkedin.com/company/euthenia-energy/#post-316fa6916097))
+- **2026-08-30:** Big milestone for Euthenia! We’re proud to announce the successful launch o ([LinkedIn page](https://www.linkedin.com/company/euthenia-energy/))
 
 </div>
 </div>

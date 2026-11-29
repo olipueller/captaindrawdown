@@ -14,7 +14,7 @@ company_country: "Ecuador"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a post dated 2026-11-27 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a post dated 2026-11-27 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://nina.energy/en/" target="_blank" rel="noopener">nina.energy/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nina-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -56,7 +56,7 @@ Nina Energy Limited is an Ecuadorian startup (founded 2021, formerly Andes Bioen
 
 ### News that name the company
 
-- **2026-09-14:** Nina Energy: On 3 February 2026, the EU did something no regulator had done before: define by law ... ([source](https://www.linkedin.com/company/nina-energy/#post-da39de2c64ec))
+- **2026-09-14:** On 3 February 2026, the EU did something no regulator had done before: define by law wh ([LinkedIn page](https://www.linkedin.com/company/nina-energy/))
 
 </div>
 </div>

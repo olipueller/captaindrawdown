@@ -2,12 +2,12 @@
 title: "Ceal"
 layout: "single"
 type: "directory"
-description: "Electrochemical cell installed on seawater-cooled power plants that applies a gentle current to crystallize dissolved calcium and carbon as calcium carbonate (PCC), simultaneously preventing scale and sequestering CO2."
+description: "Ceal Minerals is a Haifa company that develops a technology for upcycling concrete waste, invented by Technion scientist Charlotte Vogt."
 url: "/directory/ceal/"
 pathway: "Mineralization"
 liveliness: "No recent evidence"
 seo_title: "Ceal: mineralization company, Israel | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://ceal.earth/"
 company_linkedin: "https://www.linkedin.com/company/ceal-minerals/"
 company_country: "Israel"
@@ -33,7 +33,7 @@ company_country: "Israel"
 
 ## About
 
-Ceal (Ceal Minerals) is an Israeli climate-tech startup founded in April 2024, spun out of Dr. Charlotte Vogt's lab at the Technion under Israel's Blue Economy program. Its electrochemical mineralization process treats seawater running through power-plant cooling intakes to precipitate calcium carbonate, producing a salable PCC byproduct while sequestering CO2. First pilot began operating in December 2024 at the National Institute of Oceanography in Haifa, with a planned deployment at Israel Electric Corporation's Orot Rabin power station.
+Ceal Minerals is a Haifa, Israel company that develops a technology for upcycling concrete waste. The technology was invented by co-founder and lead scientist Charlotte Vogt, an assistant professor at the Technion. The company has not published details of the process, a plant or a customer.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/ceal.png" alt="Homepage of Ceal" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

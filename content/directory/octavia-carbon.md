@@ -2,25 +2,24 @@
 title: "Octavia Carbon"
 layout: "single"
 type: "directory"
-description: "Builds solid-sorbent DAC modules powered by geothermal heat/electricity and injects captured CO2 into Rift Valley basalt for in-situ mineralization (via Cella)."
+description: "Builds and runs solid-sorbent direct air capture machines in Kenya and has the captured CO2 injected into Rift Valley basalt by a storage partner."
 url: "/directory/octavia-carbon/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Octavia Carbon: direct air capture company, Kenya | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.octaviacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/octavia-carbon/"
 company_country: "Kenya"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 (&quot;🇰🇪🤝🇬🇧 Hosting the UK Minister for Africa at our project site 🌟 This week, we had the …&quot;).</span> <a href="https://www.linkedin.com/feed/update/urn:li:share:7529142816443101185/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.octaviacarbon.com/" target="_blank" rel="noopener">octaviacarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/octavia-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Mineralization</td></tr>
   <tr><th>Method</th><td>Solid sorbent</td></tr>
   <tr><th>Country</th><td>Kenya</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
@@ -34,7 +33,7 @@ company_country: "Kenya"
 
 ## About
 
-Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by Martin Freimüller and Duncan Kariuki that designs and operates solid-sorbent DAC machines powered by Kenyan geothermal energy. Its Project Hummingbird pilot in the Rift Valley pairs DAC with in-situ basalt mineralization via storage partner Cella, targeting roughly 1,500 tCO2/yr gross (~1,000 tCO2/yr net), with a larger ~10,000 tCO2/yr follow-on planned.
+Octavia Carbon is a Kenyan company, operating since June 2022, that develops, manufactures and deploys direct air capture machines. Its machines bind CO2 from air on solid sorbent filters and release it with indirect heat under vacuum, and they are designed to use geothermal energy. Its pilot plant, Project Hummingbird in Kenya's central Rift Valley, has its first phase in operation and is designed to remove 1,000 tonnes of CO2 per year at full capacity. Storage partner Cella injects the captured CO2 into basalt, where it mineralizes, and Carbonfuture provides the monitoring, reporting and verification for its credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/octavia-carbon.png" alt="Homepage of Octavia Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -58,13 +57,13 @@ Octavia Carbon is a Nairobi-based direct air capture startup founded in 2022 by 
 
 ### News that name the company
 
-- **2026-10-26:** Octavia Carbon: A strong carbon market is built on trust, and trust is built on clear rules ([source](https://www.linkedin.com/company/octavia-carbon/#post-c98be21166bd))
-- **2026-09-21:** Octavia Carbon: We won the Everything and the Carbon Sink carbon credit RFP. Thanks a ton ... ([source](https://www.linkedin.com/company/octavia-carbon/#post-85b43b796553))
-- **2026-08-03:** Octavia Carbon: We are proud to have unveiled Africa's first real-world green concrete ... ([source](https://www.linkedin.com/company/octavia-carbon/#post-f9410da87b28))
-- **2026-07-27:** Octavia Carbon: Big News: Octavia Carbon Is One of 16 Winners of Tencent 's CarbonX Program 2.0 ... ([source](https://www.linkedin.com/company/octavia-carbon/#post-b54684375cf7))
-- **2026-07-02:** Octavia Carbon Community Clean Up Event / Octavia Carbon ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7478401010361794560/))
+- **2026-10-26:** A strong carbon market is built on trust, and trust is built on clear rules ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
+- **2026-09-21:** We won the Everything and the Carbon Sink carbon credit RFP. Thanks a ton, Noah ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
+- **2026-07-27:** Big things are happening across the Global South. In the past week alone: Kenya's ... (found in the feed of Flux) ([LinkedIn page](https://www.linkedin.com/company/flux-earth/))
+- **2026-07-27:** We are proud to have unveiled Africa's first real-world green concrete deployment, ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
+- **2026-07-27:** Big News: Octavia Carbon Is One of 16 Winners of Tencent 's CarbonX Program 2.0, a ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-06-24:</strong> Meet Ibrahim Njathi, Chemical Engineer for Climate Change | Octavia Carbon posted on the topic | ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7473337157009539072/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Octavia Carbon And Cella Celebrate First Underground CO2 Injection (<a href="https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> HR Associate Job Octavia Carbon - Corporate Staffing Services (<a href="https://www.corporatestaffing.co.ke/vacancy/hr-associate-job-octavia-carbon/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (5)</summary><ul><li><strong>2026-07-27:</strong> The Office of the Special Envoy for Climate Change congratulates Zen Carbon and Octavia (found in the feed of ZEN Carbon) (<a href="https://www.linkedin.com/company/clitruct/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-02:</strong> Octavia Carbon Community Clean Up Event | Octavia Carbon (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7478401010361794560/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> Meet Ibrahim Njathi, Chemical Engineer for Climate Change | Octavia Carbon posted on the topic | ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7473337157009539072/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Octavia Carbon And Cella Celebrate First Underground CO2 Injection (<a href="https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> HR Associate Job Octavia Carbon - Corporate Staffing Services (<a href="https://www.corporatestaffing.co.ke/vacancy/hr-associate-job-octavia-carbon/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

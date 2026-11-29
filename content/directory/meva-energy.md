@@ -7,7 +7,7 @@ url: "/directory/meva-energy/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Meva Energy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://mevaenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/meva-energy/"
 company_country: "Sweden"
@@ -16,7 +16,7 @@ company_country: "Sweden"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar counts as carbon removal here, and only where it is stored durably, for example in soils. The biosyngas, power and heat are burned as energy and are not removal, and biochar used as fuel or a reductant would not count either.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-19</span> <span class="why">Rests on a public mention on 2026-09-19.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-19</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-19 (&quot;🌱Meva Energy&#x27;s biochar verified for carbon credits! Meva Energy’s #biochar has been …&quot;).</span> <a href="https://www.linkedin.com/company/meva-energy/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://mevaenergy.com/" target="_blank" rel="noopener">mevaenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/meva-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -34,7 +34,7 @@ company_country: "Sweden"
 
 ## About
 
-Meva Energy, based in Hisings Backa near Gothenburg, Sweden, builds and runs on-site biomass gasification plants for manufacturers. Its plants turn wood and other biomass residues into biosyngas, power and heat that replace fossil energy at the customer's site, with biochar as a by-product sold for agricultural, industrial and environmental uses. Its website names plants at Sofidel's tissue mill in Kisa, Sweden, at IKEA Industry in Zbaszynek, Poland, and at Elcowire in Helsingborg. In September 2026 the company announced that its biochar had been verified for carbon credits.
+Meva Energy, based in Hisings Backa near Gothenburg, Sweden, builds and runs on-site biomass gasification plants for manufacturers. The plants turn wood and other biomass residues into biosyngas, power and heat that replace fossil energy at the factory, with biochar as a by-product for agricultural, industrial and environmental uses. The company has plants at Sofidel's tissue mill in Kisa, Sweden, at IKEA Industry in Zbaszynek, Poland, and at Elcowire in Helsingborg, Sweden. In September 2026 it announced that its biochar had been verified for carbon credits.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/meva-energy.png" alt="Homepage of Meva Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
@@ -62,8 +62,8 @@ Meva Energy, based in Hisings Backa near Gothenburg, Sweden, builds and runs on-
 
 ### News that name the company
 
-- **2026-09-19:** Meva Energy: Meva Energy's biochar verified for carbon credits! Meva Energy’s #biochar has been ... ([source](https://www.linkedin.com/company/meva-energy/#post-41d948b61194))
-- **2026-07-30:** Meva Energy AB: How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit, you’ ([source](https://www.linkedin.com/company/meva-energy/#post-edc5b0d7ba7a))
+- **2026-09-19:** Meva Energy's biochar verified for carbon credits! Meva Energy’s #biochar has been ver ([LinkedIn page](https://www.linkedin.com/company/meva-energy/))
+- **2026-07-30:** How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit, you’ ([LinkedIn page](https://www.linkedin.com/company/meva-energy/))
 
 </div>
 </div>

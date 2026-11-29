@@ -2,12 +2,12 @@
 title: "Down to Earth"
 layout: "single"
 type: "directory"
-description: "Sources biochar from partner producers (Nordic farms and Global South partners like Carboneers) and arranges traceable physical placement in soil/construction, issuing verified carbon credits from recognized registries."
+description: "Sells biochar carbon removal from a network of partner producers and lets business customers choose where their carbon is stored."
 url: "/directory/down-to-earth/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Down to Earth: biochar services, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.downcarbon.earth/"
 company_linkedin: "https://www.linkedin.com/company/dte-carbonremoval/"
 company_country: "Norway"
@@ -32,7 +32,7 @@ company_country: "Norway"
 
 ## About
 
-Down to Earth (formerly Norsk Karbonlagring AS) was founded in spring 2021 by Bjørnulf Tveit Benestad together with Jesper and Johan. The Norwegian company delivers biochar-based carbon removal by sourcing biochar and placing it at customer rooftop gardens, farms in their value chain, or in construction materials — a carbon removal service with physical delivery, with all removals leading to verified carbon credits from an internationally recognized carbon removal registry. They also operate a global program with partners like Carboneers in India/Ghana.
+Down to Earth is a Norwegian company that sells biochar carbon removal to businesses, sourcing the removals from a network of carbon removal companies that includes Ryde, Elkonor and Ecohz. Customers decide where their carbon is stored and can use the removals as a climate contribution, to offset residual emissions, or built into their own products and services. The company requires certified removals with full measurement, reporting and verification data open to customers, and it has been endorsed by Carbon Standards International.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/down-to-earth.png" alt="Homepage of Down to Earth" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -14,7 +14,7 @@ company_country: "Ireland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-03</span> <span class="why">Rests on a public mention on 2026-10-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-29</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-29 (&quot;Scaling Direct Air Capture Requires Capture Technology, Infrastructure, and an Operating …&quot;).</span> <a href="https://www.linkedin.com/company/mechanical-tree/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboncollect.com/" target="_blank" rel="noopener">carboncollect.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/mechanical-tree/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -57,8 +57,8 @@ Carbon Collect is headquartered in Dublin, Ireland with a wholly owned subsidiar
 
 ### News that name the company
 
-- **2026-10-03:** Carbon Collect: Scaling Direct Air Capture Requires Capture Technology, Infrastructure, and an ... ([source](https://www.linkedin.com/company/mechanical-tree/#post-15cad5cce81d))
-- **2026-08-22:** Carbon Collect: June 2026: Carbon Collect launches capital raise to advance next-generation ... ([source](https://www.linkedin.com/company/mechanical-tree/#post-fc27c0b25f71))
+- **2026-08-29:** Scaling Direct Air Capture Requires Capture Technology, Infrastructure, and an Opera ([LinkedIn page](https://www.linkedin.com/company/mechanical-tree/))
+- **2026-08-22:** June 2026: Carbon Collect launches capital raise to advance next-generation Mechanic ([LinkedIn page](https://www.linkedin.com/company/mechanical-tree/))
 
 </div>
 </div>

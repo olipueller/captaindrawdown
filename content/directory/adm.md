@@ -2,12 +2,12 @@
 title: "ADM"
 layout: "single"
 type: "directory"
-description: "US agribusiness company that captures fermentation CO2 from ethanol production in Decatur, Illinois, and injects it deep underground into the Mt. Simon Sandstone."
+description: "US agribusiness company that captures fermentation CO2 from ethanol production in Decatur, Illinois, and injects it deep underground."
 url: "/directory/adm/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "ADM: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://www.adm.com/en-us/standalone-pages/adm-and-carbon-capture-and-storage/"
 company_linkedin: "https://www.linkedin.com/company/adm/"
 company_country: "United States"
@@ -34,7 +34,7 @@ company_country: "United States"
 
 ## About
 
-ADM is a US agribusiness company that processes crops into food ingredients, animal feed, ethanol, biodiesel and other industrial products. At its corn processing site in Decatur, Illinois, it captures CO2 from ethanol fermentation and injects it underground into the Mt. Simon Sandstone. Injections at Decatur stopped for nearly a year after a leak that released 8,000 metric tons of CO2, and they resumed on August 29, 2025.
+ADM is a US agribusiness company that processes crops into food ingredients, animal feed, ethanol, biodiesel and other industrial products. At its corn processing site in Decatur, Illinois, it captures CO2 from ethanol fermentation and injects it underground into the Mt. Simon Sandstone. Injections at Decatur stopped for nearly a year after about 8,000 metric tons of CO2 and formation fluid moved into an unauthorized zone deep underground, and they resumed on August 29, 2025.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/adm.png" alt="Homepage of ADM" loading="lazy"><figcaption>The company's homepage</figcaption></figure>

@@ -27,6 +27,7 @@ company_country: "United States"
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Related entries</th><td><a href="/directory/4401/">44.01</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
@@ -61,8 +62,8 @@ Aircapture is a direct air capture company based in Berkeley, California, founde
 ### News that name the company
 
 - **2026-08-27:** Aircapture And NGK Launch New DAC Demonstration Project In Japan ([source](https://carbonherald.com/aircapture-and-ngk-launch-new-dac-demonstration-project-in-japan/))
-- **2026-08-20:** Aircapture: In a new feature, The Brewer Magazine takes a closer look at how Almanac is bringing ... ([source](https://www.linkedin.com/company/aircapture-llc/#post-34101a64d964))
-- **2026-07-23:** Aircapture: The Carbon Herald recently covered Aircapture’s selection as a winner in Tencent ’s ... ([source](https://www.linkedin.com/company/aircapture-llc/#post-83b23b021fab))
+- **2026-08-20:** In a new feature, The Brewer Magazine takes a closer look at how Almanac is bringing on ([LinkedIn page](https://www.linkedin.com/company/aircapture-llc/))
+- **2026-07-23:** The Carbon Herald recently covered Aircapture’s selection as a winner in Tencent ’s Carb ([LinkedIn page](https://www.linkedin.com/company/aircapture-llc/))
 - **2026-06-25:** Aircapture's Patented Microwave Direct Air Capture Technology Wins Tencent CarbonX 2.0 ... ([source](https://www.prnewswire.com/news-releases/aircaptures-patented-microwave-direct-air-capture-technology-wins-tencent-carbonx-2-0-award-302809973.html))
 - **2026-05-12:** Aircapture and Almanac Beer Co. Launch World's First Commercial Beer Carbonated with CO2 ... ([source](https://renewable-carbon.eu/news/?p=176646))
 

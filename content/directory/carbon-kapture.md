@@ -2,12 +2,12 @@
 title: "Carbon Kapture"
 layout: "single"
 type: "directory"
-description: "Grows sugar kelp (Saccharina latissima) on ropes via shellfish-farm partnerships, then pyrolyzes the dried seaweed into biochar that is applied to agricultural soils."
+description: "Grows sugar kelp with shellfish farmers and pyrolyses the harvested seaweed into biochar that is applied to farm soils."
 url: "/directory/carbon-kapture/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Carbon Kapture: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-29"
 company_url: "https://carbonkapture.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-kapture/"
 company_country: "United Kingdom"
@@ -20,7 +20,6 @@ company_country: "United Kingdom"
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
-  <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
@@ -33,7 +32,7 @@ company_country: "United Kingdom"
 
 ## About
 
-Carbon Kapture is a UK startup (founded 2020, based in Poole) that partners with shellfish farmers to grow sugar kelp on ropes, then pyrolyzes the harvested seaweed into biochar which is distributed to farmers as a soil amendment. The company sells carbon credits based on this sequestration and, as of 2025, operates a network of 12 farms across Ireland, the UK, France, Spain and Portugal, with expansion plans further afield.
+Carbon Kapture is a company based in Poole, United Kingdom, founded in 2020. It works with shellfish farmers to grow sugar kelp on ropes, then pyrolyses the harvested seaweed into biochar that goes to farmers as a soil amendment. It sells carbon credits for the carbon stored in this biochar and runs a network of 12 farms across Ireland, the UK, France, Spain and Portugal.
 
 </div>
 <figure class="cd-cshot"><img src="/screenshots/carbon-kapture.png" alt="Homepage of Carbon Kapture" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
