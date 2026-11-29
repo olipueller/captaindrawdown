@@ -7,7 +7,7 @@ url: "/directory/closed/"
 wide: true
 ---
 
-<p class="cd-lead">21 companies that were listed in the <a href="/directory/">directory</a> and whose end is documented (as of 2026-11-28): shut down, insolvent, absorbed by a buyer, or no longer in carbon removal. They are on no active list and in no count of the directory. Each profile page stays online with what the company did.</p>
+<p class="cd-lead">21 companies that were listed in the <a href="/directory/">directory</a> and whose end is documented (as of 2026-11-29): shut down, insolvent, absorbed by a buyer, or no longer in carbon removal. They are on no active list and in no count of the directory. Each profile page stays online with what the company did.</p>
 
 <div class="cd-tablewrap"><table class="cd-table cd-table--closed" id="closed-table">
 <thead><tr><th class="cd-col-company">Company</th><th class="cd-col-pathway">Pathway</th><th class="cd-col-country">Country</th><th class="cd-col-years">Active</th><th class="cd-col-end">What happened</th></tr></thead>
