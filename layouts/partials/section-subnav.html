@@ -11,7 +11,7 @@
     (dict "name" "Directory" "url" "/directory/")
     (dict "name" "Industry history" "url" "/directory/history/")
     (dict "name" "Closed companies" "url" "/directory/closed/")
-    (dict "name" "Data and API" "url" "/data/companies/" "link" true)))
+    (dict "name" "Company data" "url" "/data/companies/" "link" true)))
   (dict "label" "Researchers" "items" (slice
     (dict "name" "Census" "url" "/cdr-researcher-census/")
     (dict "name" "Top researchers" "url" "/cdr-researcher-census/researchers/")
@@ -20,14 +20,14 @@
     (dict "name" "How this is counted" "url" "/cdr-researcher-census/method/")))
   (dict "label" "Papers" "items" (slice
     (dict "name" "Search all papers" "url" "/papers/")
-    (dict "name" "Most cited" "url" "/papers/most-cited/")
-    (dict "name" "Landmarks" "url" "/papers/landmarks/")
-    (dict "name" "Start here" "url" "/papers/start-here/")
+    (dict "name" "Most cited" "url" "/papers/most-cited/" "hint" "The 25 most cited works of each pathway")
+    (dict "name" "Landmarks" "url" "/papers/landmarks/" "hint" "The most cited work of each year and pathway since 2010")
+    (dict "name" "Start here" "url" "/papers/start-here/" "hint" "Ten works per pathway to begin with")
     (dict "name" "Paper files" "url" "/data/papers/" "link" true)))
   (dict "label" "CDR Week" "items" (slice
     (dict "name" "Latest" "url" "/posts/")
-    (dict "name" "All issues of CDR Week" "url" "/tags/cdr-week/" "link" true)
-    (dict "name" "Release notes" "url" "/tags/announcement/" "link" true)
+    (dict "name" "All issues of CDR Week" "url" "/cdr-week/")
+    (dict "name" "Release notes" "url" "/release-notes/")
     (dict "name" "Essays" "url" "/essays/")
     (dict "name" "Archive before November 2026" "url" "/archive/")))
 }}
@@ -36,11 +36,16 @@
 {{- range $groups }}
   {{- $show := false }}
   {{- range .items }}{{ if and (eq .url $rel) (not .link) }}{{ $show = true }}{{ end }}{{ end }}
+  {{- /* The entry page of a database carries doors with the same words and targets (structure of 2026-11-29), so the
+         bar would say everything twice there. It shows on the sub-pages, where its first item leads back to the
+         overview, and on a page of the database with a pathway chosen (front matter `subnav`), which has no doors. */}}
+  {{- $first := index .items 0 }}
+  {{- if and (eq $.RelPermalink $first.url) (not $.Params.subnav) }}{{ $show = false }}{{ end }}
   {{- if $show }}
 <nav class="cd-subnav" aria-label="{{ .label }}">
   {{- range .items }}
   {{- if site.GetPage .url }}
-  <a href="{{ .url }}"{{ if eq .url $rel }} aria-current="page"{{ end }}>{{ .name }}</a>
+  <a href="{{ .url }}"{{ if eq .url $rel }} aria-current="page"{{ end }}{{ with .hint }} title="{{ . }}"{{ end }}>{{ .name }}</a>
   {{- end }}
   {{- end }}
 </nav>

@@ -13,8 +13,8 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>100 works</b> appeared in 2025, 5.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>360 of the 430 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>28 of the companies</b> listed today whose core business is carbon removal have a known start; 12 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
-<li><b>34 suppliers</b> and 0 enabling companies are listed in 14 countries; 24 of the 34 show dated evidence of the last twelve months. The most common method is carbonation of waste and tailings (14). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>12 of today's 28 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>34 suppliers</b> are listed in 14 countries; 24 of the 34 show dated evidence of the last twelve months. The most common method is carbonation of waste and tailings (14). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
@@ -76,6 +76,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </div>
 
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-mineralization" "Flow of researchers on carbon mineralization between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
+
+</div>
+
 <details class="cd-more cd-moreres"><summary>More on the research: researchers per year, quarters, variants, funders by name</summary>
 
 {{< part "pathway-parts/mineralization" >}}
@@ -87,7 +93,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">34 suppliers · 0 enabling</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">34 suppliers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -141,16 +147,14 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of carbon mineralization"><a class="cd-door" href="/directory/mineralization/"><span class="t">All 34 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<div class="cd-blk"><h3 id="shops">Shops that sell this removal</h3>
+
+<p class="cd-fine">No shop with a live checkout sells this pathway yet. <a href="/shops/">All shops</a></p>
+
+</div>
+
+<nav class="cd-doors" aria-label="Into the industry of carbon mineralization"><a class="cd-door" href="/directory/mineralization/"><span class="t">All 34 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-mineralization" "Flow of researchers on carbon mineralization between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

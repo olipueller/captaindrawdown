@@ -9,6 +9,11 @@
 */ -}}
 {{- $p := .page }}{{ $s := partial "page-section.html" $p }}
 <header class="cd-head {{ .class | default "page-header" }}">
+  {{- /* An entry page whose title is the name of its dataset ("CDR Company Directory") carries the word of the main
+         menu above it ("Companies"), so that the visitor sees where the menu led (structure review 2026-11-29). */}}
+  {{- if not $s.trail }}{{ range site.Menus.main }}{{ if and (eq .URL $p.RelPermalink) (ne .Name $p.Title) }}
+  <p class="cd-crumbs cd-eyebrow">{{ .Name }}</p>
+  {{- end }}{{ end }}{{ end }}
   {{- with $s.trail }}
   <nav class="breadcrumbs cd-crumbs" aria-label="Breadcrumb">
     {{- range $i, $t := . }}{{ if $i }}<span class="sep" aria-hidden="true">›</span>{{ end }}<a href="{{ $t.url }}">{{ $t.name }}</a>{{ end }}

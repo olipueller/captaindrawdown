@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>171 works</b> appeared in 2025, 14.2 times the 12 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>549 of the 763 researchers</b> who published in 2025 had not published on ocean carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>32 of the companies</b> listed today whose core business is carbon removal have a known start; 5 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>5 of today's 32 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
 <li><b>26 suppliers</b> and 9 enabling companies are listed in 9 countries; 25 of the 35 show dated evidence of the last twelve months. The most common method is ocean alkalinity enhancement (13). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
@@ -73,6 +73,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">4</span><span class="t"><a href="https://nap.nationalacademies.org/pubs/29342/index.html" rel="noopener">A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration</a></span><span class="v"><b>486</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/scott-c-doney-a5019762/">Scott C. Doney</a> … <a href="/cdr-researcher-census/researchers/heather-willauer-a5152437/">Heather Willauer</a> (18 authors) · 2026 · NVA (Nasjonalt vitenarkiv)</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/ncomms4304" rel="noopener">Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario</a></span><span class="v"><b>408</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/david-p-keller-a5068205/">David P. Keller</a>, Ellias Yuming Feng, <a href="/cdr-researcher-census/researchers/andreas-oschlies-a5063745/">Andreas Oschlies</a> · 2014 · Nature Communications</span></li>
 </ol>
+
+</div>
+
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-ocean-cdr" "Flow of researchers on ocean carbon removal between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
 </div>
 
@@ -137,20 +143,18 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>1</b> of the 35 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>5</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>1</b> of the 35 companies has an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>5</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of ocean carbon removal"><a class="cd-door" href="/directory/ocean-cdr/?role=all"><span class="t">All 35 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<div class="cd-blk"><h3 id="shops">Shops that sell this removal</h3>
+
+<p class="cd-fine">No shop with a live checkout sells this pathway yet. <a href="/shops/">All shops</a></p>
+
+</div>
+
+<nav class="cd-doors" aria-label="Into the industry of ocean carbon removal"><a class="cd-door" href="/directory/ocean-cdr/?role=all"><span class="t">All 35 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-ocean-cdr" "Flow of researchers on ocean carbon removal between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

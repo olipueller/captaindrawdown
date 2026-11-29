@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>481 works</b> appeared in 2025, 5.8 times the 83 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>1,352 of the 1,912 researchers</b> who published in 2025 had not published on direct air capture before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>84 of the companies</b> listed today whose core business is carbon removal have a known start; 24 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>24 of today's 84 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
 <li><b>85 suppliers</b> and 27 enabling companies are listed in 24 countries; 59 of the 112 show dated evidence of the last twelve months. The most common method is solid sorbent (42). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
@@ -73,6 +73,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/j.jclepro.2019.03.086" rel="noopener">Techno-economic assessment of CO2 direct air capture plants</a></span><span class="v"><b>1,380</b> citations</span><span class="m">Mahdi Fasihi, Olga Efimova, <a href="/cdr-researcher-census/researchers/christian-breyer-a5078913/">Christian Breyer</a> · 2019 · Journal of Cleaner Production</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>852</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a> … <a href="/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/">Jennifer Wilcox</a> (6 authors) · 2021 · Progress in Energy</span></li>
 </ol>
+
+</div>
+
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-dac" "Flow of researchers on direct air capture between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
 </div>
 
@@ -149,16 +155,8 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of direct air capture"><a class="cd-door" href="/directory/dac/?role=all"><span class="t">All 112 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of direct air capture"><a class="cd-door" href="/directory/dac/?role=all"><span class="t">All 112 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-dac" "Flow of researchers on direct air capture between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

@@ -34,8 +34,8 @@
   {{- $archive := $all | complement $issues $notes $essays }}
   {{- $featured = index (sort $issues "Date" "desc") 0 }}
 <ul class="cd-figs" aria-label="Key figures">
-  <li><a href="/tags/cdr-week/"><b>{{ len $issues }}</b> issues of CDR Week</a></li>
-  <li><a href="/tags/announcement/"><b>{{ len $notes }}</b> release {{ if eq (len $notes) 1 }}note{{ else }}notes{{ end }}</a></li>
+  <li><a href="/cdr-week/"><b>{{ len $issues }}</b> issues of CDR Week</a></li>
+  <li><a href="/release-notes/"><b>{{ len $notes }}</b> release {{ if eq (len $notes) 1 }}note{{ else }}notes{{ end }}</a></li>
   <li><a href="/essays/"><b>{{ len $essays }}</b> essays</a></li>
   <li><a href="/archive/"><b>{{ lang.FormatNumber 0 (len $archive) }}</b> articles in the archive</a></li>
 </ul>
@@ -55,8 +55,8 @@
 </section>
   {{- end }}
 {{ partial "doors.html" (dict "label" "CDR Week and notes" "items" (slice
-    (dict "title" "All issues of CDR Week" "n" (len $issues) "url" "/tags/cdr-week/" "text" "The weekly summary since November 2026: the papers, company news and policy of one week, with the week in numbers.")
-    (dict "title" "Release notes" "n" (len $notes) "url" "/tags/announcement/" "text" "What a data release brought and why a number moved, written for readers of the tables.")
+    (dict "title" "All issues of CDR Week" "n" (len $issues) "url" "/cdr-week/" "text" "The weekly summary since November 2026: the papers, company news and policy of one week, with the week in numbers.")
+    (dict "title" "Release notes" "n" (len $notes) "url" "/release-notes/" "text" "What a data release brought and why a number moved, written for readers of the tables.")
     (dict "title" "Essays" "n" (len $essays) "url" "/essays/" "text" "Longer pieces written from the data: maps, comparisons and questions the tables raise.")
     (dict "title" "Archive before November 2026" "n" (lang.FormatNumber 0 (len $archive)) "url" "/archive/" "text" "The daily logs, digests, charts and takes that ran until 4 November 2026, one line per article; their numbers are those of their day."))) }}
 <h2 class="cd-h" id="latest">Latest</h2>

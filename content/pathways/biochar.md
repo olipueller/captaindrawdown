@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>475 works</b> appeared in 2025, 3.7 times the 129 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>1,885 of the 2,360 researchers</b> who published in 2025 had not published on biochar carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>251 of the companies</b> listed today whose core business is carbon removal have a known start; 83 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>83 of today's 251 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
 <li><b>357 suppliers</b> and 64 enabling companies are listed in 58 countries; 165 of the 421 show dated evidence of the last twelve months. The most common method is biochar production (293). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
@@ -73,6 +73,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/s0065-2113(10)05002-9" rel="noopener">A Review of Biochar and Its Use and Function in Soil</a></span><span class="v"><b>2,711</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/saran-sohi-a5082861/">Saran Sohi</a> … Roland Bol (4 authors) · 2010 · Advances in agronomy</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1111/gcbb.12266" rel="noopener">Biochar stability in soil: meta‐analysis of decomposition and priming effects</a></span><span class="v"><b>1,502</b> citations</span><span class="m">Jinyang Wang, Zhengqin Xiong, <a href="/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/">Yakov Kuzyakov</a> · 2015 · GCB Bioenergy</span></li>
 </ol>
+
+</div>
+
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-biochar" "Flow of researchers on biochar carbon removal between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
 </div>
 
@@ -149,16 +155,8 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of biochar carbon removal"><a class="cd-door" href="/directory/biochar/?role=all"><span class="t">All 421 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of biochar carbon removal"><a class="cd-door" href="/directory/biochar/?role=all"><span class="t">All 421 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-biochar" "Flow of researchers on biochar carbon removal between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

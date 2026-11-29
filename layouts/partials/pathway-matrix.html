@@ -9,15 +9,15 @@
   under its chart (partials/pathway-matrix-note.html).
 */ -}}
 {{- $delta := false }}{{ $notes := true }}{{ if reflect.IsMap . }}{{ $delta = .delta }}{{ if isset . "notes" }}{{ $notes = .notes }}{{ end }}{{ end }}
-{{- /* Each column head leads to the paragraph of the method page that says how the number is counted. */ -}}
-{{- $how := dict }}{{ with site.Data.release_facts }}{{ $how = .how }}{{ end }}
+{{- /* The column heads are plain words (2026-11-29: a head named like a menu entry must not lead elsewhere);
+       how each number is counted stands in the note under the table. */ -}}
 {{- with site.Data.pathway_matrix }}
 {{- $t := .totals }}
 <div class="cd-mx-wrap">
 <table class="cd-mx" aria-label="Carbon removal by pathway: research, researchers, companies and shops">
   <thead>
     <tr class="grp"><td></td><th class="g" colspan="3" scope="colgroup">Research</th><th class="g" scope="colgroup">People</th><th class="g" colspan="3" scope="colgroup">Industry</th></tr>
-    <tr><th scope="col">Pathway</th><th scope="col">Works per year<small>{{ .year_from }} to {{ .year_to }}</small></th><th scope="col">{{ with index $how "growth-factor" }}<a href="{{ . }}" title="How the growth factor is calculated">Growth</a>{{ else }}Growth{{ end }}<small>{{ .base_year }} to {{ .year_to }}</small></th><th scope="col">{{ with $how.work }}<a href="{{ . }}" title="How a work is counted">Papers</a>{{ else }}Papers{{ end }}<small>since {{ .year_from }}</small></th><th scope="col">{{ with $how.researcher }}<a href="{{ . }}" title="How a researcher is counted">Researchers</a>{{ else }}Researchers{{ end }}<small>with a work since 2021</small></th><th scope="col">{{ with $how.company }}<a href="{{ . }}" title="Which companies are listed">Suppliers</a>{{ else }}Suppliers{{ end }}<small>remove carbon</small></th><th scope="col">Enabling<small>equipment, services</small></th><th scope="col">{{ with $how.shop }}<a href="{{ . }}" title="Which shops are listed">Shops</a>{{ else }}Shops{{ end }}<small>live checkout</small></th></tr>
+    <tr><th scope="col">Pathway</th><th scope="col">Works per year<small>{{ .year_from }} to {{ .year_to }}</small></th><th scope="col">Growth<small>{{ .base_year }} to {{ .year_to }}</small></th><th scope="col">Papers<small>since {{ .year_from }}</small></th><th scope="col">Researchers<small>with a work since 2021</small></th><th scope="col">Suppliers<small>remove carbon</small></th><th scope="col">Enabling<small>equipment, services</small></th><th scope="col">Shops<small>live checkout</small></th></tr>
   </thead>
   <tbody>
   {{- range .rows }}

@@ -7,12 +7,13 @@
 */ -}}
 {{- with site.Data.release_facts }}{{ $v := .version }}{{ with .delta }}
 {{- $items := .items }}
-<p class="cd-delta" id="cd-delta-method"><b>Change since release {{ .against }}</b> <span class="when">of {{ .against_date }}:</span>
-  {{- /* the numbers of the change stand beside the key figures above the table (home_info.html); here stands why */}}
+<p class="cd-delta" id="cd-delta-method">
+  {{- /* the numbers of the change stand beside the key figures above the table (home_info.html); here stands what they
+         compare with and why (one whole sentence, 2026-11-29) */}}
   {{- with .method_change }}
-  <span class="why">* a change of method, not of the field: {{ delimit . "; " }}. <a href="/data/changelog/">What changed in {{ $v }}</a></span>
+  <span class="why">The small numbers beside the key figures are the <b>change since release {{ $.against }}</b> of {{ $.against_date }}. * A change of method, not of the field: {{ delimit . "; " }}. <a href="/data/changelog/">What changed in {{ $v }}</a>.</span>
   {{- else }}
-  <span class="why"><a href="/data/changelog/">What changed in {{ $v }}</a></span>
+  <span class="why">The small numbers beside the key figures are the <b>change since release {{ .against }}</b> of {{ .against_date }}: <a href="/data/changelog/">what changed in {{ $v }}</a>.</span>
   {{- end }}
 </p>
 {{- end }}{{ end }}

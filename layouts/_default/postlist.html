@@ -1,6 +1,7 @@
 {{- define "main" }}
 {{- /*
-  A plain list of articles behind a door of /posts/ (structure of 2026-11-29): the essays (front matter
+  A plain list of articles behind a door of /posts/ (structure of 2026-11-29): the issues of CDR Week
+  (`postlist: issues`), the release notes (`notes`), the essays (front matter
   `postlist: essays`) or the archive of the daily formats that ended on 4 November 2026 (`postlist: archive`),
   one line per article, grouped by month. No word of an article is changed; the list only names date and title.
 */ -}}
@@ -10,6 +11,8 @@
 {{- $essays := where $all "Params.hand_written" "in" (slice "true" true) | complement $issues $notes }}
 {{- $pages := $essays }}
 {{- if eq .Params.postlist "archive" }}{{ $pages = $all | complement $issues $notes $essays }}{{ end }}
+{{- if eq .Params.postlist "issues" }}{{ $pages = $issues }}{{ end }}
+{{- if eq .Params.postlist "notes" }}{{ $pages = $notes }}{{ end }}
 {{ partial "page-head.html" (dict "page" .) }}
 {{ partial "section-subnav.html" . }}
 <ul class="cd-figs" aria-label="Key figures">

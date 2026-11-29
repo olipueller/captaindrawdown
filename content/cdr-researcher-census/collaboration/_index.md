@@ -13,7 +13,7 @@ build:
 ---
 
 <ul class="cd-figs" aria-label="Key figures">
-<li><span><b>22,925</b> researchers with a co-author</span></li>
+<li><span><b>21,019</b> researchers with a co-author</span></li>
 <li><span><b>88,459</b> co-authorship links</span></li>
 <li><span><b>50</b> research communities</span></li>
 <li><span><b>968</b> researchers who bridge methods</span></li>

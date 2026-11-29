@@ -208,3 +208,18 @@ p.cd-tilekey .k--p { background: linear-gradient(90deg, var(--pathway-dac), var(
 .cd-ps-landing figure.cdc { margin: 0 0 var(--space-4); }
 h2.cd-ps-h { margin-top: var(--space-5); }
 .cd-ps > .cd-figs { margin-bottom: var(--space-4); }
+
+/* ── structure review of 2026-11-29 ── */
+/* On a narrow screen the doors of an entry page follow the whole overview picture (bars, then map), not half of it. */
+@media (max-width: 1000px) {
+  .cd-bird:not(.cd-latest) > .cd-bird-a { display: contents; }
+  .cd-bird:not(.cd-latest) > .cd-bird-b { order: 2; margin: var(--space-4) 0 0; }
+  .cd-bird:not(.cd-latest) .cd-doors { order: 3; }
+}
+/* A row of tabs that is wider than a phone fades out at its right edge: there is more to scroll to. */
+@media (max-width: 640px) {
+  .cd-subnav { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent); padding-right: 36px; }
+}
+/* The filters of the paper search stand with the list, under its heading. */
+.cd-ps-form--filters { margin: 0 0 var(--space-3); }
+.cd-ps > .cd-ps-form:first-child .cd-ps-top { margin-bottom: var(--space-4); }

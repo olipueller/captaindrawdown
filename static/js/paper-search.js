@@ -152,6 +152,21 @@
     tabs();
   }
 
+  // The key figures of the page follow a chosen pathway (2026-11-29): counted from the rows of its file.
+  function figs(rows) {
+    var a = document.getElementById("ps-figs"), b = document.getElementById("ps-figs-pw");
+    if (!a || !b) return;
+    if (!state.pathway || !rows) { a.hidden = false; b.hidden = true; return; }
+    var label = "", since = 0, field = 0, venues = {};
+    meta.pathways.forEach(function (p) { if (p.slug === state.pathway) label = p.label; });
+    rows.forEach(function (w) { if (w.year >= 2021) since++; if (slug(w.evidence) === "measured-in-the-field-or-a-plant") field++; if (w.venue) venues[w.venue] = 1; });
+    b.innerHTML = "<li><span><b>" + fmt(rows.length) + "</b> counted works on " + esc(label) + " since " + meta.year_from + "</span></li>" +
+      "<li><span><b>" + fmt(since) + "</b> since 2021</span></li>" +
+      '<li><a href="/papers/?pathway=' + esc(state.pathway) + '&amp;evidence=measured-in-the-field-or-a-plant"><b>' + fmt(field) + "</b> measured in the field or a plant</a></li>" +
+      "<li><span><b>" + fmt(Object.keys(venues).length) + "</b> journals and sources</span></li>";
+    a.hidden = true; b.hidden = false;
+  }
+
   function apply(keep) {
     if (!keep) shown = PAGE;
     writeAddress();
@@ -159,14 +174,14 @@
     // First paint without a filter: the 50 most cited works stand in meta.json; the rest loads behind them.
     if (!state.pathway && !filtered() && state.sort === "cited" && !all) {
       hits = decode(meta.top, meta); hits.total = meta.total; hits.partial = true;
-      render(); el.more.hidden = true;
+      render(); figs(null); el.more.hidden = true;
       loadAll().then(function () { if (ticket === loading) apply(true); });
       return;
     }
     if (!hits.length) el.count.textContent = "Loading the papers …";
     (state.pathway ? loadFile(state.pathway) : loadAll()).then(function (rows) {
       if (ticket !== loading) return;
-      hits = match(rows); render();
+      hits = match(rows); render(); figs(state.pathway ? rows : null);
     }, function () { el.count.textContent = "The paper files could not be loaded. Please reload the page."; });
   }
 
@@ -205,6 +220,7 @@
     });
   }
 
+  el.count.textContent = "Loading the papers …";   // set here, so a page without JavaScript shows no loading line
   getJSON("meta.json").then(function (m) {
     meta = m;
     options(el.kind, m.kinds); options(el.study, m.studies); options(el.evidence, m.evidence);

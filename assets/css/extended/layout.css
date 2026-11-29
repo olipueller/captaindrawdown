@@ -582,3 +582,10 @@ p.cd-asof { margin: 0 0 var(--space-5); color: var(--ink-muted); }
 /* Under the first chart of a pathway's overview: the way to the history behind each of its three lines, as a
    quiet line that belongs to the chart (2026-11-29). */
 .post-content p.cd-behind { font-family: var(--font-sans); font-size: 14px; line-height: 1.6; color: var(--ink-muted); margin: calc(-1 * var(--space-3)) 0 var(--space-5); max-width: none; }
+
+/* ── structure review of 2026-11-29: the homepage head on the measures of every other entry page ── */
+.cd-home { margin-top: calc(var(--space-4) + 2px); }
+.cd-home .cd-h1 { font-size: 34px; line-height: 40px; margin: 0; }
+.cd-home > .cd-lead { max-width: min(100%, 652px); margin: var(--space-2) 0 var(--space-5); }
+.cd-figs--home { margin-bottom: var(--space-5); }
+@media (max-width: 640px) { .cd-home .cd-h1 { font-size: 27px; line-height: 32px; } }

@@ -3,7 +3,7 @@ title: "CDR in general"
 description: "Work on carbon removal as a whole: comparisons of the methods, policy, markets and verification, and the companies that serve several pathways."
 url: "/pathways/cdr-in-general/"
 hub: "cdr-in-general"
-aliases: ["/cdr-researcher-census/pathways/cross-cutting-cdr/", "/cdr-researcher-census/pathways/cdr-in-general/", "/pathways/cross-cutting-cdr/"]
+aliases: ["/cdr-researcher-census/pathways/cross-cutting-cdr/", "/cdr-researcher-census/pathways/cdr-in-general/", "/pathways/cross-cutting-cdr/", "/pathways/general-cdr/", "/cdr-researcher-census/pathways/general-cdr/"]
 pathway_name: "General CDR"
 hideMeta: true
 ---
@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>189 works</b> appeared in 2025, 2.9 times the 66 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>368 of the 563 researchers</b> who published in 2025 had not published on carbon removal in general before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>112 of the companies</b> listed today whose core business is carbon removal have a known start; 52 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>52 of today's 112 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
 <li><b>139 enabling companies</b> serve several pathways in 21 countries; 92 of the 139 show dated evidence of the last twelve months. The largest group is marketplace and broker (51). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
@@ -76,6 +76,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </div>
 
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-general-cdr" "Flow of researchers on carbon removal in general between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
+
+</div>
+
 <details class="cd-more cd-moreres"><summary>More on the research: researchers per year, quarters, variants, funders by name</summary>
 
 {{< part "pathway-parts/cross-cutting-cdr" >}}
@@ -126,11 +132,11 @@ Active: dated evidence about the company from the last twelve months. No recent 
 <div class="cd-blk"><h3 id="companies">Enabling companies with the newest evidence</h3>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/xpansiv/">Xpansiv</a></span><span class="v">evidence of 29 Nov 2026</span><span class="m">Marketplace and broker · United States · enabling</span></li>
 <li><span class="t"><a href="/directory/alliedoffsets/">AlliedOffsets</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Software and data · United Kingdom · enabling</span></li>
 <li><span class="t"><a href="/directory/atmoz-restore/">Atmoz Restore</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Marketplace and broker · Sweden · enabling</span></li>
 <li><span class="t"><a href="/directory/carbon-containment-lab/">Carbon Containment Lab</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Research and field building · United States · enabling</span></li>
 <li><span class="t"><a href="/directory/carbon-removal-canada/">Carbon Removal Canada</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Research and field building · Canada · enabling</span></li>
+<li><span class="t"><a href="/directory/carbonaires/">Carbonaires</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Finance and investment · United Kingdom · enabling</span></li>
 </ul>
 
 </div>
@@ -149,16 +155,8 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of carbon removal in general"><a class="cd-door" href="/directory/cdr-in-general/"><span class="t">All 139 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of carbon removal in general"><a class="cd-door" href="/directory/cdr-in-general/"><span class="t">All 139 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-general-cdr" "Flow of researchers on carbon removal in general between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>151 works</b> appeared in 2025, 8.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>460 of the 643 researchers</b> who published in 2025 had not published on enhanced rock weathering before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>37 of the companies</b> listed today whose core business is carbon removal have a known start; 9 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>9 of today's 37 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
 <li><b>35 suppliers</b> and 8 enabling companies are listed in 18 countries; 23 of the 43 show dated evidence of the last twelve months. The most common method is cropland rock application (30). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
@@ -73,6 +73,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1073/pnas.1000545107" rel="noopener">Geoengineering potential of artificially enhanced silicate weathering of olivine</a></span><span class="v"><b>454</b> citations</span><span class="m">Peter Köhler, <a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a>, Dieter Wolf‐Gladrow · 2010 · Proceedings of the National Academy of Sciences</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aaa9c4" rel="noopener">Potential and costs of carbon dioxide removal by enhanced weathering of rocks</a></span><span class="v"><b>451</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/jessica-strefler-a5056511/">Jessica Strefler</a> … <a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a> (5 authors) · 2018 · Environmental Research Letters</span></li>
 </ol>
+
+</div>
+
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-enhanced-weathering" "Flow of researchers on enhanced rock weathering between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
 </div>
 
@@ -149,16 +155,8 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of enhanced rock weathering"><a class="cd-door" href="/directory/enhanced-weathering/?role=all"><span class="t">All 43 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of enhanced rock weathering"><a class="cd-door" href="/directory/enhanced-weathering/?role=all"><span class="t">All 43 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-enhanced-weathering" "Flow of researchers on enhanced rock weathering between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

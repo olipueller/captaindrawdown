@@ -13,8 +13,8 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>22 works</b> appeared in 2025; 2020 had none. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>83 of the 88 researchers</b> who published in 2025 had not published on biomass burial before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>23 of the companies</b> listed today whose core business is carbon removal have a known start; 7 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
-<li><b>31 suppliers</b> and 1 enabling companies are listed in 11 countries; 23 of the 32 show dated evidence of the last twelve months. The most common method is biomass burial on land (19). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>7 of today's 23 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>31 suppliers</b> and 1 enabling company are listed in 11 countries; 23 of the 32 show dated evidence of the last twelve months. The most common method is biomass burial on land (19). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
@@ -73,6 +73,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1007/s10584-012-0624-0" rel="noopener">Carbon sequestration via wood harvest and storage: An assessment of its harvest potential</a></span><span class="v"><b>54</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/ning-zeng-a5081386/">Ning Zeng</a> … Dan Kirk-Davidoff (7 authors) · 2012 · Climatic Change</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1002/2016ef000486" rel="noopener">Geoengineering, marine microalgae, and climate stabilization in the 21st century</a></span><span class="v"><b>49</b> citations</span><span class="m">Charles H. Greene … Michael J. Walsh (8 authors) · 2017 · Earth's Future</span></li>
 </ol>
+
+</div>
+
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-biomass-burial" "Flow of researchers on biomass burial between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
 </div>
 
@@ -149,16 +155,8 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of biomass burial"><a class="cd-door" href="/directory/biomass-burial/?role=all"><span class="t">All 32 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of biomass burial"><a class="cd-door" href="/directory/biomass-burial/?role=all"><span class="t">All 32 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-biomass-burial" "Flow of researchers on biomass burial between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

@@ -119,7 +119,7 @@
       if (facetNote) { facetNote.hidden = noRegion === 0; facetNote.textContent = noRegion + (noRegion === 1 ? ' company' : ' companies') + ' without a known head-office country ' + (noRegion === 1 ? 'is' : 'are') + ' in no region.'; }
       if (facetView) {
         const what = !touched || !ro ? (counted === 1 ? ' company' : ' companies') : ro === 'supplier' ? (counted === 1 ? ' supplier' : ' suppliers') : (counted === 1 ? ' enabling company' : ' enabling companies');
-        facetView.textContent = 'The bars count ' + counted.toLocaleString('en') + what + (touched ? ' of the current view' : '') + '. A click on a bar filters the table.';
+        facetView.textContent = 'The bars count ' + counted.toLocaleString('en') + what + (touched ? ' of the current view' : '') + '. A click on a bar' + (document.getElementById('chart-directory-companies-world') ? ' or on a country of the map' : '') + ' filters the table' + (!touched && ro === 'supplier' ? ', which opens with the suppliers.' : '.');
       }
     }
     const params = new URLSearchParams();
@@ -202,6 +202,20 @@
     });
   }
 
+  // One state "pathway chosen" (structure of 2026-11-29): a pathway picked on the full directory, by its bar or by
+  // the select, leads to the directory of that pathway (/directory/<slug>/) with its filter line and its key
+  // figures; role, region and status travel along in the address.
+  function goPathway(v) {
+    const params = new URLSearchParams();
+    const ro = selRole ? selRole.value : roleDefault;
+    if (selRole && touched && ro !== roleDefault) params.set('role', ro || 'all');
+    if (selStatus && selStatus.value) params.set('status', selStatus.value === 'moderate' ? 'no-recent-evidence' : selStatus.value);
+    if (region) params.set('region', region);
+    const qs = params.toString();
+    location.href = '/directory/' + v.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '/' + (qs ? '?' + qs : '');
+  }
+  if (selPathway) selPathway.addEventListener('change', () => { if (selPathway.value) goPathway(selPathway.value); });
+
   if (facets) facets.addEventListener('click', e => {
     const seg = e.target.closest('.cd-seg');
     if (!seg) return;
@@ -215,7 +229,7 @@
     const f = seg.closest('.cd-facet').dataset.facet, v = seg.dataset.value;
     if (f === 'region') { region = region === v ? '' : v; if (selCountry) selCountry.value = ''; }
     else if (f === 'status' && selStatus) selStatus.value = selStatus.value === v ? '' : v;
-    else if (f === 'pathway' && selPathway) { selPathway.value = selPathway.value === v ? '' : v; methodGroups(); if (selMethod) selMethod.value = ''; }
+    else if (f === 'pathway') { goPathway(v); return; }
     apply();
     showView('table');
   });
@@ -234,7 +248,12 @@
   const init = new URLSearchParams(location.search);
   if (selRole && init.get('role')) selRole.value = init.get('role') === 'all' ? '' : init.get('role');
   if (q && init.get('q')) q.value = init.get('q');
-  if (selPathway && init.get('pathway')) selPathway.value = init.get('pathway');
+  // an old link /directory/?pathway=Biochar opens the directory of that pathway
+  if (selPathway && init.get('pathway') && Array.from(selPathway.options).some(o => o.value === init.get('pathway'))) {
+    const rest = new URLSearchParams(location.search); rest.delete('pathway');
+    location.replace('/directory/' + init.get('pathway').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '/' + (rest.toString() ? '?' + rest.toString() : ''));
+    return;
+  }
   methodGroups();
   if (selMethod && init.get('method')) { selMethod.value = init.get('method'); if (!init.get('role')) roleOfMethod(); }
   if (selCountry && init.get('country')) selCountry.value = init.get('country');

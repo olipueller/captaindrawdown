@@ -2,8 +2,7 @@
 {{- /*
   /pathways/, the entry page of the pathways (structure of 2026-11-29): one sentence, one line of key figures,
   the bird's-eye view (the eight pathways side by side, each a small chart of its papers, researchers and
-  companies over the years, drawn from data/pathway_tiles.json), then the table of pathways and databases and
-  the doors. A tile is the door to its pathway.
+  companies over the years, drawn from data/pathway_tiles.json), then the doors, then the table of pathways and databases. A tile is the door to its pathway.
 */ -}}
 {{- $m := site.Data.pathway_matrix }}{{ $tiles := site.Data.pathway_tiles }}
 {{ partial "page-head.html" (dict "page" .) }}
@@ -18,7 +17,7 @@
 {{- end }}
 {{- with $tiles }}
 <section class="cd-pwtiles" aria-label="The eight pathways over the years">
-  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· each line set to 100 in {{ .base_note }}, each chart on its own scale; the numbers are the real counts of {{ .year_done }}</span></p>
+  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· each line set to 100 in {{ .base_note }}, each chart on its own scale; the numbers are the real counts of {{ .year_done }}; companies: those whose core business is carbon removal</span></p>
   <div class="cd-tiles">
     {{- range .tiles }}
     <a class="cd-tile" href="{{ .url }}" style="--c: var(--pathway-{{ .token }})">
@@ -29,19 +28,19 @@
         <path class="r" d="{{ .researchers_path }}"/>
         <path class="p" d="{{ .papers_path }}"/>
       </svg>
-      <span class="nums"><span><b>{{ lang.FormatNumber 0 .papers }}</b> papers</span><span><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers</span><span><b>{{ lang.FormatNumber 0 .companies }}</b> companies</span></span>
+      <span class="nums"><span><b>{{ lang.FormatNumber 0 .papers }}</b> papers</span><span><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers</span><span title="Companies whose core business is carbon removal and whose start year is known"><b>{{ lang.FormatNumber 0 .companies }}</b> core companies</span></span>
       <span class="what">{{ .what }}</span>
     </a>
     {{- end }}
   </div>
 </section>
 {{- end }}
-<h2 class="cd-h" id="table">The pathways in the four databases</h2>
-{{ partial "pathway-matrix.html" . }}
 {{- if .Content }}
 <div class="post-content">
   {{ .Content }}
 </div>
 {{- end }}
+<h2 class="cd-h" id="table">The pathways in the four databases</h2>
+{{ partial "pathway-matrix.html" . }}
 {{ partial "cite-box.html" . }}
 {{- end }}

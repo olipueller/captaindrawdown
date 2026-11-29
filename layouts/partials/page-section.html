@@ -27,7 +27,7 @@
 {{- else if and (hasPrefix $rel "/papers/") (ne $rel "/papers/") }}{{ $trail = slice $pa }}
 {{- else if and (hasPrefix $rel "/data/") (ne $rel "/data/") }}{{ $trail = slice $da }}
 {{- else if hasPrefix $rel "/api/" }}{{ $menu = "/data/" }}{{ $trail = slice $da }}
-{{- else if or (eq $rel "/essays/") (eq $rel "/archive/") }}{{ $menu = "/posts/" }}{{ $trail = slice (dict "name" "CDR Week and notes" "url" "/posts/") }}
+{{- else if in (slice "/essays/" "/archive/" "/cdr-week/" "/release-notes/") $rel }}{{ $menu = "/posts/" }}{{ $trail = slice (dict "name" "CDR Week and notes" "url" "/posts/") }}
 {{- else if and (eq .Section "posts") .IsPage }}{{ $trail = slice (dict "name" "CDR Week and notes" "url" "/posts/") }}
 {{- end }}
 {{- return (dict "menu" $menu "trail" $trail) }}

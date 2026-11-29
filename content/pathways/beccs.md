@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>150 works</b> appeared in 2025, 1.5 times the 103 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>457 of the 612 researchers</b> who published in 2025 had not published on BECCS before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>31 of the companies</b> listed today whose core business is carbon removal have a known start; 13 of them existed in 2020 (by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>13 of today's 31 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
 <li><b>76 suppliers</b> and 11 enabling companies are listed in 16 countries; 35 of the 87 show dated evidence of the last twelve months. The most common method is fermentation CO2 with storage (21). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
@@ -73,6 +73,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">Vera Heck … <a href="/cdr-researcher-census/researchers/alexander-popp-a5088947/">Alexander Popp</a> (4 authors) · 2018 · Nature Climate Change</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1016/j.biortech.2016.03.060" rel="noopener">Atmospheric CO2 capture by algae: Negative carbon dioxide emission path</a></span><span class="v"><b>403</b> citations</span><span class="m">Diana Moreira, José C.M. Pires · 2016 · Bioresource Technology</span></li>
 </ol>
+
+</div>
+
+<div class="cd-blk"><h3 id="flow">Where the researchers come from and go</h3>
+
+{{< chart-image "census-trajectory-beccs" "Flow of researchers on BECCS between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
 
 </div>
 
@@ -141,16 +147,14 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of BECCS"><a class="cd-door" href="/directory/beccs/?role=all"><span class="t">All 87 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">How the industry developed <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies across all pathways.</span></a></nav>
+<div class="cd-blk"><h3 id="shops">Shops that sell this removal</h3>
+
+<p class="cd-fine">No shop with a live checkout sells this pathway yet. <a href="/shops/">All shops</a></p>
+
+</div>
+
+<nav class="cd-doors" aria-label="Into the industry of BECCS"><a class="cd-door" href="/directory/beccs/?role=all"><span class="t">All 87 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 
 </div>
-
-<section class="cd-under">
-
-<h2 id="flow">Where the researchers come from and go</h2>
-
-{{< chart-image "census-trajectory-beccs" "Flow of researchers on BECCS between periods" "Each band is a group of researchers. Read it from left to right: where the people who published in one period stood in the next, who came new and who did not publish again." >}}
-
-</section>

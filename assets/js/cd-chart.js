@@ -180,8 +180,13 @@
         labelLayout: {moveOverlap: "shiftY"}
       };
       if (df == null || s.solid) { series.push(Object.assign({}, base, label, {data: s.values})); return; }
-      series.push(Object.assign({}, base, {data: s.values.map(function (v, i) { return i <= df ? v : null; })}));
-      series.push(Object.assign({}, base, label, {data: s.values.map(function (v, i) { return i >= df ? v : null; }),
+      // a running period: the label names the last complete value, so it stands at that point (to its upper left,
+      // clear of the dashed stretch that runs on), not at the end of the dashed line
+      var atPoint = {endLabel: Object.assign({}, label.endLabel, {backgroundColor: "#ffffff", padding: [2, 4], borderRadius: 2}),
+                     labelLayout: {moveOverlap: "shiftY", align: "right", dx: -14, dy: -13 * big}};
+      var named = !!s.end;   // only a line with its own end text ("481 works in 2025") moves its label to the point
+      series.push(Object.assign({}, base, named ? atPoint : {}, {data: s.values.map(function (v, i) { return i <= df ? v : null; })}));
+      series.push(Object.assign({}, base, named ? {} : label, {data: s.values.map(function (v, i) { return i >= df ? v : null; }),
         lineStyle: {color: s.color, width: 2.2 * big, type: [4, 4], opacity: 0.8}}));
     });
     if (spec.baseline != null && series.length) {
@@ -200,7 +205,7 @@
       }
     });
     return {
-      grid: {left: 8, right: (ends ? room : 18) * big, top: 14 * big, bottom: 4, containLabel: true}, tooltip: tip,
+      grid: {left: 8, right: (ends && !(df != null && vis.every(function (s) { return s.end && !s.solid; })) ? room : 18) * big, top: (df == null ? 14 : 22) * big, bottom: 4, containLabel: true}, tooltip: tip,
       xAxis: {type: "category", boundaryGap: false, data: cats, axisTick: {show: false}, axisLine: {lineStyle: {color: t.ink}},
               axisLabel: Object.assign(axisLabel(12 * big), {hideOverlap: true})},
       yAxis: {type: "value", max: (spec.y && spec.y.max) || undefined, axisTick: {show: false},
