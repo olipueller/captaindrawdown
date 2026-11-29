@@ -28,10 +28,9 @@
     {{- end }}
   </ul>
   {{- end }}
-  {{- /* Table and chart share the first screen of a desktop (layout of 2026-11-29); what changed since the release
-         before and how to read the table stand under the chart. On a phone the chart comes before the table (CSS order). */}}
+  {{- /* The table of pathways and databases; what changed since the release before and how to read the table stand
+         under it. No chart here (Dirk 2026-11-29): "Works per year by pathway" lives on /pathways/ and the census page. */}}
   {{ partial "pathway-matrix.html" (dict "notes" false) }}
-  {{ partial "chart-figure.html" (dict "name" "pathways/all-works-per-year") }}
   <div class="cd-home-notes">{{ partial "release-delta.html" . }}
   {{ partial "pathway-matrix-note.html" . }}</div>
   <h2 class="cd-q-title">Start with a question</h2>

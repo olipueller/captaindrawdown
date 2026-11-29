@@ -143,7 +143,6 @@
 .cd-figs--home li { display: inline-flex; align-items: baseline; gap: 8px; }
 .cd-figs--home b { font-size: 26px; }
 .cd-figs a.d { font-size: 12.5px; color: var(--ink-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.cd-home > figure.cdc { margin: var(--space-5) 0 0; }
 .cd-home .cd-by { margin: var(--space-5) 0 0; }
 .cd-home .cd-by a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
 .cd-home .cd-by a:hover { color: var(--petrol); }
@@ -447,8 +446,8 @@ table[data-sortable] thead th[aria-sort="descending"]::after { content: " \2193"
 /* the minifier drops the space before the line break of the growth cell: the years carry their own gap */
 .cd-pwrow--one .trend small .yrs { margin-left: 0.3em; }
 
-/* ── iteration 15 (2026-11-29): homepage with table and chart in the first screen, hub sections that fold on a phone ── */
-/* the navigation table on the homepage is tighter than on /pathways/: eight rows and the head fit above the chart */
+/* ── iteration 15 (2026-11-29): homepage with a tight table in the first screen, hub sections that fold on a phone ── */
+/* the navigation table on the homepage is tighter than on /pathways/ (the chart that stood under it left on 2026-11-29) */
 .cd-home { margin-top: var(--space-3); }
 .cd-home > .cd-h1 { font-size: 34px; line-height: 40px; margin-bottom: 4px; }
 .cd-home > .cd-lead { font-size: 17.5px; line-height: 26px; margin-bottom: var(--space-2); }
@@ -460,15 +459,13 @@ table[data-sortable] thead th[aria-sort="descending"]::after { content: " \2193"
 .cd-home .cd-mx td { padding-top: 4px; padding-bottom: 4px; font-size: 14.5px; line-height: 20px; }
 .cd-home .cd-mx td.sp { padding-top: 2px; padding-bottom: 2px; }
 .cd-home .cd-mx td.sp svg { height: 22px; }
-.cd-home .cd-mx td.pw small { display: none; }   /* the note under the chart says what the row holds */
-.cd-home > figure.cdc { margin: 0; }
+.cd-home .cd-mx td.pw small { display: none; }   /* the note under the table says what the row holds */
 .cd-home-notes { margin: var(--space-4) 0 0; }
 .cd-home-notes .cd-delta, .cd-home-notes .cd-mx-note { margin-top: var(--space-2); }
 @media (max-width: 640px) {
   .cd-home { display: flex; flex-direction: column; }
   .cd-home > .cd-h1, .cd-home > .cd-lead, .cd-home > .cd-figs { order: -3; }
   .cd-home > .cd-h1 { font-size: 28px; line-height: 33px; }
-  .cd-home > figure.cdc { order: -2; margin-bottom: var(--space-4); }
   /* the table as a list: one pathway per row, name and curve, its four numbers in a line */
   .cd-home .cd-mx-cards { gap: 0; border-top: 1px solid var(--line); }
   .cd-home .cd-pcard { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; padding: 8px 0 9px; }
