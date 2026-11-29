@@ -8,11 +8,7 @@
 {{- $posts := len (where site.RegularPages "Section" "posts") }}
 {{- $rows := slice }}{{ with $m }}{{ $rows = .rows }}{{ end }}
 <article class="post-single">
-  <header class="post-header">
-    {{ partial "breadcrumbs.html" . }}
-    <h1 class="post-title">{{ .Title }}</h1>
-    {{- if .Description }}<div class="post-description">{{ .Description }}</div>{{ end }}
-  </header>
+  {{ partial "page-head.html" (dict "page" . "class" "post-header") }}
   <p class="cd-links">{{ with $r }}Release {{ .version }} · data to {{ (time .as_of).Format "2 Jan 2006" }} · {{ end }}{{ lang.FormatNumber 0 (len site.RegularPages) }} pages in all · <a href="/sitemap.xml">sitemap.xml</a> for search engines</p>
   <div class="cd-smgrid">
     <section>

@@ -1,6 +1,6 @@
 {{- define "main" }}
 
-<article class="post-single">
+<article class="post-single{{ if eq .Section "posts" }} post-single--post{{ end }}">
   {{ partial "page-head.html" (dict "page" . "class" "post-header") }}
   {{- /* Author and date belong to a post; on a page of data they hung under the title without saying anything (Dirk 2026-11-28). */}}
   {{- if and (eq .Section "posts") (not (.Param "hideMeta")) }}
@@ -29,7 +29,7 @@
          and researcher profiles exist only for the top lists. Dirk: old
          articles keep their text, a note at the top says what changed. */}}
   {{- if and (eq .Section "posts") (.Date.Before (time "2026-11-04T00:00:00+01:00")) }}
-  <div class="data-notice" style="border-left:4px solid var(--primary);background:var(--code-bg);padding:.7rem 1rem;margin:0 0 1.4rem;font-size:.92rem;color:var(--secondary);line-height:1.5">
+  <div class="data-notice cd-oldnote">
     <strong>Note, November 2026.</strong> This article was written before the Captain Drawdown data releases. Since 4 November 2026 the company directory, the researcher census and the shop list are published as versioned, licensed datasets with a changelog: per-company headcounts are no longer shown, and researcher profile pages exist only for the top lists per pathway. The numbers in this article are as of its date; current figures are at <a href="/data/">captaindrawdown.com/data</a>.
   </div>
   {{- end }}

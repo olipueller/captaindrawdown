@@ -3,9 +3,11 @@
        The page offers the search, prefilled with the words of the address that failed, and the
        navigation table. extend_head.html records the failed address for the usage report. */}}
 <div class="cd-404">
-  <p class="cd-eyebrow">404</p>
-  <h1>Nothing at this address</h1>
-  <p class="cd-lead">The page moved or was withdrawn, or the address has a typo. Search for it, or pick a pathway and a database in the table.</p>
+  <header class="cd-head page-header">
+    <nav class="breadcrumbs cd-crumbs" aria-label="Breadcrumb"><a href="{{ "" | absLangURL }}">Home</a><span class="sep" aria-hidden="true">›</span><span>Not found (404)</span></nav>
+    <h1 class="post-title">Nothing at this address</h1>
+    <p class="post-description cd-headlead">The page moved or was withdrawn, or the address has a typo. Search for it, or pick a pathway and a database in the table.</p>
+  </header>
   <p class="cd-404-hint" id="cd-404-hint" hidden></p>
   <form class="cd-404-search" action="{{ "search/" | absLangURL }}" method="get" role="search">
     <input type="search" name="q" id="cd-404-q" placeholder="Company, researcher, pathway, country…" aria-label="Search the site" autocomplete="off">
