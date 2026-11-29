@@ -7,14 +7,10 @@
 */ -}}
 {{- with site.Data.release_facts }}{{ $v := .version }}{{ with .delta }}
 {{- $items := .items }}
-<p class="cd-delta"><b>Change since release {{ .against }}</b> <span class="when">of {{ .against_date }}</span>
-  {{- range $i, $key := slice "companies" "shops" "researchers" "papers" }}
-  {{- with index $items $key }}
-  <span class="it">{{ if .delta }}<span class="v">{{ .text }}</span> {{ .label }}{{ else }}{{ .label }} <span class="v">unchanged</span>{{ end }}{{ if .method }}<a class="mark" href="#cd-delta-method" aria-label="change of method, see note">*</a>{{ end }}</span>
-  {{- end }}
-  {{- end }}
+<p class="cd-delta" id="cd-delta-method"><b>Change since release {{ .against }}</b> <span class="when">of {{ .against_date }}:</span>
+  {{- /* the numbers of the change stand beside the key figures above the table (home_info.html); here stands why */}}
   {{- with .method_change }}
-  <span class="why" id="cd-delta-method">* A change of method, not of the field: {{ delimit . "; " }}. <a href="/data/changelog/">What changed in {{ $v }}</a></span>
+  <span class="why">* a change of method, not of the field: {{ delimit . "; " }}. <a href="/data/changelog/">What changed in {{ $v }}</a></span>
   {{- else }}
   <span class="why"><a href="/data/changelog/">What changed in {{ $v }}</a></span>
   {{- end }}

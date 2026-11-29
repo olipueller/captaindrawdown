@@ -26,7 +26,7 @@
 {{- /* Interactive charts (shortcode "chart"): the component is loaded only on pages that hold one, and it
        fetches the chart library itself when a chart comes near the viewport. It sits in the head because the
        theme caches the footer per page kind, so a per-page test there answers for another page. */ -}}
-{{- if or (.HasShortcode "chart") (.HasShortcode "chart-image") }}
+{{- if or (.HasShortcode "chart") (.HasShortcode "chart-image") .IsHome }}
 {{- with resources.Get "js/cd-chart.js" | fingerprint }}
 <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
 {{- end }}

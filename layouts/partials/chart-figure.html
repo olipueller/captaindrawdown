@@ -1,0 +1,17 @@
+{{- /*
+  A chart from its spec, for templates: partial "chart-figure.html" (dict "name" "pathways/all-works-per-year").
+  The same figure the shortcode "chart" writes for content (layouts/shortcodes/chart.html); a template that
+  uses it has to load the chart component itself (partials/extend_head.html does so for the homepage).
+*/ -}}
+{{- $name := .name -}}
+{{- $file := printf "static/charts/%s.json" $name -}}
+{{- if fileExists $file -}}
+  {{- $raw := readFile $file -}}
+  {{- $spec := $raw | transform.Unmarshal -}}
+  {{- $cite := "" -}}
+  {{- with site.Data.release_facts }}{{ with index .cite (default "researchers" $spec.dataset) }}{{ $cite = .full }}{{ end }}{{ end -}}
+<figure class="cdc" id="chart-{{ path.Base $name }}" data-citation="{{ $cite }}">
+<img src="/charts/{{ $name }}.png" alt="{{ $spec.alt }}" width="{{ $spec.png_size.width }}" height="{{ $spec.png_size.height }}" loading="lazy">
+<script type="application/json">{{ $raw | safeJS }}</script>
+</figure>
+{{- end -}}
