@@ -10,8 +10,6 @@ build:
   render: always
   list: never
   publishResources: true
-sitemap:
-  _disable: true
 ---
 
 <ul class="cd-figs" aria-label="Key figures">

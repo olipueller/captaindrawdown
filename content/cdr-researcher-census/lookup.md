@@ -14,7 +14,7 @@ wide: false
 
 <div class="cd-undernote">
 
-Search covers the researchers in the public top lists of the [CDR Researcher Census](/cdr-researcher-census/): the 100 most active and the 100 most cited per pathway worldwide and the 50 of each in Europe: {{< profile-scope >}}, each with a profile page. Everyone else in the census is counted in aggregates only ([data](/data/researchers/)). Names, institutions and metrics come from [OpenAlex](https://openalex.org/) and [ORCID](https://orcid.org/); corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction) ([privacy notice](/privacy/)).
+Search covers the researchers in the public top lists of the [CDR Researcher Census](/cdr-researcher-census/): the most active and the most cited per pathway, worldwide (up to 100 each) and in Europe (up to 50 each): {{< profile-scope >}}, each with a profile page. Everyone else in the census is counted in aggregates only ([data](/data/researchers/)). Names, institutions and metrics come from [OpenAlex](https://openalex.org/) and [ORCID](https://orcid.org/); corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction) ([privacy notice](/privacy/)).
 
 </div>
 

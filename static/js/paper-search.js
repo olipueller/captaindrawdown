@@ -21,8 +21,8 @@
      The same folding as the researcher lookup and as lib/paper_table.fold. */
   function fold(s) {
     return String(s || "").replace(/<[^>]+>/g, "").normalize("NFKD").replace(/[̀-ͯ]/g, "")
-      .replace(/[‐-―−­-]/g, "-").replace(/[‘’ʼ`´']/g, "'")
-      .replace(/\s+/g, " ").toLowerCase().trim();
+      .replace(/[‐-―−­-]/g, "-").replace(/[‘’ʼ`´']/g, "")
+      .replace(/\s+/g, " ").toLowerCase().trim().replace(/\b(co|ch|so|no|nh|h|o|n) ([2-4])\b/g, "$1$2");
   }
 
   function decode(rows, d) {
