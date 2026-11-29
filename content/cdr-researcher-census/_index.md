@@ -1,6 +1,6 @@
 ---
 title: "CDR Researcher Census"
-description: "23,192 researchers who published on carbon dioxide removal since 2021, mapped by pathway, country and sector; top 100 per pathway with profiles. Release 2026-12.1."
+description: "23,192 researchers who published on carbon dioxide removal since 2021, mapped by pathway, country and sector; the most active and the most cited per pathway with profiles. Release 2026-12.1."
 url: "/cdr-researcher-census/"
 ---
 
@@ -10,7 +10,7 @@ url: "/cdr-researcher-census/"
 
 ## Where to look
 
-- **[Top 100 per pathway](/data/researchers/)**: the most active and the most cited researchers since 2021 worldwide and the top 50 in Europe, with profile pages, every counted paper linked, and the lists as CSV and JSON.
+- **[Top researchers per pathway](/data/researchers/)**: the most active and the most cited researchers since 2021, worldwide (up to 100) and in Europe (up to 50), with profile pages, every counted paper linked, and the lists as CSV and JSON.
 - **[Research by pathway](/cdr-researcher-census/pathways/)**: works and researchers per year since 2010, kind of work, evidence and funders, with a page per pathway.
 - **[Researcher lookup](/cdr-researcher-census/lookup/)**: search the top-list researchers by name.
 - **[Collaboration atlas](/cdr-researcher-census/collaboration/)**: who publishes with whom, across pathways and countries.
