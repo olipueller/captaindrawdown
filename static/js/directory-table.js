@@ -20,6 +20,24 @@
   const empty = document.getElementById('dir-empty');
   const STATUS_ORDER = { active: 0, moderate: 1, suspect: 2, dead: 3 };
   let sortKey = 'name', sortDir = 1;
+  // The slim bars of the head (pathway, region, status) filter the table; the region has no select of its own.
+  const facets = document.getElementById('dir-facets');
+  let region = '';
+  // Table or map and charts: one of the two sections shows (the links are jump marks without JavaScript).
+  const viewSw = document.getElementById('dir-view');
+  function showView(v) {
+    if (!viewSw) return;
+    for (const sec of document.querySelectorAll('.cd-view')) sec.hidden = sec.dataset.view !== v;
+    for (const a of viewSw.querySelectorAll('a[data-view]')) a.setAttribute('aria-current', String(a.dataset.view === v));
+  }
+  function syncFacets() {
+    if (!facets) return;
+    for (const seg of facets.querySelectorAll('.cd-seg')) {
+      const f = seg.closest('.cd-facet').dataset.facet;
+      const cur = f === 'region' ? region : f === 'status' ? (selStatus ? selStatus.value : '') : (selPathway ? selPathway.value : '');
+      seg.setAttribute('aria-pressed', String(cur !== '' && cur === seg.dataset.value));
+    }
+  }
 
   function apply() {
     const term = (q && q.value || '').trim().toLowerCase();
@@ -34,7 +52,7 @@
     for (const r of rows) {
       const d = r.dataset;
       const rest = (!term || d.text.indexOf(term) !== -1) && (!pw || d.pathway === pw) && (!me || d.method === me) && (!co || d.country === co)
-        && (!st || d.status === st) && (!sz || d.size === sz);
+        && (!st || d.status === st) && (!sz || d.size === sz) && (!region || d.region === region);
       const ok = rest && (!ro || d.role === ro);
       if (rest && !ok) other++;
       r.hidden = !ok;
@@ -60,8 +78,10 @@
     if (co) params.set('country', co);
     if (st) params.set('status', st);
     if (sz) params.set('size', sz);
+    if (region) params.set('region', region);
     const qs = params.toString();
     history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+    syncFacets();
   }
 
   function keyOf(r) {
@@ -129,6 +149,27 @@
     });
   }
 
+  if (facets) facets.addEventListener('click', e => {
+    const seg = e.target.closest('.cd-seg');
+    if (!seg) return;
+    const f = seg.closest('.cd-facet').dataset.facet, v = seg.dataset.value;
+    if (f === 'region') { region = region === v ? '' : v; if (selCountry) selCountry.value = ''; }
+    else if (f === 'status' && selStatus) selStatus.value = selStatus.value === v ? '' : v;
+    else if (f === 'pathway' && selPathway) { selPathway.value = selPathway.value === v ? '' : v; methodGroups(); if (selMethod) selMethod.value = ''; }
+    apply();
+    showView('table');
+  });
+  if (viewSw) {
+    viewSw.addEventListener('click', e => {
+      const a = e.target.closest('a[data-view]');
+      if (!a) return;
+      e.preventDefault();
+      showView(a.dataset.view);
+      history.replaceState(null, '', location.pathname + location.search + (a.dataset.view === 'charts' ? '#charts' : ''));
+    });
+    showView(location.hash === '#charts' ? 'charts' : 'table');
+  }
+
   // Deep links: /directory/?country=Germany&status=active
   const init = new URLSearchParams(location.search);
   if (selRole && init.get('role')) selRole.value = init.get('role') === 'all' ? '' : init.get('role');
@@ -139,6 +180,7 @@
   if (selCountry && init.get('country')) selCountry.value = init.get('country');
   if (selStatus && init.get('status')) selStatus.value = init.get('status');
   if (selSize && init.get('size')) selSize.value = init.get('size');
+  if (init.get('region')) region = init.get('region');
   apply();
 
   // Country map: the chart component draws it (shortcode "chart", static/charts/directory-companies-world.json)
@@ -148,7 +190,10 @@
     const name = e.detail && e.detail.name;
     if (!selCountry || !Array.from(selCountry.options).some(o => o.value === name)) return;
     selCountry.value = name;
+    region = '';
     apply();
+    showView('table');
+    history.replaceState(null, '', location.pathname + location.search);
     document.getElementById('all-companies')?.scrollIntoView({ behavior: 'smooth' });
   });
 })();

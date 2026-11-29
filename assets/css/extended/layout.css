@@ -43,7 +43,7 @@
 .cd-figs a, .cd-figs span { color: var(--ink-muted); text-decoration: none; font-size: 14px; line-height: 1.3; display: inline-flex; align-items: baseline; gap: 7px; }
 .post-content .cd-figs { padding: 0; }
 .post-content .cd-figs li { font-family: var(--font-sans); font-size: 14px; line-height: 1.3; max-width: none; }
-.post-content .cd-figs li a { color: var(--ink-muted); text-decoration: none; }
+.post-content .cd-figs li a { color: var(--ink-muted); text-decoration: none; box-shadow: none; }
 .post-content .cd-figs li a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 640px) { .cd-figs a, .cd-figs span { flex-direction: column; gap: 0; font-size: 12.5px; } }
 
@@ -62,3 +62,51 @@
 /* — the small print of a page: one paragraph at its end — */
 .post-content .cd-fine { font-family: var(--font-sans); font-size: 13px; line-height: 20px; color: var(--ink-muted); max-width: 86ch; margin: var(--space-5) 0 0; }
 .post-content .cd-fine a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* — company lists: slim bars for pathway, region and status. A segment is as wide as its share and filters the table — */
+.cd-facets { display: grid; gap: 6px; margin: 0 0 var(--space-4); font-family: var(--font-sans); }
+.cd-facet { display: grid; grid-template-columns: 72px minmax(0, 1fr); align-items: center; gap: var(--space-3); }
+.cd-facet-h { font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.cd-facet-bar { display: flex; gap: 2px; min-width: 0; }
+.cd-seg { flex: 1 1 auto; min-width: 0; text-align: left; font: 500 13px/18px var(--font-sans); color: var(--ink); background: var(--surface-1); border: 0; border-bottom: 4px solid var(--seg, var(--petrol)); padding: 5px 9px 4px; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cd-seg:first-child { border-radius: var(--radius-xs) 0 0 var(--radius-xs); }
+.cd-seg:last-child { border-radius: 0 var(--radius-xs) var(--radius-xs) 0; }
+.cd-seg .l { color: var(--ink-muted); }
+.cd-seg b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.cd-seg:hover { background: var(--petrol-tint); }
+.cd-seg[aria-pressed="true"] { background: var(--ink); color: var(--surface-1); }
+.cd-seg[aria-pressed="true"] .l { color: inherit; }
+.cd-facet-bar:has([aria-pressed="true"]) .cd-seg:not([aria-pressed="true"]) { opacity: .6; }
+.cd-seg--active { --seg: var(--tier-active); } .cd-seg--moderate { --seg: var(--tier-moderate); }
+.cd-seg--suspect { --seg: var(--tier-suspect); } .cd-seg--dead { --seg: var(--tier-dead); }
+.cd-seg--dac { --seg: var(--pathway-dac); } .cd-seg--biochar { --seg: var(--pathway-biochar); } .cd-seg--beccs { --seg: var(--pathway-beccs); }
+.cd-seg--enhanced-weathering { --seg: var(--pathway-erw); } .cd-seg--ocean-cdr { --seg: var(--pathway-ocean); }
+.cd-seg--mineralization { --seg: var(--pathway-mineralization); } .cd-seg--biomass-burial { --seg: var(--pathway-biomass-burial); }
+.cd-seg--cdr-in-general { --seg: var(--pathway-cross-cutting); }
+.cd-facets p.cd-facet-note, .post-content .cd-facets p.cd-facet-note { font-family: var(--font-sans); font-size: 12.5px; line-height: 18px; color: var(--ink-muted); margin: 0 0 0 calc(72px + var(--space-3)); max-width: none; }
+@media (max-width: 700px) {
+  .cd-facet { grid-template-columns: 1fr; gap: 2px; }
+  .cd-facet-bar { overflow-x: auto; scrollbar-width: none; }
+  .cd-facet-bar::-webkit-scrollbar { display: none; }
+  .cd-seg { flex: 1 0 auto; overflow: visible; }
+  .cd-facets p.cd-facet-note, .post-content .cd-facets p.cd-facet-note { margin-left: 0; }
+}
+
+/* — table or map and charts: a two-part switch above the table — */
+/* the switch sits on the line of the key figures, at its right end (directory index) */
+.cd-headrow { float: right; margin: -2px 0 0 var(--space-4); }
+.cd-headrow .cd-viewsw { margin: 0; }
+@media (max-width: 700px) { .cd-headrow { float: none; margin: 0 0 var(--space-3); } }
+.cd-viewsw { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; background: var(--surface-1); font: 500 14px/20px var(--font-sans); margin: 0 0 var(--space-3); }
+.cd-viewsw a, .post-content .cd-viewsw a { padding: 7px 14px; color: var(--ink-muted); text-decoration: none; }
+.cd-viewsw a + a { border-left: 1px solid var(--line); }
+.cd-viewsw a:hover { color: var(--ink); text-decoration: none; }
+.cd-viewsw a[aria-current="true"], .post-content .cd-viewsw a[aria-current="true"] { background: var(--petrol); color: var(--petrol-ink); }
+.cd-view > h2:first-child { margin-top: var(--space-3); }
+.cd-view .cd-filters { margin-top: 0; }
+.post-content details.cd-more--legend { max-width: none; border: 0; margin: 0 0 var(--space-2); }
+.post-content details.cd-more--legend > summary { font-size: 13px; line-height: 18px; font-weight: 500; color: var(--ink-muted); padding: 2px 0 6px; }
+.post-content details.cd-more--legend > summary::before { width: 15px; height: 15px; line-height: 14px; font-size: 12px; }
+.post-content details.cd-more--legend .cd-legend { font-size: 13px; line-height: 20px; }
+.post-content details.cd-methods .cd-methodlist { margin-bottom: var(--space-3); }
+.post-content details.cd-more--legend + details.cd-more--legend { margin-top: calc(-1 * var(--space-2)); }
