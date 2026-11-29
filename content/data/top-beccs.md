@@ -1,25 +1,22 @@
 ---
 title: "Top 98 researchers in BECCS"
-description: "The most active and the most cited researchers in BECCS since 2021, worldwide and in Europe, from the CDR Researcher Census release 2026-12.1. CC BY 4.0."
+description: "The most active and the most cited researchers in BECCS since 2021, worldwide and in Europe."
 url: "/data/researchers/beccs/"
 hideMeta: true
 ShowToc: false
 ---
 
-<div class="cd-split">
-<div class="cd-main">
+<details class="cd-more cd-more--bar">
+<summary>Download and cite</summary>
+<aside class="cd-aside"><div class="cd-panel"><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip">zip</a></li><li>most active, world (98): <a href="/data/v1/2026-12.1/top100_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_beccs.json">JSON</a></li><li>most active, Europe (49): <a href="/data/v1/2026-12.1/top50_europe_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top50_europe_beccs.json">JSON</a></li><li>most cited, world (99): <a href="/data/v1/2026-12.1/top100_cited_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_cited_beccs.json">JSON</a></li><li>most cited, Europe (50): <a href="/data/v1/2026-12.1/top50_europe_cited_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top50_europe_cited_beccs.json">JSON</a></li><li>counted papers: <a href="/data/v1/2026-12.1/top100_beccs_papers.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_beccs_papers.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957367">10.5281/zenodo.23957367</a>); release 2026-12.1 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12.1/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
+</details>
 
-**The 98 most active researchers in BECCS since 2021, worldwide, the 49 most active based in Europe, and the same two lists by citations**, from the [CDR Researcher Census](/data/researchers/) release 2026-12.1 (data as of 2026-11-28). 2,468 researchers have at least one CDR paper in this pathway since 2021 ([how a researcher counts](/cdr-researcher-census/method/#researcher)); 69 of the most active 98 are based in Europe.
+<div class="cd-rankbar" id="rankbar" hidden><div class="cd-viewsw" role="group" aria-label="Ranking"><a href="#most-active-worldwide-top-100" data-rank="active" aria-current="true">Most active</a><a href="#most-cited-worldwide-top-100" data-rank="cited">Most cited</a></div><div class="cd-viewsw" role="group" aria-label="Region"><a href="#most-active-worldwide-top-100" data-scope="world" aria-current="true">World</a><a href="#most-active-europe-top-50" data-scope="europe">Europe</a></div><input type="search" id="rank-q" placeholder="Filter by name, institution or country" aria-label="Filter the list by name, institution or country" autocomplete="off"><span class="cd-count" id="rank-count" aria-live="polite"></span></div>
+<noscript><p class="cd-links">Jump to: [most active, world](#most-active-worldwide-top-100) · [most active, Europe](#most-active-europe-top-50) · [most cited, world](#most-cited-worldwide-top-100) · [most cited, Europe](#most-cited-europe-top-50).</p></noscript>
 
-Jump to: [most active, world](#most-active-worldwide-top-100) · [most active, Europe](#most-active-europe-top-50) · [most cited, world](#most-cited-worldwide-top-100) · [most cited, Europe](#most-cited-europe-top-50).
+<section class="cd-rank" id="most-active-worldwide-top-100" data-rank="active" data-scope="world">
 
-**Activity** sums the researcher's CDR-relevant papers and preprints 2021–2026 in this pathway, each weighted by age with a half-life of 3 years: a paper from the as-of year counts 1.0, one from three years earlier 0.5, one from six years earlier 0.25. **Citations** count citations to those papers. Every row carries its rank in the other ordering. Researchers with the same score share a rank (shown as =12), the most-active lists hold researchers with at least 2 counted works, and a list ends where the tie at its cut-off begins, so it can be shorter than 100 or 50. The chapters of one book count as one work of their author ([what counts as a work](/cdr-researcher-census/method/#work)). A preprint and its journal version count once. Institution comes from the researcher's own papers 2024–2026, else from the ORCID record, else from the OpenAlex author profile (marked †, the least reliable source). Corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction), done within five working days ([privacy notice](/privacy/)).
-
-</div>
-<aside class="cd-aside"><div class="cd-panel"><h4>Release</h4><p>2026-12.1 · data as of 2026-11-28</p><span class="num">2,468</span><span class="lbl">researchers with papers on BECCS since 2021</span><h4>Download</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.1">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.1/captaindrawdown-data-2026-12.1.zip">zip</a></li><li>most active, world (98): <a href="/data/v1/2026-12.1/top100_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_beccs.json">JSON</a></li><li>most active, Europe (49): <a href="/data/v1/2026-12.1/top50_europe_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top50_europe_beccs.json">JSON</a></li><li>most cited, world (99): <a href="/data/v1/2026-12.1/top100_cited_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_cited_beccs.json">JSON</a></li><li>most cited, Europe (50): <a href="/data/v1/2026-12.1/top50_europe_cited_beccs.csv">CSV</a> · <a href="/data/v1/2026-12.1/top50_europe_cited_beccs.json">JSON</a></li><li>counted papers: <a href="/data/v1/2026-12.1/top100_beccs_papers.csv">CSV</a> · <a href="/data/v1/2026-12.1/top100_beccs_papers.json">JSON</a></li></ul><h4>Licence</h4><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><h4>Cite as</h4><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.1. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a><br><small>Zenodo holds version 2026-11.4 (<a href="https://doi.org/10.5281/zenodo.23957367">10.5281/zenodo.23957367</a>); release 2026-12.1 follows</small></p><p><small><a href="#cite">BibTeX</a></small></p><h4>Use the data</h4><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12.1/manifest.json">Manifest, checksums</a></li></ul><h4>Corrections</h4><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
-</div>
-
-## Most active, worldwide top 98 {#most-active-worldwide-top-100}
+## Most active, worldwide top 98
 
 | World # | Cit. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---|---|---|---:|---:|---:|
@@ -122,9 +119,13 @@ Jump to: [most active, world](#most-active-worldwide-top-100) · [most active, E
 | =95 | 243 | [Caleb H. Geissler](/cdr-researcher-census/researchers/caleb-h-geissler-a5003817/) | Carbon Solutions (United States) † | US | 2.2 | [5](/cdr-researcher-census/researchers/caleb-h-geissler-a5003817/#papers) | 87 |
 | =95 | 243 | [Christos T. Maravelias](/cdr-researcher-census/researchers/christos-t-maravelias-a5012875/) | Princeton University | US | 2.2 | [5](/cdr-researcher-census/researchers/christos-t-maravelias-a5012875/#papers) | 87 |
 
-## Most active, Europe top 49 {#most-active-europe-top-50}
+</section>
 
-The same ranking restricted to researchers based in Europe (EU27 plus the UK, Switzerland, Norway and the other non-EU countries); everyone here also appears above when they are on the world list, with their world rank in the second column.
+<section class="cd-rank" id="most-active-europe-top-50" data-rank="active" data-scope="europe">
+
+## Most active, Europe top 49
+
+Researchers based in Europe (EU27, the UK, Switzerland, Norway and the other non-EU countries), with their world rank in the second column.
 
 | Europe # | World # | Cit. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---:|---|---|---|---:|---:|---:|
@@ -178,9 +179,13 @@ The same ranking restricted to researchers based in Europe (EU27 plus the UK, Sw
 | =47 | 64 | 24 | [Kevin J. Hughes](/cdr-researcher-census/researchers/kevin-j-hughes-a5049610/) | University of Sheffield | GB | 2.6 | [5](/cdr-researcher-census/researchers/kevin-j-hughes-a5049610/#papers) | 267 |
 | =47 | 64 | 24 | [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/) | University of Hull | GB | 2.6 | [5](/cdr-researcher-census/researchers/stavros-michailos-a5052441/#papers) | 267 |
 
-## Most cited, worldwide top 99 {#most-cited-worldwide-top-100}
+</section>
 
-The same researchers ranked by citations to their CDR papers since 2021. Citations lag by years, so this list favours established names and papers from 2021 and 2022; the activity rank beside each name says where the person stands on the other list.
+<section class="cd-rank" id="most-cited-worldwide-top-100" data-rank="cited" data-scope="world">
+
+## Most cited, worldwide top 99
+
+The same researchers ranked by citations to their CDR papers since 2021. Citations lag by years, so this list favours established names and papers from 2021 and 2022.
 
 | World # | Act. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---|---|---|---:|---:|---:|
@@ -284,7 +289,11 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 | =93 | – | [Stephanie Roe](/cdr-researcher-census/researchers/stephanie-roe-a5084164/) | World Wildlife Fund † | US | 0.3 | [1](/cdr-researcher-census/researchers/stephanie-roe-a5084164/#papers) | 166 |
 | 99 | 385 | [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/) | Universidad de Cantabria | ES | 1.0 | [3](/cdr-researcher-census/researchers/selene-cobo-a5082806/#papers) | 165 |
 
-## Most cited, Europe top 50 {#most-cited-europe-top-50}
+</section>
+
+<section class="cd-rank" id="most-cited-europe-top-50" data-rank="cited" data-scope="europe">
+
+## Most cited, Europe top 50
 
 | Europe # | World # | Act. rank | Name | Institution | Country | Activity | Papers 2021–26 | Citations |
 |---:|---:|---:|---|---|---|---:|---:|---:|
@@ -339,7 +348,20 @@ The same researchers ranked by citations to their CDR papers since 2021. Citatio
 | 49 | 86 | 111 | [Fabian Stenzel](/cdr-researcher-census/researchers/fabian-stenzel-a5068728/) | Potsdam-Institut für Klimafolgenforschung  eV | DE | 1.7 | [3](/cdr-researcher-census/researchers/fabian-stenzel-a5068728/#papers) | 173 |
 | 50 | 87 | 232 | [Maren Haug Gvein](/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/) | Cowi (Norway) † | NO | 0.9 | [2](/cdr-researcher-census/researchers/maren-haug-gvein-a5036066/#papers) | 171 |
 
-† Institution from the OpenAlex author profile, not confirmed by the researcher's recent papers.
+</section>
+
+<p class="cd-fine">† Institution from the OpenAlex author profile, not confirmed by the researcher's recent papers.</p>
+
+<details class="cd-more">
+<summary>How this is counted</summary>
+
+2,468 researchers have at least one CDR paper in this pathway since 2021 ([how a researcher counts](/cdr-researcher-census/method/#researcher)); 69 of the most active 98 are based in Europe.
+
+**Activity** sums the researcher's CDR-relevant papers and preprints 2021–2026 in this pathway, each weighted by age with a half-life of 3 years: a paper from the as-of year counts 1.0, one from three years earlier 0.5, one from six years earlier 0.25. **Citations** count citations to those papers. Every row carries its rank in the other ordering. Researchers with the same score share a rank (shown as =12), the most-active lists hold researchers with at least 2 counted works, and a list ends where the tie at its cut-off begins, so it can be shorter than 100 or 50. The chapters of one book count as one work of their author ([what counts as a work](/cdr-researcher-census/method/#work)). A preprint and its journal version count once. Institution comes from the researcher's own papers 2024–2026, else from the ORCID record, else from the OpenAlex author profile (marked †, the least reliable source). Corrections and removal: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Census%20correction), done within five working days ([privacy notice](/privacy/)).
+
+</details>
+
+<script src="/js/toplist.js" defer></script>
 
 <script>
 document.addEventListener('click', function (e) {

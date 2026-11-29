@@ -134,3 +134,22 @@
 /* The theme's reset gives section, nav, figure and aside `display: block`, and an author rule beats the browser's
    own rule for the hidden attribute: a hidden section stayed visible. Hidden means hidden. */
 [hidden] { display: none !important; }
+
+/* — homepage: title, one sentence, the four tables in one line with their change, the navigation table, a chart — */
+.cd-home { margin-top: var(--space-4); }
+.cd-h1 { font-size: 38px; line-height: 44px; margin-bottom: var(--space-2); }
+.cd-home > .cd-lead { font-size: 19px; line-height: 29px; color: var(--ink-muted); max-width: 68ch; margin: 0 0 var(--space-4); }
+.cd-figs--home { gap: 6px 32px; margin-bottom: var(--space-4); }
+.cd-figs--home li { display: inline-flex; align-items: baseline; gap: 8px; }
+.cd-figs--home b { font-size: 26px; }
+.cd-figs a.d { font-size: 12.5px; color: var(--ink-muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cd-home > figure.cdc { margin: var(--space-5) 0 0; }
+.cd-home .cd-by { margin: var(--space-5) 0 0; }
+.cd-home .cd-by a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.cd-home .cd-by a:hover { color: var(--petrol); }
+/* the questions: a quiet index in four columns, not eight boxes */
+.cd-qcard { background: none; border: 0; border-top: 2px solid var(--line); border-radius: 0; padding: var(--space-3) 0 var(--space-2); }
+.cd-qcard:hover { border-color: var(--petrol); }
+@media (max-width: 640px) { .cd-h1 { font-size: 30px; line-height: 35px; } .cd-figs--home { display: grid; grid-template-columns: 1fr 1fr; } .cd-figs--home li { flex-direction: column; gap: 0; } }
+.cd-home .cd-by { flex-wrap: nowrap; align-items: flex-start; }
+.cd-home .cd-by img { height: 28px; }
