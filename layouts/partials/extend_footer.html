@@ -1,3 +1,10 @@
+{{- /* The tab of the page you are on is in view when the row of a database scrolls sideways (phones). */ -}}
+<script>
+document.querySelectorAll('.cd-subnav').forEach(function (nav) {
+  var cur = nav.querySelector('[aria-current="page"]');
+  if (cur && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - 16);
+});
+</script>
 {{- /* scrollable table wrappers are keyboard-reachable (axe scrollable-region-focusable) and carry the class
        is-scroll, so a phone can say that there are more columns to the side (layout of 2026-11-29) */ -}}
 <script>

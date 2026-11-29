@@ -559,3 +559,15 @@ p.cd-showmore .cd-btn { cursor: pointer; font-family: var(--font-sans); }
   .post-content h2#fields + .cd-tablewrap td:first-child { margin-bottom: 4px; line-height: 26px; }
   .post-content h2#fields + .cd-tablewrap td:first-child code { white-space: normal; overflow-wrap: anywhere; }
 }
+
+/* ── iteration 20: one rule for the second level of navigation ──
+   Tabs lead to sibling pages (the pages of a database, the pages of a pathway); pills are filters and chart keys.
+   The row of a database (partials/section-subnav.html) was a row of pills that wrapped into three lines on a phone;
+   it now reads like the pathway tabs: one line, underline for the page you are on, scrolling sideways when narrow. */
+.cd-subnav { flex-wrap: nowrap; gap: 2px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line); margin: 0 0 var(--space-5); }
+.cd-subnav::-webkit-scrollbar { display: none; }
+.cd-subnav a { flex: none; padding: 10px 12px; border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; color: var(--ink-muted); font-size: 14.5px; line-height: 20px; font-weight: 500; white-space: nowrap; margin-bottom: -1px; }
+.cd-subnav a:first-child { padding-left: 2px; }
+.cd-subnav a:hover { color: var(--ink); border-color: transparent; border-bottom-color: var(--line); }
+.cd-subnav a[aria-current="page"] { background: none; color: var(--ink); font-weight: 600; border-color: transparent; border-bottom-color: var(--petrol); }
+@media (max-width: 640px) { .cd-subnav a { padding: 9px 10px; } }
