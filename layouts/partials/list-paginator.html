@@ -12,7 +12,7 @@
 {{- $pages = where $pages "Params.hand_written" "in" (slice "true" true) | union (where $pages "Params.tags" "intersect" (slice "cdr-week" "Announcement" "announcement")) }}
 {{- $pages = sort $pages "Date" "desc" }}
 {{- end }}
-{{- /* /posts/, the entry page of "CDR Week" (structure of 2026-11-29): the same three kinds as the home stream.
+{{- /* /posts/, the entry page of "Blog" (structure of 2026-11-29): the same three kinds as the home stream.
        The daily formats that ended on 4 November 2026 are the archive (/archive/), one line per article. */}}
 {{- if and (eq .Kind "section") (eq .RelPermalink "/posts/") }}
 {{- $pages = where .RegularPages "Params.hand_written" "in" (slice "true" true) | union (where .RegularPages "Params.tags" "intersect" (slice "cdr-week" "Announcement" "announcement")) }}

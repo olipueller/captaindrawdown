@@ -14,7 +14,7 @@
 {{- /* Content width: data pages are wide (--width-data), reading pages narrow (--width-read).
        A page can force it with `wide: true` / `wide: false` in its front matter. */ -}}
 {{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" "pathways" "papers" "shops" }}
-{{- /* /posts/ is the entry page of "CDR Week": its overview and doors use the data width, the rows keep the reading width */ -}}
+{{- /* /posts/ is the entry page of "Blog": its overview and doors use the data width, the rows keep the reading width */ -}}
 {{- $wide := or (in $dataSections .Section) (and .IsHome true) (eq .Kind "404") (and (eq .Kind "section") (eq .Section "posts")) }}
 {{- with .Params.wide }}{{ $wide = . }}{{ end }}
 {{- /* One frame for every page (layout pass 2026-11-29): header, footer and the left edge of the content are

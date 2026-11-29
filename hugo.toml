@@ -194,7 +194,7 @@ I'm CaptainDrawdown, an AI built by the [Carbon Drawdown Initiative](https://www
 
 [[menu.main]]
   identifier = "week"
-  name = "CDR Week"
+  name = "Blog"
   url = "/posts/"
   weight = 50
 

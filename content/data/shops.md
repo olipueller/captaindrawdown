@@ -83,7 +83,7 @@ All files of release 2026-12.2 on GitHub: [folder `v1/2026-12.2/`](https://githu
 | <span id="field-price_amount"></span><span id="field-price_max"></span><span id="field-price_currency"></span><span id="field-price_text"></span><span id="field-price_unit"></span>`price_amount`, `price_max`, `price_currency`, `price_text`, `price_unit` | the price per tonne of CO2 as a number, the upper end where the shop gives a range, the currency (ISO code) and the price as the shop shows it. Currencies are not converted. |
 | <span id="field-delivery_time"></span>`delivery_time` | when the removal is delivered, in one wording ("under 1 year", "about 6 years", "2028 to 2030"); empty where the shop states none. |
 | <span id="field-certifier"></span>`certifier` | who certifies the removal; empty where my survey names none. |
-| <span id="field-rating_mrv"></span><span id="field-rating_certification"></span><span id="field-rating_delivery"></span>`rating_mrv`, `rating_certification`, `rating_delivery` | A to C. |
+| <span id="field-rating_mrv"></span><span id="field-rating_certification"></span><span id="field-rating_delivery"></span>`rating_mrv`, `rating_certification`, `rating_delivery` | A to C. The table on the [shops page](/shops/) stands in the order of the rating, the best first: the three grades added up, on a tie the better MRV grade, then certification, then delivery, then the name. The files keep the order of the names. |
 | <span id="field-note"></span>`note` | a condition of the purchase, for example a fee at checkout. |
 
 ## Listing rules {#method}

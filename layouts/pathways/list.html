@@ -17,17 +17,20 @@
 {{- end }}
 {{- with $tiles }}
 <section class="cd-pwtiles" aria-label="The eight pathways over the years">
-  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· each line set to 100 in {{ .base_note }}, each chart on its own scale; the numbers are the real counts of {{ .year_done }}; companies: those whose core business is carbon removal</span></p>
+  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· each line starts at 100% in {{ .base_note }} (the ring), each chart on its own scale; the numbers are the real counts of {{ .year_done }}; companies: those whose core business is carbon removal</span></p>
   <div class="cd-tiles">
     {{- range .tiles }}
     <a class="cd-tile" href="{{ .url }}" style="--c: var(--pathway-{{ .token }})">
       <span class="nm"><span class="cd-dot" aria-hidden="true"></span>{{ .label }}</span>
-      <svg viewBox="0 0 {{ $tiles.w }} {{ $tiles.h }}" role="img" aria-label="{{ .label }}: papers, researchers and companies per year as an index, {{ .base }} = 100" preserveAspectRatio="none">
+      <span class="gfx">
+      <svg viewBox="0 0 {{ $tiles.w }} {{ $tiles.h }}" role="img" aria-label="{{ .label }}: papers, researchers and companies per year as an index, {{ .base }} = 100%" preserveAspectRatio="none">
         <line class="b" x1="0" x2="{{ $tiles.w }}" y1="{{ .y100 }}" y2="{{ .y100 }}"/>
         <path class="c" d="{{ .companies_path }}"/>
         <path class="r" d="{{ .researchers_path }}"/>
         <path class="p" d="{{ .papers_path }}"/>
       </svg>
+      {{- if .mark_x }}<span class="mk" style="{{ printf "left: %v%%; top: %v%%" .mark_x .mark_y | safeCSS }}" aria-hidden="true"><span class="t"><b>100%</b> {{ .base }}</span></span>{{ end }}
+      </span>
       <span class="nums"><span><b>{{ lang.FormatNumber 0 .papers }}</b> papers</span><span><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers</span><span title="Companies whose core business is carbon removal and whose start year is known"><b>{{ lang.FormatNumber 0 .companies }}</b> core companies</span></span>
       <span class="what">{{ .what }}</span>
     </a>

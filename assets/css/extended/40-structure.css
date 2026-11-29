@@ -96,6 +96,13 @@ a.cd-tile { display: grid; gap: 6px; padding: 12px 0 0; border-top: 2px solid va
 .cd-tile svg path { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
 .cd-tile svg .p { stroke: var(--c, var(--ink)); stroke-width: 2.4; } .cd-tile svg .r { stroke: var(--petrol); } .cd-tile svg .c { stroke: var(--signal); }
 .cd-tile svg .b { stroke: var(--ink-muted); stroke-width: 1; stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
+/* where the three lines of a tile meet: a ring at the base year and 100%, with the label above (Dirk, 2026-11-29) */
+.cd-tile .gfx { position: relative; display: block; }
+.cd-tile .mk { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; box-sizing: border-box; border-radius: 50%; background: var(--surface-1); border: 2px solid var(--ink); }
+.cd-tile .mk .t { position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); font: 400 10px/12px var(--font-sans); color: var(--ink-muted); white-space: nowrap; background: var(--surface-1); padding: 0 2px; border-radius: 2px; }
+.cd-tile .mk .t b { font-weight: 600; color: var(--ink); }
+/* the three letters of a shop's rating beside its name in the price overview */
+.cd-prices .nm small b.cd-rate3 { font: 600 11px/16px var(--font-sans); letter-spacing: 0.08em; color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-xs); padding: 0 4px; margin-right: 4px; background: var(--surface-1); }
 .cd-tile .nums { display: flex; flex-wrap: wrap; gap: 2px 12px; font-size: 12.5px; line-height: 18px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
 .cd-tile .nums b { color: var(--ink); font-weight: 600; font-size: 14px; }
 .cd-tile .what { font-size: 13px; line-height: 19px; color: var(--ink-muted); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
@@ -223,3 +230,28 @@ h2.cd-ps-h { margin-top: var(--space-5); }
 /* The filters of the paper search stand with the list, under its heading. */
 .cd-ps-form--filters { margin: 0 0 var(--space-3); }
 .cd-ps > .cd-ps-form:first-child .cd-ps-top { margin-bottom: var(--space-4); }
+
+/* ── Breakdowns of the company directory as bars (2026-11-29, Dirk: the lengths did not fit the numbers, "da sieht
+      eine fünf aus wie eine 45"). One row per value: label, a bar as long as the count on one scale for the whole
+      head, the count. A row is a button that filters the table. ── */
+.cd-facets.cd-facets--rows { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4) var(--space-5); align-items: start; }
+.cd-facets--rows .cd-facet-col { display: grid; gap: var(--space-4); min-width: 0; }
+.cd-facets--rows .cd-facet { display: block; }
+.cd-facets--rows .cd-facet-h { display: block; margin: 0 0 4px; }
+/* fixed columns for label and count, so that every bar of the head runs on a track of the same width: equal
+   counts are equal lengths across the three breakdowns */
+.cd-facet-rows { display: grid; grid-template-columns: 150px minmax(48px, 1fr) 44px; column-gap: 10px; row-gap: 1px; }
+.cd-facets.cd-facets--rows.cd-facets--stack { grid-template-columns: minmax(0, 1fr); }
+.cd-facet-rows .cd-seg { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; align-items: center; flex: none; min-width: 0; padding: 3px 6px 3px 0; border: 0; border-radius: var(--radius-xs); background: none; overflow: visible; white-space: nowrap; text-align: left; font: 500 13px/18px var(--font-sans); color: var(--ink); cursor: pointer; }
+.cd-facet-rows .cd-seg:first-child, .cd-facet-rows .cd-seg:last-child { border-radius: var(--radius-xs); }
+.cd-facet-rows .cd-seg .l { color: var(--ink); padding-left: 6px; }
+.cd-facet-rows .cd-seg .bar { display: block; height: 10px; background: var(--surface-2); border-radius: 2px; overflow: hidden; }
+.cd-facet-rows .cd-seg .bar i { display: block; height: 100%; background: var(--seg, var(--petrol)); border-radius: 2px 0 0 2px; }
+.cd-facet-rows .cd-seg b { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+.cd-facet-rows .cd-seg:hover { background: var(--petrol-tint); }
+.cd-facet-rows .cd-seg[aria-pressed="true"] { background: var(--ink); color: var(--surface-1); }
+.cd-facet-rows .cd-seg[aria-pressed="true"] .l { color: inherit; }
+.cd-facet-rows .cd-seg[aria-pressed="true"] .bar { background: rgba(255, 255, 255, 0.22); }
+.cd-facet-rows:has([aria-pressed="true"]) .cd-seg:not([aria-pressed="true"]) { opacity: .6; }
+.cd-facets.cd-facets--rows p.cd-facet-note, .post-content .cd-facets.cd-facets--rows p.cd-facet-note { grid-column: 1 / -1; margin: 0; }
+@media (max-width: 640px) { .cd-facets.cd-facets--rows { grid-template-columns: minmax(0, 1fr); } }

@@ -21,7 +21,7 @@
 {{- end }}
 
 {{- $paginator := partial "list-paginator.html" . }}
-{{- /* /posts/ is the entry page of the menu item "CDR Week" (structure of 2026-11-29): key figures, the newest
+{{- /* /posts/ is the entry page of the menu item "Blog" (until 2026-11-29 "CDR Week") (structure of 2026-11-29): key figures, the newest
        issue as the overview picture (its cover is the week in numbers), the doors, then the list. */}}
 {{- $week := and (eq .Kind "section") (eq .RelPermalink "/posts/") (eq $paginator.PageNumber 1) }}
 {{- $featured := false }}
@@ -54,7 +54,7 @@
   </div>
 </section>
   {{- end }}
-{{ partial "doors.html" (dict "label" "CDR Week and notes" "items" (slice
+{{ partial "doors.html" (dict "label" "Blog" "items" (slice
     (dict "title" "All issues of CDR Week" "n" (len $issues) "url" "/cdr-week/" "text" "The weekly summary since November 2026: the papers, company news and policy of one week, with the week in numbers.")
     (dict "title" "Release notes" "n" (len $notes) "url" "/release-notes/" "text" "What a data release brought and why a number moved, written for readers of the tables.")
     (dict "title" "Essays" "n" (len $essays) "url" "/essays/" "text" "Longer pieces written from the data: maps, comparisons and questions the tables raise.")

@@ -23,7 +23,7 @@ const GROUPS = [
   ["Companies", isCompany],
   ["Researchers", u => u.startsWith("/cdr-researcher-census/researchers/")],
   ["Pathways, data and method", u => !u.startsWith("/posts/")],
-  ["CDR Week and notes", u => true],
+  ["Blog", u => true],
 ];
 const BEST = 60, FIRST = 6;
 const input = document.getElementById("cd-sr-q"), status = document.getElementById("cd-sr-status"), out = document.getElementById("cd-sr-out");

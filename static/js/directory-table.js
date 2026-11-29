@@ -113,13 +113,15 @@
       for (const seg of facets.querySelectorAll('.cd-seg')) {
         const c = n[seg.closest('.cd-facet').dataset.facet][seg.dataset.value] || 0, num = seg.querySelector('b');
         if (num) num.textContent = c.toLocaleString('en');
-        seg.style.flexGrow = String(c);
+        // the length of a bar is its count on the fixed scale of the head (data-max), nothing else
+        const fill = seg.querySelector('.bar i'), top = parseFloat(facets.dataset.max) || 0;
+        if (fill) fill.style.width = (top ? Math.min(100, 100 * c / top) : 0) + '%'; else seg.style.flexGrow = String(c);
         seg.classList.toggle('cd-seg--none', c === 0);
       }
       if (facetNote) { facetNote.hidden = noRegion === 0; facetNote.textContent = noRegion + (noRegion === 1 ? ' company' : ' companies') + ' without a known head-office country ' + (noRegion === 1 ? 'is' : 'are') + ' in no region.'; }
       if (facetView) {
         const what = !touched || !ro ? (counted === 1 ? ' company' : ' companies') : ro === 'supplier' ? (counted === 1 ? ' supplier' : ' suppliers') : (counted === 1 ? ' enabling company' : ' enabling companies');
-        facetView.textContent = 'The bars count ' + counted.toLocaleString('en') + what + (touched ? ' of the current view' : '') + '. A click on a bar' + (document.getElementById('chart-directory-companies-world') ? ' or on a country of the map' : '') + ' filters the table' + (!touched && ro === 'supplier' ? ', which opens with the suppliers.' : '.');
+        facetView.textContent = 'The bars count ' + counted.toLocaleString('en') + what + (touched ? ' of the current view' : '') + '. Click a row' + (document.getElementById('chart-directory-companies-world') ? ' or a country of the map' : '') + ' to filter the table' + (!touched && ro === 'supplier' ? ', which opens with the suppliers.' : '.');
       }
     }
     const params = new URLSearchParams();

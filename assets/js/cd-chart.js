@@ -193,6 +193,17 @@
       series[0].markLine = {silent: true, symbol: "none", animation: false, label: {show: false},
                             lineStyle: {color: t.muted, width: 1, type: [2, 3]}, data: [{yAxis: spec.baseline}]};
     }
+    // the point where the lines of an index meet: a ring on top of the lines with its label ("100%") above it,
+    // so that the chart says by itself where every line starts (Dirk, 2026-11-29)
+    var bm = spec.base_mark;
+    if (bm && series.length && cats[bm.index] != null) {
+      series.push({type: "scatter", name: "", silent: true, animation: false, z: 10, tooltip: {show: false},
+        data: [[cats[bm.index], bm.value]], symbol: "circle", symbolSize: 13 * big,
+        itemStyle: {color: "#ffffff", borderColor: t.ink, borderWidth: 2 * big, opacity: 1},
+        label: {show: !!bm.label, formatter: bm.label, position: "top", distance: 5 * big, color: t.ink,
+                fontSize: 12 * big, fontWeight: 600, fontFamily: t.sans, backgroundColor: "#ffffff", padding: [1, 3], borderRadius: 2}});
+    }
+    var unit = (spec.y && spec.y.unit) || "";
     var tip = Object.assign(tooltipBase(), {
       trigger: "axis", axisPointer: {type: "line", lineStyle: {color: t.muted, type: "solid", opacity: 0.5}},
       formatter: function (ps) {
@@ -209,7 +220,7 @@
       xAxis: {type: "category", boundaryGap: false, data: cats, axisTick: {show: false}, axisLine: {lineStyle: {color: t.ink}},
               axisLabel: Object.assign(axisLabel(12 * big), {hideOverlap: true})},
       yAxis: {type: "value", max: (spec.y && spec.y.max) || undefined, axisTick: {show: false},
-              axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return fmt(v); }}),
+              axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return fmt(v) + unit; }}),
               splitLine: {lineStyle: {color: t.line}}},
       series: series
     };
