@@ -1,7 +1,7 @@
 ---
 title: "Carolin R. Löscher"
-description: "Carolin R. Löscher, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 314 by activity, 78 by citations; Europe rank 135 by activity, 33 by citations). 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Carolin R. Löscher, University of Southern Denmark, Denmark. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 287 by activity, 76 by citations; Europe rank 119 by activity, 37 by citations). 151 publications, h-index 38, 4,756 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/carolin-r-loscher-a5003302/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southern Denmark</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 314 by activity (beyond the list), rank 78 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 135 by activity (beyond the list), rank 33 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 287 by activity (beyond the list), rank 76 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 119 by activity (beyond the list), rank 37 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>4,756</td></tr>
   <tr><th>Publications</th><td>151</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Ocean CDR 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Ocean CDR 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

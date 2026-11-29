@@ -1,7 +1,7 @@
 ---
 title: "Martin Junginger"
-description: "Martin Junginger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 39 by activity, 229 by citations; Europe rank 30 by activity, 128 by citations). 383 publications, h-index 70, 16,335 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Martin Junginger, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 55 by activity, 222 by citations; Europe rank 39 by activity, 123 by citations). 383 publications, h-index 70, 16,335 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/martin-junginger-a5070296/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Utrecht University</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 39 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 229 by citations (beyond the list); Europe: rank 30 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 128 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 55 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 222 by citations (beyond the list); Europe: rank 39 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 123 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>70</td></tr>
   <tr><th>Citations</th><td>16,335</td></tr>
   <tr><th>Publications</th><td>383</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [So you want to build a BECCS plant: the patchwork policy context for bioelectricity with carbon capture and storage in Europe](https://doi.org/10.1088/2515-7620/add3d5)<br><small>Environmental Research Communications · with Samantha Eleanor Tanzer, Olga Maria Valenti, Susan Alvarado Cummings, A.S. Duden</small> | BECCS | 7 |
+| 2025 | [So you want to build a BECCS plant: the patchwork policy context for bioelectricity with carbon capture and storage in Europe](https://doi.org/10.1088/2515-7620/add3d5)<br><small>Environmental Research Communications · with [Samantha Eleanor Tanzer](/cdr-researcher-census/researchers/samantha-eleanor-tanzer-a5017437/), Olga Maria Valenti, Susan Alvarado Cummings, A.S. Duden</small> | BECCS | 7 |
 | 2025 | [Comparing GHG Emissions of Residue‐Based BECCS to Alternative Biomass Uses](https://doi.org/10.1111/gcbb.70089)<br><small>GCB Bioenergy · with Scott Cummings, Floor van der Hilst, Steef V. Hanssen, Susan Alvarado Cummings, A.S. Duden</small> | BECCS | 4 |
 | 2024 | [Assessing the feasibility of CO2 removal strategies in achieving climate-neutral power systems: Insights from biomass, CO2 capture, and direct air capture in Europe](https://doi.org/10.1016/j.adapen.2024.100166)<br><small>Advances in Applied Energy · with Rebeka Béres, Machteld van den Broek</small> | BECCS; DAC | 45 |
 | 2024 | [Climate change impacts of bioenergy technologies: A comparative consequential LCA of sustainable fuels production with CCUS](https://doi.org/10.1016/j.scitotenv.2024.173660)<br><small>The Science of The Total Environment · with Andreas Krogh, Jeppe Grue, Li Shen, [Thomas Helmer Pedersen](/cdr-researcher-census/researchers/thomas-helmer-pedersen-a5028259/)</small> | BECCS | 35 |

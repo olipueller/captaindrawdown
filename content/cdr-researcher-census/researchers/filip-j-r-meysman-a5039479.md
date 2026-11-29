@@ -1,7 +1,7 @@
 ---
 title: "Filip J. R. Meysman"
-description: "Filip J. R. Meysman, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 37 by activity, 94 by citations; Europe rank 20 by activity, 40 by citations). 420 publications, h-index 66, 15,082 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Filip J. R. Meysman, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 34 by activity, 78 by citations; Europe rank 17 by activity, 39 by citations). 420 publications, h-index 66, 15,082 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/filip-j-r-meysman-a5039479/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 37 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 40 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 34 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 78 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 17 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 39 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>66</td></tr>
   <tr><th>Citations</th><td>15,082</td></tr>
   <tr><th>Publications</th><td>420</td></tr>
@@ -41,17 +41,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [The carbon dioxide removal potential of cement and lime kiln dust via ocean alkalinity enhancement](https://doi.org/10.5194/bg-23-399-2026)<br><small>Biogeosciences · with [Gunter Flipkens](/cdr-researcher-census/researchers/gunter-flipkens-a5082394/), Greet Lembregts</small> | Ocean CDR | 5 |
 | 2026 | [Towards circularity in shellfish aquaculture: stimulating mussel shell dissolution in marine sediments](https://doi.org/10.5194/bg-23-6447-2026)<br><small>with Cedric Goossens, Steven Bouillon, Sebastiaan van de Velde</small> | Ocean CDR | 0 |
-| 2026 | [Alkalinity generation and trace metal dynamics during olivine-based marine enhanced rock weathering in bioturbated sediments](https://doi.org/10.5194/egusphere-2026-5968)<br><small>preprint · with Benjamin Van Heurck, Astrid Hylén, Cedric Goossens, Daniel A. Frick, Diana Vasquez‐Cardenas, Francesc Montserrat and 3 more</small> | Ocean CDR | 0 |
-| 2025 | [Review and syntheses: Ocean alkalinity enhancement and carbon dioxide removal through marine enhanced rock weathering using olivine](https://doi.org/10.5194/bg-22-355-2025)<br><small>Biogeosciences · with Luna Geerts, Astrid Hylén</small> | Ocean CDR | 67 |
-| 2025 | [The CDR potential of olivine-based enhanced rock weathering in marine systems: a case study for the coastal zone of France](https://doi.org/10.1088/1748-9326/addf60)<br><small>Environmental Research Letters · with Luna Geerts, Astrid Hylén</small> | Ocean CDR | 6 |
+| 2026 | [Alkalinity generation and trace metal dynamics during olivine-based marine enhanced rock weathering in bioturbated sediments](https://doi.org/10.5194/egusphere-2026-5968)<br><small>preprint · with Benjamin Van Heurck, [Astrid Hylén](/cdr-researcher-census/researchers/astrid-hylen-a5047703/), Cedric Goossens, Daniel A. Frick, Diana Vasquez‐Cardenas, Francesc Montserrat and 3 more</small> | Ocean CDR | 0 |
+| 2025 | [Review and syntheses: Ocean alkalinity enhancement and carbon dioxide removal through marine enhanced rock weathering using olivine](https://doi.org/10.5194/bg-22-355-2025)<br><small>Biogeosciences · with Luna Geerts, [Astrid Hylén](/cdr-researcher-census/researchers/astrid-hylen-a5047703/)</small> | Ocean CDR | 67 |
+| 2025 | [The CDR potential of olivine-based enhanced rock weathering in marine systems: a case study for the coastal zone of France](https://doi.org/10.1088/1748-9326/addf60)<br><small>Environmental Research Letters · with Luna Geerts, [Astrid Hylén](/cdr-researcher-census/researchers/astrid-hylen-a5047703/)</small> | Ocean CDR | 6 |
 | 2025 | [Tracking Olivine Dissolution Kinetics at the Grain Scale: Insights from 4D X-ray Microcomputed Tomography](https://doi.org/10.1021/acsearthspacechem.4c00275)<br><small>ACS Earth and Space Chemistry · with Chandra Widyananda Winardhi, Géraldine Fiers, Kanchana Kularatne, Veerle Cnudde</small> | Enhanced Weathering | 4 |
-| 2025 | [Hawaiian beaches as natural analogues for enhanced silicate weathering of olivine](https://doi.org/10.1088/1748-9326/ae130c)<br><small>Environmental Research Letters · with Matthias Kreuzburg, Astrid Hylén, Chandra Widyananda Winardhi, Daniel A. Frick, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/), J. P. Barnett and 3 more</small> | Ocean CDR | 4 |
+| 2025 | [Hawaiian beaches as natural analogues for enhanced silicate weathering of olivine](https://doi.org/10.1088/1748-9326/ae130c)<br><small>Environmental Research Letters · with Matthias Kreuzburg, [Astrid Hylén](/cdr-researcher-census/researchers/astrid-hylen-a5047703/), Chandra Widyananda Winardhi, Daniel A. Frick, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/), J. P. Barnett and 3 more</small> | Ocean CDR | 4 |
 | 2023 | [Enhanced olivine dissolution in seawater through continuous grain collisions](https://doi.org/10.1016/j.gca.2023.09.002)<br><small>Geochimica et Cosmochimica Acta · with [Gunter Flipkens](/cdr-researcher-census/researchers/gunter-flipkens-a5082394/), Géraldine Fiers, [Michael Fuhr](/cdr-researcher-census/researchers/michael-fuhr-a5072752/), [Raewyn M. Town](/cdr-researcher-census/researchers/raewyn-m-town-a5062716/), [Ronny Blust](/cdr-researcher-census/researchers/ronny-blust-a5080111/)</small> | Ocean CDR | 57 |
 | 2023 | [Mesocosm experiments in ocean alkalinity enhancement research](https://doi.org/10.5194/sp-2-oae2023-6-2023)<br><small>State of the Planet · with [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/), [Andrew W. Dale](/cdr-researcher-census/researchers/andrew-w-dale-a5042262/), [Daniela Basso](/cdr-researcher-census/researchers/daniela-basso-a5026560/), Matthias Kreuzburg, [Sonja Geilert](/cdr-researcher-census/researchers/sonja-geilert-a5043903/)</small> | Ocean CDR | 53 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Chengjie Xiang"
-description: "Chengjie Xiang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 6876 by activity, 71 by citations). 28 publications, h-index 17, 1,787 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Chengjie Xiang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 70 by citations). 28 publications, h-index 17, 1,787 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/chengjie-xiang-a5036387/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shanghai Jiao Tong University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 6876 by activity (beyond the list), rank 71 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 70 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>17</td></tr>
   <tr><th>Citations</th><td>1,787</td></tr>
   <tr><th>Publications</th><td>28</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant work since 2021, by pathway: DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

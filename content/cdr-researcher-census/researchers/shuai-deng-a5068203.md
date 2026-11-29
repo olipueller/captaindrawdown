@@ -1,7 +1,7 @@
 ---
 title: "Shuai Deng"
-description: "Shuai Deng, Tianjin University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 44 by activity, 237 by citations). 334 publications, h-index 56, 10,531 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Shuai Deng, Tianjin University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 70 by activity, 333 by citations). 334 publications, h-index 56, 10,531 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/shuai-deng-a5068203/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tianjin University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 44 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 237 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 70 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 333 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>56</td></tr>
   <tr><th>Citations</th><td>10,531</td></tr>
   <tr><th>Publications</th><td>334</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 9, Ocean CDR 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: DAC 9, Ocean CDR 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Accelerating widespread adoption of direct air capture based on system perspective: Thermodynamic limits, geographical deployment, and clean energy integration](https://doi.org/10.1016/j.rser.2026.116702)<br><small>Renewable and Sustainable Energy Reviews · with Chunfeng Li, Shihan Deng, Xiangkun Elvis Cao, Shuangjun Li</small> | DAC | 12 |
-| 2026 | [Toward scalable electrochemical CO2 capture from air and oceanwater: a unified techno-economic framework and design guidelines](https://doi.org/10.1016/j.apenergy.2026.127654)<br><small>Applied Energy · with Yaowei Huang, Rong Zhu, [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/)</small> | DAC; Ocean CDR | 3 |
+| 2026 | [Toward scalable electrochemical CO2 capture from air and oceanwater: a unified techno-economic framework and design guidelines](https://doi.org/10.1016/j.apenergy.2026.127654)<br><small>Applied Energy · with Yaowei Huang, Rong Zhu, Meng Lin</small> | DAC; Ocean CDR | 3 |
 | 2025 | [Methodology for predicting material performance by context-based modeling: A case study on solid amine CO2 adsorbents](https://doi.org/10.1016/j.egyai.2025.100477)<br><small>Energy and AI · with Shuangjun Li, Yuanming Li, Zhixin Huang, Xiangkun Elvis Cao</small> | DAC | 19 |
 | 2025 | [Mapping innovations in direct air capture: A systematic patent review and literature comparison](https://doi.org/10.1016/j.rser.2025.116491)<br><small>Renewable and Sustainable Energy Reviews · with Junyao Wang, Chao Huang, Jian Song, Runkai Chen, Song He, Xiangkun Elvis Cao and 5 more</small> | DAC | 9 |
 | 2024 | [Critical review on mobile direct air capture: Concept expansion, characteristic description, and performance evaluation](https://doi.org/10.1016/j.matt.2024.01.003)<br><small>Matter · with Shuangjun Li, Ki Bong Lee, Xiangkun Elvis Cao, Yifang Feng, Yuhan Li, Junyao Wang</small> | DAC | 29 |

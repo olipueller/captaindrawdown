@@ -2,6 +2,7 @@
 title: "Research on carbon removal in general"
 description: "1,181 scientific works on carbon removal as a whole: comparisons of methods, policy, markets, verification since 2010, by 2,653 researchers: growth per year, kind of work, evidence and funders."
 url: "/cdr-researcher-census/pathways/cross-cutting-cdr/"
+aliases: ["/cdr-researcher-census/pathways/cdr-in-general/"]
 ---
 
 <span class="cd-pwchip"><span class="cd-pw cd-pw--cross-cutting-cdr" aria-hidden="true"></span>CDR in general</span> The [CDR Researcher Census](/cdr-researcher-census/) holds **1,181 scientific works** on carbon removal as a whole: comparisons of methods, policy, markets, verification published since 2010, written by **2,653 researchers**. 2,379 of them have a work since 2021: that is the number in the row above and the base of the [top lists](/data/researchers/cross-cutting-cdr/). A work counts when carbon removal in general is its subject, judged from title and abstract (how I count [a work](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher)). All pathways side by side: [comparison](/cdr-researcher-census/pathways/).

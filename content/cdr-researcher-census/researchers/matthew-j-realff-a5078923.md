@@ -1,7 +1,7 @@
 ---
 title: "Matthew J. Realff"
-description: "Matthew J. Realff, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 4 by activity, 14 by citations). 310 publications, h-index 48, 8,830 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Matthew J. Realff, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 3 by activity, 15 by citations). 310 publications, h-index 48, 8,830 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/matthew-j-realff-a5078923/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Georgia Institute of Technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 4 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 14 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 3 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 15 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>8,830</td></tr>
   <tr><th>Publications</th><td>310</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-31 CDR-relevant works since 2021, by pathway: DAC 28, BECCS 3, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+31 CDR-relevant works since 2021, by pathway: DAC 28, BECCS 3, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

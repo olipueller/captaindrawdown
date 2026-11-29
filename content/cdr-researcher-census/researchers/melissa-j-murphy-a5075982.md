@@ -1,7 +1,7 @@
 ---
 title: "Melissa J. Murphy"
-description: "Melissa J. Murphy, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 75 by activity, 199 by citations; Europe rank 47 by activity, 105 by citations). 49 publications, h-index 15, 1,278 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Melissa J. Murphy, Carbon Drawdown Initiative, Germany. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 89 by activity, 196 by citations; Europe rank 49 by activity, 101 by citations). 49 publications, h-index 15, 1,278 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/melissa-j-murphy-a5075982/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Carbon Drawdown Initiative</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 75 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 199 by citations (beyond the list); Europe: rank 47 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 105 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 89 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 196 by citations (beyond the list); Europe: rank 49 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 101 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>1,278</td></tr>
   <tr><th>Publications</th><td>49</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,7 +49,7 @@ robots: "index, follow"
 | 2026 | [Total Alkalinity, Electrical Conductivity and pH as Potential MRV Proxies for Enhanced Weathering A Guided Tour Through Our Data From A Two-Year Greenhouse Experiment](https://doi.org/10.13140/rg.2.2.23232.39688)<br><small>with [Dirk Paessler](/cdr-researcher-census/researchers/dirk-paessler-a5009555/), [Anna A. Stoeckel](/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/), [Ingrid Smet](/cdr-researcher-census/researchers/ingrid-smet-a5101641/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/), [Ralf Steffens](/cdr-researcher-census/researchers/ralf-steffens-a5036254/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/)</small> | Enhanced Weathering | 0 |
 | 2026 | [A soil–feedstock greenhouse mesocosm matrix for screening carbon dioxide removal via enhanced rock weathering](https://doi.org/10.70212/cdrxiv.2026564.v1)<br><small>preprint · with [Anna A. Stoeckel](/cdr-researcher-census/researchers/anna-a-stoeckel-a5120424/), [Dirk Paessler](/cdr-researcher-census/researchers/dirk-paessler-a5009555/), [Ingrid Smet](/cdr-researcher-census/researchers/ingrid-smet-a5101641/), [Jens Hammes](/cdr-researcher-census/researchers/jens-hammes-a5108549/), [Ralf Steffens](/cdr-researcher-census/researchers/ralf-steffens-a5036254/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/)</small> | Enhanced Weathering | 0 |
 | 2025 | [Quantifying potential carbon dioxide removal via enhanced weathering using porewater from a field trial in Scotland](https://doi.org/10.3389/fclim.2025.1606574)<br><small>Frontiers in Climate · with [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Amy Frew, Anežka Borčinová Radková, C. Ainsworth Mitchell, Chieh‐Jhen Chen and 20 more</small> | Enhanced Weathering | 6 |
-| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 78 |
+| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with Kirstine Skov, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 78 |
 
 ---
 

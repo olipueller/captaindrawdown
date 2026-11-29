@@ -1,7 +1,7 @@
 ---
 title: "Jennifer Wilcox"
-description: "Jennifer Wilcox, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 251 by activity, 6 by citations). 244 publications, h-index 67, 23,105 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jennifer Wilcox, University of Pennsylvania, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 166 by activity, 7 by citations). 244 publications, h-index 67, 23,105 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Pennsylvania</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 251 by activity (beyond the list), rank 6 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 166 by activity (beyond the list), rank 7 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>67</td></tr>
   <tr><th>Citations</th><td>23,105</td></tr>
   <tr><th>Publications</th><td>244</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 8, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 8, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2022 | [Greenhouse Gas Removal: Overview and Current Status of Deployment](https://doi.org/10.1039/9781839165245-00006)<br><small>with Justine Davids, [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/)</small> | CDR in general | 3 |
 | 2021 | [A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future](https://doi.org/10.1088/2516-1083/abf1ce)<br><small>Progress in Energy · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Katherine Blumanthal](/cdr-researcher-census/researchers/katherine-blumanthal-a5007121/), [Katherine Vaz Gomes](/cdr-researcher-census/researchers/katherine-vaz-gomes-a5056999/), [Maxwell Pisciotta](/cdr-researcher-census/researchers/maxwell-pisciotta-a5082529/)</small> | DAC | 852 |
 | 2021 | [Natural Gas vs. Electricity for Solvent-Based Direct Air Capture](https://doi.org/10.3389/fclim.2020.618644)<br><small>Frontiers in Climate · with [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/), Michael J. Desmond, [Peter Psarras](/cdr-researcher-census/researchers/peter-psarras-a5075179/), Robert H. Socolow</small> | DAC | 109 |
-| 2021 | [Direct Air Capture: Resource Considerations and Costs for Carbon Removal](https://www.wri.org/insights/direct-air-capture-resource-considerations-and-costs-carbon-removal)<br><small>with [Katie Lebling](/cdr-researcher-census/researchers/katie-lebling-a5029759/), Max Pisciotta, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/)</small> | DAC | 27 |
+| 2021 | [Direct Air Capture: Resource Considerations and Costs for Carbon Removal](https://www.wri.org/insights/direct-air-capture-resource-considerations-and-costs-carbon-removal)<br><small>with Katie Lebling, Max Pisciotta, [Noah McQueen](/cdr-researcher-census/researchers/noah-mcqueen-a5036880/)</small> | DAC | 27 |
 | 2021 | [The promise of scalable direct air capture](https://doi.org/10.1016/j.chempr.2021.10.005)<br><small>Chem · with Carlos Härtel, Carlos J. Jiménez Haertel, Edda S. Aradóttir, Kalliat T. Valsaraj, Marcia McNutt, [Mihrimah Ozkan](/cdr-researcher-census/researchers/mihrimah-ozkan-a5039562/) and 2 more</small> | DAC | 27 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "T. Alan Hatton"
-description: "T. Alan Hatton, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 91 by activity, 46 by citations). 623 publications, h-index 111, 42,502 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "T. Alan Hatton, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 65 by activity, 42 by citations), Ocean CDR (worldwide rank 68 by activity, 213 by citations). 623 publications, h-index 111, 42,502 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/t-alan-hatton-a5046348/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Massachusetts Institute of Technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 91 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 46 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 65 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 42 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 68 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 213 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>111</td></tr>
   <tr><th>Citations</th><td>42,502</td></tr>
   <tr><th>Publications</th><td>623</td></tr>
@@ -41,14 +42,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: DAC 11, Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: DAC 11, Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A Compact Hollow Fiber Electrode Assembly Architecture for Continuous Electrochemical Marine Carbon Dioxide Removal](https://doi.org/10.1002/aenm.71205)<br><small>with I O Park, Jung Hun Lee, Seung‐Jeong Oh, Young Hun Lee, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/)</small> | Ocean CDR | 0 |
 | 2026 | [Bismuth-Driven Flow-Through pH Swing Architecture for Membrane-Free Electrochemical Marine Carbon Removal](https://doi.org/10.1021/acselectrochem.6c00128)<br><small>with Alex Koh-Bell, David J. Kim, Dongwoo Kim, Fabian J. Dickhardt, Michael P. Nitzsche, Nikolaos Tsakiris and 2 more</small> | Ocean CDR | 0 |
 | 2026 | [Electrochemically Driven Sorbent-Mediated Recovery of CO2 in Marine Inorganic Carbon Extraction Processes](https://doi.org/10.1021/acs.est.5c14189)<br><small>with Michael P. Nitzsche, Annlin Su, Kripa K. Varanasi, Michael Massen‐Hane</small> | Ocean CDR | 0 |
-| 2025 | [Design of Electrified Fiber Sorbents for Direct Air Capture with Electrically‐Driven Temperature Vacuum Swing Adsorption](https://doi.org/10.1002/adma.202504542)<br><small>Advanced Materials · with Young Hun Lee, Aqil Jamal, Hwajoo Joo, [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Jung Hun Lee, Michael Massen‐Hane and 2 more</small> | DAC | 24 |
+| 2025 | [Design of Electrified Fiber Sorbents for Direct Air Capture with Electrically‐Driven Temperature Vacuum Swing Adsorption](https://doi.org/10.1002/adma.202504542)<br><small>Advanced Materials · with Young Hun Lee, [Aqil Jamal](/cdr-researcher-census/researchers/aqil-jamal-a5080031/), Hwajoo Joo, [Injun Park](/cdr-researcher-census/researchers/injun-park-a5065407/), Jung Hun Lee, Michael Massen‐Hane and 2 more</small> | DAC | 24 |
 | 2025 | [Sustainable Electrochemical CO 2 Capture from Air Using Heterogenized Quinones in Aqueous Media](https://doi.org/10.1021/acssuschemeng.5c03181)<br><small>with Kai‐Jher Tan, Maryam Abdinejad, Mathilde Reffet</small> | DAC | 13 |
 | 2025 | [Feasibility and Design of Distributed Carbon Dioxide Capture Networks in Urban Environments](https://doi.org/10.1021/acssuschemeng.5c03456)<br><small>ACS Sustainable Chemistry & Engineering · with Alexandra Tavasoli, Betar M. Gallant</small> | DAC | 4 |
 | 2024 | [Visible Light-Driven CO<sub>2</sub> Capture and Release Using Photoactive Pyranine in Water in Continuous Flow](https://doi.org/10.1021/jacs.4c07278)<br><small>Journal of the American Chemical Society · with [Hyowon Seo](/cdr-researcher-census/researchers/hyowon-seo-a5085437/), Johannes Schretter, Michael Massen‐Hane</small> | DAC | 39 |
@@ -58,7 +59,7 @@ robots: "index, follow"
 | 2023 | [Redox-Mediated pH Swing Systems for Electrochemical Carbon Capture](https://doi.org/10.1021/acs.accounts.3c00430)<br><small>Accounts of Chemical Research · with [Hyowon Seo](/cdr-researcher-census/researchers/hyowon-seo-a5085437/), Michael P. Nitzsche</small> | DAC; Ocean CDR | 64 |
 | 2022 | [Electrochemical Carbon Dioxide Capture and Release with a Redox-Active Amine](https://doi.org/10.1021/jacs.1c10656)<br><small>Journal of the American Chemical Society · with [Hyowon Seo](/cdr-researcher-census/researchers/hyowon-seo-a5085437/), Mohammad Rahimi</small> | DAC | 156 |
 | 2022 | [Electrochemically Mediated Direct CO<sub>2</sub> Capture by a Stackable Bipolar Cell](https://doi.org/10.1002/cssc.202102533)<br><small>ChemSusChem · with Ali Hemmatifar, Jin Soo Kang, Kai‐Jher Tan, Nil Özbek</small> | DAC | 82 |
-| 2022 | [Rail-based direct air carbon capture](https://doi.org/10.1016/j.joule.2022.06.025)<br><small>Joule · with Eric Bachman, M. Bachman, Alexandra Tavasoli, Alán Aspuru‐Guzik, Christos T. Maravelias, Erik Haites and 3 more</small> | DAC | 33 |
+| 2022 | [Rail-based direct air carbon capture](https://doi.org/10.1016/j.joule.2022.06.025)<br><small>Joule · with Eric Bachman, M. Bachman, Alexandra Tavasoli, Alán Aspuru‐Guzik, [Christos T. Maravelias](/cdr-researcher-census/researchers/christos-t-maravelias-a5012875/), Erik Haites and 3 more</small> | DAC | 33 |
 | 2022 | [Nondimensional Analysis of a Hollow Fiber Membrane Contactor for Direct Air Capture](https://doi.org/10.1021/acs.iecr.2c02206)<br><small>Industrial & Engineering Chemistry Research · with Kyle M. Diederichsen</small> | DAC | 21 |
 
 ---

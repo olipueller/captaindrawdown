@@ -1,7 +1,7 @@
 ---
 title: "Pranjali Priyadarshini"
-description: "Pranjali Priyadarshini, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 583 by activity, 38 by citations). 15 publications, h-index 14, 1,121 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Pranjali Priyadarshini, Nanyang Technological University, Singapore. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 379 by activity, 37 by citations). 15 publications, h-index 14, 1,121 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/pranjali-priyadarshini-a5047724/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Nanyang Technological University</td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 583 by activity (beyond the list), rank 38 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 379 by activity (beyond the list), rank 37 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>1,121</td></tr>
   <tr><th>Publications</th><td>15</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: DAC 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

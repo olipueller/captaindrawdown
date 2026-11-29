@@ -1,7 +1,7 @@
 ---
 title: "Ronny Pini"
-description: "Ronny Pini, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 30 by activity, 299 by citations; Europe rank 12 by activity, 105 by citations). 221 publications, h-index 38, 5,885 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Ronny Pini, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 33 by activity, 272 by citations; Europe rank 8 by activity, 98 by citations). 221 publications, h-index 38, 5,885 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/ronny-pini-a5039896/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Imperial College London</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 30 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 299 by citations (beyond the list); Europe: rank 12 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 105 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 33 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 272 by citations (beyond the list); Europe: rank 8 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 98 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>38</td></tr>
   <tr><th>Citations</th><td>5,885</td></tr>
   <tr><th>Publications</th><td>221</td></tr>
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: DAC 9, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: DAC 9, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Amine-Appended Hyper-Crosslinked Polymers for Direct Air Capture of CO <sub>2</sub>](https://doi.org/10.1021/acssuschemeng.5c08715)<br><small>ACS Sustainable Chemistry & Engineering · with Tristan Spreng, Daryl R. Williams, David Danaci, Preshti D. Ram, [Camille Petit](/cdr-researcher-census/researchers/camille-petit-a5051539/)</small> | DAC | 15 |
-| 2026 | [Structured sorbents for Direct Air Capture: The impact of materials and chemicals on performance](https://doi.org/10.1002/aic.70513)<br><small>with [Nicole Ferru](/cdr-researcher-census/researchers/nicole-ferru-a5053323/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Quirin Grossmann](/cdr-researcher-census/researchers/quirin-grossmann-a5051401/) and 2 more</small> | DAC | 4 |
-| 2026 | [Closed-Loop Bayesian Optimization for the Synthesis of Amine-Grafted Resins for Direct Air Capture](https://doi.org/10.26434/chemrxiv.15000640/v2)<br><small>with Tristan Spreng, David Danaci, Paul Schweng, Robert T. Woodward, [Camille Petit](/cdr-researcher-census/researchers/camille-petit-a5051539/)</small> | DAC | 1 |
+| 2026 | [Amine-Appended Hyper-Crosslinked Polymers for Direct Air Capture of CO <sub>2</sub>](https://doi.org/10.1021/acssuschemeng.5c08715)<br><small>ACS Sustainable Chemistry & Engineering · with Tristan Spreng, Daryl R. Williams, [David Danaci](/cdr-researcher-census/researchers/david-danaci-a5012589/), Preshti D. Ram, [Camille Petit](/cdr-researcher-census/researchers/camille-petit-a5051539/)</small> | DAC | 15 |
+| 2026 | [Structured sorbents for Direct Air Capture: The impact of materials and chemicals on performance](https://doi.org/10.1002/aic.70513)<br><small>with Nicole Ferru, [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/), David M. Büchner, Martina Saporito, Moritz Bischof, [Quirin Grossmann](/cdr-researcher-census/researchers/quirin-grossmann-a5051401/) and 2 more</small> | DAC | 4 |
+| 2026 | [Closed-Loop Bayesian Optimization for the Synthesis of Amine-Grafted Resins for Direct Air Capture](https://doi.org/10.26434/chemrxiv.15000640/v2)<br><small>with Tristan Spreng, [David Danaci](/cdr-researcher-census/researchers/david-danaci-a5012589/), Paul Schweng, Robert T. Woodward, [Camille Petit](/cdr-researcher-census/researchers/camille-petit-a5051539/)</small> | DAC | 1 |
 | 2026 | [Temporal aggregation bias in model-based Direct Air Capture performance under weather variability](https://doi.org/10.69997/sct.123499)<br><small>with Eleni Chalasti, Gbemi Oluleye, Maria M. Papathanasiou</small> | DAC | 0 |
 | 2025 | [Carbon footprint of oil produced through enhanced oil recovery using carbon dioxide directly captured from air](https://doi.org/10.1039/d5ee01752a)<br><small>with Antonio Gasós, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/), [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/)</small> | DAC | 15 |
 | 2025 | [IDRIC Frontiers Report Carbon Dioxide Removal Technologies](https://doi.org/10.2139/ssrn.5332744)<br><small>SSRN Electronic Journal (repository) · with Isobel H. Marr, Amir Badiee, [Clair Gough](/cdr-researcher-census/researchers/clair-gough-a5052404/), Lawrence E. Armstrong, [Muhammad Akram](/cdr-researcher-census/researchers/muhammad-akram-a5083409/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/) and 1 more</small> | CDR in general | 1 |

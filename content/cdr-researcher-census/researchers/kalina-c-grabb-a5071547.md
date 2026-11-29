@@ -1,7 +1,7 @@
 ---
 title: "Kalina C. Grabb"
-description: "Kalina C. Grabb, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 36 by activity, 705 by citations). 41 publications, h-index 9, 461 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Kalina C. Grabb, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 28 by activity, 607 by citations). 41 publications, h-index 9, 461 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/kalina-c-grabb-a5071547/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Dalhousie University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 36 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 705 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 28 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 607 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>461</td></tr>
   <tr><th>Publications</th><td>41</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Ocean CDR 8, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 76 more</small> | Ocean CDR | 2 |
+| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, [Alicia Karspeck](/cdr-researcher-census/researchers/alicia-karspeck-a5025380/) and 76 more</small> | Ocean CDR | 2 |
 | 2026 | [An annotated literature database to support research on marine carbon dioxide removal (mCDR) and fisheries impacts](https://doi.org/10.70212/cdrxiv.2026519.v1)<br><small>with Madison Wood, Paul McElhany</small> | Ocean CDR | 2 |
 | 2026 | [A sequential gated research framework for addressing potential impacts of marine carbon dioxide removal on fisheries, aquaculture, and Indigenous communities](https://doi.org/10.1093/icesjms/fsag076)<br><small>with Elena Balestri, [Elizabeth B. Jewett](/cdr-researcher-census/researchers/elizabeth-b-jewett-a5060285/), Elizabeth T. Methratta, Fiona E. Culhane, Fiona Hogan, [Gabriella D. Kitch](/cdr-researcher-census/researchers/gabriella-d-kitch-a5080740/) and 14 more</small> | Ocean CDR | 1 |
 | 2026 | [Weaving together Indigenous Knowledge Systems, traditional fish harvesters’ rights, and inclusive marine carbon dioxide removal approaches](https://doi.org/10.1093/icesjms/fsag159)<br><small>with Ken Paul, Brad Warren, Helen Gurney‐Smith, Laura Sordo, Micah McCarty</small> | Ocean CDR | 0 |

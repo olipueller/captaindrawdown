@@ -1,7 +1,7 @@
 ---
 title: "M. van Sint Annaland"
-description: "M. van Sint Annaland, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 117 by activity, 56 by citations; Europe rank 34 by activity, 18 by citations). 550 publications, h-index 72, 20,378 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "M. van Sint Annaland, Eindhoven University of Technology, Netherlands. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 242 by activity, 54 by citations; Europe rank 58 by activity, 17 by citations). 550 publications, h-index 72, 20,378 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/m-van-sint-annaland-a5028427/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Eindhoven University of Technology</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 117 by activity (beyond the list), rank 56 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 18 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 242 by activity (beyond the list), rank 54 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 58 by activity (beyond the list), rank 17 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>72</td></tr>
   <tr><th>Citations</th><td>20,378</td></tr>
   <tr><th>Publications</th><td>550</td></tr>
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: DAC 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: DAC 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [pyDAC: Open-Source two-dimensional modeling of s-TVSA for direct air capture: experimental assessment and validity of one-dimensional approximations.](https://doi.org/10.26434/chemrxiv.15010382/v1)<br><small>preprint · with [Mattia Galanti](/cdr-researcher-census/researchers/mattia-galanti-a5103261/), [Ivo Roghair](/cdr-researcher-census/researchers/ivo-roghair-a5036150/), Martin van Sint Annaland</small> | DAC | 0 |
-| 2025 | [Towards Surrogate Modeling for Adsorption Processes Using Physics-Informed Neural Networks](https://doi.org/10.3390/pr13092824)<br><small>Processes · with [Mattia Galanti](/cdr-researcher-census/researchers/mattia-galanti-a5103261/), [Ivo Roghair](/cdr-researcher-census/researchers/ivo-roghair-a5036150/), Jean‐Yves Dieulot, Jurriaan Boon, Mark Janssen, Pejman Shoeibi Omrani</small> | DAC | 15 |
-| 2025 | [Purity-constrained TVSA modeling of Lewatit VPOC 1065 for direct air capture: bridging cured thermodynamics, process design and geometrical analysis](https://doi.org/10.1039/d5ya00336a)<br><small>Energy Advances · with [Mattia Galanti](/cdr-researcher-census/researchers/mattia-galanti-a5103261/), [Ivo Roghair](/cdr-researcher-census/researchers/ivo-roghair-a5036150/), Kiia Kaaresvirta</small> | DAC | 8 |
+| 2026 | [pyDAC: Open-Source two-dimensional modeling of s-TVSA for direct air capture: experimental assessment and validity of one-dimensional approximations.](https://doi.org/10.26434/chemrxiv.15010382/v1)<br><small>preprint · with [Mattia Galanti](/cdr-researcher-census/researchers/mattia-galanti-a5103261/), Ivo Roghair, Martin van Sint Annaland</small> | DAC | 0 |
+| 2025 | [Towards Surrogate Modeling for Adsorption Processes Using Physics-Informed Neural Networks](https://doi.org/10.3390/pr13092824)<br><small>Processes · with [Mattia Galanti](/cdr-researcher-census/researchers/mattia-galanti-a5103261/), Ivo Roghair, Jean‐Yves Dieulot, Jurriaan Boon, Mark Janssen, Pejman Shoeibi Omrani</small> | DAC | 15 |
+| 2025 | [Purity-constrained TVSA modeling of Lewatit VPOC 1065 for direct air capture: bridging cured thermodynamics, process design and geometrical analysis](https://doi.org/10.1039/d5ya00336a)<br><small>Energy Advances · with [Mattia Galanti](/cdr-researcher-census/researchers/mattia-galanti-a5103261/), Ivo Roghair, Kiia Kaaresvirta</small> | DAC | 8 |
 | 2022 | [Modeling, Optimization, and Techno-Economic Analysis of Bipolar Membrane Electrodialysis for Direct Air Capture Processes](https://doi.org/10.1021/acs.iecr.2c00889)<br><small>Industrial & Engineering Chemistry Research · with [Francesco Sabatino](/cdr-researcher-census/researchers/francesco-sabatino-a5010085/), [Fausto Gallucci](/cdr-researcher-census/researchers/fausto-gallucci-a5085988/), [Matteo Gazzani](/cdr-researcher-census/researchers/matteo-gazzani-a5040380/)</small> | DAC | 75 |
 | 2021 | [A comparative energy and costs assessment and optimization for direct air capture technologies](https://doi.org/10.1016/j.joule.2021.05.023)<br><small>Joule · with [Francesco Sabatino](/cdr-researcher-census/researchers/francesco-sabatino-a5010085/), [Alexa Grimm](/cdr-researcher-census/researchers/alexa-grimm-a5103982/), [Fausto Gallucci](/cdr-researcher-census/researchers/fausto-gallucci-a5085988/), [Gert Jan Kramer](/cdr-researcher-census/researchers/gert-jan-kramer-a5057459/), [Matteo Gazzani](/cdr-researcher-census/researchers/matteo-gazzani-a5040380/)</small> | DAC | 484 |
 

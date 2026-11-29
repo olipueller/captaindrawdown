@@ -1,7 +1,7 @@
 ---
 title: "Lisa A. Levin"
-description: "Lisa A. Levin, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 55 by activity, 339 by citations). 651 publications, h-index 106, 47,976 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Lisa A. Levin, Scripps Institution of Oceanography, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 45 by activity, 275 by citations), Biomass Burial (worldwide rank 74 by citations). 651 publications, h-index 106, 47,976 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/lisa-a-levin-a5104385/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Scripps Institution of Oceanography</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 55 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 339 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 45 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 275 by citations (beyond the list) (2026-12.1)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 74 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>106</td></tr>
   <tr><th>Citations</th><td>47,976</td></tr>
   <tr><th>Publications</th><td>651</td></tr>
@@ -41,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Ocean CDR 7, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Ocean CDR 7, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -51,7 +52,7 @@ robots: "index, follow"
 | 2025 | [Principles for responsible and effective marine carbon dioxide removal development and governance](https://doi.org/10.69902/84b3a9a8)<br><small>with [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), Carolyn Savoldelli, [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Helen S. Findlay](/cdr-researcher-census/researchers/helen-s-findlay-a5034359/), [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/) and 9 more</small> | Ocean CDR | 23 |
 | 2025 | [Potential impacts of marine carbon dioxide removal on ocean oxygen](https://doi.org/10.1088/1748-9326/ade0d4)<br><small>Environmental Research Letters · with [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), Andrew H. Altieri, Caroline P. Slomp, Kirsten Isensee, Marilaure Grégoire and 2 more</small> | Ocean CDR | 23 |
 | 2025 | [Illuminating deep-sea considerations and experimental approaches for mCDR proposals](https://doi.org/10.1088/1748-9326/add8a6)<br><small>with Natalya D. Gallo, Ana Colaço, Ana Hilário, Andrew R. Thurber, Anna Meta×as, Christine L. Huffard and 18 more</small> | Ocean CDR | 7 |
-| 2024 | [Laying waste to the deep: parallel narratives of marine carbon dioxide removal and deep-seabed mining](https://doi.org/10.1038/s44183-024-00075-5)<br><small>npj Ocean Sustainability · with Susanna Lidström, Sarah Seabrook</small> | Biomass Burial; Ocean CDR | 13 |
+| 2024 | [Laying waste to the deep: parallel narratives of marine carbon dioxide removal and deep-seabed mining](https://doi.org/10.1038/s44183-024-00075-5)<br><small>npj Ocean Sustainability · with [Susanna Lidström](/cdr-researcher-census/researchers/susanna-lidstrom-a5039082/), [Sarah Seabrook](/cdr-researcher-census/researchers/sarah-seabrook-a5065604/)</small> | Biomass Burial; Ocean CDR | 13 |
 
 ---
 

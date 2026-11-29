@@ -1,7 +1,7 @@
 ---
 title: "Josep Peñuelas"
-description: "Josep Peñuelas, Consejo Superior de Investigaciones Científicas, Spain. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 251 by activity, 18 by citations; Europe rank 131 by activity, 13 by citations), BECCS (worldwide rank 370 by activity, 31 by citations; Europe rank 204 by activity, 17 by citations), Biochar (worldwide rank 49 by activity, 152 by citations; Europe rank 24 by activity, 38 by citations). h-index 196, 169,515 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Josep Peñuelas, Consejo Superior de Investigaciones Científicas, Spain. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 188 by activity, 18 by citations; Europe rank 91 by activity, 13 by citations), BECCS (worldwide rank 284 by activity, 30 by citations; Europe rank 161 by activity, 17 by citations), Biochar (worldwide rank 41 by activity, 151 by citations; Europe rank 20 by activity, 37 by citations). h-index 196, 169,515 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/josep-penuelas-a5016893/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,9 +30,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Consejo Superior de Investigaciones Científicas</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 251 by activity (beyond the list), rank 18 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 131 by activity (beyond the list), rank 13 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 370 by activity (beyond the list), rank 31 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 204 by activity (beyond the list), rank 17 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 49 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 152 by citations (beyond the list); Europe: rank 24 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 38 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 188 by activity (beyond the list), rank 18 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 91 by activity (beyond the list), rank 13 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 284 by activity (beyond the list), rank 30 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 161 by activity (beyond the list), rank 17 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 41 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 151 by citations (beyond the list); Europe: rank 20 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>196</td></tr>
   <tr><th>Citations</th><td>169,515</td></tr>
   <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-7215-0150">ORCID</a> · <a href="https://openalex.org/A5016893899">OpenAlex</a></td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: Biochar 9, Enhanced Weathering 5, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: Biochar 9, Enhanced Weathering 5, BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Xiaohong Zhu"
-description: "Xiaohong Zhu, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 26 by activity, 464 by citations). 94 publications, h-index 37, 3,797 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Xiaohong Zhu, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 99 by activity, 450 by citations). 94 publications, h-index 37, 3,797 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/xiaohong-zhu-a5039299/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 26 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 464 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 99 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 450 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>3,797</td></tr>
   <tr><th>Publications</th><td>94</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

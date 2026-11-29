@@ -1,7 +1,7 @@
 ---
 title: "Jonathan Doelman"
-description: "Jonathan Doelman, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 165 by activity, 73 by citations; Europe rank 111 by activity, 41 by citations). 205 publications, h-index 50, 24,848 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jonathan Doelman, Netherlands Environmental Assessment Agency, Netherlands. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 111 by activity, 73 by citations; Europe rank 76 by activity, 41 by citations). 205 publications, h-index 50, 24,848 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/jonathan-doelman-a5006446/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Netherlands Environmental Assessment Agency</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 165 by activity (beyond the list), rank 73 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 111 by activity (beyond the list), rank 41 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 111 by activity (beyond the list), rank 73 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 76 by activity (beyond the list), rank 41 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>50</td></tr>
   <tr><th>Citations</th><td>24,848</td></tr>
   <tr><th>Publications</th><td>205</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: BECCS 3, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 3, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

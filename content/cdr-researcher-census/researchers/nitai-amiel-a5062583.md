@@ -1,7 +1,7 @@
 ---
 title: "Nitai Amiel"
-description: "Nitai Amiel, Weizmann Institute of Science, Israel. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 24 by activity, 134 by citations). 14 publications, h-index 5, 76 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nitai Amiel, Weizmann Institute of Science, Israel. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 13 by activity, 105 by citations). 14 publications, h-index 5, 76 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nitai-amiel-a5062583/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Weizmann Institute of Science</td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass durably without burning it: buried or injected underground, sunk in the deep sea, or bound in long-lived materials such as buildings.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 24 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 134 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 13 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 105 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>76</td></tr>
   <tr><th>Publications</th><td>14</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://doi.org/10.5194/bg-23-3755-2026)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), [Allison Matzelle](/cdr-researcher-census/researchers/allison-matzelle-a5108934/), [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
+| 2026 | [Ideas and perspectives: Max MACS – constraining the potential global scale of Marine Anoxic Carbon Storage for CO 2 removal](https://doi.org/10.5194/bg-23-3755-2026)<br><small>with [Aaron M. Martinez](/cdr-researcher-census/researchers/aaron-m-martinez-a5079642/), [Adrian Stănică](/cdr-researcher-census/researchers/adrian-stanica-a5081011/), Allison Matzelle, [Andreas Neumann](/cdr-researcher-census/researchers/andreas-neumann-a5119531/), [Andrew K. Sweetman](/cdr-researcher-census/researchers/andrew-k-sweetman-a5136150/), [Antoine Crémière](/cdr-researcher-census/researchers/antoine-cremiere-a5076129/) and 25 more</small> | Biomass Burial | 4 |
 | 2025 | [Long-term incubations reveal geochemical controls on wood biomass preservation at the anoxic sediment-water interface](https://doi.org/10.31223/x5xf21)<br><small>with Haim Lahovitski, Maxim Rubin‐Blum, [Peter Krost](/cdr-researcher-census/researchers/peter-krost-a5070793/), [Dror L. Angel](/cdr-researcher-census/researchers/dror-l-angel-a5021596/)</small> | Biomass Burial | 0 |
 
 ---

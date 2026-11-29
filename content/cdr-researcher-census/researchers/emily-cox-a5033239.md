@@ -1,7 +1,7 @@
 ---
 title: "Emily Cox"
-description: "Emily Cox, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 57 by activity, 161 by citations; Europe rank 40 by activity, 107 by citations). 48 publications, h-index 19, 1,206 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Emily Cox, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 42 by activity, 182 by citations; Europe rank 27 by activity, 132 by citations). 48 publications, h-index 19, 1,206 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/emily-cox-a5033239/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 57 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 161 by citations (beyond the list); Europe: rank 40 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 107 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 42 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 182 by citations (beyond the list); Europe: rank 27 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 132 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,206</td></tr>
   <tr><th>Publications</th><td>48</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant works since 2021, by pathway: CDR in general 8, Ocean CDR 5, Enhanced Weathering 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: CDR in general 8, Ocean CDR 5, Enhanced Weathering 3, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,11 +49,11 @@ robots: "index, follow"
 | 2025 | [Carbon removal support is tempered by concerns over whether biological methods are worth it](https://doi.org/10.1038/s43247-025-02654-x)<br><small>Communications Earth & Environment · with James Palmer, Laurie Waller, [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/)</small> | CDR in general | 7 |
 | 2025 | [Responsible research and innovation of carbon removal: strategies for field trials](https://doi.org/10.3389/fclim.2025.1658453)<br><small>Frontiers in Climate · with Laurie Waller, A. Binner, Alessandro Silvestri, [Carol Morris](/cdr-researcher-census/researchers/carol-morris-a5102821/), Catherine Waddams Price, Julie Ingram and 7 more</small> | CDR in general | 3 |
 | 2024 | [Public attitudes and emotions toward novel carbon removal methods in alternative sociotechnical scenarios](https://doi.org/10.1088/1748-9326/ad5dd0)<br><small>Environmental Research Letters · with [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/), Laurie Waller</small> | DAC; Ocean CDR | 32 |
-| 2024 | [Attention and positive sentiments towards carbon dioxide removal have grown on social media over the past decade](https://doi.org/10.1038/s43247-024-01914-6)<br><small>Communications Earth & Environment · with [Tim Repke](/cdr-researcher-census/researchers/tim-repke-a5042348/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/)</small> | CDR in general | 18 |
+| 2024 | [Attention and positive sentiments towards carbon dioxide removal have grown on social media over the past decade](https://doi.org/10.1038/s43247-024-01914-6)<br><small>Communications Earth & Environment · with Tim Repke, [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/)</small> | CDR in general | 18 |
 | 2024 | [Question-Led Innovation: Public priorities for enhanced weathering research in Malaysia](https://doi.org/10.1016/j.envsci.2024.103977)<br><small>Environmental Science & Policy · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Elspeth Spence, Martha E. Payne, Richard P. Lim, [Nick Pidgeon](/cdr-researcher-census/researchers/nick-pidgeon-a5053365/)</small> | Enhanced Weathering | 17 |
 | 2024 | [Public perception of carbon dioxide removal (CDR) and its influencing factors: evidence from a survey in Malaysia](https://doi.org/10.1007/s11625-024-01587-2)<br><small>Sustainability Science · with Azlina Abd Aziz, Awang Noor Abd. Ghani, Daniel del Barrio Alvarez, Elspeth Spence, Masahiro Sugiyama, Mahirah Kamaludin</small> | CDR in general | 11 |
 | 2024 | [Questionable devices: Applying a large language model to deliberate carbon removal](https://doi.org/10.1016/j.envsci.2024.103940)<br><small>Environmental Science & Policy · with Laurie Waller, David Moats, [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/)</small> | CDR in general | 5 |
-| 2024 | [Perceptions and communication](https://openalex.org/W7225765390)<br><small>with [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Robert Bellamy, [Tim Repke](/cdr-researcher-census/researchers/tim-repke-a5042348/), [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/)</small> | CDR in general | 0 |
+| 2024 | [Perceptions and communication](https://openalex.org/W7225765390)<br><small>with [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Robert Bellamy, Tim Repke, [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/), [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/)</small> | CDR in general | 0 |
 | 2023 | [Carbon removal demonstrations and problems of public perception](https://doi.org/10.1002/wcc.857)<br><small>Wiley Interdisciplinary Reviews Climate Change · with Laurie Waller, [Rob Bellamy](/cdr-researcher-census/researchers/rob-bellamy-a5054398/)</small> | CDR in general | 30 |
 | 2023 | [Public engagement and collaboration for carbon dioxide removal: lessons from a project in the Dominican Republic](https://doi.org/10.3389/fclim.2024.1290999)<br><small>Frontiers in Climate · with Harry Hilser, Andrea Draiby, Cheyenne Moreau, Lewis Winks, Lia Hiraldo, [M. Grace Andrews](/cdr-researcher-census/researchers/m-grace-andrews-a5102775/) and 1 more</small> | Ocean CDR | 22 |
 | 2022 | [Deliberating enhanced weathering: Public frames, iconic ecosystems and the governance of carbon removal at scale](https://doi.org/10.1177/09636625221112190)<br><small>Public Understanding of Science · with Elspeth Spence, [Nick Pidgeon](/cdr-researcher-census/researchers/nick-pidgeon-a5053365/)</small> | Enhanced Weathering | 32 |

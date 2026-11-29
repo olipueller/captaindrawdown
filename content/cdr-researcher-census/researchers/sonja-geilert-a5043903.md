@@ -1,7 +1,7 @@
 ---
 title: "Sonja Geilert"
-description: "Sonja Geilert, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 27 by activity, 7 by citations; Europe rank 14 by activity, 4 by citations). 88 publications, h-index 23, 1,639 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Sonja Geilert, Utrecht University, Netherlands. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 27 by activity, 8 by citations; Europe rank 13 by activity, 5 by citations). 88 publications, h-index 23, 1,639 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/sonja-geilert-a5043903/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Utrecht University</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 27 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 7 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 4 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 27 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 8 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 13 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 5 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>1,639</td></tr>
   <tr><th>Publications</th><td>88</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -657,3 +657,23 @@ body.cd-lightbox-open { overflow: hidden; }
 .cd-cite .cd-copy:hover { border-color: var(--petrol); color: var(--petrol); }
 .cd-cite .note { font-size: 12.5px; line-height: 19px; color: var(--ink-muted); margin: var(--space-3) 0 0; max-width: none; }
 @media (max-width: 640px) { .cd-cite { padding: var(--space-4); } .cd-cite dl { grid-template-columns: 1fr; gap: 0; } .cd-cite dt { margin-top: 6px; } }
+
+/* Key figures in one line without boxes (data pages since release 2026-12.1): number, label, link. */
+.post-content .cd-keyline { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); margin: var(--space-2) 0 var(--space-5); max-width: none; font-family: var(--font-sans); }
+.post-content .cd-keyline a { display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: var(--ink); border: 0; box-shadow: none; }
+.post-content .cd-keyline b { font-size: 34px; line-height: 38px; font-weight: 700; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--petrol); }
+.post-content .cd-keyline span { font-size: 13px; line-height: 18px; color: var(--ink-muted); }
+.post-content .cd-keyline a:hover span { color: var(--ink); text-decoration: underline; }
+@media (max-width: 640px) { .post-content .cd-keyline { gap: var(--space-3) var(--space-5); } .post-content .cd-keyline b { font-size: 26px; line-height: 30px; } }
+
+/* The shops table on /data/shops/. */
+.cd-table--shops td small { display: block; color: var(--ink-muted); font-size: 12px; line-height: 17px; }
+.cd-table--shops .num { text-align: right; white-space: nowrap; }
+.cd-table--shops .cd-col-shop { font-weight: 600; }
+.cd-table--shops .cd-col-shop small { font-weight: 400; }
+.cd-table--shops .cd-col-rating { white-space: nowrap; }
+.cd-table--shops .cd-muted, .cd-muted { color: var(--ink-muted); }
+.cd-filters .cd-count { font-size: 14px; color: var(--ink-muted); margin-left: auto; }
+@media (max-width: 640px) { .cd-table--shops .cd-col-delivery, .cd-table--shops .cd-col-rating, .cd-table--shops .cd-col-pathway small { display: none; } .cd-table--shops th, .cd-table--shops td { padding: 8px 8px; } }
+.cd-table--shops .cd-col-delivery, .cd-table--shops .cd-col-buy { white-space: nowrap; }
+.cd-table--shops th { white-space: nowrap; }

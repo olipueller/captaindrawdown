@@ -1,7 +1,7 @@
 ---
 title: "Narinder Panotra"
-description: "Narinder Panotra, Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, India. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 47 by activity, 4280 by citations). 113 publications, h-index 9, 454 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Narinder Panotra, Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu, India. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 40 by activity, 4239 by citations). 113 publications, h-index 9, 454 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/narinder-panotra-a5024454/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu</td></tr>
   <tr><th>Country</th><td>India</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 47 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 4280 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 40 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 4239 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>454</td></tr>
   <tr><th>Publications</th><td>113</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 6, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Nicolás Sánchez"
-description: "Nicolás Sánchez, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 70 by activity, 125 by citations; Europe rank 36 by activity, 49 by citations). 22 publications, h-index 11, 504 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nicolás Sánchez, Norwegian University of Science and Technology, Norway. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 71 by activity, 105 by citations; Europe rank 35 by activity, 49 by citations). 22 publications, h-index 11, 504 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nicolas-sanchez-a5027018/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Norwegian University of Science and Technology</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 70 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 125 by citations (beyond the list); Europe: rank 36 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 49 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 71 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 105 by citations (beyond the list); Europe: rank 35 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 49 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>504</td></tr>
   <tr><th>Publications</th><td>22</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

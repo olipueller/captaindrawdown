@@ -1,7 +1,7 @@
 ---
 title: "Lucilla Boito"
-description: "Lucilla Boito, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 20 by activity, 171 by citations; Europe rank 13 by activity, 93 by citations). 30 publications, h-index 5, 101 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Lucilla Boito, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 18 by activity, 181 by citations; Europe rank 10 by activity, 93 by citations). 30 publications, h-index 5, 101 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/lucilla-boito-a5094096/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 20 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 171 by citations (beyond the list); Europe: rank 13 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 93 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 18 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 181 by citations (beyond the list); Europe: rank 10 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 93 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>101</td></tr>
   <tr><th>Publications</th><td>30</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Enhanced Weathering 10, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

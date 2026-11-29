@@ -1,7 +1,7 @@
 ---
 title: "Jingbo Wang"
-description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1011 by activity, 33 by citations; Europe rank 192 by activity, 14 by citations), Ocean CDR (Europe rank 527 by activity, 48 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jingbo Wang, University of Liverpool, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 34 by citations; Europe rank 14 by citations), Ocean CDR (Europe rank 47 by citations). 82 publications, h-index 20, 1,592 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/jingbo-wang-a5100456/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -27,8 +27,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Liverpool</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1011 by activity (beyond the list), rank 33 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 192 by activity (beyond the list), rank 14 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 527 by activity (beyond the list), rank 48 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 34 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>Europe: rank 47 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,592</td></tr>
   <tr><th>Publications</th><td>82</td></tr>
@@ -39,7 +39,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant work since 2021, by pathway: Mineralization 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: Mineralization 1, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

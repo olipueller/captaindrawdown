@@ -1,7 +1,7 @@
 ---
 title: "Pete Smith"
-description: "Pete Smith, University of Aberdeen, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 29 by activity, 41 by citations; Europe rank 17 by activity, 15 by citations), Enhanced Weathering (worldwide rank 205 by activity, 98 by citations). 1,254 publications, h-index 177, 135,884 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Pete Smith, University of Aberdeen, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 26 by activity, 41 by citations; Europe rank 16 by activity, 15 by citations), Enhanced Weathering (worldwide rank 159 by activity, 97 by citations). 1,254 publications, h-index 177, 135,884 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/pete-smith-a5028843/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Aberdeen</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 29 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 41 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 17 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 15 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 205 by activity (beyond the list), rank 98 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 26 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 41 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 16 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 15 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 159 by activity (beyond the list), rank 97 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>177</td></tr>
   <tr><th>Citations</th><td>135,884</td></tr>
   <tr><th>Publications</th><td>1,254</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-18 CDR-relevant works since 2021, by pathway: Biochar 11, Enhanced Weathering 5, CDR in general 3, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+18 CDR-relevant works since 2021, by pathway: Biochar 11, Enhanced Weathering 5, CDR in general 3, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

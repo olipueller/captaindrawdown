@@ -1,7 +1,7 @@
 ---
 title: "Oliviér Boucher"
-description: "Oliviér Boucher, Institut Pierre-Simon Laplace, France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 87 by activity, 14 by citations; Europe rank 64 by activity, 11 by citations). 798 publications, h-index 112, 59,572 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Oliviér Boucher, Institut Pierre-Simon Laplace, France. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 152 by activity, 19 by citations; Europe rank 99 by activity, 11 by citations). 798 publications, h-index 112, 59,572 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/olivier-boucher-a5077051/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Institut Pierre-Simon Laplace</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 87 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 14 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 64 by activity (beyond the list), rank 11 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 152 by activity (beyond the list), rank 19 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 99 by activity (beyond the list), rank 11 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>112</td></tr>
   <tr><th>Citations</th><td>59,572</td></tr>
   <tr><th>Publications</th><td>798</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,7 +49,7 @@ robots: "index, follow"
 | 2022 | [Delayed use of bioenergy crops might threaten climate and food security](https://doi.org/10.1038/s41586-022-05055-8)<br><small>Nature · with [Siqing Xu](/cdr-researcher-census/researchers/siqing-xu-a5101093/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), [James H. Clark](/cdr-researcher-census/researchers/james-h-clark-a5007470/), [Jianmin Chen](/cdr-researcher-census/researchers/jianmin-chen-a5100665/), [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/) and 9 more</small> | BECCS | 148 |
 | 2021 | [Spatially explicit analysis identifies significant potential for bioenergy with carbon capture and storage in China](https://doi.org/10.1038/s41467-021-23282-x)<br><small>Nature Communications · with [Xiaofan Xing](/cdr-researcher-census/researchers/xiaofan-xing-a5036107/), Bo Pan, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Gang Luo, Guofeng Shen, [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/) and 20 more</small> | BECCS | 135 |
 | 2021 | [Impact of bioenergy crop expansion on climate–carbon cycle feedbacks in overshoot scenarios](https://doi.org/10.5194/esd-13-779-2022)<br><small>Earth System Dynamics · with Irina Melnikova, Hideo Shiogama, Kaoru Tachiiri, [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Nicolas Vuichard, Patricia Cadule and 6 more</small> | BECCS | 51 |
-| 2021 | [Global cooling induced by biophysical effects of bioenergy crop cultivation](https://doi.org/10.1038/s41467-021-27520-0)<br><small>Nature Communications · with Jingmeng Wang, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), [Jinfeng Chang](/cdr-researcher-census/researchers/jinfeng-chang-a5025102/), Laurent Li, N. Devaraju, [Philippe Ciais](/cdr-researcher-census/researchers/philippe-ciais-a5070378/) and 2 more</small> | BECCS | 39 |
+| 2021 | [Global cooling induced by biophysical effects of bioenergy crop cultivation](https://doi.org/10.1038/s41467-021-27520-0)<br><small>Nature Communications · with [Jingmeng Wang](/cdr-researcher-census/researchers/jingmeng-wang-a5012158/), [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), [Jinfeng Chang](/cdr-researcher-census/researchers/jinfeng-chang-a5025102/), Laurent Li, N. Devaraju, [Philippe Ciais](/cdr-researcher-census/researchers/philippe-ciais-a5070378/) and 2 more</small> | BECCS | 39 |
 
 ---
 

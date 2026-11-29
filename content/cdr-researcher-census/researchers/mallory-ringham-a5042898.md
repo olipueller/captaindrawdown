@@ -1,7 +1,7 @@
 ---
 title: "Mallory Ringham"
-description: "Mallory Ringham, Stony Brook University, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 19 by activity, 122 by citations). 28 publications, h-index 9, 306 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Mallory Ringham, Stony Brook University, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 15 by activity, 107 by citations). 28 publications, h-index 9, 306 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/mallory-ringham-a5042898/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stony Brook University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 19 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 122 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 15 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 107 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>306</td></tr>
   <tr><th>Publications</th><td>28</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A novel methodology to characterize the potential impacts of electrochemical ocean alkalinity enhancement on juvenile coho salmon (Oncorhynchus kisutch)](https://doi.org/10.3389/fclim.2025.1717924)<br><small>Frontiers in Climate · with J.C. Loretz, Kyla Westphal, Matthew P. Galaska, Michelle Knowlen, Nathan Soccorsy and 3 more</small> | Ocean CDR | 2 |
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 76 more</small> | Ocean CDR | 2 |
+| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, [Alicia Karspeck](/cdr-researcher-census/researchers/alicia-karspeck-a5025380/) and 76 more</small> | Ocean CDR | 2 |
 | 2026 | [Integrating laboratory-based secondary precipitation thresholds with ocean biogeochemistry models to advance ocean alkalinity enhancement decision-making](https://doi.org/10.21203/rs.3.rs-10639502/v1)<br><small>preprint · with Allison M. Savoie, Alexa Labossiere, Ashley Bird, [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Emma Scott, [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/) and 5 more</small> | Ocean CDR | 0 |
 | 2025 | [Novel field trial for ocean alkalinity enhancement using electrochemically derived aqueous alkalinity](https://doi.org/10.3389/fenve.2025.1641277)<br><small>Frontiers in Environmental Engineering · with Allison M. Savoie, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/), Carolina Torres Sanchez, [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), Dave Hegeman, J.C. Loretz and 9 more</small> | Ocean CDR | 17 |
 | 2025 | [Using magnesium hydroxide for ocean alkalinity enhancement: elucidating the role of formation conditions on material properties and dissolution kinetics](https://doi.org/10.3389/fclim.2025.1616362)<br><small>Frontiers in Climate · with Cody Shaw, [Brendan R. Carter](/cdr-researcher-census/researchers/brendan-r-carter-a5008670/), [Michael D. Tyka](/cdr-researcher-census/researchers/michael-d-tyka-a5073201/), [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/)</small> | Ocean CDR | 14 |

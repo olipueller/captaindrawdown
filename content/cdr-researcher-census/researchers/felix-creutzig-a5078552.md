@@ -1,7 +1,7 @@
 ---
 title: "Felix Creutzig"
-description: "Felix Creutzig, University of Sussex, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (Europe rank 1482 by activity, 46 by citations), BECCS (worldwide rank 2369 by activity, 98 by citations). 327 publications, h-index 81, 33,489 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Felix Creutzig, University of Sussex, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 41 by citations), BECCS (worldwide rank 93 by citations). 327 publications, h-index 81, 33,489 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/felix-creutzig-a5078552/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -31,8 +31,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sussex</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 1482 by activity (beyond the list), rank 46 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 2369 by activity (beyond the list), rank 98 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 41 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 93 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>81</td></tr>
   <tr><th>Citations</th><td>33,489</td></tr>
   <tr><th>Publications</th><td>327</td></tr>
@@ -43,7 +43,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: CDR in general 3, Biochar 1, Biomass Burial 1, DAC 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 3, Biochar 1, Biomass Burial 1, DAC 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2025 | [Deep uncertainty in carbon dioxide removal portfolios](https://doi.org/10.1088/1748-9326/adc613)<br><small>Environmental Research Letters · with [Quirina Rodriguez Mendez](/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/)</small> | CDR in general | 24 |
 | 2024 | [Assessing global urban CO2 removal](https://doi.org/10.1038/s44284-024-00069-x)<br><small>Nature Cities · with [Quirina Rodriguez Mendez](/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Sarah Lück](/cdr-researcher-census/researchers/sarah-luck-a5041797/)</small> | CDR in general | 73 |
 | 2021 | [Understanding environmental trade-offs and resource demand of direct air capture technologies through comparative life-cycle assessment](https://doi.org/10.1038/s41560-021-00922-6)<br><small>Nature Energy · with [Kavya Madhu](/cdr-researcher-census/researchers/kavya-madhu-a5071396/), [Stefan Pauliuk](/cdr-researcher-census/researchers/stefan-pauliuk-a5028624/), [Sumukha Dhathri](/cdr-researcher-census/researchers/sumukha-dhathri-a5007885/)</small> | DAC | 277 |
-| 2021 | [Considering sustainability thresholds for BECCS in IPCC and biodiversity assessments](https://doi.org/10.1111/gcbb.12798)<br><small>GCB Bioenergy · with [Carol Hunsberger](/cdr-researcher-census/researchers/carol-hunsberger-a5050430/), [Christian Hof](/cdr-researcher-census/researchers/christian-hof-a5088523/), [Helmut Haberl](/cdr-researcher-census/researchers/helmut-haberl-a5080948/), [Karl‐Heinz Erb](/cdr-researcher-census/researchers/karlheinz-erb-a5027051/), Stephanie Roe</small> | BECCS | 166 |
+| 2021 | [Considering sustainability thresholds for BECCS in IPCC and biodiversity assessments](https://doi.org/10.1111/gcbb.12798)<br><small>GCB Bioenergy · with [Carol Hunsberger](/cdr-researcher-census/researchers/carol-hunsberger-a5050430/), [Christian Hof](/cdr-researcher-census/researchers/christian-hof-a5088523/), [Helmut Haberl](/cdr-researcher-census/researchers/helmut-haberl-a5080948/), [Karl‐Heinz Erb](/cdr-researcher-census/researchers/karlheinz-erb-a5027051/), [Stephanie Roe](/cdr-researcher-census/researchers/stephanie-roe-a5084164/)</small> | BECCS | 166 |
 
 ---
 

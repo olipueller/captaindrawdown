@@ -1,7 +1,7 @@
 ---
 title: "Teresa Mendiara"
-description: "Teresa Mendiara, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 35 by activity, 183 by citations; Europe rank 27 by activity, 103 by citations). 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Teresa Mendiara, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 45 by activity, 257 by citations; Europe rank 32 by activity, 140 by citations). 118 publications, h-index 34, 4,141 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/teresa-mendiara-a5039958/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 35 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 183 by citations (beyond the list); Europe: rank 27 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 103 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 45 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 257 by citations (beyond the list); Europe: rank 32 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 140 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>34</td></tr>
   <tr><th>Citations</th><td>4,141</td></tr>
   <tr><th>Publications</th><td>118</td></tr>
@@ -41,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 6, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Assessment of the potential of biomass chemical looping combustion with CO2 capture from experimental results at the 20 kWth scale with olive stone](https://doi.org/10.1016/j.jaecs.2025.100346)<br><small>Applications in Energy and Combustion Science · with Alberto Abad, Luis F. de Diego, María Izquierdo, Raúl Pérez-Vega, Francisco García‐Labiano</small> | BECCS | 7 |
 | 2024 | [Life Cycle Assessment of Wheat Straw Pyrolysis with Volatile Fractions Chemical Looping Combustion](https://doi.org/10.3390/su16104013)<br><small>Sustainability · with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Alberto Navajas, Francisco García‐Labiano, Luis M. Gandía, Mikel Munárriz, Tobias Pröll and 1 more</small> | BECCS; Biochar | 18 |
 | 2024 | [Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process](https://doi.org/10.1021/acs.energyfuels.4c02464)<br><small>with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Amirhossein Filsouf](/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/), [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 12 |
-| 2022 | [Bioenergy with Carbon Capture and Storage (BECCS) developed by coupling a Pressurised Chemical Looping combustor with a turbo expander: How to optimize plant efficiency](https://doi.org/10.1016/j.rser.2022.112851)<br><small>Renewable and Sustainable Energy Reviews · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Andrea Taiana, Angela Serra, [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), Cristóbal Cortés and 11 more</small> | BECCS | 21 |
-| 2022 | [Evaluation of the effect of pressure and heat transfer on the efficiency of a batch fuel reactor, using Iron-based Oxygen Carrier with a CFD model](https://doi.org/10.1016/j.fuel.2022.126266)<br><small>Fuel · with Lu Wang, [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Arturo Cabello](/cdr-researcher-census/researchers/arturo-cabello-a5044156/), [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/), [Hanping Chen](/cdr-researcher-census/researchers/hanping-chen-a5007450/), Liang Wang and 7 more</small> | BECCS | 8 |
+| 2022 | [Bioenergy with Carbon Capture and Storage (BECCS) developed by coupling a Pressurised Chemical Looping combustor with a turbo expander: How to optimize plant efficiency](https://doi.org/10.1016/j.rser.2022.112851)<br><small>Renewable and Sustainable Energy Reviews · with [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Andrea Taiana, Angela Serra, Arturo Cabello, Cristóbal Cortés and 11 more</small> | BECCS | 21 |
+| 2022 | [Evaluation of the effect of pressure and heat transfer on the efficiency of a batch fuel reactor, using Iron-based Oxygen Carrier with a CFD model](https://doi.org/10.1016/j.fuel.2022.126266)<br><small>Fuel · with Lu Wang, [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Arturo Cabello, [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/), [Hanping Chen](/cdr-researcher-census/researchers/hanping-chen-a5007450/), Liang Wang and 7 more</small> | BECCS | 8 |
 | 2021 | [Behavior of a manganese-iron mixed oxide doped with titanium in reducing the oxygen demand for CLC of biomass](https://doi.org/10.1016/j.fuel.2021.120381)<br><small>Fuel · with Antón Pérez-Astray, [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), Francisco García‐Labiano, Luis F. de Diego, M.T. Izquierdo, [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 18 |
 
 ---

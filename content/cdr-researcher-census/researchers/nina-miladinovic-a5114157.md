@@ -1,7 +1,7 @@
 ---
 title: "Nina Miladinović"
-description: "Nina Miladinović, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 32 by activity, 552 by citations; Europe rank 8 by activity, 126 by citations). 10 publications, h-index 4, 33 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nina Miladinović, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 22 by activity, 560 by citations; Europe rank 7 by activity, 129 by citations). 10 publications, h-index 4, 33 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nina-miladinovic-a5114157/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 32 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 552 by citations (beyond the list); Europe: rank 8 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 126 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 22 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 560 by citations (beyond the list); Europe: rank 7 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 129 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>33</td></tr>
   <tr><th>Publications</th><td>10</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Mineralization 3, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

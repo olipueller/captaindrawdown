@@ -1,7 +1,7 @@
 ---
 title: "Siegfried E. Vlaeminck"
-description: "Siegfried E. Vlaeminck, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 49 by activity, 240 by citations; Europe rank 30 by activity, 119 by citations). 357 publications, h-index 59, 11,932 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Siegfried E. Vlaeminck, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 34 by activity, 234 by citations; Europe rank 22 by activity, 113 by citations). 357 publications, h-index 59, 11,932 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/siegfried-e-vlaeminck-a5066581/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Antwerp</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 49 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 240 by citations (beyond the list); Europe: rank 30 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 119 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 34 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 234 by citations (beyond the list); Europe: rank 22 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 113 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>11,932</td></tr>
   <tr><th>Publications</th><td>357</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Enhanced Weathering 9, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Otávio Cavalett"
-description: "Otávio Cavalett, Brazilian Center for Research in Energy and Materials, Brazil. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 374 by activity, 17 by citations), BECCS (worldwide rank 276 by activity, 48 by citations). 120 publications, h-index 46, 7,023 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Otávio Cavalett, Brazilian Center for Research in Energy and Materials, Brazil. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 9 by citations), BECCS (worldwide rank 217 by activity, 49 by citations). 120 publications, h-index 46, 7,023 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/otavio-cavalett-a5024402/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Brazilian Center for Research in Energy and Materials</td></tr>
   <tr><th>Country</th><td>Brazil</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 374 by activity (beyond the list), rank 17 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 276 by activity (beyond the list), rank 48 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 9 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 217 by activity (beyond the list), rank 49 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>46</td></tr>
   <tr><th>Citations</th><td>7,023</td></tr>
   <tr><th>Publications</th><td>120</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: BECCS 4, Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 4, Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

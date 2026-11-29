@@ -1,7 +1,7 @@
 ---
 title: "X.J. Zhang"
-description: "X.J. Zhang, Zhejiang University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 271 by activity, 54 by citations). 25 publications, h-index 16, 670 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "X.J. Zhang, Zhejiang University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 192 by activity, 52 by citations). 25 publications, h-index 16, 670 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/xj-zhang-a5076391/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Zhejiang University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 271 by activity (beyond the list), rank 54 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 192 by activity (beyond the list), rank 52 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>670</td></tr>
   <tr><th>Publications</th><td>25</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -51,7 +51,7 @@ robots: "index, follow"
 | 2023 | [Sorption direct air capture with CO2 utilization](https://doi.org/10.1016/j.pecs.2022.101069)<br><small>Progress in Energy and Combustion Science · with [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/), [Abigail González-Díaz](/cdr-researcher-census/researchers/abigail-gonzalez-diaz-a5019085/), [Maria Fernanda Rojas Michaga](/cdr-researcher-census/researchers/maria-fernanda-rojas-michaga-a5008537/), [Mohamed Pourkashanian](/cdr-researcher-census/researchers/mohamed-pourkashanian-a5052499/), [R.Q. Wang](/cdr-researcher-census/researchers/rq-wang-a5051397/), [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/) and 2 more</small> | DAC | 354 |
 | 2023 | [Temperature-vacuum swing adsorption for direct air capture by using low-grade heat](https://doi.org/10.1016/j.jclepro.2023.137731)<br><small>Journal of Cleaner Production · with Weiwei Shi, [Chunfei Wu](/cdr-researcher-census/researchers/chunfei-wu-a5032589/), Shen Wei, Xinying Liu, Xuefei Shi, [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/)</small> | DAC | 66 |
 | 2023 | [Solar-assisted temperature vacuum swing adsorption for direct air capture: Effect of relative humidity](https://doi.org/10.1016/j.apenergy.2023.121493)<br><small>Applied Energy · with Yongzhen Ji, Jiang Yong, W. Liu, [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/)</small> | DAC | 37 |
-| 2023 | [Understandings on design and application for direct air capture: From advanced sorbents to thermal cycles](https://doi.org/10.1016/j.ccst.2023.100114)<br><small>Carbon Capture Science & Technology · with Wen‐Juan Shi, [Mengxiang Fang](/cdr-researcher-census/researchers/mengxiang-fang-a5054422/), T. Wang, Yongzhen Ji, [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/)</small> | DAC | 30 |
+| 2023 | [Understandings on design and application for direct air capture: From advanced sorbents to thermal cycles](https://doi.org/10.1016/j.ccst.2023.100114)<br><small>Carbon Capture Science & Technology · with Wen‐Juan Shi, Mengxiang Fang, T. Wang, Yongzhen Ji, [L. Jiang](/cdr-researcher-census/researchers/l-jiang-a5071854/)</small> | DAC | 30 |
 
 ---
 

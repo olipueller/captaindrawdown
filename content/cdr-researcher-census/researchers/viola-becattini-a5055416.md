@@ -1,7 +1,7 @@
 ---
 title: "Viola Becattini"
-description: "Viola Becattini, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 483 by activity, 37 by citations; Europe rank 256 by activity, 19 by citations), Mineralization (worldwide rank 1880 by activity, 74 by citations; Europe rank 371 by activity, 26 by citations), DAC (Europe rank 105 by activity, 37 by citations). 56 publications, h-index 19, 2,153 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Viola Becattini, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 385 by activity, 36 by citations; Europe rank 212 by activity, 18 by citations), Mineralization (worldwide rank 72 by citations; Europe rank 25 by citations), DAC (Europe rank 199 by activity, 48 by citations). 56 publications, h-index 19, 2,153 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/viola-becattini-a5055416/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,9 +30,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 483 by activity (beyond the list), rank 37 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 256 by activity (beyond the list), rank 19 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1880 by activity (beyond the list), rank 74 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 371 by activity (beyond the list), rank 26 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 105 by activity (beyond the list), rank 37 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 385 by activity (beyond the list), rank 36 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 212 by activity (beyond the list), rank 18 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 72 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 199 by activity (beyond the list), rank 48 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>2,153</td></tr>
   <tr><th>Publications</th><td>56</td></tr>
@@ -43,12 +43,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: DAC 3, BECCS 3, CDR in general 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 3, BECCS 3, CDR in general 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Carbon footprint of oil produced through enhanced oil recovery using carbon dioxide directly captured from air](https://doi.org/10.1039/d5ee01752a)<br><small>with Antonio Gasós, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/), [Ronny Pini](/cdr-researcher-census/researchers/ronny-pini-a5039896/)</small> | DAC | 15 |
-| 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | CDR in general | 2 |
+| 2025 | [Carbon Dioxide Reduction and Removal toward Net-Zero: A Needed Change of Narrative](https://doi.org/10.1021/acs.iecr.5c00684)<br><small>Industrial & Engineering Chemistry Research · with Katrina Kloesel, [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), Vittoria Bolongaro, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | CDR in general | 2 |
 | 2024 | [Assessment of Potential and Techno-Economic Performance of Solid Sorbent Direct Air Capture with CO<sub>2</sub> Storage in Europe](https://doi.org/10.1021/acs.est.3c10041)<br><small>Environmental Science & Technology · with [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), Daniel Pokras, [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 79 |
 | 2022 | [Carbon dioxide mineralization in recycled concrete aggregates can contribute immediately to carbon-neutrality](https://doi.org/10.1016/j.resconrec.2022.106436)<br><small>Resources Conservation and Recycling · with [Lorenzo Rosa](/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/), [Alessandro Andreotti](/cdr-researcher-census/researchers/alessandro-andreotti-a5087426/), [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS; Mineralization | 111 |
 | 2021 | [Role of Carbon Capture, Storage, and Utilization to Enable a Net-Zero-CO<sub>2</sub>-Emissions Aviation Sector](https://doi.org/10.1021/acs.iecr.0c05392)<br><small>Industrial & Engineering Chemistry Research · with [Paolo Gabrielli](/cdr-researcher-census/researchers/paolo-gabrielli-a5087723/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | BECCS; DAC | 176 |

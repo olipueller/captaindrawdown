@@ -1,7 +1,7 @@
 ---
 title: "Kwon Rausis"
-description: "Kwon Rausis, Trent University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 13 by activity, 34 by citations). 27 publications, h-index 9, 431 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Kwon Rausis, Trent University, Canada. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 14 by activity, 35 by citations). 27 publications, h-index 9, 431 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/kwon-rausis-a5026373/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Trent University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 13 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 34 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 14 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 35 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>9</td></tr>
   <tr><th>Citations</th><td>431</td></tr>
   <tr><th>Publications</th><td>27</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: Mineralization 5, Enhanced Weathering 3, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Mineralization 5, Enhanced Weathering 3, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Organic-inorganic carbon cycling: Implications for CO2 mineralization of brucite-bearing mine tailings](https://doi.org/10.1016/j.ijggc.2026.104591)<br><small>International journal of greenhouse gas control · with Justin Lockhart, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), Robert J. Caldwell, Shaheen Akhtar, David French</small> | Mineralization | 1 |
-| 2026 | [Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery](https://doi.org/10.1021/acs.est.6c02916)<br><small>with Adam Majusiak, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Andrew J. Frierdich](/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/), Annah Moyo, Arif Hussain, Ben Kronholm and 11 more</small> | Mineralization | 0 |
+| 2026 | [Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery](https://doi.org/10.1021/acs.est.6c02916)<br><small>with Adam Majusiak, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Andrew J. Frierdich](/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/), [Annah Moyo](/cdr-researcher-census/researchers/annah-moyo-a5085585/), [Arif Hussain](/cdr-researcher-census/researchers/arif-hussain-a5021502/), Ben Kronholm and 11 more</small> | Mineralization | 0 |
 | 2025 | [Are enhanced rock weathering rates overestimated? A few geochemical and mineralogical pitfalls](https://doi.org/10.3389/fclim.2024.1510747)<br><small>Frontiers in Climate · with [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), Maolin Guo, Victoria N. J. Hatten, Zivi Schaffer, Heather Klyn-Hesselink</small> | Enhanced Weathering | 45 |
 | 2025 | [Carbon dioxide supply and scaling constraints on direct air capture using calcium oxide powder](https://doi.org/10.1016/j.jclepro.2025.146635)<br><small>Journal of Cleaner Production · with Lance Dostie, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/)</small> | DAC | 7 |
 | 2025 | [Enhanced weathering of kimberlite residues in a field experiment: implications for carbon removal quantification and mine waste valorization](https://doi.org/10.3389/fclim.2025.1592626)<br><small>Frontiers in Climate · with Zivi Schaffer, [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/)</small> | Enhanced Weathering | 4 |

@@ -1,11 +1,10 @@
 ---
 title: "Ah‐Hyung Alissa Park"
-description: "Ah‐Hyung Alissa Park, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 89 by activity, 1020 by citations). 160 publications, h-index 44, 7,679 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Ah‐Hyung Alissa Park, University of California, Los Angeles, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1010 by citations), DAC (worldwide rank 99 by activity, 130 by citations). 160 publications, h-index 44, 7,679 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/ahhyung-alissa-park-a5046175/"
 layout: "researcher"
 pathway: "DAC"
-pathway_row: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -31,7 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Los Angeles</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 89 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1020 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 57 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1010 by citations (beyond the list) (2026-12.1)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 99 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 130 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>44</td></tr>
   <tr><th>Citations</th><td>7,679</td></tr>
   <tr><th>Publications</th><td>160</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: DAC 9, Mineralization 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 9, Mineralization 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -51,7 +51,7 @@ robots: "index, follow"
 | 2026 | [Exploring CO2 Adsorption by Tuning thePore Size in Polyamine-Impregnated Mesoporous Silica for Direct AirCapture](https://doi.org/10.1021/acs.energyfuels.6c01421)<br><small>with M Y Kim, Ingyu Park, Seungin Lee, Yugyeong Sung, Youngjune Park</small> | DAC | 0 |
 | 2026 | [Impregnation of liquid-like nanoparticle organic hybrid materials in mesoporous fiber sorbent with hierarchical structures for scalable direct air capture](https://doi.org/10.1016/j.cej.2026.181601)<br><small>with Yugyeong Sung, [Dong‐Yeun Koh](/cdr-researcher-census/researchers/dongyeun-koh-a5082658/), Ingyu Park, Miseong Kim, Seungin Lee, Yeonwook Kim and 2 more</small> | DAC | 0 |
 | 2024 | [A multiphysics model for predicting spatiotemporal temperature profiles in microwave-heated carbon capture processes](https://doi.org/10.1016/j.cej.2024.152977)<br><small>Chemical Engineering Journal · with Raj Bhavsar, Bhavana Bhadriraju, Gahyun Annie Lee, Joseph Sang‐Il Kwon, Satchit Nagpal</small> | DAC | 7 |
-| 2023 | [Water-stable MOFs and hydrophobically encapsulated MOFs for CO2 capture from ambient air and wet flue gas](https://doi.org/10.1016/j.mattod.2023.03.004)<br><small>Materials Today · with Xiaoyang Shi, Ammar Alahmed, Aqil Jamal, Dongjae Kim, Gahyun Annie Lee, Lei Wang and 1 more</small> | DAC | 127 |
+| 2023 | [Water-stable MOFs and hydrophobically encapsulated MOFs for CO2 capture from ambient air and wet flue gas](https://doi.org/10.1016/j.mattod.2023.03.004)<br><small>Materials Today · with Xiaoyang Shi, Ammar Alahmed, [Aqil Jamal](/cdr-researcher-census/researchers/aqil-jamal-a5080031/), Dongjae Kim, Gahyun Annie Lee, Lei Wang and 1 more</small> | DAC | 127 |
 | 2023 | [Encapsulation of Nanoparticle Organic Hybrid Materials within Electrospun Hydrophobic Polymer/Ceramic Fibers for Enhanced CO<sub>2</sub> Capture](https://doi.org/10.1002/adfm.202301649)<br><small>Advanced Functional Materials · with Kyle D. Kersey, Gahyun Annie Lee, Jeffrey H. Xu, [Michelle K. Kidder](/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/), Yong Lak Joo</small> | DAC | 26 |
 | 2023 | [Next Generation Fiber-Encapsulated Nanoscale Hybrid Materials for Direct Air Capture with Selective Water Rejection](https://doi.org/10.2172/1972289) | DAC | 0 |
 | 2022 | [Harvesting, storing, and converting carbon from the ocean to create a new carbon economy: Challenges and opportunities](https://doi.org/10.3389/fenrg.2022.999307)<br><small>Frontiers in Energy Research · with Hunter B. Vibbert</small> | Ocean CDR | 16 |

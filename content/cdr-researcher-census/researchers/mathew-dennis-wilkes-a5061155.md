@@ -1,7 +1,7 @@
 ---
 title: "Mathew Dennis Wilkes"
-description: "Mathew Dennis Wilkes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 26 by activity, 864 by citations; Europe rank 19 by activity, 413 by citations). 24 publications, h-index 7, 248 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Mathew Dennis Wilkes, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 17 by activity, 846 by citations; Europe rank 14 by activity, 405 by citations). 24 publications, h-index 7, 248 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/mathew-dennis-wilkes-a5061155/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 26 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 864 by citations (beyond the list); Europe: rank 19 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 413 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 17 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 846 by citations (beyond the list); Europe: rank 14 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 405 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>248</td></tr>
   <tr><th>Publications</th><td>24</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

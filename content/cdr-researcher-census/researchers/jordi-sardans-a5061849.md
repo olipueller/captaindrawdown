@@ -1,7 +1,7 @@
 ---
 title: "Jordi Sardans"
-description: "Jordi Sardans, CREAF - Centre de Recerca Ecològica i Aplicacions Forestals, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 48 by activity, 151 by citations; Europe rank 23 by activity, 37 by citations), Enhanced Weathering (worldwide rank 178 by activity, 65 by citations; Europe rank 91 by activity, 45 by citations). 864 publications, h-index 92, 34,400 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jordi Sardans, CREAF - Centre de Recerca Ecològica i Aplicacions Forestals, Spain. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 41 by activity, 151 by citations; Europe rank 20 by activity, 37 by citations), Enhanced Weathering (worldwide rank 131 by activity, 65 by citations; Europe rank 64 by activity, 45 by citations). 864 publications, h-index 92, 34,400 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/jordi-sardans-a5061849/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>CREAF - Centre de Recerca Ecològica i Aplicacions Forestals</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 48 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 151 by citations (beyond the list); Europe: rank 23 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 178 by activity (beyond the list), rank 65 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 91 by activity (beyond the list), rank 45 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 41 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 151 by citations (beyond the list); Europe: rank 20 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 131 by activity (beyond the list), rank 65 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 64 by activity (beyond the list), rank 45 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>92</td></tr>
   <tr><th>Citations</th><td>34,400</td></tr>
   <tr><th>Publications</th><td>864</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: Biochar 9, Enhanced Weathering 5, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: Biochar 9, Enhanced Weathering 5, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

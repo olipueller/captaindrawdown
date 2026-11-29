@@ -1,7 +1,7 @@
 ---
 title: "Nicklas Forsell"
-description: "Nicklas Forsell, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 301 by activity, 99 by citations; Europe rank 118 by activity, 26 by citations), BECCS (worldwide rank 93 by activity, 684 by citations). 174 publications, h-index 33, 5,436 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nicklas Forsell, International Institute for Applied Systems Analysis, Austria. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 69 by activity, 679 by citations). 174 publications, h-index 33, 5,436 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nicklas-forsell-a5027318/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,8 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>International Institute for Applied Systems Analysis</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 301 by activity (beyond the list), rank 99 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 118 by activity (beyond the list), rank 26 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 93 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 684 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 69 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 679 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>5,436</td></tr>
   <tr><th>Publications</th><td>174</td></tr>
@@ -42,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: BECCS 3, DAC 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: BECCS 3, DAC 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Land–energy nexus to assess the contribution of carbon dioxide removal in net-zero emission pathways](https://doi.org/10.1016/j.apenergy.2026.128215)<br><small>with [Sophie Chlela](/cdr-researcher-census/researchers/sophie-chlela-a5010115/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/)</small> | BECCS; DAC | 0 |
 | 2025 | [Co-deploying biochar and bioenergy with carbon capture and storage improves cost-effectiveness and sustainability of China’s carbon neutrality](https://doi.org/10.1016/j.oneear.2024.12.008)<br><small>One Earth · with Xu Deng, Fei Teng, Jing‐Li Fan, Xian Zhang, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/)</small> | BECCS; Biochar | 22 |
-| 2025 | [Global carbon storage in harvested wood products: a forest sector model inter-comparison](https://doi.org/10.1088/1748-9326/ae0ce0)<br><small>Environmental Research Letters · with Madisen Fuller, [Adam Daigneault](/cdr-researcher-census/researchers/adam-daigneault-a5024876/), Alice Favero, Craig Johnston, Jinggang Guo, Justin N. Baker and 3 more</small> | BECCS | 6 |
+| 2025 | [Global carbon storage in harvested wood products: a forest sector model inter-comparison](https://doi.org/10.1088/1748-9326/ae0ce0)<br><small>Environmental Research Letters · with Madisen Fuller, Adam Daigneault, Alice Favero, Craig Johnston, Jinggang Guo, Justin N. Baker and 3 more</small> | BECCS | 6 |
 
 ---
 

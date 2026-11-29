@@ -1,7 +1,7 @@
 ---
 title: "Abhijeet Singh"
-description: "Abhijeet Singh, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 34 by activity, 362 by citations; Europe rank 22 by activity, 160 by citations). 44 publications, h-index 14, 724 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Abhijeet Singh, Uppsala University, Sweden. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 55 by activity, 386 by citations; Europe rank 32 by activity, 165 by citations). 44 publications, h-index 14, 724 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/abhijeet-singh-a5044155/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Uppsala University</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 34 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 362 by citations (beyond the list); Europe: rank 22 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 160 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 55 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 386 by citations (beyond the list); Europe: rank 32 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 165 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>724</td></tr>
   <tr><th>Publications</th><td>44</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

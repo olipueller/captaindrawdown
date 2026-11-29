@@ -1,7 +1,7 @@
 ---
 title: "Myles Allen"
-description: "Myles Allen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 235 by activity, 25 by citations; Europe rank 149 by activity, 21 by citations). 422 publications, h-index 99, 45,307 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Myles Allen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 154 by activity, 29 by citations; Europe rank 97 by activity, 24 by citations). 422 publications, h-index 99, 45,307 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/myles-allen-a5090929/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 235 by activity (beyond the list), rank 25 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 149 by activity (beyond the list), rank 21 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 154 by activity (beyond the list), rank 29 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 97 by activity (beyond the list), rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>99</td></tr>
   <tr><th>Citations</th><td>45,307</td></tr>
   <tr><th>Publications</th><td>422</td></tr>
@@ -41,14 +41,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Carbon storage portfolios for the transition to net zero](https://doi.org/10.1016/j.joule.2025.102164)<br><small>Joule · with Conor Hickey, Stuart Jenkins</small> | CDR in general | 6 |
 | 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 18 more</small> | CDR in general | 145 |
 | 2023 | [A review of commercialisation mechanisms for carbon dioxide removal](https://doi.org/10.3389/fclim.2022.1101525)<br><small>Frontiers in Climate · with Conor Hickey, Samuel Fankhauser, [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 56 |
-| 2021 | [Operationalizing the net-negative carbon economy](https://doi.org/10.1038/s41586-021-03723-9)<br><small>Nature · with [Johannes Bednar](/cdr-researcher-census/researchers/johannes-bednar-a5005030/), [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), [Marcus J. Thomson](/cdr-researcher-census/researchers/marcus-j-thomson-a5014030/), [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/) and 1 more</small> | CDR in general | 202 |
+| 2021 | [Operationalizing the net-negative carbon economy](https://doi.org/10.1038/s41586-021-03723-9)<br><small>Nature · with [Johannes Bednar](/cdr-researcher-census/researchers/johannes-bednar-a5005030/), [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), Marcus J. Thomson, [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/) and 1 more</small> | CDR in general | 202 |
 | 2021 | [Upstream decarbonization through a carbon takeback obligation: An affordable backstop climate policy](https://doi.org/10.1016/j.joule.2021.10.012)<br><small>Joule · with Stuart Jenkins, Eli Mitchell-Larson, Matthew C. Ives, R. Stuart Haszeldine</small> | DAC | 76 |
 | 2021 | [Europe’s ‘green deal’ and carbon dioxide removal](https://doi.org/10.1038/d41586-020-03643-0)<br><small>Nature · with [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/), Ilkka Hannula, Tiina Koljonen, Wolfgang Lucht, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 5 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Sandylove Afrane"
-description: "Sandylove Afrane, Tianjin University, China. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 36 by activity, 94 by citations). 53 publications, h-index 27, 2,374 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Sandylove Afrane, Tianjin University, China. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 23 by activity, 117 by citations). 53 publications, h-index 27, 2,374 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/sandylove-afrane-a5021147/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -27,7 +27,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Tianjin University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 36 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 23 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 117 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>27</td></tr>
   <tr><th>Citations</th><td>2,374</td></tr>
   <tr><th>Publications</th><td>53</td></tr>
@@ -38,7 +38,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: CDR in general 9, BECCS 2, DAC 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: CDR in general 9, BECCS 2, DAC 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

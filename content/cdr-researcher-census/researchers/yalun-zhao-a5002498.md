@@ -1,7 +1,7 @@
 ---
 title: "Yalun Zhao"
-description: "Yalun Zhao, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 44 by activity, 225 by citations). 14 publications, h-index 4, 60 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Yalun Zhao, University of Surrey, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 39 by activity, 224 by citations). 14 publications, h-index 4, 60 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/yalun-zhao-a5002498/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -28,7 +28,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Surrey</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>Europe: rank 44 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 225 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 39 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 224 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>60</td></tr>
   <tr><th>Publications</th><td>14</td></tr>
@@ -39,7 +39,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

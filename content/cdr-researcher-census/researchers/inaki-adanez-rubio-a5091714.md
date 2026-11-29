@@ -1,7 +1,7 @@
 ---
 title: "Iñaki Adánez-Rubio"
-description: "Iñaki Adánez-Rubio, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 49 by activity, 940 by citations; Europe rank 35 by activity, 451 by citations). 71 publications, h-index 26, 2,267 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Iñaki Adánez-Rubio, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 34 by activity, 924 by citations; Europe rank 23 by activity, 444 by citations). 71 publications, h-index 26, 2,267 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 49 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 940 by citations (beyond the list); Europe: rank 35 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 451 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 34 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 924 by citations (beyond the list); Europe: rank 23 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 444 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>2,267</td></tr>
   <tr><th>Publications</th><td>71</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: BECCS 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: BECCS 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

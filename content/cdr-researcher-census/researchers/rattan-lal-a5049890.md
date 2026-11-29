@@ -1,7 +1,7 @@
 ---
 title: "Rattan Lal"
-description: "Rattan Lal, The Ohio State University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 97 by activity, 60 by citations). 1,417 publications, h-index 176, 132,258 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Rattan Lal, The Ohio State University, United States. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 78 by activity, 60 by citations). 1,417 publications, h-index 176, 132,258 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/rattan-lal-a5049890/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>The Ohio State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 97 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 60 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 78 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 60 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>176</td></tr>
   <tr><th>Citations</th><td>132,258</td></tr>
   <tr><th>Publications</th><td>1,417</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: Biochar 6, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Biochar 6, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -51,7 +51,7 @@ robots: "index, follow"
 | 2025 | [Carbon Farming Techniques](https://doi.org/10.1007/978-3-032-00842-8_4)<br><small>with Nancy Loria</small> | Biochar | 0 |
 | 2024 | [Carbon capture potential and environmental impact of concrete weathering in soil](https://doi.org/10.1016/j.scitotenv.2024.177692)<br><small>The Science of The Total Environment · with Brittany Multer Hopkins, Bryan G. Hopkins, W. Berry Lyons, Susan A. Welch</small> | Enhanced Weathering | 10 |
 | 2023 | [Integrated biochar solutions can achieve carbon-neutral staple crop production](https://doi.org/10.1038/s43016-023-00694-0)<br><small>Nature Food · with [Longlong Xia](/cdr-researcher-census/researchers/longlong-xia-a5055554/), Chaopu Ti, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Kees Jan van Groenigen](/cdr-researcher-census/researchers/kees-jan-van-groenigen-a5048463/), [Klaus Butterbach‐Bahl](/cdr-researcher-census/researchers/klaus-butterbachbahl-a5011061/), Liang Cao and 7 more</small> | Biochar | 262 |
-| 2023 | [Biochar as a negative emission technology: A synthesis of field research on greenhouse gas emissions](https://doi.org/10.1002/jeq2.20475)<br><small>Journal of Environmental Quality · with Raj K. Shrestha, Klaus Lorenz, Maninder P. Singh, Pierre-André Jacinthe, Scott M. Demyan, Wei Ren and 1 more</small> | Biochar | 95 |
+| 2023 | [Biochar as a negative emission technology: A synthesis of field research on greenhouse gas emissions](https://doi.org/10.1002/jeq2.20475)<br><small>Journal of Environmental Quality · with Raj K. Shrestha, Klaus Lorenz, Maninder P. Singh, Pierre-André Jacinthe, Scott M. Demyan, [Wei Ren](/cdr-researcher-census/researchers/wei-ren-a5076996/) and 1 more</small> | Biochar | 95 |
 | 2022 | [A global synthesis of biochar's sustainability in climate-smart agriculture - Evidence from field and laboratory experiments](https://doi.org/10.1016/j.rser.2022.113042)<br><small>Renewable and Sustainable Energy Reviews · with Yawen Huang, Bo Tao, Klaus Lorenz, Laura E. Lindsey, Maninder P. Singh, Pierre-André Jacinthe and 4 more</small> | Biochar | 83 |
 
 ---

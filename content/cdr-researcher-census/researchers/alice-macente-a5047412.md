@@ -1,7 +1,7 @@
 ---
 title: "Alice Macente"
-description: "Alice Macente, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 190 by activity, 37 by citations). 45 publications, h-index 10, 562 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Alice Macente, University of Leeds, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 57 by activity, 36 by citations). 45 publications, h-index 10, 562 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/alice-macente-a5047412/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -27,7 +27,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Leeds</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>Europe: rank 190 by activity (beyond the list), rank 37 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 57 by activity (beyond the list), rank 36 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>562</td></tr>
   <tr><th>Publications</th><td>45</td></tr>
@@ -38,7 +38,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

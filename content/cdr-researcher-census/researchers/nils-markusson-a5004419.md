@@ -1,7 +1,7 @@
 ---
 title: "Nils Markusson"
-description: "Nils Markusson, Lancaster University, United Kingdom. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 23 by activity, 11 by citations; Europe rank 17 by activity, 10 by citations). 85 publications, h-index 24, 2,900 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nils Markusson, Lancaster University, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 31 by activity, 13 by citations; Europe rank 20 by activity, 12 by citations). 85 publications, h-index 24, 2,900 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nils-markusson-a5004419/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lancaster University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 23 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 11 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 17 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 10 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 31 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 13 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 12 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,900</td></tr>
   <tr><th>Publications</th><td>85</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: CDR in general 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: CDR in general 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Beyond ‘doing both’—framing carbon removal carefully](https://doi.org/10.3389/fclim.2026.1744296)<br><small>Frontiers in Climate · with [Juanita von Rothkirch](/cdr-researcher-census/researchers/juanita-von-rothkirch-a5030232/), [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 5 |
+| 2026 | [Beyond ‘doing both’—framing carbon removal carefully](https://doi.org/10.3389/fclim.2026.1744296)<br><small>Frontiers in Climate · with Juanita von Rothkirch, [Kate Dooley](/cdr-researcher-census/researchers/kate-dooley-a5035650/)</small> | CDR in general | 5 |
 | 2026 | [Mitigation deterrence in emissions trading schemes: Managing low quality demand for carbon removal](https://doi.org/10.1016/j.erss.2026.104962)<br><small>with [Alina Brad](/cdr-researcher-census/researchers/alina-brad-a5048506/), [Etienne Schneider](/cdr-researcher-census/researchers/etienne-schneider-a5089196/)</small> | CDR in general | 0 |
 | 2025 | [Little big: Sizing up the risk of mitigation deterrence from carbon removal](https://doi.org/10.1007/s10584-025-03984-7)<br><small>Climatic Change</small> | CDR in general | 7 |
 | 2024 | [Racial capitalism’s role in mitigation deterrence from carbon removal](https://doi.org/10.1016/j.envsci.2024.103865)<br><small>with [Holly Jean Buck](/cdr-researcher-census/researchers/holly-jean-buck-a5039348/), [Wim Carton](/cdr-researcher-census/researchers/wim-carton-a5059900/)</small> | CDR in general | 10 |

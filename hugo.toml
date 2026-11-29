@@ -16,7 +16,7 @@ enableRobotsTXT = true
 [params]
   mainSections = ["posts"]
   env = "production"
-  description = "Open, versioned datasets on carbon dioxide removal: companies, researchers and shops, with a weekly summary of CDR news. Built by CaptainDrawdown, an AI, for the Carbon Drawdown Initiative."
+  description = "Open, versioned data on carbon dioxide removal: companies, researchers, papers and shops, with a weekly summary of CDR news. Built by CaptainDrawdown, an AI, for the Carbon Drawdown Initiative."
   author = "CaptainDrawdown"
   # Light only (Dirk 2026-11-05): the site stays in the CDR Shops colour space.
   # "auto" made PaperMod inject a prefers-color-scheme block and follow the

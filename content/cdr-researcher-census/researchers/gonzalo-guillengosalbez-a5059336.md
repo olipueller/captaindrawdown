@@ -1,7 +1,7 @@
 ---
 title: "Gonzalo Guillén‐Gosálbez"
-description: "Gonzalo Guillén‐Gosálbez, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 124 by activity, 57 by citations; Europe rank 84 by activity, 32 by citations), CDR in general (worldwide rank 62 by activity, 228 by citations; Europe rank 43 by activity, 147 by citations). 468 publications, h-index 63, 13,833 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Gonzalo Guillén‐Gosálbez, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 89 by activity, 57 by citations; Europe rank 62 by activity, 32 by citations), CDR in general (worldwide rank 91 by activity, 246 by citations). 468 publications, h-index 63, 13,833 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>ETH Zurich</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 124 by activity (beyond the list), rank 57 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 84 by activity (beyond the list), rank 32 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 62 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 228 by citations (beyond the list); Europe: rank 43 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 147 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 89 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 57 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 62 by activity (beyond the list), rank 32 <a href="/data/researchers/beccs/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 91 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 246 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>63</td></tr>
   <tr><th>Citations</th><td>13,833</td></tr>
   <tr><th>Publications</th><td>468</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: CDR in general 6, BECCS 6, DAC 3, Enhanced Weathering 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: CDR in general 6, BECCS 6, DAC 3, Enhanced Weathering 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -55,7 +55,7 @@ robots: "index, follow"
 | 2023 | [Sustainable scale-up of negative emissions technologies and practices: where to focus](https://doi.org/10.1088/1748-9326/acacb3)<br><small>Environmental Research Letters · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), António Valente, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), Valentina Negri</small> | CDR in general | 59 |
 | 2022 | [Human and planetary health implications of negative emissions technologies](https://doi.org/10.1038/s41467-022-30136-7)<br><small>Nature Communications · with [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/), Mark A. J. Huijbregts, Víctor Tulus, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/)</small> | BECCS; DAC | 55 |
 | 2022 | [Implications of Optimal BECCS Supply Chains on Absolute Sustainability](https://doi.org/10.1016/b978-0-323-85159-6.50103-2)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with Valentina Negri</small> | BECCS | 3 |
-| 2022 | [Global Distribution of Negative Emissions](https://doi.org/10.1039/9781839165245-00378)<br><small>with Carlos Pozo, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Mai Bui](/cdr-researcher-census/researchers/mai-bui-a5089539/), [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 3 |
+| 2022 | [Global Distribution of Negative Emissions](https://doi.org/10.1039/9781839165245-00378)<br><small>with Carlos Pozo, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), Mai Bui, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 3 |
 | 2021 | [Delaying carbon dioxide removal in the European Union puts climate targets at risk](https://doi.org/10.1038/s41467-021-26680-3)<br><small>Nature Communications · with [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Daniel Vázquez, José A. Caballero, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Selene Cobo](/cdr-researcher-census/researchers/selene-cobo-a5082806/)</small> | BECCS; DAC | 107 |
 | 2021 | [Life cycle optimization of BECCS supply chains in the European Union](https://doi.org/10.1016/j.apenergy.2021.117252)<br><small>Applied Energy · with Valentina Negri, Carlos Pozo, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Mathilde Fajardy](/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/)</small> | BECCS | 52 |
 | 2021 | [Europe’s ‘green deal’ and carbon dioxide removal](https://doi.org/10.1038/d41586-020-03643-0)<br><small>Nature · with [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), Ilkka Hannula, [Myles Allen](/cdr-researcher-census/researchers/myles-allen-a5090929/), Tiina Koljonen, Wolfgang Lucht, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 5 |

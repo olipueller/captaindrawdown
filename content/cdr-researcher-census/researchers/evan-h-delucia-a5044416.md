@@ -1,7 +1,7 @@
 ---
 title: "Evan H. DeLucia"
-description: "Evan H. DeLucia, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 125 by activity, 13 by citations). 475 publications, h-index 89, 26,256 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Evan H. DeLucia, University of Illinois Urbana-Champaign, United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 114 by activity, 12 by citations). 475 publications, h-index 89, 26,256 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/evan-h-delucia-a5044416/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Illinois Urbana-Champaign</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 125 by activity (beyond the list), rank 13 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 114 by activity (beyond the list), rank 12 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>89</td></tr>
   <tr><th>Citations</th><td>26,256</td></tr>
   <tr><th>Publications</th><td>475</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,7 +49,7 @@ robots: "index, follow"
 | 2024 | [Enhanced weathering in the US Corn Belt delivers carbon removal with agronomic benefits](https://doi.org/10.1073/pnas.2319436121)<br><small>Proceedings of the National Academy of Sciences · with [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jacob S. Jordan](/cdr-researcher-census/researchers/jacob-s-jordan-a5091258/) and 10 more</small> | Enhanced Weathering | 223 |
 | 2024 | [Iron Chelation in Soil: Scalable Biotechnology for Accelerating Carbon Dioxide Removal by Enhanced Rock Weathering](https://doi.org/10.1021/acs.est.3c10146)<br><small>Environmental Science & Technology · with [Dimitar Z. Epihov](/cdr-researcher-census/researchers/dimitar-z-epihov-a5056786/), David P. Martin, [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), Isabella L. Steeley, [Michael D. Masters](/cdr-researcher-census/researchers/michael-d-masters-a5031536/), S. P. McGrath and 3 more</small> | Enhanced Weathering | 21 |
 | 2023 | [Improved net carbon budgets in the US Midwest through direct measured impacts of enhanced weathering](https://doi.org/10.1111/gcb.16903)<br><small>Global Change Biology · with [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), Adam C. von Haden, [Adam Wolf](/cdr-researcher-census/researchers/adam-wolf-a5085532/), Alison Marklein, Caitlin E. Moore, Carl J. Bernacchi and 5 more</small> | Enhanced Weathering | 121 |
-| 2023 | [Improving nitrogen cycling in a land surface model (CLM5) to quantify soil N <sub>2</sub> O, NO, and NH <sub>3</sub> emissions from enhanced rock weathering with croplands](https://doi.org/10.5194/gmd-16-5783-2023)<br><small>Geoscientific model development · with [Maria Val Martin](/cdr-researcher-census/researchers/maria-val-martin-a5037090/), Amos P. K. Tai, Elena Blanc‐Betes, [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), Isabella Chiaravalloti and 7 more</small> | Enhanced Weathering | 32 |
+| 2023 | [Improving nitrogen cycling in a land surface model (CLM5) to quantify soil N <sub>2</sub> O, NO, and NH <sub>3</sub> emissions from enhanced rock weathering with croplands](https://doi.org/10.5194/gmd-16-5783-2023)<br><small>Geoscientific model development · with [Maria Val Martin](/cdr-researcher-census/researchers/maria-val-martin-a5037090/), Amos P. K. Tai, Elena Blanc‐Betes, [Euripides P. Kantzas](/cdr-researcher-census/researchers/euripides-p-kantzas-a5051479/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Isabella Chiaravalloti](/cdr-researcher-census/researchers/isabella-chiaravalloti-a5050876/) and 7 more</small> | Enhanced Weathering | 32 |
 | 2023 | [Climate vs Energy Security: Quantifying the Trade-offs of BECCS Deployment and Overcoming Opportunity Costs on Set-Aside Land](https://doi.org/10.1021/acs.est.3c05240)<br><small>Environmental Science & Technology · with Elena Blanc‐Betes, Madhu Khanna, Melannie D. Hartman, N. Gomez‐Casanovas, T. W. Hudiburg, William J. Parton</small> | BECCS | 12 |
 | 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/), [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/) and 9 more</small> | Enhanced Weathering | 219 |
 

@@ -1,7 +1,7 @@
 ---
 title: "Tronje P. Kemena"
-description: "Tronje P. Kemena, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 68 by activity, 1033 by citations; Europe rank 35 by activity, 365 by citations). 43 publications, h-index 5, 126 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Tronje P. Kemena, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 57 by activity, 964 by citations; Europe rank 28 by activity, 352 by citations). 43 publications, h-index 5, 126 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/tronje-p-kemena-a5043456/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 68 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1033 by citations (beyond the list); Europe: rank 35 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 365 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 57 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 964 by citations (beyond the list); Europe: rank 28 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 352 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>126</td></tr>
   <tr><th>Publications</th><td>43</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Impacts of Simulated Coastal Ocean Alkalinity Enhancement on the Seasonal Cycle of the Air-Sea CO <sub>2</sub> Flux and Surface Ocean pCO <sub>2</sub> in European Waters under a Low- and a High-Emission Scenario](https://doi.org/10.5194/esd-17-1513-2026)<br><small>with Chiara Ciscato, Neha Mehendale, Sandy Avrutin, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/)</small> | Ocean CDR | 0 |
+| 2026 | [Impacts of Simulated Coastal Ocean Alkalinity Enhancement on the Seasonal Cycle of the Air-Sea CO <sub>2</sub> Flux and Surface Ocean pCO <sub>2</sub> in European Waters under a Low- and a High-Emission Scenario](https://doi.org/10.5194/esd-17-1513-2026)<br><small>with Chiara Ciscato, Neha Mehendale, [Sandy Avrutin](/cdr-researcher-census/researchers/sandy-avrutin-a5082075/), [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/)</small> | Ocean CDR | 0 |
 | 2026 | [A comparison of metrics for CO 2 uptake efficiency of regional ocean alkalinity enhancement in an Earth system model](https://doi.org/10.5194/egusphere-2026-4781)<br><small>preprint · with Vanessa Teske, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/)</small> | Ocean CDR | 0 |
 | 2026 | [Marine Carbon Dioxide Removal under Overshoot Conditions: A Multi-Model Assessment of Efficiency and Carbon Cycle Responses](https://doi.org/10.5194/egusphere-2026-5784)<br><small>preprint · with Anusha Sathyanadh, Antti‐Ilari Partanen, Claudia Eisenring, [David P. Keller](/cdr-researcher-census/researchers/david-p-keller-a5068205/), [Judith Hauck](/cdr-researcher-census/researchers/judith-hauck-a5068651/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/) and 6 more</small> | Ocean CDR | 0 |
 | 2025 | [CMIP6 models agree on similar carbon cycle feedbacks between enhancing terrestrial and marine carbon sinks](https://doi.org/10.1088/1748-9326/adc617)<br><small>Environmental Research Letters · with Hao‐Wei Wey, [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Rosie A. Fisher, Spencer Liddicoat, Tilo Ziehn and 4 more</small> | Ocean CDR | 10 |

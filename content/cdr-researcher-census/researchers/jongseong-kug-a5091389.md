@@ -1,7 +1,7 @@
 ---
 title: "Jong‐Seong Kug"
-description: "Jong‐Seong Kug, Seoul National University, South Korea. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 26 by activity, 51 by citations). 543 publications, h-index 65, 22,032 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jong‐Seong Kug, Seoul National University, South Korea. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 24 by activity, 98 by citations). 543 publications, h-index 65, 22,032 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/jongseong-kug-a5091389/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Seoul National University</td></tr>
   <tr><th>Country</th><td>South Korea</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 26 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 51 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 98 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>65</td></tr>
   <tr><th>Citations</th><td>22,032</td></tr>
   <tr><th>Publications</th><td>543</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: CDR in general 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: CDR in general 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Incomplete Recovery in Compound Extreme Events under a CO₂ Removal Scenario](https://doi.org/10.1088/1748-9326/aea34e)<br><small>with Youri Shin, Jun‐Hyeok Son, Kyong‐Hwan Seo, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), Yoo‐Geun Ham, Yu Kosaka and 1 more</small> | CDR in general | 0 |
-| 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, [Hanna Lee](/cdr-researcher-census/researchers/hanna-lee-a5044293/), Jin-Hyuk Mun, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Jung Soo Mun, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/) and 1 more</small> | CDR in general | 28 |
+| 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, Hanna Lee, Jin-Hyuk Mun, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), Jung Soo Mun, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/) and 1 more</small> | CDR in general | 28 |
 | 2024 | [Pervasive fire danger continued under a negative emission scenario](https://doi.org/10.1038/s41467-024-54339-2)<br><small>Nature Communications · with Hyo-Jeong Kim, Jin‐Soo Kim, Ji‐Hoon Oh, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/)</small> | CDR in general | 11 |
 | 2024 | [Fast recovery of North Atlantic sea level in response to atmospheric carbon dioxide removal](https://doi.org/10.1038/s43247-024-01835-4)<br><small>Communications Earth & Environment · with Sunhee Wang, Ji‐Hoon Oh, Yechul Shin</small> | CDR in general | 4 |
 | 2024 | [Delayed recovery of Atlantic meridional ocean circulation threatens Europe-wide gross primary productivity under positive and negative CO2 emissions](http://dx.doi.org/10.21203/rs.3.rs-3831926/v1)<br><small>Research Square (preprint) · with Young‐Min Yang, Bin Wang, [Jongsoo Shin](/cdr-researcher-census/researchers/jongsoo-shin-a5079999/), June‐Yi Lee, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 2 more</small> | CDR in general | 0 |

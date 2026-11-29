@@ -1,7 +1,7 @@
 ---
 title: "Dominic Woolf"
-description: "Dominic Woolf, Cornell University, United States. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 217 by activity, 11 by citations). 60 publications, h-index 26, 6,526 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Dominic Woolf, Cornell University, United States. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 164 by activity, 11 by citations). 60 publications, h-index 26, 6,526 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/dominic-woolf-a5010625/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Cornell University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 217 by activity (beyond the list), rank 11 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 164 by activity (beyond the list), rank 11 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>26</td></tr>
   <tr><th>Citations</th><td>6,526</td></tr>
   <tr><th>Publications</th><td>60</td></tr>
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2025 | [Biochar Permanence—A Policy Commentary](https://doi.org/10.1111/gcbb.70092)<br><small>GCB Bioenergy · with [Hans‐Peter Schmidt](/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/), Andrew R. Zimmerman, [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Bruno Glaser](/cdr-researcher-census/researchers/bruno-glaser-a5027366/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), Cornélia Rumpel and 7 more</small> | Biochar | 24 |
 | 2024 | [Biochar, greenhouse gas accounting, and climate change mitigation](https://doi.org/10.4324/9781003297673-30)<br><small>with [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), [Zhe Weng](/cdr-researcher-census/researchers/zhe-weng-a5005076/)</small> | Biochar | 14 |
-| 2023 | [Potential for biochar carbon sequestration from crop residues: A global spatially explicit assessment](https://doi.org/10.1111/gcbb.13102)<br><small>GCB Bioenergy · with [Shivesh Kishore Karan](/cdr-researcher-census/researchers/shivesh-kishore-karan-a5041123/), [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/), [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), Stephen A. Wood</small> | Biochar | 69 |
+| 2023 | [Potential for biochar carbon sequestration from crop residues: A global spatially explicit assessment](https://doi.org/10.1111/gcbb.13102)<br><small>GCB Bioenergy · with Shivesh Kishore Karan, [Cecilia Sundberg](/cdr-researcher-census/researchers/cecilia-sundberg-a5031213/), [Elias Azzi](/cdr-researcher-census/researchers/elias-azzi-a5039260/), Stephen A. Wood</small> | Biochar | 69 |
 | 2021 | [Biochar in climate change mitigation](https://doi.org/10.1038/s41561-021-00852-8)<br><small>Nature Geoscience · with [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), [Annette Cowie](/cdr-researcher-census/researchers/annette-cowie-a5018651/), [Caroline A. Masiello](/cdr-researcher-census/researchers/caroline-a-masiello-a5067862/), [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [James E. Amonette](/cdr-researcher-census/researchers/james-e-amonette-a5047097/), [Marta Camps Arbestain](/cdr-researcher-census/researchers/marta-camps-arbestain-a5001884/) and 2 more</small> | Biochar | 1,169 |
 | 2021 | [Greenhouse Gas Inventory Model for Biochar Additions to Soil](https://doi.org/10.1021/acs.est.1c02425)<br><small>Environmental Science & Technology · with Ayaka W. Kishimoto‐Mo, B.G. McConkey, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), Stephen M. Ogle, Jeff Baldock</small> | Biochar | 281 |
 | 2021 | [Perceptions of naturalness predict US public support for Soil Carbon Storage as a climate solution](https://doi.org/10.1007/s10584-021-03121-0)<br><small>Climatic Change · with Shannan K. Sweet, Déborah Bossio, [Johannes Lehmann](/cdr-researcher-census/researchers/johannes-lehmann-a5042699/), Jonathon P. Schuldt</small> | Biochar | 46 |

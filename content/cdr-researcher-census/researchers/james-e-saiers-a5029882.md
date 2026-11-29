@@ -1,7 +1,7 @@
 ---
 title: "James E. Saiers"
-description: "James E. Saiers, Yale University, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 38 by activity, 513 by citations). 194 publications, h-index 48, 6,968 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "James E. Saiers, Yale University, United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 35 by activity, 519 by citations). 194 publications, h-index 48, 6,968 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/james-e-saiers-a5029882/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Yale University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 38 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 513 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 35 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 519 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>6,968</td></tr>
   <tr><th>Publications</th><td>194</td></tr>
@@ -41,17 +41,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Enhanced Weathering 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Agricultural liming is a carbon sink in the Mississippi River Basin](https://doi.org/10.1038/s41586-026-11040-2)<br><small>with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Beck Woollen, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), [Peter A. Raymond](/cdr-researcher-census/researchers/peter-a-raymond-a5064092/), Samuel Shou-En Tsao, Samuel W. Shaheen and 4 more</small> | Enhanced Weathering | 6 |
 | 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Multiple lines of evidence reveal rapid, seasonal watershed responses to enhanced weathering](https://doi.org/10.1038/s44221-026-00716-8)<br><small>with [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Aaron Macdonald, Boriana Kalderon-Asael, Esmeralda Garcia, J. B. Shanley, [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/) and 6 more</small> | Enhanced Weathering | 2 |
-| 2026 | [Evaluating trace-metal responses to field deployment of enhanced rock weathering across agricultural and riparian soils](https://doi.org/10.1007/s10705-026-10544-7)<br><small>with [Quinn Zacharias](/cdr-researcher-census/researchers/quinn-zacharias-a5086059/), [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Joshua L. Warren, [Peter A. Raymond](/cdr-researcher-census/researchers/peter-a-raymond-a5064092/), [Robert A. Rioux](/cdr-researcher-census/researchers/robert-a-rioux-a5065762/), Robert M. Rioux and 1 more</small> | Enhanced Weathering | 1 |
+| 2026 | [Evaluating trace-metal responses to field deployment of enhanced rock weathering across agricultural and riparian soils](https://doi.org/10.1007/s10705-026-10544-7)<br><small>with Quinn Zacharias, [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Joshua L. Warren, [Peter A. Raymond](/cdr-researcher-census/researchers/peter-a-raymond-a5064092/), [Robert A. Rioux](/cdr-researcher-census/researchers/robert-a-rioux-a5065762/), Robert M. Rioux and 1 more</small> | Enhanced Weathering | 1 |
 | 2026 | [Thermodynamic limits to secondary mineral formation from US enhanced weathering](https://doi.org/10.21203/rs.3.rs-11731731/v1)<br><small>preprint · with [Robert A. Rioux](/cdr-researcher-census/researchers/robert-a-rioux-a5065762/), Alicia Bateman, Boriana Kalderon-Asael, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Dan Asael, Declan Miller and 5 more</small> | Enhanced Weathering | 0 |
 | 2026 | [Hydrologic Controls on Enhanced Weathering Solute Export from an Agricultural Headwater Catchment](https://doi.org/10.22541/essoar.15012628/v1)<br><small>preprint · with [Robert A. Rioux](/cdr-researcher-census/researchers/robert-a-rioux-a5065762/), Aaron Macdonald, Christina Mueller, Esmeralda Garcia, [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), J. B. Shanley and 8 more</small> | Enhanced Weathering | 0 |
-| 2025 | [Spatiotemporal soil fertility responses to enhanced rock weathering along a hillslope catena within a temperate, agricultural watershed](https://doi.org/10.1007/s10705-026-10476-2)<br><small>Nutrient Cycling in Agroecosystems · with [Quinn Zacharias](/cdr-researcher-census/researchers/quinn-zacharias-a5086059/), [David A. Foster](/cdr-researcher-census/researchers/david-a-foster-a5078660/), Emmanuel Nyavor, Evelin Pihlap, [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Joshua L. Warren and 5 more</small> | Enhanced Weathering | 9 |
+| 2025 | [Spatiotemporal soil fertility responses to enhanced rock weathering along a hillslope catena within a temperate, agricultural watershed](https://doi.org/10.1007/s10705-026-10476-2)<br><small>Nutrient Cycling in Agroecosystems · with Quinn Zacharias, David A. Foster, Emmanuel Nyavor, Evelin Pihlap, [Fengchao Sun](/cdr-researcher-census/researchers/fengchao-sun-a5138922/), Joshua L. Warren and 5 more</small> | Enhanced Weathering | 9 |
 
 ---
 

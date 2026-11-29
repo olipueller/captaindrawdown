@@ -1,7 +1,7 @@
 ---
 title: "Saran Sohi"
-description: "Saran Sohi, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 42 by activity, 143 by citations). 155 publications, h-index 55, 14,724 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Saran Sohi, University of Edinburgh, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 90 by activity, 669 by citations; Europe rank 32 by activity, 143 by citations). 155 publications, h-index 55, 14,724 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/saran-sohi-a5082861/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Edinburgh</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 42 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 143 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 90 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 669 by citations (beyond the list); Europe: rank 32 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 143 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>55</td></tr>
   <tr><th>Citations</th><td>14,724</td></tr>
   <tr><th>Publications</th><td>155</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

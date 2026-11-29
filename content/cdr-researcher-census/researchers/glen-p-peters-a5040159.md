@@ -1,7 +1,7 @@
 ---
 title: "Glen P. Peters"
-description: "Glen P. Peters, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 272 by activity, 40 by citations; Europe rank 168 by activity, 31 by citations). 386 publications, h-index 109, 70,015 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Glen P. Peters, CICERO Center for International Climate Research, Norway. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 172 by activity, 44 by citations; Europe rank 105 by activity, 35 by citations). 386 publications, h-index 109, 70,015 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/glen-p-peters-a5040159/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>CICERO Center for International Climate Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 272 by activity (beyond the list), rank 40 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 168 by activity (beyond the list), rank 31 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 172 by activity (beyond the list), rank 44 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 105 by activity (beyond the list), rank 35 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>109</td></tr>
   <tr><th>Citations</th><td>70,015</td></tr>
   <tr><th>Publications</th><td>386</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: CDR in general 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

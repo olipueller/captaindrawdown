@@ -1,7 +1,7 @@
 ---
 title: "Hans‐Peter Schmidt"
-description: "Hans‐Peter Schmidt, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 11 by activity, 31 by citations; Europe rank 8 by activity, 11 by citations). 119 publications, h-index 39, 8,993 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Hans‐Peter Schmidt, Ithaka Institute for Carbon Strategies, Switzerland. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 8 by activity, 31 by citations; Europe rank 6 by activity, 11 by citations). 119 publications, h-index 39, 8,993 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/hanspeter-schmidt-a5065464/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Ithaka Institute for Carbon Strategies</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 11 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 31 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 8 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 11 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 8 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 31 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 6 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 11 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>39</td></tr>
   <tr><th>Citations</th><td>8,993</td></tr>
   <tr><th>Publications</th><td>119</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: Biochar 13, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: Biochar 13, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

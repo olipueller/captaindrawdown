@@ -1,7 +1,7 @@
 ---
 title: "Jacob D. Klug"
-description: "Jacob D. Klug, Cornell University, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 18 by activity, 440 by citations). 11 publications, h-index 4, 48 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jacob D. Klug, Cornell University, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 10 by activity, 439 by citations). 11 publications, h-index 4, 48 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/jacob-d-klug-a5087611/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Cornell University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 18 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 440 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 10 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 439 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>4</td></tr>
   <tr><th>Citations</th><td>48</td></tr>
   <tr><th>Publications</th><td>11</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Techno-economic Assessment for Bio-accelerated Weathering for Carbon Sequestration](https://doi.org/10.31224/6912)<br><small>preprint · with Alia Almansoori, Brian K. Richards, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), Enoch A. Nagelli, [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Gretchen Vengerova and 6 more</small> | Mineralization | 0 |
-| 2026 | [Bioleaching of olivine and enstatite with formation of Mg-oxalate mediated by engineered Gluconobacter oxydans](https://doi.org/10.1038/s41598-026-63817-0)<br><small>with Alia Almansoori, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), James L. Adair, Joseph J. Lee, [Luke Plante](/cdr-researcher-census/researchers/luke-plante-a5041316/), Stephanie Murillo-Maikut and 1 more</small> | Mineralization | 0 |
+| 2026 | [Techno-economic Assessment for Bio-accelerated Weathering for Carbon Sequestration](https://doi.org/10.31224/6912)<br><small>preprint · with [Alia Almansoori](/cdr-researcher-census/researchers/alia-almansoori-a5134565/), Brian K. Richards, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), Enoch A. Nagelli, [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Gretchen Vengerova and 6 more</small> | Mineralization | 0 |
+| 2026 | [Bioleaching of olivine and enstatite with formation of Mg-oxalate mediated by engineered Gluconobacter oxydans](https://doi.org/10.1038/s41598-026-63817-0)<br><small>with [Alia Almansoori](/cdr-researcher-census/researchers/alia-almansoori-a5134565/), [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), James L. Adair, [Joseph J. Lee](/cdr-researcher-census/researchers/joseph-j-lee-a5144449/), [Luke Plante](/cdr-researcher-census/researchers/luke-plante-a5041316/), Stephanie Murillo-Maikut and 1 more</small> | Mineralization | 0 |
 | 2025 | [Bio-accelerated weathering of ultramafic minerals with Gluconobacter oxydans](https://doi.org/10.1038/s41598-025-99655-9)<br><small>with Brooke Pian, [Buz Barstow](/cdr-researcher-census/researchers/buz-barstow-a5008906/), [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), Greeshma Gadikota, [Luke Plante](/cdr-researcher-census/researchers/luke-plante-a5041316/), Matthew C. Reid and 2 more</small> | Mineralization | 15 |
 | 2025 | [Cross-species comparison of ultramafic rock bio-accelerated weathering performance](https://doi.org/10.1038/s41598-025-14369-2)<br><small>Scientific Reports · with [Luke Plante](/cdr-researcher-census/researchers/luke-plante-a5041316/), Adrian Hornby, [Esteban Gazel](/cdr-researcher-census/researchers/esteban-gazel-a5038716/), James L. Adair, Lee Joseph, Matthew C. Reid and 2 more</small> | Mineralization | 7 |
 

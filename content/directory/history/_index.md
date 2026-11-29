@@ -87,7 +87,7 @@ The charts above track companies; this section tracks people, the researchers be
 
 ![Researchers publishing per year by pathway since 2010](/charts/pathways/all-researchers-per-year.png)
 
-**All pathways combined.** 237 researchers published a counted work in 2010, 1,576 in 2020 and 6,832 in 2025. Of the 20,764 who published one between 2010 and 2025, 13,932 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 25,050 researchers, everyone with a counted work since 2021. 6,781 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,353 researchers in the charts published only before 2021 and are not listed.
+**All pathways combined.** 237 researchers published a counted work in 2010, 1,576 in 2020 and 6,832 in 2025. Of the 20,764 who published one between 2010 and 2025, 13,932 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 23,192 researchers, everyone with a counted work since 2021. 6,781 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,353 researchers in the charts published only before 2021 and are not listed.
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 

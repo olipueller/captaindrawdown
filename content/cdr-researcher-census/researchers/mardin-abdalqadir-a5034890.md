@@ -1,7 +1,7 @@
 ---
 title: "Mardin Abdalqadir"
-description: "Mardin Abdalqadir, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 60 by activity, 522 by citations; Europe rank 13 by activity, 119 by citations). 31 publications, h-index 10, 312 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Mardin Abdalqadir, Teesside University, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 49 by activity, 528 by citations; Europe rank 13 by activity, 122 by citations). 31 publications, h-index 10, 312 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/mardin-abdalqadir-a5034890/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Teesside University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 60 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 522 by citations (beyond the list); Europe: rank 13 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 119 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 49 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 528 by citations (beyond the list); Europe: rank 13 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 122 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>10</td></tr>
   <tr><th>Citations</th><td>312</td></tr>
   <tr><th>Publications</th><td>31</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 4, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

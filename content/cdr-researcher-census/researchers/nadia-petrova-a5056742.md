@@ -1,7 +1,7 @@
 ---
 title: "Nadia Petrova"
-description: "Nadia Petrova, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 50 by activity, 43 by citations). 95 publications, h-index 15, 971 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nadia Petrova, Bulgarian Academy of Sciences, Bulgaria. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 46 by activity, 43 by citations). 95 publications, h-index 15, 971 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nadia-petrova-a5056742/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Bulgarian Academy of Sciences</td></tr>
   <tr><th>Country</th><td>Bulgaria</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>Europe: rank 50 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 43 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 46 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 43 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>15</td></tr>
   <tr><th>Citations</th><td>971</td></tr>
   <tr><th>Publications</th><td>95</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

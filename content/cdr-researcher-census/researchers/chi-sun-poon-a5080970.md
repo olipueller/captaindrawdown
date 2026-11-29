@@ -1,7 +1,7 @@
 ---
 title: "Chi Sun Poon"
-description: "Chi Sun Poon, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 16 by activity, 79 by citations). 923 publications, h-index 147, 74,364 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Chi Sun Poon, Hong Kong Polytechnic University, Hong Kong. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 10 by activity, 80 by citations). 923 publications, h-index 147, 74,364 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/chi-sun-poon-a5080970/"
 layout: "researcher"
 pathway: "Biochar"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Hong Kong Polytechnic University</td></tr>
   <tr><th>Country</th><td>Hong Kong</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 16 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 79 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 10 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>147</td></tr>
   <tr><th>Citations</th><td>74,364</td></tr>
   <tr><th>Publications</th><td>923</td></tr>
@@ -42,13 +42,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 4, Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 4, Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A critical review on functionalized biochar from solid waste: Advancing sustainable construction and CO2 capture](https://doi.org/10.1016/j.wasman.2026.115351)<br><small>with Razia Sultana, Shipeng Zhang</small> | Biochar; Mineralization | 11 |
-| 2026 | [Efficient direct air sequestration of CO2 using steel slag](https://doi.org/10.1016/j.seppur.2026.140641)<br><small>with Cong Tang, Jionghuang He, [Kai Cui](/cdr-researcher-census/researchers/kai-cui-a5021724/), Lihui Li, Peiliang Shen, Rui Sun and 2 more</small> | Mineralization | 0 |
-| 2025 | [Development of ultrafine and highly reactive SCMs via combined CO2 and mechanical activation of steel slag](https://doi.org/10.1016/j.cej.2025.163999)<br><small>with Daohui Xia, Guangmin Peng, [Kai Cui](/cdr-researcher-census/researchers/kai-cui-a5021724/), Peiliang Shen, Yingliang Zhao, Yong Zheng</small> | Mineralization | 52 |
+| 2026 | [Efficient direct air sequestration of CO2 using steel slag](https://doi.org/10.1016/j.seppur.2026.140641)<br><small>with Cong Tang, Jionghuang He, Kai Cui, Lihui Li, Peiliang Shen, Rui Sun and 2 more</small> | Mineralization | 0 |
+| 2025 | [Development of ultrafine and highly reactive SCMs via combined CO2 and mechanical activation of steel slag](https://doi.org/10.1016/j.cej.2025.163999)<br><small>with Daohui Xia, Guangmin Peng, Kai Cui, Peiliang Shen, Yingliang Zhao, Yong Zheng</small> | Mineralization | 52 |
 | 2025 | [Carbon sequestration in aggregate and concrete by encapsulated biochar and carbonation: Experiment and simulation](https://doi.org/10.1016/j.cemconcomp.2025.105990)<br><small>Cement and Concrete Composites · with Shuai Zou, Jian‐Xin Lu, Man‐Lung Sham, Xi Chen</small> | Biochar; Mineralization | 39 |
 | 2024 | [Biochar-enabled carbon negative aggregate designed by core-shell structure: A novel biochar utilizing method in concrete](https://doi.org/10.1016/j.conbuildmat.2024.138507)<br><small>with Jianzhuang Xiao, Jian‐Xin Lu, Lai Ming Leung, Man‐Lung Sham, Shuai Zou</small> | Biochar | 35 |
 | 2022 | [Carbon-negative cement-bonded biochar particleboards](https://doi.org/10.1007/s42773-022-00185-8)<br><small>Biochar · with Liang Chen, [Claudia Labianca](/cdr-researcher-census/researchers/claudia-labianca-a5077531/), [Lei Wang](/cdr-researcher-census/researchers/lei-wang-a5100435/), [Shaoqin Ruan](/cdr-researcher-census/researchers/shaoqin-ruan-a5007188/), [Yong Sik Ok](/cdr-researcher-census/researchers/yong-sik-ok-a5053298/), [Yuying Zhang](/cdr-researcher-census/researchers/yuying-zhang-a5100661/) and 1 more</small> | Biochar | 66 |

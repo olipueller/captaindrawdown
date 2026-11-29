@@ -1,7 +1,7 @@
 ---
 title: "Mirko Engelpracht"
-description: "Mirko Engelpracht, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12): DAC (Europe rank 41 by activity, 130 by citations). 39 publications, h-index 8, 197 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Mirko Engelpracht, RWTH Aachen University, Germany. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 27 by activity, 116 by citations). 39 publications, h-index 8, 197 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/mirko-engelpracht-a5026220/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>RWTH Aachen University</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 41 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 130 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 27 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 116 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>8</td></tr>
   <tr><th>Citations</th><td>197</td></tr>
   <tr><th>Publications</th><td>39</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: DAC 6, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 6, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Control strategies to optimize adsorption-based direct air capture under varying weather conditions](https://doi.org/10.1016/j.apenergy.2026.127578)<br><small>Applied Energy · with [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), M. Glaser, [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/), [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), N. von der Assen</small> | DAC | 14 |
-| 2026 | [Enhancing DACCS Flexibility: Evaluating Hardware Modifications for Cost-Effective Carbon Dioxide Removal](https://doi.org/10.2139/ssrn.6416105)<br><small>SSRN Electronic Journal (preprint) · with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), Benedikt Nilges, Carsten Wedler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Sina Hoseinpoori, Tori Wiederhoeft and 2 more</small> | DAC | 3 |
+| 2026 | [Enhancing DACCS Flexibility: Evaluating Hardware Modifications for Cost-Effective Carbon Dioxide Removal](https://doi.org/10.2139/ssrn.6416105)<br><small>SSRN Electronic Journal (preprint) · with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), Benedikt Nilges, Carsten Wedler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Sina Hoseinpoori](/cdr-researcher-census/researchers/sina-hoseinpoori-a5052140/), Tori Wiederhoeft and 2 more</small> | DAC | 3 |
 | 2025 | [Low-cost negative emissions by demand-side management for adsorption-based direct air carbon capture and storage](https://doi.org/10.1007/s43979-025-00123-0)<br><small>Carbon Neutrality · with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), Benedikt Nilges, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/)</small> | DAC | 25 |
 | 2024 | [Environmental process optimisation of an adsorption-based direct air carbon capture and storage system](https://doi.org/10.1039/d3ee02970k)<br><small>Energy & Environmental Science · with [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), Andrej Gibelhaus, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/)</small> | DAC | 56 |
 | 2024 | [A method for siting adsorption-based direct air carbon capture and storage plants for maximum CO2 removal](https://doi.org/10.1007/s43979-024-00100-z)<br><small>Carbon Neutrality · with [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), Lara Meuleneers, [Patrik Postweiler](/cdr-researcher-census/researchers/patrik-postweiler-a5056523/), [Niklas von der Aßen](/cdr-researcher-census/researchers/niklas-von-der-aen-a5054263/)</small> | DAC; Mineralization | 26 |

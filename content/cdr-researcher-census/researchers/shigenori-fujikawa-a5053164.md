@@ -1,7 +1,7 @@
 ---
 title: "Shigenori Fujikawa"
-description: "Shigenori Fujikawa, Kyushu University, Japan. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 37 by activity, 141 by citations). 251 publications, h-index 32, 3,905 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Shigenori Fujikawa, Kyushu University, Japan. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 42 by activity, 194 by citations). 251 publications, h-index 32, 3,905 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Kyushu University</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 37 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 141 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 42 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 194 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>32</td></tr>
   <tr><th>Citations</th><td>3,905</td></tr>
   <tr><th>Publications</th><td>251</td></tr>
@@ -41,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: DAC 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Critical Review on Feasibility and Challenges of Coupling Direct Air Capture with Renewable Energy](https://doi.org/10.1021/acsestengg.5c00184)<br><small>ACS ES&T Engineering · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Roman Selyanchyn, Yuhang Liu, Zixin Zhang, Lijun Yu</small> | DAC | 24 |
+| 2025 | [Critical Review on Feasibility and Challenges of Coupling Direct Air Capture with Renewable Energy](https://doi.org/10.1021/acsestengg.5c00184)<br><small>ACS ES&T Engineering · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Roman Selyanchyn, Yuhang Liu, Zixin Zhang, [Lijun Yu](/cdr-researcher-census/researchers/lijun-yu-a5101774/)</small> | DAC | 24 |
 | 2025 | [Harnessing Collective Magnetic Forces for Enhanced Modulation of Oxygen Diffusion in CO<sub>2</sub>/O<sub>2</sub> Separation toward Direct Air Capture](https://doi.org/10.1021/acsami.4c22235)<br><small>ACS Applied Materials & Interfaces · with Wing Chung Liu, Roman Selyanchyn</small> | DAC | 2 |
 | 2025 | [Design of Highly Efficient Nanomembranes Toward Direct Air Capture. Essential Role of Nanolayer Interface](https://doi.org/10.1002/admi.202500244)<br><small>Advanced Materials Interfaces · with Miho Ariyoshi, Toyoki Kunitake</small> | DAC | 2 |
-| 2024 | [Wind curtailment powered flexible direct air capture](https://doi.org/10.1016/j.apenergy.2024.124402)<br><small>Applied Energy · with Yuhang Liu, Lun Wang, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Yuanfan Feng, Lijun Yu</small> | DAC | 27 |
-| 2024 | [Addressing solar power curtailment by integrating flexible direct air capture](https://doi.org/10.1016/j.ccst.2024.100304)<br><small>Carbon Capture Science & Technology · with Yuhang Liu, Lun Wang, Xi Gu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Zhaoyang Li, Lijun Yu</small> | DAC | 25 |
+| 2024 | [Wind curtailment powered flexible direct air capture](https://doi.org/10.1016/j.apenergy.2024.124402)<br><small>Applied Energy · with Yuhang Liu, Lun Wang, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Yuanfan Feng, [Lijun Yu](/cdr-researcher-census/researchers/lijun-yu-a5101774/)</small> | DAC | 27 |
+| 2024 | [Addressing solar power curtailment by integrating flexible direct air capture](https://doi.org/10.1016/j.ccst.2024.100304)<br><small>Carbon Capture Science & Technology · with Yuhang Liu, Lun Wang, Xi Gu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Zhaoyang Li, [Lijun Yu](/cdr-researcher-census/researchers/lijun-yu-a5101774/)</small> | DAC | 25 |
 | 2024 | [Membrane–based Direct Air Capture for Ubiquitous CO<sub>2</sub> capture](https://doi.org/10.5360/membrane.49.201)<br><small>MEMBRANE</small> | DAC | 0 |
 | 2024 | [Membrane Separations for Direct Air Capture](https://doi.org/10.1295/kobunshi.73.10_511)<br><small>Kobunshi</small> | DAC | 0 |
 | 2022 | [Direct air capture by membranes](https://doi.org/10.1557/s43577-022-00313-6)<br><small>MRS Bulletin · with Roman Selyanchyn</small> | DAC | 69 |

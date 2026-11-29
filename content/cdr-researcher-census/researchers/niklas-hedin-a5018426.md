@@ -1,7 +1,7 @@
 ---
 title: "Niklas Hedin"
-description: "Niklas Hedin, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 86 by activity, 1153 by citations; Europe rank 26 by activity, 296 by citations). 248 publications, h-index 49, 8,879 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Niklas Hedin, Stockholm University, Sweden. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 37 by activity, 993 by citations; Europe rank 9 by activity, 254 by citations). 248 publications, h-index 49, 8,879 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/niklas-hedin-a5018426/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stockholm University</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 86 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 1153 by citations (beyond the list); Europe: rank 26 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 296 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 37 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 993 by citations (beyond the list); Europe: rank 9 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 254 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>49</td></tr>
   <tr><th>Citations</th><td>8,879</td></tr>
   <tr><th>Publications</th><td>248</td></tr>
@@ -41,15 +41,15 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Amine‐Functionalized Activated Carbon Monoliths by 3D Printing for Direct Air Capture](https://doi.org/10.1002/gch2.70105)<br><small>with Johanna Fricke, Anju Pal, Christine Schütz, Marc Rueggeberg, Zoltán Bacsik, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/)</small> | DAC | 6 |
-| 2026 | [Upcycling Wood Waste into Solar-Driven Regenerative Sorbent for Direct Air Capture](https://doi.org/10.1021/acssuschemeng.5c12124)<br><small>ACS Sustainable Chemistry & Engineering · with Man Qi, Aji P. Mathew, Bo Pang, Zoltán Bacsik, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/)</small> | DAC | 3 |
+| 2026 | [Amine‐Functionalized Activated Carbon Monoliths by 3D Printing for Direct Air Capture](https://doi.org/10.1002/gch2.70105)<br><small>with Johanna Fricke, Anju Pal, Christine Schütz, Marc Rueggeberg, [Zoltán Bacsik](/cdr-researcher-census/researchers/zoltan-bacsik-a5080505/), [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/)</small> | DAC | 6 |
+| 2026 | [Upcycling Wood Waste into Solar-Driven Regenerative Sorbent for Direct Air Capture](https://doi.org/10.1021/acssuschemeng.5c12124)<br><small>ACS Sustainable Chemistry & Engineering · with Man Qi, Aji P. Mathew, Bo Pang, [Zoltán Bacsik](/cdr-researcher-census/researchers/zoltan-bacsik-a5080505/), [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/)</small> | DAC | 3 |
 | 2026 | [Temperature-dependent co-adsorption of H2O and CO2 by aminated porous solid adsorbers for direct air capture](https://doi.org/10.1016/j.scca.2026.100204)<br><small>with Dennis Prietzel, Christine Schütz, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/), Johanna Fricke, Marc Rueggeberg, Nadine Simon and 1 more</small> | DAC | 2 |
 | 2026 | [One-step polymerization synthesis of aminated porous polymers for humidity-enhanced direct air capture](https://doi.org/10.1016/j.cej.2026.182750)<br><small>with Anju Pal, Ashin Vadakke Kulangara, Béla Fiser, Danial Mazhar, Dennis Prietzel, Johanna Fricke and 5 more</small> | DAC | 0 |
-| 2025 | [Polyethyleneimine-functionalized graphene oxide aerogels for direct air capture](https://doi.org/10.1016/j.cej.2025.159963)<br><small>Chemical Engineering Journal · with Jing Ai, Abhilash Sugunan, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/), Karin Hallstensson, Zoltán Bacsik</small> | DAC | 22 |
+| 2025 | [Polyethyleneimine-functionalized graphene oxide aerogels for direct air capture](https://doi.org/10.1016/j.cej.2025.159963)<br><small>Chemical Engineering Journal · with Jing Ai, Abhilash Sugunan, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/), Karin Hallstensson, [Zoltán Bacsik](/cdr-researcher-census/researchers/zoltan-bacsik-a5080505/)</small> | DAC | 22 |
 | 2025 | [Tailored Design of Mesoporous Aminated Imidazolium Poly(ionic liquid)s: Practical Chemisorption Metric and Detailed Insights into CO <sub>2</sub> Sorption Behavior](https://doi.org/10.1021/acsami.5c10971)<br><small>ACS Applied Materials & Interfaces · with Pierre Stiernet, Aleksander Jaworski, Alexandre Verdin, Dennis Prietzel, Nathalie Johnsson, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/)</small> | DAC | 7 |
 | 2025 | [Highly aminated carbon paper for CO2 capture](https://doi.org/10.1016/j.scca.2025.100149)<br><small>Sustainable Chemistry for Climate Action · with Jing Ai, Hjalmar Granberg, [Jiayin Yuan](/cdr-researcher-census/researchers/jiayin-yuan-a5045716/), Jiquan Wu, Karl Håkansson, Latif Ullah and 3 more</small> | DAC | 1 |
 | 2024 | [Aminated Microcrystalline Cellulose Aerogel for Efficient CO<sub>2</sub> Capture](https://doi.org/10.1002/mame.202400288)<br><small>Macromolecular Materials and Engineering · with Man Qi, Ashin Vadakke Kulangara, Bo Pang, Jian Chang, Maja‐Stina Svanberg Frisinger, Shengdong Zhang and 1 more</small> | DAC | 13 |

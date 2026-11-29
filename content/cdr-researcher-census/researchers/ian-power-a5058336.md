@@ -1,7 +1,7 @@
 ---
 title: "Ian Power"
-description: "Ian Power, Trent University, Canada. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 1 by activity, 1 by citations), Enhanced Weathering (worldwide rank 22 by activity, 39 by citations). 363 publications, h-index 51, 8,877 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Ian Power, Trent University, Canada. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 1 by activity, 1 by citations), Enhanced Weathering (worldwide rank 22 by activity, 39 by citations). 363 publications, h-index 51, 8,877 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/ian-power-a5058336/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Trent University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 22 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 39 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 22 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 39 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>51</td></tr>
   <tr><th>Citations</th><td>8,877</td></tr>
   <tr><th>Publications</th><td>363</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-25 CDR-relevant works since 2021, by pathway: Mineralization 14, Enhanced Weathering 13, DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+25 CDR-relevant works since 2021, by pathway: Mineralization 14, Enhanced Weathering 13, DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -50,7 +50,7 @@ robots: "index, follow"
 | 2026 | [Enhanced rock weathering has greater promise as a sustainable farming practice than a CO <sub>2</sub> removal technology](https://doi.org/10.1073/pnas.2602421123)<br><small>with Jonathan Spence, Minger Guo, [Sasha Wilson](/cdr-researcher-census/researchers/sasha-wilson-a5073578/), Shaun A. Watmough</small> | Enhanced Weathering | 6 |
 | 2026 | [An Ecosystem of Carbon Dioxide Removal Reviews – Part 3: Enhanced Weathering](https://doi.org/10.70212/cdrxiv.2026417.v1)<br><small>preprint · with [Tim Jesper Suhrhoff](/cdr-researcher-census/researchers/tim-jesper-suhrhoff-a5081686/), Abby Lunstrum, Alexandra Klemme, Anu Khan, [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), Beck Woollen and 97 more</small> | Enhanced Weathering | 5 |
 | 2026 | [Organic-inorganic carbon cycling: Implications for CO2 mineralization of brucite-bearing mine tailings](https://doi.org/10.1016/j.ijggc.2026.104591)<br><small>International journal of greenhouse gas control · with Justin Lockhart, [Kwon Rausis](/cdr-researcher-census/researchers/kwon-rausis-a5026373/), Robert J. Caldwell, Shaheen Akhtar, David French</small> | Mineralization | 1 |
-| 2026 | [Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery](https://doi.org/10.1021/acs.est.6c02916)<br><small>with Adam Majusiak, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Andrew J. Frierdich](/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/), Annah Moyo, Arif Hussain, Ben Kronholm and 11 more</small> | Mineralization | 0 |
+| 2026 | [Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery](https://doi.org/10.1021/acs.est.6c02916)<br><small>with Adam Majusiak, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Andrew J. Frierdich](/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/), [Annah Moyo](/cdr-researcher-census/researchers/annah-moyo-a5085585/), [Arif Hussain](/cdr-researcher-census/researchers/arif-hussain-a5021502/), Ben Kronholm and 11 more</small> | Mineralization | 0 |
 | 2026 | [Using Limestone to Assess the Impacts of Passivation and Ca-Silicate Formation on Lime Carbonation Efficiency for Looping Technology](https://doi.org/10.1021/acs.energyfuels.6c02701)<br><small>with Shaheen Akhtar, Jamie J. Burnett</small> | DAC | 0 |
 | 2025 | [Are enhanced rock weathering rates overestimated? A few geochemical and mineralogical pitfalls](https://doi.org/10.3389/fclim.2024.1510747)<br><small>Frontiers in Climate · with [Kwon Rausis](/cdr-researcher-census/researchers/kwon-rausis-a5026373/), Maolin Guo, Victoria N. J. Hatten, Zivi Schaffer, Heather Klyn-Hesselink</small> | Enhanced Weathering | 45 |
 | 2025 | [Geochemical Drivers of Enhanced Rock Weathering in Soils](https://doi.org/10.1002/9781394204847.ch13)<br><small>with [Xavier Dupla](/cdr-researcher-census/researchers/xavier-dupla-a5010537/), [Benjamin Möller](/cdr-researcher-census/researchers/benjamin-moller-a5120556/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [Susan L. Brantley](/cdr-researcher-census/researchers/susan-l-brantley-a5024774/), [Stéphanie Grand](/cdr-researcher-census/researchers/stephanie-grand-a5023581/)</small> | Enhanced Weathering | 18 |

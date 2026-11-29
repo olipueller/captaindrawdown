@@ -1,7 +1,7 @@
 ---
 title: "Pallavi Dubey"
-description: "Pallavi Dubey, Iowa State University, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 22 by activity, 104 by citations). 19 publications, h-index 5, 66 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Pallavi Dubey, Iowa State University, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 13 by activity, 77 by citations). 19 publications, h-index 5, 66 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/pallavi-dubey-a5018639/"
 layout: "researcher"
 pathway: "Biochar"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Iowa State University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 22 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 104 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 13 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 77 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>66</td></tr>
   <tr><th>Publications</th><td>19</td></tr>
@@ -42,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biochar 2, Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2, Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Regional specificity in pyrolysis-based carbon capture and sequestration: optimizing techno-economic and environmental performance](https://doi.org/10.1088/2753-3751/aeada5)<br><small>with Kingsley Okoli, [Mark Mba Wright](/cdr-researcher-census/researchers/mark-mba-wright-a5032583/)</small> | Biochar; Biomass Burial | 0 |
-| 2025 | [Enhancing carbon removal via scalable on-site pyrolysis and well-plugging systems](https://doi.org/10.1016/j.enconman.2025.119980)<br><small>Energy Conversion and Management · with Samirah Gnangbe, [Mark Mba Wright](/cdr-researcher-census/researchers/mark-mba-wright-a5032583/)</small> | Biochar; Biomass Burial | 12 |
+| 2025 | [Enhancing carbon removal via scalable on-site pyrolysis and well-plugging systems](https://doi.org/10.1016/j.enconman.2025.119980)<br><small>Energy Conversion and Management · with [Samirah Gnangbe](/cdr-researcher-census/researchers/samirah-gnangbe-a5105065/), [Mark Mba Wright](/cdr-researcher-census/researchers/mark-mba-wright-a5032583/)</small> | Biochar; Biomass Burial | 12 |
 
 ---
 

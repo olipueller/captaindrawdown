@@ -1,7 +1,7 @@
 ---
 title: "M. Grace Andrews"
-description: "M. Grace Andrews, United States. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 35 by activity, 140 by citations). 25 publications, h-index 14, 1,751 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "M. Grace Andrews, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 44 by activity, 117 by citations). 25 publications, h-index 14, 1,751 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/m-grace-andrews-a5102775/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -25,7 +25,7 @@ robots: "index, follow"
 <table class="company-facts cd-facts">
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 35 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 140 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 44 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 117 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>1,751</td></tr>
   <tr><th>Publications</th><td>25</td></tr>
@@ -36,7 +36,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 2, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Ocean CDR 8, Enhanced Weathering 2, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -45,9 +45,9 @@ robots: "index, follow"
 | 2026 | [The effects of silicate mineral dissolution on seagrass functioning: Assessing olivine-based approaches to marine carbon dioxide removal](https://doi.org/10.70212/cdrxiv.2026568.v1)<br><small>preprint · with Justin E. Campbell, Carolina Catunda, Cheyenne Moreau, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/), [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Francesc Montserrat and 7 more</small> | Ocean CDR | 0 |
 | 2026 | [Carbon dioxide removal and environmental impacts from the suspended sediment fraction of a mineral-based ocean alkalinity enhancement field trial](https://doi.org/10.70212/cdrxiv.2026585.v1)<br><small>preprint · with Cheyenne Moreau, Chloe Leach, [Devon B. Cole](/cdr-researcher-census/researchers/devon-b-cole-a5006623/), [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Hailey Hayes, Jaclyn E.P. Cetiner and 1 more</small> | Ocean CDR | 0 |
 | 2024 | [Metal bioaccumulation and effects of olivine sand exposure on benthic marine invertebrates](https://doi.org/10.1016/j.chemosphere.2024.142195)<br><small>Chemosphere · with [Emilia Jankowska](/cdr-researcher-census/researchers/emilia-jankowska-a5055160/), Francesc Montserrat, Nathan G. Walworth, Stephen J. Romaniello</small> | Ocean CDR | 16 |
-| 2023 | [Responses of globally important phytoplankton species to olivine dissolution products and implications for carbon dioxide removal via ocean alkalinity enhancement](https://doi.org/10.5194/bg-20-4669-2023)<br><small>Biogeosciences · with David A. Hutchins, D.A. Hutchins, Fei‐Xue Fu, Seth G. John, Shun‐Chung Yang, Stephen J. Romaniello and 1 more</small> | Ocean CDR | 74 |
+| 2023 | [Responses of globally important phytoplankton species to olivine dissolution products and implications for carbon dioxide removal via ocean alkalinity enhancement](https://doi.org/10.5194/bg-20-4669-2023)<br><small>Biogeosciences · with [David A. Hutchins](/cdr-researcher-census/researchers/david-a-hutchins-a5037906/), [D.A. Hutchins](/cdr-researcher-census/researchers/da-hutchins-a5052719/), Fei‐Xue Fu, Seth G. John, Shun‐Chung Yang, Stephen J. Romaniello and 1 more</small> | Ocean CDR | 74 |
 | 2023 | [Public engagement and collaboration for carbon dioxide removal: lessons from a project in the Dominican Republic](https://doi.org/10.3389/fclim.2024.1290999)<br><small>Frontiers in Climate · with Harry Hilser, Andrea Draiby, Cheyenne Moreau, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), Lewis Winks, Lia Hiraldo and 1 more</small> | Ocean CDR | 22 |
-| 2023 | [Microbial Catalysis for CO<sub>2</sub>Sequestration: A Geobiological Approach](https://doi.org/10.1101/cshperspect.a041673)<br><small>Cold Spring Harbor Perspectives in Biology · with Martin Van Den Berghe, Christopher L. Dupont, David A. Hutchins, Francesc Montserrat, Michael Springer, Nathan G. Walworth and 4 more</small> | Enhanced Weathering; Mineralization | 8 |
+| 2023 | [Microbial Catalysis for CO<sub>2</sub>Sequestration: A Geobiological Approach](https://doi.org/10.1101/cshperspect.a041673)<br><small>Cold Spring Harbor Perspectives in Biology · with Martin Van Den Berghe, Christopher L. Dupont, [David A. Hutchins](/cdr-researcher-census/researchers/david-a-hutchins-a5037906/), Francesc Montserrat, Michael Springer, Nathan G. Walworth and 4 more</small> | Enhanced Weathering; Mineralization | 8 |
 | 2022 | [Quantification of CO2 removal in a large-scale enhanced weathering field trial on an oil palm plantation in Sabah, Malaysia](https://doi.org/10.3389/fclim.2022.959229)<br><small>Frontiers in Climate · with [Christina Larkin](/cdr-researcher-census/researchers/christina-larkin-a5074798/), [Christopher R. Pearce](/cdr-researcher-census/researchers/christopher-r-pearce-a5070628/), [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), Heather Goring‐Harford, Joshua Bellamy, [Kok Loong Yeong](/cdr-researcher-census/researchers/kok-loong-yeong-a5006137/) and 4 more</small> | Enhanced Weathering | 103 |
 | 2022 | [Localized governance of carbon dioxide removal in small island developing states](https://doi.org/10.1016/j.envdev.2023.100942)<br><small>Environmental Development · with Harry Hilser, Andrea Draiby, Corrie S. Moreau, [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), Lewis Winks, Lia Hiraldo and 3 more</small> | Ocean CDR | 11 |
 

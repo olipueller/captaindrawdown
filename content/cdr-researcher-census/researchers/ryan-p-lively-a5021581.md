@@ -1,7 +1,7 @@
 ---
 title: "Ryan P. Lively"
-description: "Ryan P. Lively, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 2 by activity, 5 by citations). 309 publications, h-index 65, 20,240 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Ryan P. Lively, Georgia Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 2 by activity, 6 by citations). 309 publications, h-index 65, 20,240 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/ryan-p-lively-a5021581/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Georgia Institute of Technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 2 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 5 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 2 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 6 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>65</td></tr>
   <tr><th>Citations</th><td>20,240</td></tr>
   <tr><th>Publications</th><td>309</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-41 CDR-relevant works since 2021, by pathway: DAC 38, BECCS 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+41 CDR-relevant works since 2021, by pathway: DAC 38, BECCS 2, Ocean CDR 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

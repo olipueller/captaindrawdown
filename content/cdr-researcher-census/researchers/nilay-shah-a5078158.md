@@ -1,7 +1,7 @@
 ---
 title: "Nilay Shah"
-description: "Nilay Shah, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 22 by activity, 128 by citations; Europe rank 9 by activity, 42 by citations), BECCS (worldwide rank 11 by activity, 863 by citations; Europe rank 9 by activity, 412 by citations). 779 publications, h-index 94, 45,594 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nilay Shah, Imperial College London, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 8 by activity, 123 by citations; Europe rank 1 by activity, 38 by citations), BECCS (worldwide rank 5 by activity, 846 by citations; Europe rank 4 by activity, 405 by citations). 779 publications, h-index 94, 45,594 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/nilay-shah-a5078158/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Imperial College London</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 22 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 128 by citations (beyond the list); Europe: rank 9 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 42 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 11 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 863 by citations (beyond the list); Europe: rank 9 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 412 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 8 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 123 by citations (beyond the list); Europe: rank 1 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 38 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 5 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 846 by citations (beyond the list); Europe: rank 4 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 405 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>94</td></tr>
   <tr><th>Citations</th><td>45,594</td></tr>
   <tr><th>Publications</th><td>779</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-16 CDR-relevant works since 2021, by pathway: DAC 15, BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+16 CDR-relevant works since 2021, by pathway: DAC 15, BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

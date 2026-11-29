@@ -1,7 +1,7 @@
 ---
 title: "Olivia Hawrot"
-description: "Olivia Hawrot, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 126 by activity, 42 by citations; Europe rank 25 by activity, 16 by citations), Ocean CDR (worldwide rank 572 by activity, 41 by citations; Europe rank 224 by activity, 20 by citations), DAC (Europe rank 109 by activity, 36 by citations). 11 publications, h-index 7, 540 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Olivia Hawrot, Heriot-Watt University, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 88 by activity, 42 by citations; Europe rank 23 by activity, 16 by citations), Ocean CDR (worldwide rank 592 by activity, 41 by citations; Europe rank 236 by activity, 24 by citations), DAC (Europe rank 156 by activity, 45 by citations). 11 publications, h-index 7, 540 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/olivia-hawrot-a5085624/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -27,9 +27,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Heriot-Watt University</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 126 by activity (beyond the list), rank 42 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 572 by activity (beyond the list), rank 41 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 224 by activity (beyond the list), rank 20 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 109 by activity (beyond the list), rank 36 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 88 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 42 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 23 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 592 by activity (beyond the list), rank 41 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 236 by activity (beyond the list), rank 24 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, DAC</th><td>Europe: rank 156 by activity (beyond the list), rank 45 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>540</td></tr>
   <tr><th>Publications</th><td>11</td></tr>
@@ -40,7 +40,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: Mineralization 4, DAC 3, Ocean CDR 3, Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Mineralization 4, DAC 3, Ocean CDR 3, Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

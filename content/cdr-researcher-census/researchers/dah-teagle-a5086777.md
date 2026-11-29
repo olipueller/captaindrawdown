@@ -1,7 +1,7 @@
 ---
 title: "D.A.H. Teagle"
-description: "D.A.H. Teagle, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 137 by activity, 91 by citations; Europe rank 26 by activity, 33 by citations). 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "D.A.H. Teagle, University of Southampton, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 98 by activity, 92 by citations; Europe rank 24 by activity, 33 by citations). 477 publications, h-index 56, 9,834 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/dah-teagle-a5086777/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Southampton</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 137 by activity (beyond the list), rank 91 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 26 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 33 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 98 by activity (beyond the list), rank 92 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 24 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 33 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>56</td></tr>
   <tr><th>Citations</th><td>9,834</td></tr>
   <tr><th>Publications</th><td>477</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3, Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Sandrine Selosse"
-description: "Sandrine Selosse, Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA), France. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 3 by activity, 182 by citations; Europe rank 2 by activity, 102 by citations). 269 publications, h-index 20, 1,250 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Sandrine Selosse, Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA), France. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 3 by activity, 186 by citations; Europe rank 2 by activity, 104 by citations). 269 publications, h-index 20, 1,250 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/sandrine-selosse-a5067314/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Mines Paris, Université PSL, Centre de Mathématiques Appliquées (CMA)</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 182 by citations (beyond the list); Europe: rank 2 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 102 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 3 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 186 by citations (beyond the list); Europe: rank 2 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 104 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>20</td></tr>
   <tr><th>Citations</th><td>1,250</td></tr>
   <tr><th>Publications</th><td>269</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-15 CDR-relevant works since 2021, by pathway: BECCS 9, CDR in general 4, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+15 CDR-relevant works since 2021, by pathway: BECCS 9, CDR in general 4, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

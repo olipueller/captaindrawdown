@@ -1,7 +1,7 @@
 ---
 title: "Philipp Suessle"
-description: "Philipp Suessle, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 90 by activity, 619 by citations; Europe rank 49 by activity, 225 by citations). 29 publications, h-index 3, 37 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Philipp Suessle, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 64 by activity, 523 by citations; Europe rank 31 by activity, 197 by citations). 29 publications, h-index 3, 37 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/philipp-suessle-a5032614/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 90 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 619 by citations (beyond the list); Europe: rank 49 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 225 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 64 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 523 by citations (beyond the list); Europe: rank 31 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 197 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>3</td></tr>
   <tr><th>Citations</th><td>37</td></tr>
   <tr><th>Publications</th><td>29</td></tr>
@@ -41,14 +41,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Surface area and Ω-aragonite oversaturation as controls of the runaway precipitation process in ocean alkalinity enhancement](https://doi.org/10.5194/bg-23-3965-2026)<br><small>preprint · with [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/), [Giulia Faucher](/cdr-researcher-census/researchers/giulia-faucher-a5029772/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Selene Varliero](/cdr-researcher-census/researchers/selene-varliero-a5063753/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/)</small> | Ocean CDR | 11 |
-| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/bg-23-4691-2026)<br><small>with [Joana Barcelos e Ramos](/cdr-researcher-census/researchers/joana-barcelos-e-ramos-a5050702/), Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 3 more</small> | Ocean CDR | 2 |
+| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/bg-23-4691-2026)<br><small>with Joana Barcelos e Ramos, Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 3 more</small> | Ocean CDR | 2 |
 | 2026 | [The influence of ocean alkalinity enhancement on biological carbon sequestration](https://openalex.org/W7209952061) | Ocean CDR | 0 |
-| 2026 | [CO 2 -semi-equilibrated ocean alkalinity enhancement induces species-specific responses in a diatom-dominated subtropical phytoplankton community](https://doi.org/10.1088/2752-5295/aec72f)<br><small>with Inês de Castro, [Joana Barcelos e Ramos](/cdr-researcher-census/researchers/joana-barcelos-e-ramos-a5050702/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 0 |
+| 2026 | [CO 2 -semi-equilibrated ocean alkalinity enhancement induces species-specific responses in a diatom-dominated subtropical phytoplankton community](https://doi.org/10.1088/2752-5295/aec72f)<br><small>with Inês de Castro, Joana Barcelos e Ramos, [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 0 |
 | 2025 | [Particle fluxes by subtropical pelagic communities under ocean alkalinity enhancement](https://doi.org/10.5194/bg-22-71-2025)<br><small>Biogeosciences · with Andrea Noche-Ferreira, [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), Kristian Spilling, Mari Vanharanta, [Moritz Baumann](/cdr-researcher-census/researchers/moritz-baumann-a5008826/), [Silvan Urs Goldenberg](/cdr-researcher-census/researchers/silvan-urs-goldenberg-a5011298/) and 1 more</small> | Ocean CDR | 22 |
 
 ---

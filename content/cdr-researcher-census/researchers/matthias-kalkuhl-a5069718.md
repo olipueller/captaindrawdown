@@ -1,7 +1,7 @@
 ---
 title: "Matthias Kalkuhl"
-description: "Matthias Kalkuhl, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 22 by activity, 87 by citations; Europe rank 16 by activity, 58 by citations). 223 publications, h-index 37, 5,809 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Matthias Kalkuhl, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 46 by activity, 130 by citations; Europe rank 31 by activity, 94 by citations). 223 publications, h-index 37, 5,809 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/matthias-kalkuhl-a5069718/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Potsdam Institute for Climate Impact Research</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 22 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 87 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 16 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 58 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 130 by citations (beyond the list); Europe: rank 31 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 94 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>37</td></tr>
   <tr><th>Citations</th><td>5,809</td></tr>
   <tr><th>Publications</th><td>223</td></tr>
@@ -41,17 +41,17 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: CDR in general 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Emissions trading with clean-up certificates: How carbon debt can increase climate ambition levels](https://doi.org/10.1016/j.jeem.2026.103307)<br><small>with [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/), [Friedemann Gruner](/cdr-researcher-census/researchers/friedemann-gruner-a5075025/), [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/)</small> | CDR in general | 14 |
+| 2026 | [Emissions trading with clean-up certificates: How carbon debt can increase climate ambition levels](https://doi.org/10.1016/j.jeem.2026.103307)<br><small>with [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/), Friedemann Gruner, [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/)</small> | CDR in general | 14 |
 | 2026 | [Report: The Public Economics of Carbon Dioxide Removal](https://openalex.org/W7212205790)<br><small>with [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/)</small> | CDR in general | 0 |
-| 2025 | [The Economics of Carbon Dioxide Removal](https://doi.org/10.1146/annurev-resource-010224-094505)<br><small>Annual Review of Resource Economics · with [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/), [Friedemann Gruner](/cdr-researcher-census/researchers/friedemann-gruner-a5075025/), [Max Franks](/cdr-researcher-census/researchers/max-franks-a5002238/), [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/)</small> | CDR in general | 29 |
+| 2025 | [The Economics of Carbon Dioxide Removal](https://doi.org/10.1146/annurev-resource-010224-094505)<br><small>Annual Review of Resource Economics · with [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/), Friedemann Gruner, Max Franks, [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/)</small> | CDR in general | 29 |
 | 2024 | [Planetarische Müllabfuhr – Gamechanger der Klimapolitik?](https://doi.org/10.1515/pwp-2024-0028)<br><small>Perspektiven der Wirtschaftspolitik · with [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/)</small> | CDR in general | 6 |
-| 2023 | [On the Governance of Carbon Dioxide Removal – A Public Economics Perspective](https://doi.org/10.1628/fa-2023-0012)<br><small>FinanzArchiv Public Finance Analysis · with Martin Beznoska, [Max Franks](/cdr-researcher-census/researchers/max-franks-a5002238/), [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/), Artur Runge-Metzger</small> | CDR in general | 61 |
-| 2022 | [Optimal pricing for carbon dioxide removal under inter-regional leakage](https://doi.org/10.1016/j.jeem.2022.102769)<br><small>Journal of Environmental Economics and Management · with [Max Franks](/cdr-researcher-census/researchers/max-franks-a5002238/), [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/)</small> | CDR in general | 29 |
-| 2022 | [Pigou’s Advice and Sisyphus’ Warning: Carbon Pricing with Non-Permanent Carbon Dioxide Removal](https://doi.org/10.1007/s10640-025-01060-3)<br><small>Environmental and Resource Economics · with [Friedemann Gruner](/cdr-researcher-census/researchers/friedemann-gruner-a5075025/), [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/), [Max Franks](/cdr-researcher-census/researchers/max-franks-a5002238/), [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/)</small> | CDR in general | 19 |
+| 2023 | [On the Governance of Carbon Dioxide Removal – A Public Economics Perspective](https://doi.org/10.1628/fa-2023-0012)<br><small>FinanzArchiv Public Finance Analysis · with Martin Beznoska, Max Franks, [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/), Artur Runge-Metzger</small> | CDR in general | 61 |
+| 2022 | [Optimal pricing for carbon dioxide removal under inter-regional leakage](https://doi.org/10.1016/j.jeem.2022.102769)<br><small>Journal of Environmental Economics and Management · with Max Franks, [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/)</small> | CDR in general | 29 |
+| 2022 | [Pigou’s Advice and Sisyphus’ Warning: Carbon Pricing with Non-Permanent Carbon Dioxide Removal](https://doi.org/10.1007/s10640-025-01060-3)<br><small>Environmental and Resource Economics · with Friedemann Gruner, [Kai Lessmann](/cdr-researcher-census/researchers/kai-lessmann-a5007492/), Max Franks, [Ottmar Edenhofer](/cdr-researcher-census/researchers/ottmar-edenhofer-a5056597/)</small> | CDR in general | 19 |
 
 ---
 

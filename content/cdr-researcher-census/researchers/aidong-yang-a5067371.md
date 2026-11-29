@@ -1,7 +1,7 @@
 ---
 title: "Aidong Yang"
-description: "Aidong Yang, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 52 by activity, 128 by citations; Europe rank 11 by activity, 41 by citations). 216 publications, h-index 42, 6,192 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Aidong Yang, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 41 by activity, 129 by citations; Europe rank 11 by activity, 41 by citations). 216 publications, h-index 42, 6,192 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/aidong-yang-a5067371/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 52 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 128 by citations (beyond the list); Europe: rank 11 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 41 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 41 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 129 by citations (beyond the list); Europe: rank 11 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 41 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>42</td></tr>
   <tr><th>Citations</th><td>6,192</td></tr>
   <tr><th>Publications</th><td>216</td></tr>
@@ -42,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Mineralization 4, DAC 3, Ocean CDR 3, BECCS 1, Biomass Burial 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Mineralization 4, DAC 3, Ocean CDR 3, BECCS 1, Biomass Burial 1, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Electrochemical direct air capture with intermittent renewable energy: techno-economic insights from solar-driven electrodialysis systems](https://doi.org/10.1039/d6el00018e)<br><small>EES solar. · with Guokun Liu, [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/), Yukun Zhang</small> | DAC | 1 |
+| 2026 | [Electrochemical direct air capture with intermittent renewable energy: techno-economic insights from solar-driven electrodialysis systems](https://doi.org/10.1039/d6el00018e)<br><small>EES solar. · with Guokun Liu, Meng Lin, Yukun Zhang</small> | DAC | 1 |
 | 2026 | [Potential of Microalgal Biomass Production in Coastal Deserts for Carbon Dioxide Removal](https://doi.org/10.1021/acs.est.6c08729)<br><small>with William Leonard, Dale David McClure, Kok Siew Ng</small> | BECCS; Biomass Burial | 0 |
 | 2025 | [Modeling and Feasibility Assessment of Mineral Carbonation Based on Biological pH Swing for Atmospheric CO2 Removal](https://doi.org/10.1021/acssuschemeng.4c10708)<br><small>with [Liam A. Bullock](/cdr-researcher-census/researchers/liam-a-bullock-a5076444/), [Manon T. Duret](/cdr-researcher-census/researchers/manon-t-duret-a5089768/), Phyllis Lam</small> | Mineralization | 7 |
 | 2025 | [Process modelling and analysis of ikaite production for atmospheric CO2 removal through ocean alkalinity enhancement](https://doi.org/10.1016/j.cherd.2025.12.028)<br><small>Process Safety and Environmental Protection · with Xuesong Lu, [Laura Bastianini](/cdr-researcher-census/researchers/laura-bastianini-a5025578/), [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), Pranav Toutam, Rachel Millar, [Spyros Foteinis](/cdr-researcher-census/researchers/spyros-foteinis-a5057305/) and 2 more</small> | Ocean CDR | 2 |

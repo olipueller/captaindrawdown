@@ -1,7 +1,7 @@
 ---
 title: "Felix Schenuit"
-description: "Felix Schenuit, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 34 by activity, 15 by citations; Europe rank 26 by activity, 13 by citations). 83 publications, h-index 16, 1,169 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Felix Schenuit, Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 18 by activity, 18 by citations; Europe rank 14 by activity, 16 by citations). 83 publications, h-index 16, 1,169 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/felix-schenuit-a5054371/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Stiftung Wissenschaft und Politik, German Institute for International and Security Affairs</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 34 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 15 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 26 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 13 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 18 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 18 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 14 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 16 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>16</td></tr>
   <tr><th>Citations</th><td>1,169</td></tr>
   <tr><th>Publications</th><td>83</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-12 CDR-relevant works since 2021, by pathway: CDR in general 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+12 CDR-relevant works since 2021, by pathway: CDR in general 12. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -56,7 +56,7 @@ robots: "index, follow"
 | 2023 | [Secure robust carbon dioxide removal policy through credible certification](https://doi.org/10.1038/s43247-023-01014-x)<br><small>Communications Earth & Environment · with Claire Fyson, [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/), Marie Mace, [Matthew Gidden](/cdr-researcher-census/researchers/matthew-gidden-a5012881/), [Miranda Boettcher](/cdr-researcher-census/researchers/miranda-boettcher-a5061263/) and 4 more</small> | CDR in general | 39 |
 | 2023 | [Carbon dioxide removal: climbing up the EU climate policy agenda](https://doi.org/10.4337/9781789906981.00037)<br><small>Edward Elgar Publishing eBooks · with [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/)</small> | CDR in general | 21 |
 | 2022 | [Procure, Bank, Release: Carbon Removal Certificate Reserves to Manage Carbon Prices on the Path to Net-Zero](https://doi.org/10.1016/j.erss.2022.102858)<br><small>Energy Research & Social Science · with [Wilfried Rickels](/cdr-researcher-census/researchers/wilfried-rickels-a5020112/), Roland Rothenstein, [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/)</small> | CDR in general | 67 |
-| 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with [Andy Reisinger](/cdr-researcher-census/researchers/andy-reisinger-a5042253/), [Anita Wreford](/cdr-researcher-census/researchers/anita-wreford-a5080018/), [Asbjørn Torvanger](/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/), [Barry McMullin](/cdr-researcher-census/researchers/barry-mcmullin-a5052239/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | CDR in general | 189 |
+| 2021 | [Carbon Dioxide Removal Policy in the Making: Assessing Developments in 9 OECD Cases](https://doi.org/10.3389/fclim.2021.638805)<br><small>Frontiers in Climate · with Andy Reisinger, Anita Wreford, Asbjørn Torvanger, Barry McMullin, [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Mathias Fridahl](/cdr-researcher-census/researchers/mathias-fridahl-a5081929/) and 3 more</small> | CDR in general | 189 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Sarah Lück"
-description: "Sarah Lück, Mercator Research Institute on Global Commons and Climate Change, Germany. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 46 by activity, 67 by citations; Europe rank 34 by activity, 46 by citations). 27 publications, h-index 11, 644 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Sarah Lück, Mercator Research Institute on Global Commons and Climate Change, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 71 by activity, 96 by citations; Europe rank 47 by activity, 74 by citations). 27 publications, h-index 11, 644 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/sarah-luck-a5041797/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Mercator Research Institute on Global Commons and Climate Change</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 67 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 46 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 71 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 96 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 47 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 74 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>11</td></tr>
   <tr><th>Citations</th><td>644</td></tr>
   <tr><th>Publications</th><td>27</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 6, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 6, Enhanced Weathering 1, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -51,7 +51,7 @@ robots: "index, follow"
 | 2024 | [Assessing global urban CO2 removal](https://doi.org/10.1038/s44284-024-00069-x)<br><small>Nature Cities · with [Quirina Rodriguez Mendez](/cdr-researcher-census/researchers/quirina-rodriguez-mendez-a5092806/), [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/)</small> | CDR in general | 73 |
 | 2024 | [A taxonomy to map evidence on the co-benefits, challenges, and limits of carbon dioxide removal](https://doi.org/10.1038/s43247-024-01365-z)<br><small>Communications Earth & Environment · with [Ruben Prütz](/cdr-researcher-census/researchers/ruben-prutz-a5011946/), Leon Stephan, [Sabine Fuss](/cdr-researcher-census/researchers/sabine-fuss-a5011197/), [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/)</small> | CDR in general | 55 |
 | 2024 | [Governance of carbon dioxide removal: an AI-enhanced systematic map of the scientific literature](https://doi.org/10.3389/fclim.2024.1425971)<br><small>Frontiers in Climate · with Anna Mohn, [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/)</small> | CDR in general | 6 |
-| 2024 | [Perceptions and communication](https://openalex.org/W7225765390)<br><small>with [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Robert Bellamy, [Tim Repke](/cdr-researcher-census/researchers/tim-repke-a5042348/), [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/)</small> | CDR in general | 0 |
+| 2024 | [Perceptions and communication](https://openalex.org/W7225765390)<br><small>with [Emily Cox](/cdr-researcher-census/researchers/emily-cox-a5033239/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), Robert Bellamy, Tim Repke, [William F. Lamb](/cdr-researcher-census/researchers/william-f-lamb-a5002742/)</small> | CDR in general | 0 |
 | 2023 | [Attention, sentiments and emotions towards emerging climate technologies on Twitter](https://doi.org/10.1016/j.gloenvcha.2023.102765)<br><small>with [Benjamin K. Sovacool](/cdr-researcher-census/researchers/benjamin-k-sovacool-a5088822/), Cameron Roberts, [Chad M. Baum](/cdr-researcher-census/researchers/chad-m-baum-a5057828/), [Elina Brutschin](/cdr-researcher-census/researchers/elina-brutschin-a5005798/), [Finn Müller-Hansen](/cdr-researcher-census/researchers/finn-muller-hansen-a5048034/), [Jan C. Minx](/cdr-researcher-census/researchers/jan-c-minx-a5060648/) and 5 more</small> | CDR in general | 49 |
 
 ---

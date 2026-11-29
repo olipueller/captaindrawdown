@@ -1,7 +1,7 @@
 ---
 title: "Kenneth Möllersten"
-description: "Kenneth Möllersten, IVL Swedish Environmental Research Institute, Sweden. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 32 by activity, 201 by citations; Europe rank 24 by activity, 117 by citations). 71 publications, h-index 14, 1,720 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Kenneth Möllersten, IVL Swedish Environmental Research Institute, Sweden. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 21 by activity, 193 by citations; Europe rank 17 by activity, 111 by citations). 71 publications, h-index 14, 1,720 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/kenneth-mollersten-a5081022/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>IVL Swedish Environmental Research Institute</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 32 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 201 by citations (beyond the list); Europe: rank 24 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 117 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 21 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 193 by citations (beyond the list); Europe: rank 17 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 111 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>14</td></tr>
   <tr><th>Citations</th><td>1,720</td></tr>
   <tr><th>Publications</th><td>71</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: BECCS 7, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: BECCS 7, CDR in general 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +54,7 @@ robots: "index, follow"
 | 2024 | [Demystifying carbon removals in the context of offsetting for sub-global net-zero targets](https://doi.org/10.1080/17583004.2024.2390840)<br><small>with Hanna-Mari Ahonen, Malin Dufour, Randall Spalding-Fecher</small> | CDR in general | 7 |
 | 2022 | [IImplementing Beccs in Swedish District Heating – An SDG Assessment](https://doi.org/10.2139/ssrn.4273306)<br><small>SSRN Electronic Journal (repository) · with Mathias Gustavssona</small> | BECCS | 2 |
 | 2021 | [Incentivizing BECCS—A Swedish Case Study](https://doi.org/10.3389/fclim.2021.685227)<br><small>Frontiers in Climate · with Lars Zetterberg, [Filip Johnsson](/cdr-researcher-census/researchers/filip-johnsson-a5027528/)</small> | BECCS | 62 |
-| 2021 | [Policies for the promotion of BECCS in the Nordic countries](https://doi.org/10.6027/temanord2021-538)<br><small>TemaNord · with [Asbjørn Torvanger](/cdr-researcher-census/researchers/asbjrn-torvanger-a5111407/), Hanne Siikavirta, Lars Zetterberg, Lauri Kujanpää, Tobias Nielsen, Ilkka Hannula</small> | BECCS | 14 |
+| 2021 | [Policies for the promotion of BECCS in the Nordic countries](https://doi.org/10.6027/temanord2021-538)<br><small>TemaNord · with Asbjørn Torvanger, Hanne Siikavirta, Lars Zetterberg, [Lauri Kujanpää](/cdr-researcher-census/researchers/lauri-kujanpaa-a5013375/), Tobias Nielsen, Ilkka Hannula</small> | BECCS | 14 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey D. Einkauf"
-description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 68 by activity, 723 by citations). 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 85 by activity, 662 by citations). 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Oak Ridge National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 68 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 723 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 85 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 662 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>13</td></tr>
   <tr><th>Citations</th><td>618</td></tr>
   <tr><th>Publications</th><td>122</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 7, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,7 +49,7 @@ robots: "index, follow"
 | 2026 | [A surface chemistry perspective on CO 2 direct air capture using liquid sorbents](https://doi.org/10.1039/d6cc05164b)<br><small>with [Benjamin Doughty](/cdr-researcher-census/researchers/benjamin-doughty-a5022803/), Jan‐Michael Y. Carrillo, Joshua T. Damron, [Michelle K. Kidder](/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/), [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Robert Lee Sacci and 7 more</small> | DAC | 0 |
 | 2026 | [Hydrogen-bond dynamics, proton transfer, and water mobility in crystalline guanidinium carbonates for direct air capture](https://doi.org/10.21203/rs.3.rs-11211165/v1)<br><small>preprint · with Xiaoping Wang, Debmalya Ray, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Sylwia Pawlędzio, Thiago Pinheiro dos Santos, [Vyacheslav S. Bryantsev](/cdr-researcher-census/researchers/vyacheslav-s-bryantsev-a5035510/)</small> | DAC | 0 |
 | 2025 | [Intermolecular Interactions in Direct Air Capture Materials: Insights from Charge Density Analysis](https://doi.org/10.1021/jacs.5c01946)<br><small>Journal of the American Chemical Society · with Sylwia Pawlędzio, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Xiaoping Wang</small> | DAC | 4 |
-| 2024 | [Synergistic Assembly of Charged Oligomers and Amino Acids at the Air–Water Interface: An Avenue toward Surface-Directed CO<sub>2</sub> Capture](https://doi.org/10.1021/acsami.3c18225)<br><small>ACS Applied Materials & Interfaces · with [Uvinduni I. Premadasa](/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Jan‐Michael Y. Carrillo, Nitesh Kumar, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Santanu Roy and 6 more</small> | DAC | 19 |
+| 2024 | [Synergistic Assembly of Charged Oligomers and Amino Acids at the Air–Water Interface: An Avenue toward Surface-Directed CO<sub>2</sub> Capture](https://doi.org/10.1021/acsami.3c18225)<br><small>ACS Applied Materials & Interfaces · with [Uvinduni I. Premadasa](/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Jan‐Michael Y. Carrillo, Nitesh Kumar, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), [Santanu Roy](/cdr-researcher-census/researchers/santanu-roy-a5010231/) and 6 more</small> | DAC | 19 |
 | 2024 | [Direct Air Capture of CO <sub>2</sub> via Reactive Crystallization](https://doi.org/10.1021/acs.cgd.4c00201)<br><small>Crystal Growth & Design · with [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Meishen Liu, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/)</small> | DAC | 11 |
 | 2023 | [Reaction Layer Formation on MgO in the Presence of Humidity](https://doi.org/10.1021/acsami.3c14823)<br><small>ACS Applied Materials & Interfaces · with Jacquelyn N. Bracco, [Andrew G. Stack](/cdr-researcher-census/researchers/andrew-g-stack-a5031389/), Anna K. Wanhala, Gabriela Camacho Meneses, Joanne E. Stubbs, [Ke Yuan](/cdr-researcher-census/researchers/ke-yuan-a5030597/) and 4 more</small> | DAC; Mineralization | 27 |
 

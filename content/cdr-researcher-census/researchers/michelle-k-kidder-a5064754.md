@@ -1,7 +1,7 @@
 ---
 title: "Michelle K. Kidder"
-description: "Michelle K. Kidder, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 70 by activity, 150 by citations). 141 publications, h-index 31, 3,536 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Michelle K. Kidder, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 51 by activity, 151 by citations). 141 publications, h-index 31, 3,536 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/michelle-k-kidder-a5064754/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Oak Ridge National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 70 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 150 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 51 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 151 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>31</td></tr>
   <tr><th>Citations</th><td>3,536</td></tr>
   <tr><th>Publications</th><td>141</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: DAC 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: DAC 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -49,7 +49,7 @@ robots: "index, follow"
 | 2026 | [A surface chemistry perspective on CO 2 direct air capture using liquid sorbents](https://doi.org/10.1039/d6cc05164b)<br><small>with [Benjamin Doughty](/cdr-researcher-census/researchers/benjamin-doughty-a5022803/), Jan‐Michael Y. Carrillo, [Jeffrey D. Einkauf](/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/), Joshua T. Damron, [Radu Custelcean](/cdr-researcher-census/researchers/radu-custelcean-a5064099/), Robert Lee Sacci and 7 more</small> | DAC | 0 |
 | 2025 | [Performance Degradation of Amine-Infused Fiber Sorbents for Direct Air Capture: Mechanisms and Solutions](https://doi.org/10.1021/acs.iecr.5c00462)<br><small>Industrial & Engineering Chemistry Research · with [Yuxiang Wang](/cdr-researcher-census/researchers/yuxiang-wang-a5100394/), Christopher J. Janke, [David S. Sholl](/cdr-researcher-census/researchers/david-s-sholl-a5031523/), Jia Qing Leow, Joshua A. Thompson, João Marreiros and 3 more</small> | DAC | 15 |
 | 2024 | [Ionic Liquid Functionalizes the Metal Organic Framework for Microwave-Assisted Direct Air Capture of CO<sub>2</sub>](https://doi.org/10.1021/acsmaterialslett.4c00804)<br><small>ACS Materials Letters · with Muhammad Zeeshan, Aidan Klemm, Joshua T. Damron, Kinga A. Unocic, [Burcu Gurkan](/cdr-researcher-census/researchers/burcu-gurkan-a5003053/)</small> | DAC | 37 |
-| 2024 | [A multifunctional rooftop unit for direct air capture](https://doi.org/10.1039/d4va00013g)<br><small>Environmental Science Advances · with [Keju An](/cdr-researcher-census/researchers/keju-an-a5040806/), Brian Fricke, Cheng-Min Yang, Christopher J. Janke, [Costas Tsouris](/cdr-researcher-census/researchers/costas-tsouris-a5032628/), Jamieson Brechtl and 8 more</small> | DAC | 12 |
+| 2024 | [A multifunctional rooftop unit for direct air capture](https://doi.org/10.1039/d4va00013g)<br><small>Environmental Science Advances · with [Keju An](/cdr-researcher-census/researchers/keju-an-a5040806/), Brian Fricke, Cheng-Min Yang, Christopher J. Janke, Costas Tsouris, Jamieson Brechtl and 8 more</small> | DAC | 12 |
 | 2023 | [Direct air capture of CO2: from insights into the current and emerging approaches to future opportunities](https://doi.org/10.3389/frsus.2023.1167713)<br><small>Frontiers in Sustainability · with Muhammad Zeeshan, Emily Pentzer, Rachel B. Getman, [Burcu Gurkan](/cdr-researcher-census/researchers/burcu-gurkan-a5003053/)</small> | DAC | 67 |
 | 2023 | [Photochemically‐Driven CO<sub>2</sub> Release Using a Metastable‐State Photoacid for Energy Efficient Direct Air Capture](https://doi.org/10.1002/anie.202304957)<br><small>Angewandte Chemie International Edition · with [Uvinduni I. Premadasa](/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/), Adnan Elgattar, Audrey R. Miles, [Benjamin Doughty](/cdr-researcher-census/researchers/benjamin-doughty-a5022803/), [Diāna Stamberga](/cdr-researcher-census/researchers/diana-stamberga-a5070443/), Joshua T. Damron and 6 more</small> | DAC | 54 |
 | 2023 | [Microwave Regeneration and Thermal and Oxidative Stability of Imidazolium Cyanopyrrolide Ionic Liquid for Direct Air Capture of Carbon Dioxide](https://doi.org/10.1002/cssc.202300118)<br><small>ChemSusChem · with Yun‐Yang Lee, Aidan Klemm, Eda Cagli, Ruth Dikki, Yensil Park, [Burcu Gurkan](/cdr-researcher-census/researchers/burcu-gurkan-a5003053/)</small> | DAC | 29 |

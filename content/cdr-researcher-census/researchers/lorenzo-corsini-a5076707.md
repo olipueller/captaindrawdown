@@ -1,7 +1,7 @@
 ---
 title: "Lorenzo Corsini"
-description: "Lorenzo Corsini, BioNTech R&D (Austria) GmbH, Germany. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 67 by activity, 103 by citations; Europe rank 14 by activity, 36 by citations). 40 publications, h-index 18, 1,448 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Lorenzo Corsini, BioNTech R&D (Austria) GmbH, Germany. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 41 by activity, 37 by citations). 40 publications, h-index 18, 1,448 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-corsini-a5076707/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>BioNTech R&D (Austria) GmbH</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 67 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 103 by citations (beyond the list); Europe: rank 14 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 36 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 41 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 37 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>18</td></tr>
   <tr><th>Citations</th><td>1,448</td></tr>
   <tr><th>Publications</th><td>40</td></tr>
@@ -42,13 +42,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Ocean CDR 3, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Ocean CDR 3, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Seawater Electrolysis Enables Multipathway Climate Change Mitigation through Atmospheric Carbon Dioxide Removal, Renewable Hydrogen Production, and Cement and Concrete Decarbonization](https://doi.org/10.1021/jacs.6c13870)<br><small>with [Xin Chen](/cdr-researcher-census/researchers/xin-chen-a5101654/), Aaron Sabin, Aditya Kumar, Adriano Souza Leão, Camly Tran, Dale P. Prentice and 14 more</small> | Mineralization; Ocean CDR | 0 |
 | 2024 | [Seawater Enables High-Quality Carbon Removal](https://doi.org/10.1007/978-3-031-50244-6_9)<br><small>The minerals, metals & materials series · with [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Gaurav Sant](/cdr-researcher-census/researchers/gaurav-sant-a5044493/)</small> | Ocean CDR | 1 |
-| 2023 | [Electrolytic Seawater Mineralization and the Mass Balances That Demonstrate Carbon Dioxide Removal](https://doi.org/10.1021/acsestengg.3c00004)<br><small>ACS ES&T Engineering · with [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), [Steven Bustillos](/cdr-researcher-census/researchers/steven-bustillos-a5078750/), [Thomas Traynor](/cdr-researcher-census/researchers/thomas-traynor-a5025446/) and 2 more</small> | Mineralization; Ocean CDR | 85 |
+| 2023 | [Electrolytic Seawater Mineralization and the Mass Balances That Demonstrate Carbon Dioxide Removal](https://doi.org/10.1021/acsestengg.3c00004)<br><small>ACS ES&T Engineering · with [Erika Callagon La Plante](/cdr-researcher-census/researchers/erika-callagon-la-plante-a5071999/), Arnaud Bouissonnié, [Dante Simonetti](/cdr-researcher-census/researchers/dante-simonetti-a5044603/), [David Jassby](/cdr-researcher-census/researchers/david-jassby-a5039178/), Steven Bustillos, Thomas Traynor and 2 more</small> | Mineralization; Ocean CDR | 85 |
 
 ---
 

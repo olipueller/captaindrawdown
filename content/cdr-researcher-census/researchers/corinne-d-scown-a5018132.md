@@ -1,10 +1,11 @@
 ---
 title: "Corinne D. Scown"
-description: "Corinne D. Scown, Lawrence Berkeley National Laboratory, United States. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 20 by activity, 94 by citations), CDR in general (worldwide rank 238 by activity, 96 by citations). 181 publications, h-index 47, 6,942 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Corinne D. Scown, Lawrence Berkeley National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 13 by activity, 71 by citations). 181 publications, h-index 47, 6,942 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/corinne-d-scown-a5018132/"
 layout: "researcher"
 pathway: "CDR in general"
+pathway_row: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
 ---
@@ -30,8 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Lawrence Berkeley National Laboratory</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 20 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 94 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 238 by activity (beyond the list), rank 96 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 13 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 71 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>47</td></tr>
   <tr><th>Citations</th><td>6,942</td></tr>
   <tr><th>Publications</th><td>181</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: CDR in general 4, DAC 3, Biochar 2, Biomass Burial 2, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: CDR in general 4, DAC 3, Biochar 2, Biomass Burial 2, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,9 +52,9 @@ robots: "index, follow"
 | 2026 | [Missed Opportunities Forgo One-Third of Mass Timber’s Carbon Storage Potential](https://doi.org/10.1021/acs.est.6c05063)<br><small>with Ahmad Bin Thaneya, Arpad Horvath, Aysegul Petek Gursel, Baishakhi Bose, [Elisabeth Van Roijen](/cdr-researcher-census/researchers/elisabeth-van-roijen-a5053381/), [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/) and 2 more</small> | Biochar; Biomass Burial | 0 |
 | 2025 | [A techno-economic assessment of carbon dioxide removal pathways via biochemical conversion of lignocellulose to biofuels and bioplastics](https://doi.org/10.1016/j.rser.2025.115714)<br><small>Renewable and Sustainable Energy Reviews · with [Nicolás M. Clauser](/cdr-researcher-census/researchers/nicolas-m-clauser-a5072899/), [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), [William Joe Sagues](/cdr-researcher-census/researchers/william-joe-sagues-a5008564/)</small> | BECCS; Biomass Burial | 16 |
 | 2025 | [Land-based resources for engineered carbon dioxide removal in the United States exceed the expected needs](https://doi.org/10.1016/j.oneear.2025.101349)<br><small>One Earth · with Tao Dai, Alvina Aui, Andrew A. Wong, Bruno Basso, Chad Hellwinckel, [Elwin Hunter‐Sellars](/cdr-researcher-census/researchers/elwin-huntersellars-a5057320/) and 10 more</small> | BECCS; DAC | 5 |
-| 2024 | [Carbon accounting for carbon dioxide removal](https://doi.org/10.1016/j.oneear.2024.08.012)<br><small>One Earth · with Sarah Nordahl, Corey Myers, Kimberley K. Mayfield, Rebecca J. Hanes, Sarah E. Baker</small> | CDR in general | 42 |
+| 2024 | [Carbon accounting for carbon dioxide removal](https://doi.org/10.1016/j.oneear.2024.08.012)<br><small>One Earth · with Sarah Nordahl, [Corey Myers](/cdr-researcher-census/researchers/corey-myers-a5065047/), Kimberley K. Mayfield, Rebecca J. Hanes, Sarah E. Baker</small> | CDR in general | 42 |
 | 2024 | [Uncertainty in determining carbon dioxide removal potential of biochar](https://doi.org/10.1088/1748-9326/ad99e9)<br><small>Environmental Research Letters · with Seth Kane, Ahmad Bin Thaneya, Aysegul Petek Gursel, Baishakhi Bose, Fan Jin, [Sabbie A. Miller](/cdr-researcher-census/researchers/sabbie-a-miller-a5030953/) and 3 more</small> | Biochar | 14 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, [Allegra Mayer](/cdr-researcher-census/researchers/allegra-mayer-a5032848/) and 72 more</small> | CDR in general | 75 |
+| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, Allegra Mayer and 72 more</small> | CDR in general | 75 |
 | 2022 | [Prospects for carbon-negative biomanufacturing](https://doi.org/10.1016/j.tibtech.2022.09.004) | CDR in general | 61 |
 
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Hongyan Ma"
-description: "Hongyan Ma, Missouri University of Science and Technology, United States. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 92 by activity, 1023 by citations). 217 publications, h-index 58, 10,328 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Hongyan Ma, Missouri University of Science and Technology, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 57 by activity, 1010 by citations). 217 publications, h-index 58, 10,328 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/hongyan-ma-a5000214/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -27,7 +27,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Missouri University of Science and Technology</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 92 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1023 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 57 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 1010 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>58</td></tr>
   <tr><th>Citations</th><td>10,328</td></tr>
   <tr><th>Publications</th><td>217</td></tr>
@@ -38,7 +38,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

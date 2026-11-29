@@ -1,5 +1,5 @@
 {
- "version": "2026-12",
+ "version": "2026-12.1",
  "as_of": "2026-11-28",
  "next_update": "2026-12-15",
  "year_from": 2010,
@@ -18,7 +18,7 @@
    "works_last_year": 493,
    "growth": "×5.8",
    "growth_factor": 5.8,
-   "researchers": 7466,
+   "researchers": 6451,
    "companies": 96,
    "enabling": 18,
    "shops": 4,
@@ -37,7 +37,7 @@
     "y": 4.0
    },
    "bar_works": 81,
-   "bar_researchers": 86,
+   "bar_researchers": 76,
    "bar_companies": 27
   },
   {
@@ -52,7 +52,7 @@
    "works_last_year": 484,
    "growth": "×3.7",
    "growth_factor": 3.7,
-   "researchers": 8679,
+   "researchers": 8485,
    "companies": 357,
    "enabling": 64,
    "shops": 3,
@@ -86,7 +86,7 @@
    "works_last_year": 174,
    "growth": "×10.9",
    "growth_factor": 10.9,
-   "researchers": 3034,
+   "researchers": 2479,
    "companies": 26,
    "enabling": 9,
    "shops": 0,
@@ -105,7 +105,7 @@
     "y": 4.0
    },
    "bar_works": 26,
-   "bar_researchers": 35,
+   "bar_researchers": 29,
    "bar_companies": 7
   },
   {
@@ -120,7 +120,7 @@
    "works_last_year": 156,
    "growth": "×1.5",
    "growth_factor": 1.5,
-   "researchers": 2593,
+   "researchers": 2468,
    "companies": 83,
    "enabling": 8,
    "shops": 0,
@@ -139,7 +139,7 @@
     "y": 4.0
    },
    "bar_works": 41,
-   "bar_researchers": 30,
+   "bar_researchers": 29,
    "bar_companies": 23
   },
   {
@@ -154,7 +154,7 @@
    "works_last_year": 148,
    "growth": "×8.7",
    "growth_factor": 8.7,
-   "researchers": 2064,
+   "researchers": 2001,
    "companies": 36,
    "enabling": 7,
    "shops": 2,
@@ -188,7 +188,7 @@
    "works_last_year": 104,
    "growth": "×6.1",
    "growth_factor": 6.1,
-   "researchers": 2035,
+   "researchers": 1981,
    "companies": 37,
    "enabling": 0,
    "shops": 0,
@@ -222,7 +222,7 @@
    "works_last_year": 22,
    "growth": "0 → 22",
    "growth_factor": 0,
-   "researchers": 381,
+   "researchers": 329,
    "companies": 32,
    "enabling": 0,
    "shops": 3,
@@ -256,7 +256,7 @@
    "works_last_year": 200,
    "growth": "×3.1",
    "growth_factor": 3.1,
-   "researchers": 2379,
+   "researchers": 2278,
    "companies": 0,
    "enabling": 148,
    "shops": 2,
@@ -281,7 +281,7 @@
  ],
  "totals": {
   "works": 9840,
-  "researchers": 25050,
+  "researchers": 23192,
   "shops": 14,
   "url_papers": "/cdr-researcher-census/pathways/",
   "url_researchers": "/cdr-researcher-census/",

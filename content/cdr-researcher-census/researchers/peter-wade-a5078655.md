@@ -1,7 +1,7 @@
 ---
 title: "Peter Wade"
-description: "Peter Wade, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 415 by activity, 25 by citations; Europe rank 187 by activity, 17 by citations). 11 publications, h-index 7, 1,998 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Peter Wade, UNDO Carbon Ltd, United Kingdom. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 491 by activity, 22 by citations; Europe rank 193 by activity, 17 by citations). 11 publications, h-index 7, 1,998 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/peter-wade-a5078655/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>UNDO Carbon Ltd</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 415 by activity (beyond the list), rank 25 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 187 by activity (beyond the list), rank 17 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 491 by activity (beyond the list), rank 22 <a href="/data/researchers/enhanced-weathering/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 193 by activity (beyond the list), rank 17 <a href="/data/researchers/enhanced-weathering/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>7</td></tr>
   <tr><th>Citations</th><td>1,998</td></tr>
   <tr><th>Publications</th><td>11</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Enhanced Weathering 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with [Kirstine Skov](/cdr-researcher-census/researchers/kirstine-skov-a5042164/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 78 |
+| 2023 | [Initial agronomic benefits of enhanced weathering using basalt: A study of spring oat in a temperate climate](https://doi.org/10.1371/journal.pone.0295031)<br><small>PLoS ONE · with Kirstine Skov, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), Dave George, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), Ifeoma Edeh, Jez Wardman and 10 more</small> | Enhanced Weathering | 78 |
 | 2022 | [Enhanced Weathering Using Basalt Rock Powder: Carbon Sequestration, Co-benefits and Risks in a Mesocosm Study With Solanum tuberosum](https://doi.org/10.3389/fclim.2022.869456)<br><small>Frontiers in Climate · with [Arthur Vienne](/cdr-researcher-census/researchers/arthur-vienne-a5086565/), [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Miguel Portillo‐Estrada](/cdr-researcher-census/researchers/miguel-portilloestrada-a5038713/), Samuel Ijiehon, [Sílvia Poblador](/cdr-researcher-census/researchers/silvia-poblador-a5084556/), [Sara Vicca](/cdr-researcher-census/researchers/sara-vicca-a5006929/)</small> | Enhanced Weathering | 166 |
 | 2021 | [Effects of mineralogy, chemistry and physical properties of basalts on carbon capture potential and plant-nutrient element release via enhanced weathering](https://doi.org/10.1016/j.apgeochem.2021.105023)<br><small>Applied Geochemistry · with [Amy L. Lewis](/cdr-researcher-census/researchers/amy-l-lewis-a5050000/), [Binoy Sarkar](/cdr-researcher-census/researchers/binoy-sarkar-a5083577/), [Evan H. DeLucia](/cdr-researcher-census/researchers/evan-h-delucia-a5044416/), [I. B. Kantola](/cdr-researcher-census/researchers/i-b-kantola-a5084112/), [Jonathan R. Leake](/cdr-researcher-census/researchers/jonathan-r-leake-a5082439/), [Kalu Davies](/cdr-researcher-census/researchers/kalu-davies-a5004833/) and 9 more</small> | Enhanced Weathering | 219 |
 

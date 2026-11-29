@@ -1,7 +1,7 @@
 ---
 title: "Jeroen Meersmans"
-description: "Jeroen Meersmans, University of Liège, Belgium. CDR Researcher Census top lists (2026-12): Biochar (Europe rank 48 by activity, 121 by citations). 173 publications, h-index 48, 9,330 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jeroen Meersmans, University of Liège, Belgium. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 46 by activity, 121 by citations). 173 publications, h-index 48, 9,330 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/jeroen-meersmans-a5024947/"
 layout: "researcher"
 pathway: "Biochar"
@@ -27,7 +27,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Liège</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 48 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 121 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 46 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 121 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>48</td></tr>
   <tr><th>Citations</th><td>9,330</td></tr>
   <tr><th>Publications</th><td>173</td></tr>
@@ -38,11 +38,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Mineral‑fungal interactions in response to biochar amendment: implications for carbon storage in saline-alkali soil](https://doi.org/10.1007/s11104-025-07360-3)<br><small>Plant and Soil · with Lu Liu, Mengmeng Chen, Shirong Zhang, Yuyi Li, Xiaodong Ding</small> | Biochar | 2 |
+| 2025 | [Mineral‑fungal interactions in response to biochar amendment: implications for carbon storage in saline-alkali soil](https://doi.org/10.1007/s11104-025-07360-3)<br><small>Plant and Soil · with Lu Liu, Mengmeng Chen, Shirong Zhang, [Yuyi Li](/cdr-researcher-census/researchers/yuyi-li-a5045834/), Xiaodong Ding</small> | Biochar | 2 |
 | 2025 | [Maximizing Biochar Climate Change Mitigation Impact Through Optimized Logistics](https://doi.org/10.1111/gcbb.70083)<br><small>GCB Bioenergy · with David Lefebvre, Jack Edgar, Matthieu Heitz, Xiaotao Bi, Jean‐Thomas Cornelis</small> | Biochar | 0 |
 | 2023 | [Accumulation of century-old biochar contributes to carbon storage and stabilization in the subsoil](https://doi.org/10.1016/j.geoderma.2023.116717)<br><small>with Jean‐Thomas Cornelis, [Jens Leifeld](/cdr-researcher-census/researchers/jens-leifeld-a5078135/), Julien Fouché, Victor Burgeon</small> | Biochar | 20 |
 | 2023 | [Environmental factors controlling biochar climate change mitigation potential in British Columbia's agricultural soils](https://doi.org/10.1111/gcbb.13109)<br><small>with David Lefebvre, Jack Edgar, Jean‐Thomas Cornelis, Morgan Hamilton, Xiaotao Bi</small> | Biochar | 13 |

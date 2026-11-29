@@ -1,7 +1,7 @@
 ---
 title: "Michaël Becidan"
-description: "Michaël Becidan, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 14 by activity, 649 by citations; Europe rank 11 by activity, 309 by citations). 68 publications, h-index 21, 1,563 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Michaël Becidan, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 22 by activity, 645 by citations; Europe rank 18 by activity, 309 by citations). 68 publications, h-index 21, 1,563 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/michael-becidan-a5089920/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>SINTEF Energy Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 14 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 649 by citations (beyond the list); Europe: rank 11 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 309 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 22 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 645 by citations (beyond the list); Europe: rank 18 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 309 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>21</td></tr>
   <tr><th>Citations</th><td>1,563</td></tr>
   <tr><th>Publications</th><td>68</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Potential and challenges for CDR in the European pulp and paper sector](https://doi.org/10.3389/fclim.2026.1834276)<br><small>with Kristin Jordal, Chiara Spampinato, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), Rubén M. Montañés, [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/) and 2 more</small> | BECCS | 1 |
-| 2025 | [Conceptual design and process assessment of a MSW waste-to-energy plant with oxy-combustion CO 2 capture](https://doi.org/10.1080/17583004.2025.2473913)<br><small>with Chao Fu, Johnny Stuen, Mario Ditaranto, Sjur Bjarte Dalsbotten, Øystein Aaslands</small> | BECCS | 12 |
+| 2025 | [Conceptual design and process assessment of a MSW waste-to-energy plant with oxy-combustion CO 2 capture](https://doi.org/10.1080/17583004.2025.2473913)<br><small>with Chao Fu, Johnny Stuen, [Mario Ditaranto](/cdr-researcher-census/researchers/mario-ditaranto-a5047661/), Sjur Bjarte Dalsbotten, Øystein Aaslands</small> | BECCS | 12 |
 | 2025 | [D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants](https://doi.org/10.5281/zenodo.17657612)<br><small>Zenodo (repository) · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Luca Riboldi, [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/) and 1 more</small> | BECCS | 1 |
 | 2024 | [What is the potential of bioCCS to deliver negative emissions in Norway? From biomass mapping to a window of negative emissions potential](https://doi.org/10.1016/j.susmat.2024.e00912)<br><small>Sustainable materials and technologies · with Nikalet Everson, Petronelle Holt, [Rahul Anantharaman](/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/), Roger Khalil</small> | BECCS | 11 |
 | 2021 | [Negative Emissions in the Waste-to-Energy Sector: An Overview of the Newest-CCUS Programme](https://doi.org/10.2139/ssrn.3812571)<br><small>SSRN Electronic Journal (repository) · with [Mathieu Lucquiaud](/cdr-researcher-census/researchers/mathieu-lucquiaud-a5084791/), Dan Su, Hannah Chalmers, Joseba Moreno Mendaza, Karen N. Finney, Laura Herraiz and 11 more</small> | BECCS | 6 |

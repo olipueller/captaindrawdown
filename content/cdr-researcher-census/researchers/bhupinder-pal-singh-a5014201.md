@@ -1,7 +1,7 @@
 ---
 title: "Bhupinder Pal Singh"
-description: "Bhupinder Pal Singh, University of New England, Australia. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 163 by activity, 62 by citations). 145 publications, h-index 55, 13,686 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Bhupinder Pal Singh, University of New England, Australia. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 127 by activity, 62 by citations). 145 publications, h-index 55, 13,686 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/bhupinder-pal-singh-a5014201/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of New England</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 163 by activity (beyond the list), rank 62 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 127 by activity (beyond the list), rank 62 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>55</td></tr>
   <tr><th>Citations</th><td>13,686</td></tr>
   <tr><th>Publications</th><td>145</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: Biochar 8, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: Biochar 8, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -52,7 +52,7 @@ robots: "index, follow"
 | 2022 | [Effects of slag and biochar amendments on microorganisms and fractions of soil organic carbon during flooding in a paddy field after two years in southeastern China](https://doi.org/10.1016/j.scitotenv.2022.153783)<br><small>The Science of The Total Environment · with Shaoying Lin, Abdulwahed Fahad Alrefaei, Akash Tariq, Fanjiang Zeng, [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), Martin Wiesmeier and 5 more</small> | Biochar; Enhanced Weathering | 47 |
 | 2022 | [Combined slag and biochar amendments to subtropical paddy soils lead to a short-term change of bacteria community structure and rise of soil organic carbon](https://doi.org/10.1016/j.apsoil.2022.104593)<br><small>Applied Soil Ecology · with Shaoying Lin, Chengju Su, [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/), Marcos Fernández‐Martínez, Weiqi Wang and 2 more</small> | Biochar | 32 |
 | 2021 | [Effects of nitrogen-enriched biochar on rice growth and yield, iron dynamics, and soil carbon storage and emissions: A tool to improve sustainable rice cultivation](https://doi.org/10.1016/j.envpol.2021.117565)<br><small>Environmental Pollution · with Xiaolei Yin, [Ehsan Tavakkoli](/cdr-researcher-census/researchers/ehsan-tavakkoli-a5011143/), [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/), Liangquan Wu, Xuping Xu and 3 more</small> | Biochar | 84 |
-| 2021 | [Biochar decreased rhizodeposits stabilization via opposite effects on bacteria and fungi: diminished fungi-promoted aggregation and enhanced bacterial mineralization](https://doi.org/10.1007/s00374-020-01539-9)<br><small>Biology and Fertility of Soils · with Zhiyi Chen, Amit Kumar, Hua Tu, Tida Ge, Yingyi Fu, [Yu Luo](/cdr-researcher-census/researchers/yu-luo-a5086244/) and 1 more</small> | Biochar | 41 |
+| 2021 | [Biochar decreased rhizodeposits stabilization via opposite effects on bacteria and fungi: diminished fungi-promoted aggregation and enhanced bacterial mineralization](https://doi.org/10.1007/s00374-020-01539-9)<br><small>Biology and Fertility of Soils · with Zhiyi Chen, Amit Kumar, Hua Tu, [Tida Ge](/cdr-researcher-census/researchers/tida-ge-a5076632/), Yingyi Fu, [Yu Luo](/cdr-researcher-census/researchers/yu-luo-a5086244/) and 1 more</small> | Biochar | 41 |
 | 2021 | [Rhizosphere microbiome modulated effects of biochar on ryegrass 15N uptake and rhizodeposited 13C allocation in soil](https://doi.org/10.1007/s11104-021-04845-9)<br><small>Plant and Soil · with Yingyi Fu, Amit Kumar, Brian J. Reid, Lijun Chen, Lu Luan, Marc Redmile‐Gordon and 10 more</small> | Biochar | 29 |
 
 ---

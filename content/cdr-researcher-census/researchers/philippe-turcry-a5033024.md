@@ -1,7 +1,7 @@
 ---
 title: "Philippe Turcry"
-description: "Philippe Turcry, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12): Mineralization (worldwide rank 161 by activity, 90 by citations; Europe rank 31 by activity, 32 by citations). 148 publications, h-index 31, 3,468 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Philippe Turcry, Centre National de la Recherche Scientifique, France. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 125 by activity, 90 by citations; Europe rank 28 by activity, 31 by citations). 148 publications, h-index 31, 3,468 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/philippe-turcry-a5033024/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -27,7 +27,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Centre National de la Recherche Scientifique</td></tr>
   <tr><th>Country</th><td>France</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 161 by activity (beyond the list), rank 90 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 31 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 32 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 125 by activity (beyond the list), rank 90 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 28 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 31 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>31</td></tr>
   <tr><th>Citations</th><td>3,468</td></tr>
   <tr><th>Publications</th><td>148</td></tr>
@@ -38,12 +38,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [A comparative study of CO2 uptake quantification methods: A case study on recycled concrete aggregates under natural carbonation](https://doi.org/10.1016/j.jobe.2025.111845)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Bogdan Grigore Cazacliu, Jérôme Lux, Pierre-Yves Mahieux, [Yunlu Hou](/cdr-researcher-census/researchers/yunlu-hou-a5046253/)</small> | Mineralization | 22 |
-| 2023 | [Evolution of microstructure and CO2 diffusion coefficient of compacted recycled aggregates during carbonation investigated by X-ray tomography](https://doi.org/10.1016/j.conbuildmat.2023.130715)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Jérôme Lux, Pierre-Yves Mahieux, [Yunlu Hou](/cdr-researcher-census/researchers/yunlu-hou-a5046253/)</small> | Mineralization | 14 |
+| 2025 | [A comparative study of CO2 uptake quantification methods: A case study on recycled concrete aggregates under natural carbonation](https://doi.org/10.1016/j.jobe.2025.111845)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Bogdan Grigore Cazacliu, [Jérôme Lux](/cdr-researcher-census/researchers/jerome-lux-a5028539/), [Pierre-Yves Mahieux](/cdr-researcher-census/researchers/pierre-yves-mahieux-a5091664/), [Yunlu Hou](/cdr-researcher-census/researchers/yunlu-hou-a5046253/)</small> | Mineralization | 22 |
+| 2023 | [Evolution of microstructure and CO2 diffusion coefficient of compacted recycled aggregates during carbonation investigated by X-ray tomography](https://doi.org/10.1016/j.conbuildmat.2023.130715)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), [Jérôme Lux](/cdr-researcher-census/researchers/jerome-lux-a5028539/), [Pierre-Yves Mahieux](/cdr-researcher-census/researchers/pierre-yves-mahieux-a5091664/), [Yunlu Hou](/cdr-researcher-census/researchers/yunlu-hou-a5046253/)</small> | Mineralization | 14 |
 | 2022 | [Quantification of CO2 uptake of concretes with mineral additions after 10-year natural carbonation](https://doi.org/10.1016/j.jclepro.2022.131362)<br><small>with [Abdelkarim Aït‐Mokhtar](/cdr-researcher-census/researchers/abdelkarim-aitmokhtar-a5078366/), Akli Younsi</small> | Mineralization | 56 |
 
 ---

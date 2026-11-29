@@ -1,7 +1,7 @@
 ---
 title: "Rahul Anantharaman"
-description: "Rahul Anantharaman, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 45 by activity, 866 by citations; Europe rank 32 by activity, 415 by citations). 166 publications, h-index 36, 4,734 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Rahul Anantharaman, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 58 by activity, 846 by citations; Europe rank 42 by activity, 405 by citations). 166 publications, h-index 36, 4,734 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>SINTEF Energy Research</td></tr>
   <tr><th>Country</th><td>Norway</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 45 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 866 by citations (beyond the list); Europe: rank 32 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 415 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 58 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 846 by citations (beyond the list); Europe: rank 42 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 405 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>36</td></tr>
   <tr><th>Citations</th><td>4,734</td></tr>
   <tr><th>Publications</th><td>166</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

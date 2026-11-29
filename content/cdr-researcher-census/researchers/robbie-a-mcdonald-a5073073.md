@@ -1,7 +1,7 @@
 ---
 title: "Robbie A. McDonald"
-description: "Robbie A. McDonald, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12): Mineralization (Europe rank 48 by activity, 87 by citations). 264 publications, h-index 56, 10,675 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Robbie A. McDonald, University of Exeter, United Kingdom. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 43 by activity, 87 by citations). 264 publications, h-index 56, 10,675 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/robbie-a-mcdonald-a5073073/"
 layout: "researcher"
 pathway: "DAC"
@@ -31,7 +31,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Exeter</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>Europe: rank 48 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 87 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>Europe: rank 43 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 87 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>56</td></tr>
   <tr><th>Citations</th><td>10,675</td></tr>
   <tr><th>Publications</th><td>264</td></tr>
@@ -42,11 +42,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: DAC 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: DAC 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Mineralisation as a carbon sink for DAC: A case-study for solar thermal process integration](https://doi.org/10.1016/j.clet.2025.100974)<br><small>Cleaner Engineering and Technology · with Dia Milani, Geoffrey Drewer, [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), Haftom Weldekidan, Michael Rae, [Nouman Rafique Mirza](/cdr-researcher-census/researchers/nouman-rafique-mirza-a5036697/) and 4 more</small> | DAC; Mineralization | 1 |
+| 2025 | [Mineralisation as a carbon sink for DAC: A case-study for solar thermal process integration](https://doi.org/10.1016/j.clet.2025.100974)<br><small>Cleaner Engineering and Technology · with Dia Milani, Geoffrey Drewer, [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), Haftom Weldekidan, Michael Rae, Nouman Rafique Mirza and 4 more</small> | DAC; Mineralization | 1 |
 | 2024 | [Ex-situ mineral carbonation process challenges and technology enablers: A review from Australia’s perspective](https://doi.org/10.1016/j.mineng.2024.109124)<br><small>Minerals Engineering · with Dia Milani, [Graeme Puxty](/cdr-researcher-census/researchers/graeme-puxty-a5088038/), Haftom Weldekidan, Phillip Fawell, [Paul Feron](/cdr-researcher-census/researchers/paul-feron-a5057846/)</small> | DAC; Mineralization | 29 |
 
 ---

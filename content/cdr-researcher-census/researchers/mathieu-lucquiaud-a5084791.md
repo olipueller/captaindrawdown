@@ -1,7 +1,7 @@
 ---
 title: "Mathieu Lucquiaud"
-description: "Mathieu Lucquiaud, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 30 by activity, 228 by citations; Europe rank 22 by activity, 127 by citations). 138 publications, h-index 29, 2,383 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Mathieu Lucquiaud, University of Sheffield, United Kingdom. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 20 by activity, 222 by citations; Europe rank 16 by activity, 123 by citations). 138 publications, h-index 29, 2,383 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/mathieu-lucquiaud-a5084791/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Sheffield</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 30 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 228 by citations (beyond the list); Europe: rank 22 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 127 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 20 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 222 by citations (beyond the list); Europe: rank 16 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 123 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>29</td></tr>
   <tr><th>Citations</th><td>2,383</td></tr>
   <tr><th>Publications</th><td>138</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: BECCS 7, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: BECCS 7, DAC 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -54,7 +54,7 @@ robots: "index, follow"
 | 2022 | [Thermal integration of waste to energy plants with Post-combustion CO2 capture](https://doi.org/10.1016/j.fuel.2022.126004)<br><small>with Dan Su, Hannah Chalmers, Laura Herraiz, R. Camilla Thomson</small> | BECCS | 72 |
 | 2022 | [Assessing the negative carbon emissions potential from the Waste-to-Energy sector in Europe](https://doi.org/10.2139/ssrn.4286042)<br><small>preprint · with Dan Su, Hasan Muslemani, Iain A. Struthers, Laura Herraiz, R. Camilla Thomson</small> | BECCS | 8 |
 | 2022 | [A performance modelling study of integrating a MEA direct air capture unit with a CCGT absorber](https://doi.org/10.2139/ssrn.4283821)<br><small>SSRN Electronic Journal (repository) · with [Stavros Michailos](/cdr-researcher-census/researchers/stavros-michailos-a5052441/), Abby Samson, Jon Gibbins</small> | DAC | 5 |
-| 2021 | [Negative Emissions in the Waste-to-Energy Sector: An Overview of the Newest-CCUS Programme](https://doi.org/10.2139/ssrn.3812571)<br><small>SSRN Electronic Journal (repository) · with Dan Su, Hannah Chalmers, Joseba Moreno Mendaza, Karen N. Finney, Laura Herraiz, Mario Ditaranto and 11 more</small> | BECCS | 6 |
+| 2021 | [Negative Emissions in the Waste-to-Energy Sector: An Overview of the Newest-CCUS Programme](https://doi.org/10.2139/ssrn.3812571)<br><small>SSRN Electronic Journal (repository) · with Dan Su, Hannah Chalmers, Joseba Moreno Mendaza, Karen N. Finney, Laura Herraiz, [Mario Ditaranto](/cdr-researcher-census/researchers/mario-ditaranto-a5047661/) and 11 more</small> | BECCS | 6 |
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Nicolas Alaux"
-description: "Nicolas Alaux, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 15 by activity, 197 by citations; Europe rank 6 by activity, 79 by citations). 51 publications, h-index 12, 500 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nicolas Alaux, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 11 by activity, 162 by citations; Europe rank 4 by activity, 64 by citations). 51 publications, h-index 12, 500 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nicolas-alaux-a5069741/"
 layout: "researcher"
 pathway: "Biomass Burial"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Graz University of Technology</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
   <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass durably without burning it: buried or injected underground, sunk in the deep sea, or bound in long-lived materials such as buildings.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 15 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 197 by citations (beyond the list); Europe: rank 6 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 79 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 11 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 162 by citations (beyond the list); Europe: rank 4 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 64 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>12</td></tr>
   <tr><th>Citations</th><td>500</td></tr>
   <tr><th>Publications</th><td>51</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biomass Burial 2, Mineralization 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biomass Burial 2, Mineralization 1, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://doi.org/10.1016/j.jenvman.2026.129794)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [J. Zhong](/cdr-researcher-census/researchers/j-zhong-a5109044/), [Judit Kockat](/cdr-researcher-census/researchers/judit-kockat-a5000041/) and 5 more</small> | Biomass Burial; Mineralization | 2 |
+| 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://doi.org/10.1016/j.jenvman.2026.129794)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), Delphine Ramon, J. Zhong, Judit Kockat and 5 more</small> | Biomass Burial; Mineralization | 2 |
 | 2026 | [Carbon storage and mitigation potential of structural wood and biochar-based concrete in global urban building scenarios](https://doi.org/10.1088/1748-9326/ae9f73)<br><small>with [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), Bas van Ruijven, Di Sheng, [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Felix Creutzig](/cdr-researcher-census/researchers/felix-creutzig-a5078552/), Florian Maczek and 4 more</small> | Biochar; Biomass Burial | 0 |
 
 ---

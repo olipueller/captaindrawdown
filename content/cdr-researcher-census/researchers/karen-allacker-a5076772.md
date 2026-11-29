@@ -1,7 +1,7 @@
 ---
 title: "Karen Allacker"
-description: "Karen Allacker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12): Biomass Burial (worldwide rank 28 by activity, 176 by citations; Europe rank 9 by activity, 67 by citations), Mineralization (worldwide rank 77 by activity, 877 by citations; Europe rank 18 by activity, 194 by citations). 275 publications, h-index 33, 4,175 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Karen Allacker, KU Leuven, Belgium. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 13 by activity, 136 by citations; Europe rank 6 by activity, 49 by citations), Mineralization (worldwide rank 57 by activity, 885 by citations; Europe rank 16 by activity, 198 by citations). 275 publications, h-index 33, 4,175 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/karen-allacker-a5076772/"
 layout: "researcher"
 pathway: "Mineralization"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>KU Leuven</td></tr>
   <tr><th>Country</th><td>Belgium</td></tr>
   <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 28 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 176 by citations (beyond the list); Europe: rank 9 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 67 by citations (beyond the list) (2026-12)</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 77 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 877 by citations (beyond the list); Europe: rank 18 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 194 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 13 <a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">by activity</a>, rank 136 by citations (beyond the list); Europe: rank 6 <a href="/data/researchers/biomass-burial/#most-active-europe-top-50">by activity</a>, rank 49 by citations (beyond the list) (2026-12.1)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 57 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 885 by citations (beyond the list); Europe: rank 16 <a href="/data/researchers/mineralization/#most-active-europe-top-50">by activity</a>, rank 198 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>4,175</td></tr>
   <tr><th>Publications</th><td>275</td></tr>
@@ -42,12 +42,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Mineralization 2, Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Mineralization 2, Biomass Burial 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Carbonated alkali-activated cementitious material with radiative cooling properties for urban heat mitigation](https://doi.org/10.1016/j.clema.2026.100380)<br><small>with Amaia Iturrospe, Arantxa Arbe, Jorge S. Dolado, José A. Ibáñez, Nick Adams, T.S.N. De la Fuente</small> | Mineralization | 3 |
-| 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://doi.org/10.1016/j.jenvman.2026.129794)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), [Delphine Ramon](/cdr-researcher-census/researchers/delphine-ramon-a5081892/), [J. Zhong](/cdr-researcher-census/researchers/j-zhong-a5109044/), [Judit Kockat](/cdr-researcher-census/researchers/judit-kockat-a5000041/) and 5 more</small> | Biomass Burial; Mineralization | 2 |
+| 2026 | [Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings](https://doi.org/10.1016/j.jenvman.2026.129794)<br><small>with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), [Alessio Mastrucci](/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/), [Alexander Passer](/cdr-researcher-census/researchers/alexander-passer-a5070763/), Delphine Ramon, J. Zhong, Judit Kockat and 5 more</small> | Biomass Burial; Mineralization | 2 |
 | 2025 | [Increasing the Evidence: The Role of Wooden Buildings and Forest Carbon Sinks on the Path to net-zero GHG emissions](https://doi.org/10.1088/1755-1315/1554/1/012117)<br><small>IOP Conference Series Earth and Environmental Science · with [Dominik Maierhofer](/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/), C E Caballero-Güereca, D Ramon, David Gierlinger, K Allacker, M Röck and 3 more</small> | Biomass Burial | 1 |
 
 ---

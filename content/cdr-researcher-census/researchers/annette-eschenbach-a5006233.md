@@ -1,7 +1,7 @@
 ---
 title: "Annette Eschenbach"
-description: "Annette Eschenbach, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 70 by activity, 2088 by citations; Europe rank 27 by activity, 413 by citations). 138 publications, h-index 19, 1,292 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Annette Eschenbach, Universität Hamburg, Germany. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 61 by activity, 2060 by citations; Europe rank 24 by activity, 418 by citations). 138 publications, h-index 19, 1,292 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/annette-eschenbach-a5006233/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universität Hamburg</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 70 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 2088 by citations (beyond the list); Europe: rank 27 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 413 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>worldwide: rank 61 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 2060 by citations (beyond the list); Europe: rank 24 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 418 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,292</td></tr>
   <tr><th>Publications</th><td>138</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5, Enhanced Weathering 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Biochar dominated the combined effect of silicate rock powder and biochar application on extracellular enzyme kinetics and nutrient dynamics in a sandy soil](https://doi.org/10.1016/j.still.2026.107234)<br><small>with Maria Ansari, [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Michaela A. Dippold, [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/), [Susanne E. Hamburger](/cdr-researcher-census/researchers/susanne-e-hamburger-a5116618/) and 2 more</small> | Biochar; Enhanced Weathering | 3 |
+| 2026 | [Biochar dominated the combined effect of silicate rock powder and biochar application on extracellular enzyme kinetics and nutrient dynamics in a sandy soil](https://doi.org/10.1016/j.still.2026.107234)<br><small>with Maria Ansari, [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), Michaela A. Dippold, [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/), Susanne E. Hamburger and 2 more</small> | Biochar; Enhanced Weathering | 3 |
 | 2026 | [Rock-enhanced biochar exhibits similar priming effect as pure biochar application while improving short-term carbon stabilization in agricultural soils](https://doi.org/10.1007/s00374-026-02030-7)<br><small>with Maria Seedtke, Annemarie Lübeck, [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Nikolas Hagemann](/cdr-researcher-census/researchers/nikolas-hagemann-a5062868/), [Joscha N. Becker](/cdr-researcher-census/researchers/joscha-n-becker-a5012439/)</small> | Biochar; Enhanced Weathering | 0 |
 | 2025 | [Pyrogenic carbon and carbonating minerals for carbon capture and storage (PyMiCCS) part II: organic and inorganic carbon dioxide removal in an Oxisol](https://doi.org/10.3389/fclim.2025.1592454)<br><small>Frontiers in Climate · with [Maria-Elena Vorrath](/cdr-researcher-census/researchers/maria-elena-vorrath-a5010895/), Chris Aldrich, Cierra Aldrich, Janine Börker, [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Joscha N. Becker](/cdr-researcher-census/researchers/joscha-n-becker-a5012439/) and 5 more</small> | Biochar; Enhanced Weathering | 16 |
 | 2025 | [Long-term carbon dioxide removal potential from the application of wood biochar and basanite rock powder in sandy soil using the LiDELSv2 process-based modeling approach](https://doi.org/10.1088/1748-9326/ae21f6)<br><small>Environmental Research Letters · with Mikita Maslouski, Christian Beer, [Claudia Kammann](/cdr-researcher-census/researchers/claudia-kammann-a5061014/), [Johannes Meyer zu Drewer](/cdr-researcher-census/researchers/johannes-meyer-zu-drewer-a5089195/), [Joscha N. Becker](/cdr-researcher-census/researchers/joscha-n-becker-a5012439/), Maria Seedtke and 4 more</small> | Biochar; Enhanced Weathering | 4 |

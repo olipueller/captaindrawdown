@@ -1,7 +1,7 @@
 ---
 title: "Nicoletta Brazzola"
-description: "Nicoletta Brazzola, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 60 by activity, 708 by citations; Europe rank 21 by activity, 218 by citations). 31 publications, h-index 5, 225 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Nicoletta Brazzola, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 90 by activity, 610 by citations; Europe rank 21 by activity, 180 by citations). 31 publications, h-index 5, 225 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Oxford</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 60 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 708 by citations (beyond the list); Europe: rank 21 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 218 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 90 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 610 by citations (beyond the list); Europe: rank 21 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 180 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>5</td></tr>
   <tr><th>Citations</th><td>225</td></tr>
   <tr><th>Publications</th><td>31</td></tr>
@@ -41,13 +41,13 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 6, CDR in general 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 6, CDR in general 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Short-term action is key for gigaton-scale Direct Air Capture by 2050](https://doi.org/10.1038/s41467-026-72691-3)<br><small>with Tatjana Zurbriggen, Adrian Odenweller, Falko Ueckerdt, [Joeri Rogelj](/cdr-researcher-census/researchers/joeri-rogelj-a5017820/)</small> | DAC | 5 |
-| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://doi.org/10.1016/j.joule.2026.102707)<br><small>with [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), Tobias S. Schmidt, Yash Dubey, Bjarne Steffen</small> | DAC | 0 |
-| 2026 | [Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage](https://doi.org/10.26434/chemrxiv.15011130/v1)<br><small>preprint · with [Vittoria Bolongaro](/cdr-researcher-census/researchers/vittoria-bolongaro-a5092617/), Gian Kaufmann, [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), [Vincent Dufour‐Décieux](/cdr-researcher-census/researchers/vincent-dufourdecieux-a5012073/), [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
+| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://doi.org/10.1016/j.joule.2026.102707)<br><small>with [Katrin Sievert](/cdr-researcher-census/researchers/katrin-sievert-a5094051/), Cyril Brunner, [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), [Tobias S. Schmidt](/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/), Yash Dubey, [Bjarne Steffen](/cdr-researcher-census/researchers/bjarne-steffen-a5051413/)</small> | DAC | 0 |
+| 2026 | [Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage](https://doi.org/10.26434/chemrxiv.15011130/v1)<br><small>preprint · with Vittoria Bolongaro, Gian Kaufmann, [Tom Terlouw](/cdr-researcher-census/researchers/tom-terlouw-a5036170/), Vincent Dufour‐Décieux, [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
 | 2026 | [Die Integration der CO2-Entnahme in den Emissionshandel der EU](https://doi.org/10.18449/2026a56)<br><small>with Leona Tenkhoff, Darius Sultani</small> | BECCS; DAC | 0 |
 | 2025 | [The role of direct air capture in achieving climate-neutral aviation](https://doi.org/10.1038/s41467-024-55482-6)<br><small>Nature Communications · with Amir Meskaldji, Anthony Patt, Tim Tröndle, Christian Moretti</small> | DAC | 59 |
 | 2025 | [Between Mitigation and Capture Deterrence: How Both Technology Optimism and Pessimism May Derail the Energy Transition](https://doi.org/10.2139/ssrn.5276156)<br><small>SSRN Electronic Journal (preprint) · with Jacob Mannhardt, Tim Tröndle, Giovanni Sansavini</small> | CDR in general | 2 |

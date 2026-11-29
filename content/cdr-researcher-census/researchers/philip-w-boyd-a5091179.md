@@ -1,7 +1,7 @@
 ---
 title: "Philip W. Boyd"
-description: "Philip W. Boyd, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 11 by activity, 4 by citations). 511 publications, h-index 105, 45,717 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Philip W. Boyd, University of Tasmania, Australia. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 10 by activity, 4 by citations). 511 publications, h-index 105, 45,717 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/philip-w-boyd-a5091179/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of Tasmania</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 11 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 10 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 4 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>105</td></tr>
   <tr><th>Citations</th><td>45,717</td></tr>
   <tr><th>Publications</th><td>511</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-17 CDR-relevant works since 2021, by pathway: Ocean CDR 17. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+17 CDR-relevant works since 2021, by pathway: Ocean CDR 17. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Scientific evidence does not support oyster farming as a marine carbon dioxide removal strategy for climate mitigation](https://doi.org/10.1073/pnas.2533459123)<br><small>Proceedings of the National Academy of Sciences · with [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Christopher J. Gobler, [Cliff S. Law](/cdr-researcher-census/researchers/cliff-s-law-a5017572/), Frédéric Gazeau, [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/), Marc Métian and 4 more</small> | Ocean CDR | 5 |
-| 2026 | [Strategic research priorities for marine climate interventions in Australia](https://doi.org/10.1080/18366503.2026.2665493)<br><small>with Kerryn Brent, Andrew Lenton, Bronte Tilbrook, Clothilde Langlais, [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), Elizabeth H. Shadwick and 16 more</small> | Ocean CDR | 1 |
+| 2026 | [Strategic research priorities for marine climate interventions in Australia](https://doi.org/10.1080/18366503.2026.2665493)<br><small>with [Kerryn Brent](/cdr-researcher-census/researchers/kerryn-brent-a5025199/), Andrew Lenton, Bronte Tilbrook, Clothilde Langlais, [Damon Britton](/cdr-researcher-census/researchers/damon-britton-a5004968/), Elizabeth H. Shadwick and 16 more</small> | Ocean CDR | 1 |
 | 2026 | [Effects of ocean alkalinity enhancement on Southern Ocean phytoplankton growth and community composition](https://doi.org/10.22541/essoar.15002244/v1)<br><small>with Anita Butterley, Ashley T. Townsend, Pauline Latour, [Robert F. Strzepek](/cdr-researcher-census/researchers/robert-f-strzepek-a5087477/), Talitha Nelson, [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/)</small> | Ocean CDR | 0 |
 | 2025 | [Illuminating deep-sea considerations and experimental approaches for mCDR proposals](https://doi.org/10.1088/1748-9326/add8a6)<br><small>with Natalya D. Gallo, Ana Colaço, Ana Hilário, Andrew R. Thurber, Anna Meta×as, Christine L. Huffard and 18 more</small> | Ocean CDR | 7 |
 | 2025 | [The need to explore the potential of marine CDR – A guide for policy makers](https://hal.science/hal-04907446v1/file/Boyd_etal_2025.pdf)<br><small>SPIRE - Sciences Po Institutional REpository (repository) · with [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/), Louis Legendre, Minhan Dai, [Terre Satterfield](/cdr-researcher-census/researchers/terre-satterfield-a5087921/), [Romany Webb](/cdr-researcher-census/researchers/romany-webb-a5110590/)</small> | Ocean CDR | 1 |

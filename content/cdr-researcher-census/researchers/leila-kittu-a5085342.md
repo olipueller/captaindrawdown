@@ -1,7 +1,7 @@
 ---
 title: "Leila Kittu"
-description: "Leila Kittu, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 38 by activity, 1082 by citations; Europe rank 21 by activity, 371 by citations). 33 publications, h-index 6, 245 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Leila Kittu, GEOMAR Helmholtz Centre for Ocean Research Kiel, Germany. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 97 by activity, 992 by citations; Europe rank 46 by activity, 364 by citations). 33 publications, h-index 6, 245 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/leila-kittu-a5085342/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>GEOMAR Helmholtz Centre for Ocean Research Kiel</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 38 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 1082 by citations (beyond the list); Europe: rank 21 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 371 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 97 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 992 by citations (beyond the list); Europe: rank 46 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 364 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>6</td></tr>
   <tr><th>Citations</th><td>245</td></tr>
   <tr><th>Publications</th><td>33</td></tr>
@@ -41,12 +41,12 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Ocean CDR 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Ocean CDR 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [Carbon fixation of a temperate plankton community in response to calcium- and silicate-based Ocean Alkalinity Enhancement using air-sea gas exchange measurements](https://doi.org/10.5194/bg-23-137-2026)<br><small>Biogeosciences · with [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), Joaquín Ortíz-Cortes, [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/), [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 9 |
-| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/bg-23-4691-2026)<br><small>with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), [Joana Barcelos e Ramos](/cdr-researcher-census/researchers/joana-barcelos-e-ramos-a5050702/), Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/) and 3 more</small> | Ocean CDR | 2 |
+| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/bg-23-4691-2026)<br><small>with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), Joana Barcelos e Ramos, Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Laura Marín-Samper](/cdr-researcher-census/researchers/laura-marin-samper-a5013241/) and 3 more</small> | Ocean CDR | 2 |
 | 2026 | [Spring phytoplankton bloom dynamics reveal thresholds of ocean alkalinity enhancement in the North Sea](https://doi.org/10.1038/s43247-026-03986-y)<br><small>with Juliane K. Tammen, [Giulia Faucher](/cdr-researcher-census/researchers/giulia-faucher-a5029772/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Maarten Boersma](/cdr-researcher-census/researchers/maarten-boersma-a5042168/), Markus Schartau, [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/)</small> | Ocean CDR | 0 |
 | 2026 | [Zooplankton responses to ocean alkalinity enhancement under contrasting food web conditions](https://doi.org/10.1093/icesjms/fsag221)<br><small>with [Nicolás Sánchez](/cdr-researcher-census/researchers/nicolas-sanchez-a5027018/), [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Cornelia Jaspers, Jacqueline Haussmann, Javier Arístegui, [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/) and 8 more</small> | Ocean CDR | 0 |
 

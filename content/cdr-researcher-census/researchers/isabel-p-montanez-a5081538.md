@@ -1,7 +1,7 @@
 ---
 title: "Isabel P. Montañez"
-description: "Isabel P. Montañez, University of California, Davis, United States. CDR Researcher Census top lists (2026-12): Enhanced Weathering (worldwide rank 90 by activity, 207 by citations). 351 publications, h-index 59, 11,994 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Isabel P. Montañez, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 67 by activity, 203 by citations). 351 publications, h-index 59, 11,994 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/"
 layout: "researcher"
 pathway: "Enhanced Weathering"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>University of California, Davis</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 90 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 207 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 67 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 203 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>59</td></tr>
   <tr><th>Citations</th><td>11,994</td></tr>
   <tr><th>Publications</th><td>351</td></tr>
@@ -41,16 +41,16 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2026 | [Organic co-amendments reshape soil microbial community responses to enhanced rock weathering in croplands](https://doi.org/10.70212/cdrxiv.2026553.v1)<br><small>preprint · with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony O’Geen, [Radomir Schmidt](/cdr-researcher-census/researchers/radomir-schmidt-a5029955/), Seth Whiteaker, Kate M. Scow</small> | Enhanced Weathering | 1 |
+| 2026 | [Organic co-amendments reshape soil microbial community responses to enhanced rock weathering in croplands](https://doi.org/10.70212/cdrxiv.2026553.v1)<br><small>preprint · with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony O’Geen, [Radomir Schmidt](/cdr-researcher-census/researchers/radomir-schmidt-a5029955/), [Seth Whiteaker](/cdr-researcher-census/researchers/seth-whiteaker-a5115658/), [Kate M. Scow](/cdr-researcher-census/researchers/kate-m-scow-a5059528/)</small> | Enhanced Weathering | 1 |
 | 2026 | [Microbially mediated interactions between enhanced weathering and carbon inputs shift soil organic carbon dynamics](https://doi.org/10.1038/s43247-026-04143-1)<br><small>with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony O’Geen, Keith D. Morrison, [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), Peter Weber, [Radomir Schmidt](/cdr-researcher-census/researchers/radomir-schmidt-a5029955/) and 3 more</small> | Enhanced Weathering | 0 |
 | 2025 | [Combining organic amendments with enhanced rock weathering shifts soil carbon storage in croplands](https://doi.org/10.1016/j.scitotenv.2025.180179)<br><small>The Science of The Total Environment · with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony Debons, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Heath Goertzen, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), Jasquelin Peña and 4 more</small> | Enhanced Weathering | 22 |
 | 2025 | [Synergistic effects of enhanced rock weathering and organic inputs on soil carbon accrual.](https://doi.org/10.70212/cdrxiv.2025418.v1)<br><small>with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony Debons, Keith D. Morrison, [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), Peter Weber, [Radomir Schmidt](/cdr-researcher-census/researchers/radomir-schmidt-a5029955/) and 3 more</small> | Enhanced Weathering | 1 |
 | 2024 | [Reduced accrual of mineral-associated organic matter after two years of enhanced rock weathering in cropland soils, though no net losses of soil organic carbon](https://doi.org/10.1007/s10533-024-01160-0)<br><small>Biogeochemistry · with [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Emily K. Geoghegan, Eric Slessarev, Heath Goertzen, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/) and 7 more</small> | Enhanced Weathering | 57 |
-| 2024 | [Testing the potential of ERW in California working lands: challenges and opportunities](https://doi.org/10.22541/essoar.173524642.29644351/v1)<br><small>preprint · with Seth Whiteaker, Anthony Debons, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Karen Esquivel, [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/) and 2 more</small> | Enhanced Weathering | 1 |
+| 2024 | [Testing the potential of ERW in California working lands: challenges and opportunities](https://doi.org/10.22541/essoar.173524642.29644351/v1)<br><small>preprint · with [Seth Whiteaker](/cdr-researcher-census/researchers/seth-whiteaker-a5115658/), Anthony Debons, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Karen Esquivel, [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/) and 2 more</small> | Enhanced Weathering | 1 |
 
 ---
 

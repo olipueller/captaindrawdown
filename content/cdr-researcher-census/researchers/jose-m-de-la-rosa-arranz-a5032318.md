@@ -1,7 +1,7 @@
 ---
 title: "José M. de la Rosa Arranz"
-description: "José M. de la Rosa Arranz, Instituto de Recursos Naturales y Agrobiología de Sevilla, Spain. CDR Researcher Census top lists (2026-12): Biochar (worldwide rank 78 by activity, 1428 by citations; Europe rank 30 by activity, 269 by citations). 398 publications, h-index 33, 4,812 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "José M. de la Rosa Arranz, Instituto de Recursos Naturales y Agrobiología de Sevilla, Spain. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 40 by activity, 274 by citations). 398 publications, h-index 33, 4,812 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/jose-m-de-la-rosa-arranz-a5032318/"
 layout: "researcher"
 pathway: "Biochar"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Instituto de Recursos Naturales y Agrobiología de Sevilla</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 78 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 1428 by citations (beyond the list); Europe: rank 30 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 269 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Biochar</th><td>Europe: rank 40 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 274 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>33</td></tr>
   <tr><th>Citations</th><td>4,812</td></tr>
   <tr><th>Publications</th><td>398</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Biochar 4, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Biochar 4, Enhanced Weathering 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

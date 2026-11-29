@@ -1,7 +1,7 @@
 ---
 title: "Xuancan Zhu"
-description: "Xuancan Zhu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12): DAC (worldwide rank 7 by activity, 7 by citations). 67 publications, h-index 30, 4,118 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Xuancan Zhu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 6 by activity, 9 by citations). 67 publications, h-index 30, 4,118 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/xuancan-zhu-a5072713/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Shanghai Jiao Tong University</td></tr>
   <tr><th>Country</th><td>China</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 7 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 7 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 6 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 9 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>30</td></tr>
   <tr><th>Citations</th><td>4,118</td></tr>
   <tr><th>Publications</th><td>67</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-20 CDR-relevant works since 2021, by pathway: DAC 20. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+20 CDR-relevant works since 2021, by pathway: DAC 20. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -62,7 +62,7 @@ robots: "index, follow"
 | 2022 | [Recent advances in direct air capture by adsorption](https://doi.org/10.1039/d1cs00970b)<br><small>Chemical Society Reviews · with [Bingyao Ge](/cdr-researcher-census/researchers/bingyao-ge-a5024012/), [Chengjie Xiang](/cdr-researcher-census/researchers/chengjie-xiang-a5036387/), [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), [Dermot O’Hare](/cdr-researcher-census/researchers/dermot-ohare-a5067218/), [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5050265/), [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/) and 7 more</small> | DAC | 488 |
 | 2022 | [The analysis and evaluation of direct air capture adsorbents on the material characterization level](https://doi.org/10.1016/j.cej.2022.137958)<br><small>Chemical Engineering Journal · with [Junye Wu](/cdr-researcher-census/researchers/junye-wu-a5008602/), [R.Z. Wang](/cdr-researcher-census/researchers/rz-wang-a5067004/), Yanlin Chen, [Tianshu Ge](/cdr-researcher-census/researchers/tianshu-ge-a5063310/)</small> | DAC | 61 |
 | 2022 | [Mixed polyamines promotes CO2 adsorption from air](https://doi.org/10.1016/j.jece.2022.107239)<br><small>Journal of environmental chemical engineering · with Zhijun He, Heying Wang, Yaozu Wang, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/)</small> | DAC | 51 |
-| 2022 | [Minimizing the effect of oxygen on supported polyamine for direct air capture](https://doi.org/10.1016/j.seppur.2022.121583)<br><small>Separation and Purification Technology · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Lijun Yu, Wei Chen, Yaozu Wang, Zhijun He, [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/)</small> | DAC | 30 |
+| 2022 | [Minimizing the effect of oxygen on supported polyamine for direct air capture](https://doi.org/10.1016/j.seppur.2022.121583)<br><small>Separation and Purification Technology · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), [Lijun Yu](/cdr-researcher-census/researchers/lijun-yu-a5101774/), Wei Chen, Yaozu Wang, Zhijun He, [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/)</small> | DAC | 30 |
 | 2021 | [Operating temperatures affect direct air capture of CO2 in polyamine-loaded mesoporous silica](https://doi.org/10.1016/j.cej.2021.131875)<br><small>Chemical Engineering Journal · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), David Izikowitz, Zhijun He, [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/)</small> | DAC | 154 |
 | 2021 | [Modified layered double hydroxides for efficient and reversible carbon dioxide capture from air](https://doi.org/10.1016/j.xcrp.2021.100484)<br><small>Cell Reports Physical Science · with [Chunping Chen](/cdr-researcher-census/researchers/chunping-chen-a5050813/), [Dermot O’Hare](/cdr-researcher-census/researchers/dermot-ohare-a5067218/), [Fan Yang](/cdr-researcher-census/researchers/fan-yang-a5050265/), [Junye Wu](/cdr-researcher-census/researchers/junye-wu-a5008602/), Meng Lyu, [Tianshu Ge](/cdr-researcher-census/researchers/tianshu-ge-a5063310/) and 1 more</small> | DAC | 66 |
 

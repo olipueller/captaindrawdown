@@ -1,7 +1,7 @@
 ---
 title: "Jay Fuhrman"
-description: "Jay Fuhrman, Joint Global Change Research Institute, United States. CDR Researcher Census top lists (2026-12): CDR in general (worldwide rank 9 by activity, 13 by citations). 67 publications, h-index 21, 1,793 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Jay Fuhrman, Joint Global Change Research Institute, United States. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 7 by activity, 16 by citations). 67 publications, h-index 21, 1,793 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/jay-fuhrman-a5034052/"
 layout: "researcher"
 pathway: "CDR in general"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Joint Global Change Research Institute</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 9 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 13 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 7 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 16 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>21</td></tr>
   <tr><th>Citations</th><td>1,793</td></tr>
   <tr><th>Publications</th><td>67</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-26 CDR-relevant works since 2021, by pathway: CDR in general 14, DAC 7, Ocean CDR 3, Enhanced Weathering 2, BECCS 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+26 CDR-relevant works since 2021, by pathway: CDR in general 14, DAC 7, Ocean CDR 3, Enhanced Weathering 2, BECCS 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
@@ -62,7 +62,7 @@ robots: "index, follow"
 | 2024 | [The impact of regional resources and technology availability on carbon dioxide removal potential in the United States](https://doi.org/10.1088/2753-3751/ad81fb)<br><small>Environmental Research Energy · with Parisa Javadi, [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), Patrick O’Rourke, [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), [William Shobe](/cdr-researcher-census/researchers/william-shobe-a5025016/), [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/)</small> | CDR in general | 17 |
 | 2024 | [The role and deployment timing of direct air capture in Saudi Arabia’s net-zero transition](https://doi.org/10.1088/1748-9326/ad4a8f)<br><small>Environmental Research Letters · with Yang Qiu, Gokul Iyer, Mohamad Hejazi, Puneet Kamboj, Page Kyle</small> | DAC | 11 |
 | 2024 | [Sector-specific and carbon removal targets could limit adverse impacts of climate change and promote sustainability](https://doi.org/10.21203/rs.3.rs-5045485/v1)<br><small>preprint · with [Haifeng Liu](/cdr-researcher-census/researchers/haifeng-liu-a5100325/), [Chao Jin](/cdr-researcher-census/researchers/chao-jin-a5101961/), [David T. Ho](/cdr-researcher-census/researchers/david-t-ho-a5080281/), [Humphrey Adun](/cdr-researcher-census/researchers/humphrey-adun-a5027923/), [Jeffrey Dankwa Ampah](/cdr-researcher-census/researchers/jeffrey-dankwa-ampah-a5044399/), Michael O. Dioha and 8 more</small> | CDR in general | 1 |
-| 2024 | [Ultra-Efficient Electrolytic Ocean Carbon Removal Through Capacitive Decarbon Reactors](https://doi.org/10.26434/chemrxiv-2024-1nrql)<br><small>preprint · with Yifang Zhu, Huazhang Zhao, Kuichang Zuo, [Meng Lin](/cdr-researcher-census/researchers/meng-lin-a5000861/), Yang Ou, [Zishuai Zhang](/cdr-researcher-census/researchers/zishuai-zhang-a5026990/)</small> | Ocean CDR | 0 |
+| 2024 | [Ultra-Efficient Electrolytic Ocean Carbon Removal Through Capacitive Decarbon Reactors](https://doi.org/10.26434/chemrxiv-2024-1nrql)<br><small>preprint · with Yifang Zhu, Huazhang Zhao, Kuichang Zuo, Meng Lin, Yang Ou, Zishuai Zhang</small> | Ocean CDR | 0 |
 | 2024 | [The Role and Deployment Timing of Direct Air Capture in the Kingdom of Saudi Arabia’s Net-Zero Transition](https://doi.org/10.30573/ks--2024-dp23)<br><small>with Yang Qiu, Gokul Iyer, Mohamad Hejazi, Puneet Kamboj, Page Kyle</small> | DAC | 0 |
 | 2023 | [Diverse carbon dioxide removal approaches could reduce impacts on the energy–water–land system](https://doi.org/10.1038/s41558-023-01604-9)<br><small>Nature Climate Change · with [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), [Frances M. Wang](/cdr-researcher-census/researchers/frances-m-wang-a5001180/), [Maridee Weber](/cdr-researcher-census/researchers/maridee-weber-a5034531/), [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), [Seth Monteith](/cdr-researcher-census/researchers/seth-monteith-a5058173/) and 2 more</small> | CDR in general | 245 |
 | 2023 | [Regional implications of carbon dioxide removal in meeting net zero targets for the United States](https://doi.org/10.1088/1748-9326/aced18)<br><small>Environmental Research Letters · with Chloé Fauvel, [Haewon McJeon](/cdr-researcher-census/researchers/haewon-mcjeon-a5062879/), [Scott C. Doney](/cdr-researcher-census/researchers/scott-c-doney-a5019762/), [William Shobe](/cdr-researcher-census/researchers/william-shobe-a5025016/), [Yang Ou](/cdr-researcher-census/researchers/yang-ou-a5060371/), [Andrés F. Clarens](/cdr-researcher-census/researchers/andres-f-clarens-a5019693/)</small> | CDR in general | 13 |

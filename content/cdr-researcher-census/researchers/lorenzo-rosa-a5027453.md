@@ -1,7 +1,7 @@
 ---
 title: "Lorenzo Rosa"
-description: "Lorenzo Rosa, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 164 by activity, 2 by citations), CDR in general (worldwide rank 2229 by activity, 22 by citations), Mineralization (worldwide rank 1878 by activity, 72 by citations). 185 publications, h-index 41, 9,161 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Lorenzo Rosa, Carnegie Institution for Science, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 120 by activity, 2 by citations), CDR in general (worldwide rank 24 by citations), Mineralization (worldwide rank 72 by citations). 185 publications, h-index 41, 9,161 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,9 +30,9 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Carnegie Institution for Science</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 164 by activity (beyond the list), rank 2 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 2229 by activity (beyond the list), rank 22 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 1878 by activity (beyond the list), rank 72 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 120 by activity (beyond the list), rank 2 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
+  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 72 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>41</td></tr>
   <tr><th>Citations</th><td>9,161</td></tr>
   <tr><th>Publications</th><td>185</td></tr>
@@ -43,7 +43,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: BECCS 5, Biochar 1, Mineralization 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: BECCS 5, Biochar 1, Mineralization 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

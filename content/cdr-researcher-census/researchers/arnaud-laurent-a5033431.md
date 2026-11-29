@@ -1,7 +1,7 @@
 ---
 title: "Arnaud Laurent"
-description: "Arnaud Laurent, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 81 by activity, 129 by citations). 60 publications, h-index 19, 1,442 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Arnaud Laurent, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 87 by activity, 132 by citations). 60 publications, h-index 19, 1,442 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/arnaud-laurent-a5033431/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Dalhousie University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 81 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 129 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 87 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 132 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>19</td></tr>
   <tr><th>Citations</th><td>1,442</td></tr>
   <tr><th>Publications</th><td>60</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Ocean CDR 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

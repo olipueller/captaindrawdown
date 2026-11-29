@@ -1,7 +1,7 @@
 ---
 title: "Abdelghafour Zaabout"
-description: "Abdelghafour Zaabout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 36 by activity, 277 by citations), DAC (worldwide rank 40 by activity, 165 by citations). 104 publications, h-index 24, 2,030 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Abdelghafour Zaabout, Université Mohammed VI Polytechnique, Morocco. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 26 by activity, 167 by citations), BECCS (worldwide rank 26 by activity, 273 by citations). 104 publications, h-index 24, 2,030 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/abdelghafour-zaabout-a5089623/"
 layout: "researcher"
 pathway: "DAC"
@@ -30,8 +30,8 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Université Mohammed VI Polytechnique</td></tr>
   <tr><th>Country</th><td>Morocco</td></tr>
   <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 36 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 277 by citations (beyond the list) (2026-12)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 40 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 165 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, DAC</th><td>worldwide: rank 26 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 167 by citations (beyond the list) (2026-12.1)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 26 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 273 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>24</td></tr>
   <tr><th>Citations</th><td>2,030</td></tr>
   <tr><th>Publications</th><td>104</td></tr>
@@ -42,7 +42,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-14 CDR-relevant works since 2021, by pathway: DAC 9, BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+14 CDR-relevant works since 2021, by pathway: DAC 9, BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

@@ -1,7 +1,7 @@
 ---
 title: "Javier Arı́stegui"
-description: "Javier Arı́stegui, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 48 by activity, 16 by citations; Europe rank 25 by activity, 9 by citations). 307 publications, h-index 60, 12,318 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Javier Arı́stegui, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 46 by activity, 14 by citations; Europe rank 23 by activity, 8 by citations). 307 publications, h-index 60, 12,318 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/javier-arstegui-a5091003/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Universidad de Las Palmas de Gran Canaria</td></tr>
   <tr><th>Country</th><td>Spain</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 48 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 16 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 25 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 9 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 46 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 14 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 23 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 8 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>60</td></tr>
   <tr><th>Citations</th><td>12,318</td></tr>
   <tr><th>Publications</th><td>307</td></tr>
@@ -41,7 +41,7 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-10 CDR-relevant works since 2021, by pathway: Ocean CDR 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+10 CDR-relevant works since 2021, by pathway: Ocean CDR 10. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|

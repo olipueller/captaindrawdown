@@ -1,7 +1,7 @@
 ---
 title: "Hongxi Luo"
-description: "Hongxi Luo, Princeton University, United States. CDR Researcher Census top lists (2026-12): BECCS (worldwide rank 73 by activity, 305 by citations). 60 publications, h-index 23, 1,957 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Hongxi Luo, Princeton University, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 73 by activity, 299 by citations). 60 publications, h-index 23, 1,957 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:26+00:00
 url: "/cdr-researcher-census/researchers/hongxi-luo-a5040314/"
 layout: "researcher"
 pathway: "BECCS"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Princeton University</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 73 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 305 by citations (beyond the list) (2026-12)</td></tr>
+  <tr><th>Top lists, BECCS</th><td>worldwide: rank 73 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 299 by citations (beyond the list) (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>23</td></tr>
   <tr><th>Citations</th><td>1,957</td></tr>
   <tr><th>Publications</th><td>60</td></tr>
@@ -41,11 +41,11 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
-| 2025 | [Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells](https://doi.org/10.1016/j.enconman.2025.120525)<br><small>with [Eric D. Larson](/cdr-researcher-census/researchers/eric-d-larson-a5101782/), [Federico Viganò](/cdr-researcher-census/researchers/federico-vigano-a5050500/), Letizia Cretarola, Roberto Scaccabarozzi, Stefano Consonni</small> | BECCS | 9 |
+| 2025 | [Decarbonizing pulp production: a techno-economic study of Carbon Capture from Tomlinson Recovery Boiler flue gas via Molten Carbonate Fuel Cells](https://doi.org/10.1016/j.enconman.2025.120525)<br><small>with [Eric D. Larson](/cdr-researcher-census/researchers/eric-d-larson-a5101782/), [Federico Viganò](/cdr-researcher-census/researchers/federico-vigano-a5050500/), [Letizia Cretarola](/cdr-researcher-census/researchers/letizia-cretarola-a5115779/), Roberto Scaccabarozzi, Stefano Consonni</small> | BECCS | 9 |
 | 2025 | [Direct air capture with thermal energy storage: process design and electricity system impacts](https://doi.org/10.1088/2515-7655/ae24ac)<br><small>Journal of Physics Energy · with Aniruddh Mohan, Vinay Konuru, Jesse Jenkins</small> | DAC | 5 |
 | 2024 | [Direct air capture integration with low-carbon heat: Process engineering and power system analysis](https://doi.org/10.1016/j.enconman.2024.119136)<br><small>Energy Conversion and Management · with Aniruddh Mohan, Chris Greig, [Eric D. Larson](/cdr-researcher-census/researchers/eric-d-larson-a5101782/), Fangwei Cheng, Jesse Jenkins</small> | DAC | 23 |
 | 2024 | [Biopower with molten carbonate fuel cell carbon dioxide capture: Performance, cost, and grid-integration evaluations](https://doi.org/10.1016/j.enconman.2024.119167)<br><small>Energy Conversion and Management · with Chris Greig, Fangwei Cheng, Timothy A. Barckholtz, [Eric D. Larson](/cdr-researcher-census/researchers/eric-d-larson-a5101782/)</small> | BECCS | 15 |

@@ -1,7 +1,7 @@
 ---
 title: "Katja Fennel"
-description: "Katja Fennel, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12): Ocean CDR (worldwide rank 12 by activity, 59 by citations). 321 publications, h-index 54, 11,897 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:33:54+00:00
+description: "Katja Fennel, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 14 by activity, 59 by citations). 321 publications, h-index 54, 11,897 citations (OpenAlex, all fields)."
+date: 2026-11-28T23:52:25+00:00
 url: "/cdr-researcher-census/researchers/katja-fennel-a5000863/"
 layout: "researcher"
 pathway: "Ocean CDR"
@@ -30,7 +30,7 @@ robots: "index, follow"
   <tr><th>Institution</th><td>Dalhousie University</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 12 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12)</td></tr>
+  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 14 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 59 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
   <tr><th>h-index</th><td>54</td></tr>
   <tr><th>Citations</th><td>11,897</td></tr>
   <tr><th>Publications</th><td>321</td></tr>
@@ -41,14 +41,14 @@ robots: "index, follow"
 
 ## Papers counted in the census {#papers}
 
-11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+11 CDR-relevant works since 2021, by pathway: Ocean CDR 11. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
 
 | Year | Paper | Pathway | Citations |
 |---|---|---|---:|
 | 2026 | [A high-resolution nested model to study the effects of alkalinity additions in Halifax Harbour, a mid-latitude coastal fjord](https://doi.org/10.5194/bg-23-115-2026)<br><small>Biogeosciences · with [Arnaud Laurent](/cdr-researcher-census/researchers/arnaud-laurent-a5033431/), Bin Wang, Christopher K. Algar, [Dariia Atamanchuk](/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/), Kumiko Azetsu‐Scott, Subhadeep Rakshit</small> | Ocean CDR | 8 |
 | 2026 | [Prospective site-specific life cycle assessment of ocean alkalinity enhancement](https://doi.org/10.1088/1748-9326/ae5a4e)<br><small>with Maria Myridinas, Andrea Stöckli, [Arnaud Laurent](/cdr-researcher-census/researchers/arnaud-laurent-a5033431/), [Christian Bauer](/cdr-researcher-census/researchers/christian-bauer-a5014902/), [Karin Treyer](/cdr-researcher-census/researchers/karin-treyer-a5068272/), [Romain Sacchi](/cdr-researcher-census/researchers/romain-sacchi-a5027573/) and 1 more</small> | Ocean CDR | 6 |
 | 2026 | [Lethal by Design? Resolving Differences Between Experimental and Real‐World Alkalinity Perturbations in Ocean Alkalinity Enhancement](https://doi.org/10.1029/2025jc023598)<br><small>with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), Bin Wang, [Michael D. Tyka](/cdr-researcher-census/researchers/michael-d-tyka-a5073201/)</small> | Ocean CDR | 6 |
-| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, Alicia Karspeck and 76 more</small> | Ocean CDR | 2 |
+| 2026 | [Monitoring, reporting, and verification of marine carbon dioxide removal: Exploring scientific consensus and divergences across continents](https://doi.org/10.1525/elementa.2025.00113)<br><small>with Linn J. Hoffmann, Abbie Akinyi Allela, Abubakari Munna, [Adam V. Subhas](/cdr-researcher-census/researchers/adam-v-subhas-a5048374/), Adrienne Sutton, [Alicia Karspeck](/cdr-researcher-census/researchers/alicia-karspeck-a5025380/) and 76 more</small> | Ocean CDR | 2 |
 | 2026 | [Tracer release experiments in Halifax Harbour and implications for coastal ocean alkalinity enhancement](https://doi.org/10.22541/essoar.15001904/v1)<br><small>with Ruby Yee, [Arnaud Laurent](/cdr-researcher-census/researchers/arnaud-laurent-a5033431/), [Dariia Atamanchuk](/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/), Mathieu Dever, Rustam-Jan Kalyani-Janssen, Ruth Musgrave and 2 more</small> | Ocean CDR | 0 |
 | 2026 | [Marine Carbonate System Observing and mCDR: New Processes, Needs, and Systems](https://doi.org/10.1021/acs.chemrev.5c01007)<br><small>with [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Allison M. Savoie, Burke Hales, [Dariia Atamanchuk](/cdr-researcher-census/researchers/dariia-atamanchuk-a5022141/), Eric P. Achterberg, Michael D. DeGrandpre and 5 more</small> | Ocean CDR | 0 |
 | 2025 | [Perspectives and challenges of marine carbon dioxide removal](https://doi.org/10.3389/fclim.2024.1506181)<br><small>Frontiers in Climate · with [Andreas Oschlies](/cdr-researcher-census/researchers/andreas-oschlies-a5063745/), [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/), [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Nadine Mengis](/cdr-researcher-census/researchers/nadine-mengis-a5079879/)</small> | Ocean CDR | 68 |

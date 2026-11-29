@@ -12,7 +12,7 @@
 {{- $m := site.Data.pathway_matrix }}
 <section class="cd-home">
   <h1 class="cd-h1">Carbon removal in data</h1>
-  <p class="cd-lead">Who researches it, who builds it, who sells it. Eight pathways, three databases, every number a link.</p>
+  <p class="cd-lead">Who researches it, who builds it, who sells it. Eight pathways, four tables, every number a link.</p>
   <p class="cd-by"><a href="https://www.carbon-drawdown.de/" aria-label="Carbon Drawdown Initiative"><img src="/images/cdi-logo-320.png" alt="Carbon Drawdown Initiative" width="69" height="34"></a><span>A project of the Carbon Drawdown Initiative{{ with site.Data.release_facts }} · Release {{ .version }} · {{ .asof_line | replaceRE "^Data" "data" }}{{ else }}{{ with $r }} · Release {{ .version }} · data to {{ (time .as_of).Format "2 Jan 2006" }}{{ end }}{{ end }} · open data</span></p>
   {{ partial "pathway-matrix.html" (dict "delta" true) }}
   <h2 class="cd-q-title">Start with a question</h2>
