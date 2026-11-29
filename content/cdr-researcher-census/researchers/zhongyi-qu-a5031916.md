@@ -1,9 +1,10 @@
 ---
 title: "Zhongyi Qu"
 description: "Zhongyi Qu, Inner Mongolia Agricultural University, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 58 by activity, 299 by citations). 128 publications, h-index 28, 2,892 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/zhongyi-qu-a5031916/"
 layout: "researcher"
+lead: "Inner Mongolia Agricultural University, China"
 pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,33 +27,35 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Inner Mongolia Agricultural University</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 58 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 299 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>28</td></tr>
-  <tr><th>Citations</th><td>2,892</td></tr>
-  <tr><th>Publications</th><td>128</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-7038-1791">ORCID</a> · <a href="https://openalex.org/A5031916062">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>2,892</b> citations</span></li><li><span><b>28</b> h-index</span></li><li><span><b>128</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-7038-1791">ORCID</a> · <a href="https://openalex.org/A5031916062">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/biochar/#most-active-worldwide-top-100">58</a></td><td class="num off" title="beyond the end of the list">299</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: Biochar 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: Biochar 7.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Co-application of microalgae and biochar increases yield and mitigates greenhouse gas emissions in saline-alkali soil](https://doi.org/10.1016/j.fcr.2025.109885)<br><small>Field Crops Research · with Chao Ma, Dongliang Zhang, Prashanth Prasanna, Qi Liu, Tao Tang, Wei Yang and 1 more</small> | Biochar | 21 |
-| 2025 | [Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments](https://doi.org/10.3390/agronomy15051007)<br><small>with Dongliang Zhang, Jiayin Pang, [Kadambot H. M. Siddique](/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/), Wei Yang, Yonglin Jia</small> | Biochar | 6 |
-| 2024 | [Contrasting effects of different straw return modes on net ecosystem carbon budget and carbon footprint in saline-alkali arid farmland](https://doi.org/10.1016/j.still.2024.106031)<br><small>Soil and Tillage Research · with Min Hu, Yue Li, Yunwu Xiong, Guanhua Huang</small> | Biochar | 57 |
-| 2024 | [Evaluation of net carbon sequestration and ecological benefits from single biochar-incorporated sorghum farmland systems in saline-alkali areas of Inner Mongolia, China](https://doi.org/10.1016/j.jenvman.2023.119979)<br><small>Journal of Environmental Management · with Wei Yang, Dongliang Zhang, Liping Wang, Ruxin Zhang, Wen‐Tao Ji, Xiaomin Zhang and 1 more</small> | Biochar | 29 |
-| 2024 | [Evaluating annual soil carbon emissions under biochar-added farmland subjecting from freeze-thaw cycle](https://doi.org/10.1016/j.jenvman.2024.121506)<br><small>Journal of Environmental Management · with Ruxin Zhang, Dongliang Zhang, Junjie Li, Liping Wang, Qi Liu, Tian Qiao and 2 more</small> | Biochar | 14 |
-| 2024 | [Biochar addition enhances annual carbon stocks and ecosystem carbon sink intensity in saline soils of the Hetao Irrigation District, Inner Mongolia](https://doi.org/10.17221/121/2023-pse)<br><small>Plant Soil and Environment · with Ruxin Zhang, Dongliang Zhang, Junjie Li, Liping Wang, Lu Liu, Wei Yang and 1 more</small> | Biochar | 4 |
-| 2022 | [Soil Respiration and Organic Carbon Response to Biochar and Their Influencing Factors](https://doi.org/10.3390/atmos13122038)<br><small>Atmosphere · with Ruxin Zhang, Junjie Li, Liping Wang, Lu Liu, Wei Yang, Dongliang Zhang</small> | Biochar | 43 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="21" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.fcr.2025.109885">Co-application of microalgae and biochar increases yield and mitigates greenhouse gas emissions in saline-alkali soil</a><small>Field Crops Research · with Chao Ma, Dongliang Zhang, Prashanth Prasanna, Qi Liu and 3 more</small></td><td class="pw">Biochar</td><td class="num">21</td></tr>
+<tr data-y="2025" data-c="6" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/agronomy15051007">Mitigation of Greenhouse Gas Emissions Using Straw Biochar in Arid Regions of Northwest China: Evidence from Field Experiments</a><small>with <a href="/cdr-researcher-census/researchers/kadambot-h-m-siddique-a5082109/">Kadambot H. M. Siddique</a>, Dongliang Zhang, Jiayin Pang, Wei Yang and 1 more</small></td><td class="pw">Biochar</td><td class="num">6</td></tr>
+<tr data-y="2024" data-c="57" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.still.2024.106031">Contrasting effects of different straw return modes on net ecosystem carbon budget and carbon footprint in saline-alkali arid farmland</a><small>Soil and Tillage Research · with Min Hu, Yue Li, Yunwu Xiong, Guanhua Huang</small></td><td class="pw">Biochar</td><td class="num">57</td></tr>
+<tr data-y="2024" data-c="29" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2023.119979">Evaluation of net carbon sequestration and ecological benefits from single biochar-incorporated sorghum farmland systems in saline-alkali areas of Inner Mongolia, China</a><small>Journal of Environmental Management · with Wei Yang, Dongliang Zhang, Liping Wang, Ruxin Zhang and 3 more</small></td><td class="pw">Biochar</td><td class="num">29</td></tr>
+<tr data-y="2024" data-c="14" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2024.121506">Evaluating annual soil carbon emissions under biochar-added farmland subjecting from freeze-thaw cycle</a><small>Journal of Environmental Management · with Ruxin Zhang, Dongliang Zhang, Junjie Li, Liping Wang and 4 more</small></td><td class="pw">Biochar</td><td class="num">14</td></tr>
+<tr data-y="2024" data-c="4" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.17221/121/2023-pse">Biochar addition enhances annual carbon stocks and ecosystem carbon sink intensity in saline soils of the Hetao Irrigation District, Inner Mongolia</a><small>Plant Soil and Environment · with Ruxin Zhang, Dongliang Zhang, Junjie Li, Liping Wang and 3 more</small></td><td class="pw">Biochar</td><td class="num">4</td></tr>
+<tr data-y="2022" data-c="43" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3390/atmos13122038">Soil Respiration and Organic Carbon Response to Biochar and Their Influencing Factors</a><small>Atmosphere · with Ruxin Zhang, Junjie Li, Liping Wang, Lu Liu and 2 more</small></td><td class="pw">Biochar</td><td class="num">43</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

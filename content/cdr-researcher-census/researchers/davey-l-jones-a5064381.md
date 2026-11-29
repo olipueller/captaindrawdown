@@ -1,9 +1,10 @@
 ---
 title: "Davey L. Jones"
 description: "Davey L. Jones, Bangor University, United Kingdom. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 78 by activity, 80 by citations; Europe rank 29 by activity, 22 by citations). 1,043 publications, h-index 131, 73,346 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/davey-l-jones-a5064381/"
 layout: "researcher"
+lead: "Bangor University, United Kingdom"
 pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Bangor University</td></tr>
-  <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 78 <a href="/data/researchers/biochar/#most-active-worldwide-top-100">by activity</a>, rank 80 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 29 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 22 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>131</td></tr>
-  <tr><th>Citations</th><td>73,346</td></tr>
-  <tr><th>Publications</th><td>1,043</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1482-4209">ORCID</a> · <a href="https://openalex.org/A5064381910">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>73,346</b> citations</span></li><li><span><b>131</b> h-index</span></li><li><span><b>1,043</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-1482-4209">ORCID</a> · <a href="https://openalex.org/A5064381910">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/biochar/#most-active-worldwide-top-100">78</a></td><td class="num"><a href="/data/researchers/biochar/#most-cited-worldwide-top-100">80</a></td><td class="num"><a href="/data/researchers/biochar/#most-active-europe-top-50">29</a></td><td class="num"><a href="/data/researchers/biochar/#most-cited-europe-top-50">22</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Biochar 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Biochar 6.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Harnessing peatland rewetting for effective biochar-based carbon dioxide removal](https://doi.org/10.1007/s42773-025-00524-5)<br><small>Biochar · with Jennifer M. Rhymes, Fabrizio Albanito, Niall P. McNamara, Chris Evans</small> | Biochar | 5 |
-| 2025 | [Greenhouse gas removal in agricultural peatland via raised water levels and soil amendment](https://doi.org/10.1007/s42773-024-00422-2)<br><small>with Peduruhewa H. Jeewani, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Jennifer M. Rhymes, Niall P. McNamara, [Robert W. Brown](/cdr-researcher-census/researchers/robert-w-brown-a5003791/), Chris Evans</small> | Biochar | 16 |
-| 2025 | [Rewetting alongside biochar and sulphate addition mitigates greenhouse gas emissions and retain carbon in degraded upland peatlands](https://doi.org/10.1016/j.soilbio.2025.109814)<br><small>Soil Biology and Biochemistry · with Peduruhewa H. Jeewani, Benjamin P. Roberts, Chris Evans, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Jack Cook, M. D. Fraser and 1 more</small> | Biochar | 14 |
-| 2023 | [Biochar application to temperate grasslands: challenges and opportunities for delivering multiple ecosystem services](https://doi.org/10.1007/s42773-023-00232-y)<br><small>with [Robert W. Brown](/cdr-researcher-census/researchers/robert-w-brown-a5003791/), [Colin E. Snape](/cdr-researcher-census/researchers/colin-e-snape-a5038069/), [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Genevieve R. Hodgins, Helen West, Paul N. Wilson and 1 more</small> | Biochar | 18 |
-| 2023 | [Distinct Mechanisms Govern Sucrose Mineralization and Soil Organic Carbon Priming in Biochar Amended Soils: Evidence from 10-Years Field Studies](http://dx.doi.org/10.2139/ssrn.4455901)<br><small>SSRN Electronic Journal (preprint) · with Peduruhewa H. Jeewani, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), Guitong Li, Hao‐Li Zhang, [Jianming Xu](/cdr-researcher-census/researchers/jianming-xu-a5068464/), [Lukas Van Zwieten](/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/) and 7 more</small> | Biochar | 0 |
-| 2022 | [Deep-C storage: Biological, chemical and physical strategies to enhance carbon stocks in agricultural subsoils](https://doi.org/10.1016/j.soilbio.2022.108697)<br><small>Soil Biology and Biochemistry · with Erik S. Button, Daniel V. Murphy, [David R. Chadwick](/cdr-researcher-census/researchers/david-r-chadwick-a5000532/), [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), [Yakov Kuzyakov](/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/)</small> | Biochar | 372 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="5" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1007/s42773-025-00524-5">Harnessing peatland rewetting for effective biochar-based carbon dioxide removal</a><small>Biochar · with Jennifer M. Rhymes, Fabrizio Albanito, Niall P. McNamara, Chris Evans</small></td><td class="pw">Biochar</td><td class="num">5</td></tr>
+<tr data-y="2025" data-c="16" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1007/s42773-024-00422-2">Greenhouse gas removal in agricultural peatland via raised water levels and soil amendment</a><small>with <a href="/cdr-researcher-census/researchers/david-r-chadwick-a5000532/">David R. Chadwick</a>, <a href="/cdr-researcher-census/researchers/robert-w-brown-a5003791/">Robert W. Brown</a>, Peduruhewa H. Jeewani, Jennifer M. Rhymes and 2 more</small></td><td class="pw">Biochar</td><td class="num">16</td></tr>
+<tr data-y="2025" data-c="14" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.soilbio.2025.109814">Rewetting alongside biochar and sulphate addition mitigates greenhouse gas emissions and retain carbon in degraded upland peatlands</a><small>Soil Biology and Biochemistry · with <a href="/cdr-researcher-census/researchers/david-r-chadwick-a5000532/">David R. Chadwick</a>, Peduruhewa H. Jeewani, Benjamin P. Roberts, Chris Evans and 3 more</small></td><td class="pw">Biochar</td><td class="num">14</td></tr>
+<tr data-y="2023" data-c="18" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1007/s42773-023-00232-y">Biochar application to temperate grasslands: challenges and opportunities for delivering multiple ecosystem services</a><small>with <a href="/cdr-researcher-census/researchers/robert-w-brown-a5003791/">Robert W. Brown</a>, <a href="/cdr-researcher-census/researchers/colin-e-snape-a5038069/">Colin E. Snape</a>, <a href="/cdr-researcher-census/researchers/david-r-chadwick-a5000532/">David R. Chadwick</a>, Genevieve R. Hodgins and 3 more</small></td><td class="pw">Biochar</td><td class="num">18</td></tr>
+<tr data-y="2023" data-c="0" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="http://dx.doi.org/10.2139/ssrn.4455901">Distinct Mechanisms Govern Sucrose Mineralization and Soil Organic Carbon Priming in Biochar Amended Soils: Evidence from 10-Years Field Studies</a><small>SSRN Electronic Journal (preprint) · with <a href="/cdr-researcher-census/researchers/david-r-chadwick-a5000532/">David R. Chadwick</a>, <a href="/cdr-researcher-census/researchers/jianming-xu-a5068464/">Jianming Xu</a>, <a href="/cdr-researcher-census/researchers/lukas-van-zwieten-a5021650/">Lukas Van Zwieten</a>, Peduruhewa H. Jeewani and 9 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2022" data-c="372" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.soilbio.2022.108697">Deep-C storage: Biological, chemical and physical strategies to enhance carbon stocks in agricultural subsoils</a><small>Soil Biology and Biochemistry · with <a href="/cdr-researcher-census/researchers/david-r-chadwick-a5000532/">David R. Chadwick</a>, <a href="/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/">Jennifer Pett‐Ridge</a>, <a href="/cdr-researcher-census/researchers/yakov-kuzyakov-a5062508/">Yakov Kuzyakov</a>, Erik S. Button and 1 more</small></td><td class="pw">Biochar</td><td class="num">372</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

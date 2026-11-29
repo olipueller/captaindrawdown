@@ -1,9 +1,10 @@
 ---
 title: "Rahul Anantharaman"
 description: "Rahul Anantharaman, SINTEF Energy Research, Norway. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 58 by activity, 846 by citations; Europe rank 42 by activity, 405 by citations). 166 publications, h-index 36, 4,734 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/rahul-anantharaman-a5061021/"
 layout: "researcher"
+lead: "SINTEF Energy Research, Norway"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>SINTEF Energy Research</td></tr>
-  <tr><th>Country</th><td>Norway</td></tr>
-  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 58 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 846 by citations (beyond the list); Europe: rank 42 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 405 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>36</td></tr>
-  <tr><th>Citations</th><td>4,734</td></tr>
-  <tr><th>Publications</th><td>166</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-9228-6197">ORCID</a> · <a href="https://openalex.org/A5061021394">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>4,734</b> citations</span></li><li><span><b>36</b> h-index</span></li><li><span><b>166</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-9228-6197">ORCID</a> · <a href="https://openalex.org/A5061021394">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">58</a></td><td class="num off" title="beyond the end of the list">846</td><td class="num"><a href="/data/researchers/beccs/#most-active-europe-top-50">42</a></td><td class="num off" title="beyond the end of the list">405</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: BECCS 4, DAC 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Potential and challenges for CDR in the European pulp and paper sector](https://doi.org/10.3389/fclim.2026.1834276)<br><small>with Kristin Jordal, Chiara Spampinato, [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), Rubén M. Montañés, [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/) and 2 more</small> | BECCS | 1 |
-| 2025 | [D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants](https://doi.org/10.5281/zenodo.17657612)<br><small>Zenodo (repository) · with [Sebastian Karlsson](/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/), [Elin Svensson](/cdr-researcher-census/researchers/elin-svensson-a5078271/), Luca Riboldi, [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), [Simon Harvey](/cdr-researcher-census/researchers/simon-harvey-a5109635/), [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/) and 1 more</small> | BECCS | 1 |
-| 2024 | [Integrating direct air capture with small modular nuclear reactors: understanding performance, cost, and potential](https://doi.org/10.1088/2515-7655/ad2374)<br><small>Journal of Physics Energy · with Luca Bertoni, Luca Riboldi, [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/), [Matteo Gazzani](/cdr-researcher-census/researchers/matteo-gazzani-a5040380/)</small> | DAC | 29 |
-| 2024 | [What is the potential of bioCCS to deliver negative emissions in Norway? From biomass mapping to a window of negative emissions potential](https://doi.org/10.1016/j.susmat.2024.e00912)<br><small>Sustainable materials and technologies · with Nikalet Everson, [Michaël Becidan](/cdr-researcher-census/researchers/michael-becidan-a5089920/), Petronelle Holt, [Simon Roussanaly](/cdr-researcher-census/researchers/simon-roussanaly-a5006945/), Roger Khalil</small> | BECCS | 11 |
-| 2024 | [Evaluation of Mmen-Mg2(dobpdc)-MOF and Lewatit Adsorbents for Direct Air Capture by a Modular Vacuum Temperature Swing Adsorption (VTSA) Process](https://doi.org/10.2139/ssrn.5027282)<br><small>SSRN Electronic Journal (repository) · with Shreenath Krishnamurthy, Giorgia Mondino, Richard Blom</small> | DAC | 1 |
-| 2021 | [Negative Emissions in the Waste-to-Energy Sector: An Overview of the Newest-CCUS Programme](https://doi.org/10.2139/ssrn.3812571)<br><small>SSRN Electronic Journal (repository) · with [Mathieu Lucquiaud](/cdr-researcher-census/researchers/mathieu-lucquiaud-a5084791/), Dan Su, Hannah Chalmers, Joseba Moreno Mendaza, Karen N. Finney, Laura Herraiz and 11 more</small> | BECCS | 6 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>DAC</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3389/fclim.2026.1834276">Potential and challenges for CDR in the European pulp and paper sector</a><small>with <a href="/cdr-researcher-census/researchers/elin-svensson-a5078271/">Elin Svensson</a>, <a href="/cdr-researcher-census/researchers/michael-becidan-a5089920/">Michaël Becidan</a>, <a href="/cdr-researcher-census/researchers/simon-harvey-a5109635/">Simon Harvey</a>, Kristin Jordal and 4 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="1" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.5281/zenodo.17657612">D5.4 Opportunities for Carbon Dioxide Removal from European pulp and paper plants</a><small>Zenodo (repository) · with <a href="/cdr-researcher-census/researchers/sebastian-karlsson-a5018239/">Sebastian Karlsson</a>, <a href="/cdr-researcher-census/researchers/elin-svensson-a5078271/">Elin Svensson</a>, <a href="/cdr-researcher-census/researchers/michael-becidan-a5089920/">Michaël Becidan</a>, <a href="/cdr-researcher-census/researchers/simon-harvey-a5109635/">Simon Harvey</a> and 3 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="29" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1088/2515-7655/ad2374">Integrating direct air capture with small modular nuclear reactors: understanding performance, cost, and potential</a><small>Journal of Physics Energy · with Luca Bertoni, Luca Riboldi, <a href="/cdr-researcher-census/researchers/simon-roussanaly-a5006945/">Simon Roussanaly</a>, <a href="/cdr-researcher-census/researchers/matteo-gazzani-a5040380/">Matteo Gazzani</a></small></td><td class="pw">DAC</td><td class="num">29</td></tr>
+<tr data-y="2024" data-c="11" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.susmat.2024.e00912">What is the potential of bioCCS to deliver negative emissions in Norway? From biomass mapping to a window of negative emissions potential</a><small>Sustainable materials and technologies · with <a href="/cdr-researcher-census/researchers/michael-becidan-a5089920/">Michaël Becidan</a>, <a href="/cdr-researcher-census/researchers/simon-roussanaly-a5006945/">Simon Roussanaly</a>, Nikalet Everson, Petronelle Holt and 1 more</small></td><td class="pw">BECCS</td><td class="num">11</td></tr>
+<tr data-y="2024" data-c="1" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5027282">Evaluation of Mmen-Mg2(dobpdc)-MOF and Lewatit Adsorbents for Direct Air Capture by a Modular Vacuum Temperature Swing Adsorption (VTSA) Process</a><small>SSRN Electronic Journal (repository) · with Shreenath Krishnamurthy, Giorgia Mondino, Richard Blom</small></td><td class="pw">DAC</td><td class="num">1</td></tr>
+<tr data-y="2021" data-c="6" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3812571">Negative Emissions in the Waste-to-Energy Sector: An Overview of the Newest-CCUS Programme</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/mathieu-lucquiaud-a5084791/">Mathieu Lucquiaud</a>, Dan Su, Hannah Chalmers, Joseba Moreno Mendaza and 13 more</small></td><td class="pw">BECCS</td><td class="num">6</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

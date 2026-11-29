@@ -1,9 +1,10 @@
 ---
 title: "Laura Marín-Samper"
 description: "Laura Marín-Samper, Universidad de Las Palmas de Gran Canaria, Spain. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 68 by activity, 35 by citations; Europe rank 34 by activity, 20 by citations). 24 publications, h-index 4, 286 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/laura-marin-samper-a5013241/"
 layout: "researcher"
+lead: "Universidad de Las Palmas de Gran Canaria, Spain"
 pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Universidad de Las Palmas de Gran Canaria</td></tr>
-  <tr><th>Country</th><td>Spain</td></tr>
-  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 68 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 35 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 34 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 20 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>4</td></tr>
-  <tr><th>Citations</th><td>286</td></tr>
-  <tr><th>Publications</th><td>24</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-6825-0992">ORCID</a> · <a href="https://openalex.org/A5013241791">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>286</b> citations</span></li><li><span><b>4</b> h-index</span></li><li><span><b>24</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-6825-0992">ORCID</a> · <a href="https://openalex.org/A5013241791">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/ocean-cdr/">Ocean CDR</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">68</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">35</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">34</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">20</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Ocean CDR 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Carbon fixation of a temperate plankton community in response to calcium- and silicate-based Ocean Alkalinity Enhancement using air-sea gas exchange measurements](https://doi.org/10.5194/bg-23-137-2026)<br><small>Biogeosciences · with [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Charly A. Moras](/cdr-researcher-census/researchers/charly-a-moras-a5020057/), Joaquín Ortíz-Cortes, [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/), [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/)</small> | Ocean CDR | 9 |
-| 2026 | [Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution](https://doi.org/10.5194/bg-23-4691-2026)<br><small>with [Philipp Suessle](/cdr-researcher-census/researchers/philipp-suessle-a5032614/), Joana Barcelos e Ramos, Juliane K. Tammen, [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Kai G. Schulz](/cdr-researcher-census/researchers/kai-g-schulz-a5091734/), [Leila Kittu](/cdr-researcher-census/researchers/leila-kittu-a5085342/) and 3 more</small> | Ocean CDR | 2 |
-| 2026 | [Zooplankton responses to ocean alkalinity enhancement under contrasting food web conditions](https://doi.org/10.1093/icesjms/fsag221)<br><small>with [Nicolás Sánchez](/cdr-researcher-census/researchers/nicolas-sanchez-a5027018/), [Amrita Bhaumik](/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/), Cornelia Jaspers, Jacqueline Haussmann, Javier Arístegui, [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/) and 8 more</small> | Ocean CDR | 0 |
-| 2024 | [Assessing the impact of CO <sub>2</sub> -equilibrated ocean alkalinity enhancement on microbial metabolic rates in an oligotrophic system](https://doi.org/10.5194/bg-21-2859-2024)<br><small>Biogeosciences · with Andrea Ludwig, [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Joaquín Ortiz, Nauzet Hernández‐Hernández, Stephen D. Archer, [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/)</small> | Ocean CDR | 39 |
-| 2024 | [Responses of microbial metabolic rates to non-equilibrated silicate- versus calcium-based ocean alkalinity enhancement](https://doi.org/10.5194/bg-21-5707-2024)<br><small>Biogeosciences · with [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), Nauzet Hernández‐Hernández, [Ulf Riebesell](/cdr-researcher-census/researchers/ulf-riebesell-a5005675/)</small> | Ocean CDR | 15 |
-| 2023 | [Stability of alkalinity in ocean alkalinity enhancement (OAE) approaches – consequences for durability of CO <sub>2</sub> storage](https://doi.org/10.5194/bg-20-781-2023)<br><small>Biogeosciences · with [Jens Hartmann](/cdr-researcher-census/researchers/jens-hartmann-a5019869/), [Carl Lim](/cdr-researcher-census/researchers/carl-lim-a5015184/), [Jan Taucher](/cdr-researcher-census/researchers/jan-taucher-a5007343/), [Javier Arı́stegui](/cdr-researcher-census/researchers/javier-arstegui-a5091003/), [Julieta Schneider](/cdr-researcher-census/researchers/julieta-schneider-a5032139/), [Niels Suitner](/cdr-researcher-census/researchers/niels-suitner-a5035414/) and 2 more</small> | Ocean CDR | 254 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="9" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/bg-23-137-2026">Carbon fixation of a temperate plankton community in response to calcium- and silicate-based Ocean Alkalinity Enhancement using air-sea gas exchange measurements</a><small>Biogeosciences · with <a href="/cdr-researcher-census/researchers/julieta-schneider-a5032139/">Julieta Schneider</a>, <a href="/cdr-researcher-census/researchers/charly-a-moras-a5020057/">Charly A. Moras</a>, <a href="/cdr-researcher-census/researchers/leila-kittu-a5085342/">Leila Kittu</a>, <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a> and 2 more</small></td><td class="pw">Ocean CDR</td><td class="num">9</td></tr>
+<tr data-y="2026" data-c="2" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/bg-23-4691-2026">Ocean alkalinity enhancement reduces silica ballasting during export due to amplified dissolution</a><small>with <a href="/cdr-researcher-census/researchers/philipp-suessle-a5032614/">Philipp Suessle</a>, <a href="/cdr-researcher-census/researchers/julieta-schneider-a5032139/">Julieta Schneider</a>, <a href="/cdr-researcher-census/researchers/kai-g-schulz-a5091734/">Kai G. Schulz</a>, <a href="/cdr-researcher-census/researchers/leila-kittu-a5085342/">Leila Kittu</a> and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1093/icesjms/fsag221">Zooplankton responses to ocean alkalinity enhancement under contrasting food web conditions</a><small>with <a href="/cdr-researcher-census/researchers/nicolas-sanchez-a5027018/">Nicolás Sánchez</a>, <a href="/cdr-researcher-census/researchers/amrita-bhaumik-a5070177/">Amrita Bhaumik</a>, <a href="/cdr-researcher-census/researchers/javier-arstegui-a5091003/">Javier Arı́stegui</a>, Cornelia Jaspers and 10 more</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="39" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.5194/bg-21-2859-2024">Assessing the impact of CO<sub>2</sub> -equilibrated ocean alkalinity enhancement on microbial metabolic rates in an oligotrophic system</a><small>Biogeosciences · with <a href="/cdr-researcher-census/researchers/javier-arstegui-a5091003/">Javier Arı́stegui</a>, <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a>, Andrea Ludwig, Joaquín Ortiz and 2 more</small></td><td class="pw">Ocean CDR</td><td class="num">39</td></tr>
+<tr data-y="2024" data-c="15" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.5194/bg-21-5707-2024">Responses of microbial metabolic rates to non-equilibrated silicate- versus calcium-based ocean alkalinity enhancement</a><small>Biogeosciences · with <a href="/cdr-researcher-census/researchers/javier-arstegui-a5091003/">Javier Arı́stegui</a>, Nauzet Hernández‐Hernández, <a href="/cdr-researcher-census/researchers/ulf-riebesell-a5005675/">Ulf Riebesell</a></small></td><td class="pw">Ocean CDR</td><td class="num">15</td></tr>
+<tr data-y="2023" data-c="254" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.5194/bg-20-781-2023">Stability of alkalinity in ocean alkalinity enhancement (OAE) approaches – consequences for durability of CO<sub>2</sub> storage</a><small>Biogeosciences · with <a href="/cdr-researcher-census/researchers/jens-hartmann-a5019869/">Jens Hartmann</a>, <a href="/cdr-researcher-census/researchers/carl-lim-a5015184/">Carl Lim</a>, <a href="/cdr-researcher-census/researchers/jan-taucher-a5007343/">Jan Taucher</a>, <a href="/cdr-researcher-census/researchers/javier-arstegui-a5091003/">Javier Arı́stegui</a> and 4 more</small></td><td class="pw">Ocean CDR</td><td class="num">254</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

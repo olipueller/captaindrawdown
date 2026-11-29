@@ -1,9 +1,10 @@
 ---
 title: "Harry William Deckman"
 description: "Harry William Deckman, University of California, Berkeley, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 42 by citations). 106 publications, h-index 33, 5,553 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/harry-william-deckman-a5113995/"
 layout: "researcher"
+lead: "University of California, Berkeley, United States"
 pathway: "Biomass Burial"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -23,27 +24,29 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of California, Berkeley</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Biomass Burial: Storing biomass durably without burning it: buried or injected underground, sunk in the deep sea, or bound in long-lived materials such as buildings.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 42 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>33</td></tr>
-  <tr><th>Citations</th><td>5,553</td></tr>
-  <tr><th>Publications</th><td>106</td></tr>
-  <tr><th>Profiles</th><td><a href="https://openalex.org/A5113995547">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>5,553</b> citations</span></li><li><span><b>33</b> h-index</span></li><li><span><b>106</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5113995547">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a> <small>main pathway</small></th><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">42</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant work since 2021, by pathway: Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: Biomass Burial 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2022 | [Scalable, Economical, and Stable Sequestration of Agricultural Fixed Carbon](https://doi.org/10.1073/pnas.2217695120)<br><small>with [Eli Yablonovitch](/cdr-researcher-census/researchers/eli-yablonovitch-a5017829/)</small> | Biomass Burial | 38 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2022" data-c="38" data-pw="Biomass Burial"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1073/pnas.2217695120">Scalable, Economical, and Stable Sequestration of Agricultural Fixed Carbon</a><small>with <a href="/cdr-researcher-census/researchers/eli-yablonovitch-a5017829/">Eli Yablonovitch</a></small></td><td class="pw">Biomass Burial</td><td class="num">38</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

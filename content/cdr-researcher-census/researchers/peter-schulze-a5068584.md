@@ -1,9 +1,10 @@
 ---
 title: "Peter Schulze"
 description: "Peter Schulze, Institute for Fire and Desaster Prevention Heyrothsberge, Germany. CDR Researcher Census top lists (2026-12.1): DAC (Europe rank 34 by activity, 125 by citations). 207 publications, h-index 19, 1,358 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/peter-schulze-a5068584/"
 layout: "researcher"
+lead: "Institute for Fire and Desaster Prevention Heyrothsberge, Germany"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Institute for Fire and Desaster Prevention Heyrothsberge</td></tr>
-  <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>Europe: rank 34 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 125 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>19</td></tr>
-  <tr><th>Citations</th><td>1,358</td></tr>
-  <tr><th>Publications</th><td>207</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1089-746X">ORCID</a> · <a href="https://openalex.org/A5068584046">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>1,358</b> citations</span></li><li><span><b>19</b> h-index</span></li><li><span><b>207</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-1089-746X">ORCID</a> · <a href="https://openalex.org/A5068584046">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">34</a></td><td class="num off" title="beyond the end of the list">125</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: DAC 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: DAC 6.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Experimental investigation and modeling of CO2-Water Co-Sorption isotherms on a Moisture-Swing sorbent for CO2 Direct air capture](https://doi.org/10.1016/j.cej.2025.163024)<br><small>Chemical Engineering Journal · with Serena Guzzo, [Jennifer Wade](/cdr-researcher-census/researchers/jennifer-wade-a5071605/)</small> | DAC | 16 |
-| 2025 | [Carbon-Negative Production of Soda Ash: Process Development and Feasibility Evaluation](https://doi.org/10.1021/acs.iecr.5c00483)<br><small>Industrial & Engineering Chemistry Research · with Maria F. Gutierrez, Heike Lorenz</small> | DAC | 14 |
-| 2025 | [Solubility and Metastable Zone Width Measurement of Na<sub>2</sub>CO<sub>3</sub> Hydrate Phases in the Na<sub>2</sub>CO<sub>3</sub>–NaOH–H<sub>2</sub>O System as a Basis for a Novel Carbon-Negative Soda Ash Production Strategy](https://doi.org/10.1021/acs.iecr.5c00320)<br><small>Industrial & Engineering Chemistry Research · with Somayyeh Ghaffari, Andreas Seidel‐Morgenstern, Maria F. Gutierrez, Heike Lorenz</small> | DAC | 8 |
-| 2024 | [Experimental study and modeling of a droplet CO2 absorber for the carbon-negative soda ash production](https://doi.org/10.1016/j.ces.2024.121133)<br><small>Chemical Engineering Science · with Maria F. Gutierrez, Andreas Seidel‐Morgenstern, Gábor Janiga, Heike Lorenz, Kasimhussen Vhora, Somayyeh Ghaffari</small> | DAC | 8 |
-| 2024 | [Computer-Aided Assessment of a Droplet Absorber for CO2 Direct Air Capture](https://doi.org/10.1016/b978-0-443-28824-1.50067-3)<br><small>Computer-aided chemical engineering/Computer aided chemical engineering · with Maria F. Gutierrez, Andreas Seidel‐Morgenstern, Gábor Janiga, Kasimhussen Vhora</small> | DAC | 2 |
-| 2023 | [Sodium Hydroxide-Based CO<sub>2</sub> Direct Air Capture for Soda Ash Production─Fundamentals for Process Engineering](https://doi.org/10.1021/acs.iecr.3c00357)<br><small>Industrial & Engineering Chemistry Research · with Somayyeh Ghaffari, Andreas Seidel‐Morgenstern, Heike Lorenz, María Fernanda Gutiérrez</small> | DAC | 61 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="16" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.cej.2025.163024">Experimental investigation and modeling of CO2-Water Co-Sorption isotherms on a Moisture-Swing sorbent for CO2 Direct air capture</a><small>Chemical Engineering Journal · with Serena Guzzo, <a href="/cdr-researcher-census/researchers/jennifer-wade-a5071605/">Jennifer Wade</a></small></td><td class="pw">DAC</td><td class="num">16</td></tr>
+<tr data-y="2025" data-c="14" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.iecr.5c00483">Carbon-Negative Production of Soda Ash: Process Development and Feasibility Evaluation</a><small>Industrial &amp; Engineering Chemistry Research · with Maria F. Gutierrez, Heike Lorenz</small></td><td class="pw">DAC</td><td class="num">14</td></tr>
+<tr data-y="2025" data-c="8" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.iecr.5c00320">Solubility and Metastable Zone Width Measurement of Na<sub>2</sub>CO<sub>3</sub> Hydrate Phases in the Na<sub>2</sub>CO<sub>3</sub>–NaOH–H<sub>2</sub>O System as a Basis for a Novel Carbon-Negative Soda Ash Production Strategy</a><small>Industrial &amp; Engineering Chemistry Research · with Somayyeh Ghaffari, Andreas Seidel‐Morgenstern, Maria F. Gutierrez, Heike Lorenz</small></td><td class="pw">DAC</td><td class="num">8</td></tr>
+<tr data-y="2024" data-c="8" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.ces.2024.121133">Experimental study and modeling of a droplet CO2 absorber for the carbon-negative soda ash production</a><small>Chemical Engineering Science · with Maria F. Gutierrez, Andreas Seidel‐Morgenstern, Gábor Janiga, Heike Lorenz and 2 more</small></td><td class="pw">DAC</td><td class="num">8</td></tr>
+<tr data-y="2024" data-c="2" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/b978-0-443-28824-1.50067-3">Computer-Aided Assessment of a Droplet Absorber for CO2 Direct Air Capture</a><small>Computer-aided chemical engineering/Computer aided chemical engineering · with Maria F. Gutierrez, Andreas Seidel‐Morgenstern, Gábor Janiga, Kasimhussen Vhora</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
+<tr data-y="2023" data-c="61" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1021/acs.iecr.3c00357">Sodium Hydroxide-Based CO<sub>2</sub> Direct Air Capture for Soda Ash Production─Fundamentals for Process Engineering</a><small>Industrial &amp; Engineering Chemistry Research · with Somayyeh Ghaffari, Andreas Seidel‐Morgenstern, Heike Lorenz, María Fernanda Gutiérrez</small></td><td class="pw">DAC</td><td class="num">61</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

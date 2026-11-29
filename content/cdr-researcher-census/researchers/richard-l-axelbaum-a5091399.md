@@ -1,9 +1,10 @@
 ---
 title: "Richard L. Axelbaum"
 description: "Richard L. Axelbaum, Washington University in St. Louis, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 48 by activity, 943 by citations). 212 publications, h-index 33, 4,254 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/richard-l-axelbaum-a5091399/"
 layout: "researcher"
+lead: "Washington University in St. Louis, United States"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,30 +27,32 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Washington University in St. Louis</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 48 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 943 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>33</td></tr>
-  <tr><th>Citations</th><td>4,254</td></tr>
-  <tr><th>Publications</th><td>212</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8958-146X">ORCID</a> · <a href="https://openalex.org/A5091399109">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>4</b> counted works since 2021</a></li><li><span><b>4,254</b> citations</span></li><li><span><b>33</b> h-index</span></li><li><span><b>212</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-8958-146X">ORCID</a> · <a href="https://openalex.org/A5091399109">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">48</a></td><td class="num off" title="beyond the end of the list">943</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: BECCS 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: BECCS 4.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [A full-scale staged, pressurized oxy-biomass combustion towards BECCS: Performance assessment via CFD approach](https://doi.org/10.1016/j.energy.2025.136262)<br><small>Energy · with Xiangdong Li, Gaofeng Dai, Guan Wang, Houzhang Tan, Hui Lin, Jiaye Zhang and 4 more</small> | BECCS | 10 |
-| 2025 | [Innovative performance evaluation and process simulation of a 550 MW staged, pressurized oxy-biomass combustion power plant for negative carbon emissions](https://doi.org/10.1016/j.renene.2025.124534)<br><small>Renewable Energy · with Xiangdong Li, Bin Liu, Gaofeng Dai, Guan Wang, Hui Lin, Jiaye Zhang and 3 more</small> | BECCS | 5 |
-| 2025 | [The Staged, Pressurized Oxy-Combustion Technology: Status and Application to Boiler Retrofits to Yield Carbon-Negative Power via Biomass](https://doi.org/10.1016/j.eng.2025.11.016)<br><small>with Duarte Magalhães, Mao Cheng, Zachariah Wargel</small> | BECCS | 1 |
-| 2024 | [Process Design and Techno-Economic Analysis of the Modular Staged Pressurized Oxy-Combustion (SPOC) Power Plant for Biomass](https://doi.org/10.2172/3023632)<br><small>with Andrew Maxson, Babul Patel, Duarte Magalhães, Gabrielle Farrell, Mao Cheng and 2 more</small> | BECCS | 0 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="10" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2025.136262">A full-scale staged, pressurized oxy-biomass combustion towards BECCS: Performance assessment via CFD approach</a><small>Energy · with Xiangdong Li, Gaofeng Dai, Guan Wang, Houzhang Tan and 6 more</small></td><td class="pw">BECCS</td><td class="num">10</td></tr>
+<tr data-y="2025" data-c="5" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.renene.2025.124534">Innovative performance evaluation and process simulation of a 550 MW staged, pressurized oxy-biomass combustion power plant for negative carbon emissions</a><small>Renewable Energy · with Xiangdong Li, Bin Liu, Gaofeng Dai, Guan Wang and 5 more</small></td><td class="pw">BECCS</td><td class="num">5</td></tr>
+<tr data-y="2025" data-c="1" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.eng.2025.11.016">The Staged, Pressurized Oxy-Combustion Technology: Status and Application to Boiler Retrofits to Yield Carbon-Negative Power via Biomass</a><small>with Duarte Magalhães, Mao Cheng, Zachariah Wargel</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="0" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2172/3023632">Process Design and Techno-Economic Analysis of the Modular Staged Pressurized Oxy-Combustion (SPOC) Power Plant for Biomass</a><small>with Andrew Maxson, Babul Patel, Duarte Magalhães, Gabrielle Farrell and 3 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

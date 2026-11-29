@@ -1,9 +1,10 @@
 ---
 title: "Matthias Mengel"
 description: "Matthias Mengel, Leibniz Association, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 445 by activity, 43 by citations; Europe rank 231 by activity, 34 by citations). 165 publications, h-index 36, 8,846 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/matthias-mengel-a5061962/"
 layout: "researcher"
+lead: "Leibniz Association, Germany"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,28 +27,30 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Leibniz Association</td></tr>
-  <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 445 by activity (beyond the list), rank 43 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 231 by activity (beyond the list), rank 34 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>36</td></tr>
-  <tr><th>Citations</th><td>8,846</td></tr>
-  <tr><th>Publications</th><td>165</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-6724-9685">ORCID</a> · <a href="https://openalex.org/A5061962998">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>8,846</b> citations</span></li><li><span><b>36</b> h-index</span></li><li><span><b>165</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-6724-9685">ORCID</a> · <a href="https://openalex.org/A5061962998">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">445</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">43</a></td><td class="num off" title="beyond the end of the list">231</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">34</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: CDR in general 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2024 | [Overconfidence in climate overshoot](https://doi.org/10.1038/s41586-024-08020-9)<br><small>Nature · with [Carl‐Friedrich Schleussner](/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/), [Benjamin M. Sanderson](/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/), [Biqing Zhu](/cdr-researcher-census/researchers/biqing-zhu-a5049041/), [Chahan M. Kropf](/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/), [Chris Smith](/cdr-researcher-census/researchers/chris-smith-a5021058/), [Emily Theokritoff](/cdr-researcher-census/researchers/emily-theokritoff-a5088455/) and 23 more</small> | CDR in general | 285 |
-| 2023 | [Exploring risks and benefits of overshooting a 1.5 °C carbon budget over space and time](https://doi.org/10.1088/1748-9326/accd83)<br><small>Environmental Research Letters · with [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/), David Keller, Franziska Piontek, [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), Julius Garbe, Kirsten Thonicke and 5 more</small> | CDR in general | 37 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2024" data-c="285" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08020-9">Overconfidence in climate overshoot</a><small>Nature · with <a href="/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/">Carl‐Friedrich Schleussner</a>, <a href="/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/">Benjamin M. Sanderson</a>, <a href="/cdr-researcher-census/researchers/biqing-zhu-a5049041/">Biqing Zhu</a>, <a href="/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/">Chahan M. Kropf</a> and 25 more</small></td><td class="pw">CDR in general</td><td class="num">285</td></tr>
+<tr data-y="2023" data-c="37" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/accd83">Exploring risks and benefits of overshooting a 1.5 °C carbon budget over space and time</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/nico-bauer-a5055801/">Nico Bauer</a>, <a href="/cdr-researcher-census/researchers/jessica-strefler-a5056511/">Jessica Strefler</a>, David Keller, Franziska Piontek and 7 more</small></td><td class="pw">CDR in general</td><td class="num">37</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

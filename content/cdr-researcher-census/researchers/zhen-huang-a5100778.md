@@ -1,9 +1,10 @@
 ---
 title: "Zhen Huang"
 description: "Zhen Huang, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 87 by activity, 258 by citations). 576 publications, h-index 60, 15,191 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/zhen-huang-a5100778/"
 layout: "researcher"
+lead: "Shanghai Jiao Tong University, China"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,34 +27,36 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Shanghai Jiao Tong University</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 87 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 258 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>60</td></tr>
-  <tr><th>Citations</th><td>15,191</td></tr>
-  <tr><th>Publications</th><td>576</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4913-3715">ORCID</a> · <a href="https://openalex.org/A5100778507">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>15,191</b> citations</span></li><li><span><b>60</b> h-index</span></li><li><span><b>576</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-4913-3715">ORCID</a> · <a href="https://openalex.org/A5100778507">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">87</a></td><td class="num off" title="beyond the end of the list">258</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 8.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Electrically Conductive Amine-Functionalized Adsorbents Driven by Joule Heating for Direct Air Capture](https://doi.org/10.1021/acssuschemeng.5c05203)<br><small>ACS Sustainable Chemistry & Engineering · with Shu Zhao, Fudong Wang, Junfeng Lu, Linjia Li, X. Wang, Yiran Zhang and 3 more</small> | DAC | 16 |
-| 2025 | [Pore-modified mesoporous-carbon-based supported amine adsorbents for direct air capture: Adsorption performance and concerted reaction mechanism](https://doi.org/10.1016/j.seppur.2025.134535)<br><small>Separation and Purification Technology · with Yihang Liu, Qiao Xinqi, Takeshi Hagio, Xinling Li, Yang Liu, Yijun Wang and 1 more</small> | DAC | 7 |
-| 2025 | [Performance of PEI-modified fumed silica monoliths with honeycomb structure for direct air capture of CO2](https://doi.org/10.1016/j.jgsce.2025.205836)<br><small>Gas Science and Engineering · with Chenyang Lin, Baowen Zhou, Takeshi Hagio, Xinling Li, Yihang Liu, Yijun Wang</small> | DAC | 3 |
-| 2024 | [Degradation of amine-functionalized adsorbents in carbon capture and direct air capture applications: Mechanism and solutions](https://doi.org/10.1016/j.seppur.2024.129586)<br><small>Separation and Purification Technology · with Shu Zhao, Jiaqi Feng, Linjia Li, Wei Qiu, Yiran Zhang, Yirui Ning and 1 more</small> | DAC | 69 |
-| 2024 | [Amine-functionalized macroporous resin for direct air capture with high CO2 capacity in real atmospheric conditions: Effects of moisture and oxygen](https://doi.org/10.1016/j.seppur.2024.127999)<br><small>Separation and Purification Technology · with Shu Zhao, Jiaqi Feng, Linjia Li, Wei Qiu, Yijun Wang, Yiran Zhang and 1 more</small> | DAC | 25 |
-| 2024 | [Review on Advances and Prospectives of Direct Air Capture: Thermodynamic Verification, Optimized Material Selection, and Technical Economic Assessment for the Application](https://doi.org/10.1021/acs.iecr.4c00684)<br><small>Industrial & Engineering Chemistry Research · with Yi Chao, Bin Guan, Chenyu Zhu, Hongtao Dang, Jiangfeng Guo, Jingqiu Hu and 11 more</small> | DAC | 19 |
-| 2024 | [Revealing the correlation between the performance of silica-based DAC adsorbents and their pore natures](https://doi.org/10.1016/j.jgsce.2024.205251)<br><small>Gas Science and Engineering · with Yiran Zhang, Jiaqi Feng, Linjia Li, Shu Zhao, Wei Qiu, Xinling Li and 2 more</small> | DAC | 16 |
-| 2024 | [Solid amine adsorbent with surfactant modification for Direct Air Capture (DAC) under different temperature and humidity conditions](https://doi.org/10.1016/j.jgsce.2024.205453)<br><small>Gas Science and Engineering · with Yuxuan Wang, Takeshi Hagio, Xinling Li, Xinqi Qiao, Yihang Liu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/) and 1 more</small> | DAC | 13 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="16" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssuschemeng.5c05203">Electrically Conductive Amine-Functionalized Adsorbents Driven by Joule Heating for Direct Air Capture</a><small>ACS Sustainable Chemistry &amp; Engineering · with Shu Zhao, Fudong Wang, Junfeng Lu, Linjia Li and 5 more</small></td><td class="pw">DAC</td><td class="num">16</td></tr>
+<tr data-y="2025" data-c="7" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2025.134535">Pore-modified mesoporous-carbon-based supported amine adsorbents for direct air capture: Adsorption performance and concerted reaction mechanism</a><small>Separation and Purification Technology · with Yihang Liu, Qiao Xinqi, Takeshi Hagio, Xinling Li and 3 more</small></td><td class="pw">DAC</td><td class="num">7</td></tr>
+<tr data-y="2025" data-c="3" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.jgsce.2025.205836">Performance of PEI-modified fumed silica monoliths with honeycomb structure for direct air capture of CO2</a><small>Gas Science and Engineering · with Chenyang Lin, Baowen Zhou, Takeshi Hagio, Xinling Li and 2 more</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
+<tr data-y="2024" data-c="69" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2024.129586">Degradation of amine-functionalized adsorbents in carbon capture and direct air capture applications: Mechanism and solutions</a><small>Separation and Purification Technology · with Shu Zhao, Jiaqi Feng, Linjia Li, Wei Qiu and 3 more</small></td><td class="pw">DAC</td><td class="num">69</td></tr>
+<tr data-y="2024" data-c="25" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2024.127999">Amine-functionalized macroporous resin for direct air capture with high CO2 capacity in real atmospheric conditions: Effects of moisture and oxygen</a><small>Separation and Purification Technology · with Shu Zhao, Jiaqi Feng, Linjia Li, Wei Qiu and 3 more</small></td><td class="pw">DAC</td><td class="num">25</td></tr>
+<tr data-y="2024" data-c="19" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acs.iecr.4c00684">Review on Advances and Prospectives of Direct Air Capture: Thermodynamic Verification, Optimized Material Selection, and Technical Economic Assessment for the Application</a><small>Industrial &amp; Engineering Chemistry Research · with Yi Chao, Bin Guan, Chenyu Zhu, Hongtao Dang and 13 more</small></td><td class="pw">DAC</td><td class="num">19</td></tr>
+<tr data-y="2024" data-c="16" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.jgsce.2024.205251">Revealing the correlation between the performance of silica-based DAC adsorbents and their pore natures</a><small>Gas Science and Engineering · with Yiran Zhang, Jiaqi Feng, Linjia Li, Shu Zhao and 4 more</small></td><td class="pw">DAC</td><td class="num">16</td></tr>
+<tr data-y="2024" data-c="13" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.jgsce.2024.205453">Solid amine adsorbent with surfactant modification for Direct Air Capture (DAC) under different temperature and humidity conditions</a><small>Gas Science and Engineering · with <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, Yuxuan Wang, Takeshi Hagio, Xinling Li and 3 more</small></td><td class="pw">DAC</td><td class="num">13</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

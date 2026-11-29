@@ -1,9 +1,10 @@
 ---
 title: "Iris Janssens"
 description: "Iris Janssens, University of Antwerp, Belgium. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 73 by activity, 427 by citations; Europe rank 41 by activity, 184 by citations). 27 publications, h-index 8, 237 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/iris-janssens-a5051345/"
 layout: "researcher"
+lead: "University of Antwerp, Belgium"
 pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of Antwerp</td></tr>
-  <tr><th>Country</th><td>Belgium</td></tr>
-  <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 73 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 427 by citations (beyond the list); Europe: rank 41 <a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">by activity</a>, rank 184 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>8</td></tr>
-  <tr><th>Citations</th><td>237</td></tr>
-  <tr><th>Publications</th><td>27</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-2961-8341">ORCID</a> · <a href="https://openalex.org/A5051345766">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>237</b> citations</span></li><li><span><b>8</b> h-index</span></li><li><span><b>27</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-2961-8341">ORCID</a> · <a href="https://openalex.org/A5051345766">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">73</a></td><td class="num off" title="beyond the end of the list">427</td><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-europe-top-50">41</a></td><td class="num off" title="beyond the end of the list">184</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Contribution of dissolved organic carbon to total alkalinity in Enhanced Weathering experiments](https://doi.org/10.1016/j.apgeochem.2026.106685)<br><small>Applied Geochemistry · with [Lukas Rieder](/cdr-researcher-census/researchers/lukas-rieder-a5093245/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Alix Vidal](/cdr-researcher-census/researchers/alix-vidal-a5059677/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/) and 10 more</small> | Enhanced Weathering | 6 |
-| 2026 | [Bayesian optimal experiment design for enhanced mineral weathering with gradient boosted decision trees](https://doi.org/10.1016/j.asoc.2026.115780)<br><small>with Thomas Servotte, Jakob Raymaekers, [Tim Verdonck](/cdr-researcher-census/researchers/tim-verdonck-a5085208/)</small> | Enhanced Weathering | 0 |
-| 2025 | [Machine learning-based identification of key biotic and abiotic drivers of mineral weathering rate in a complex enhanced weathering experiment](https://doi.org/10.12688/openreseurope.19252.3)<br><small>Open Research Europe · with [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Alix Vidal](/cdr-researcher-census/researchers/alix-vidal-a5059677/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), [Jan Willem van Groenigen](/cdr-researcher-census/researchers/jan-willem-van-groenigen-a5048230/) and 13 more</small> | Enhanced Weathering | 5 |
-| 2025 | [Innovative data-driven approaches for environmental sciences](https://doi.org/10.63028/10067/2192350151162165141) | Enhanced Weathering | 0 |
-| 2024 | [How earthworms thrive and drive silicate rock weathering in an artificial organo-mineral system](https://doi.org/10.1016/j.apgeochem.2024.106271)<br><small>Applied Geochemistry · with [Tullia Calogiuri](/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/), [Abhijeet Singh](/cdr-researcher-census/researchers/abhijeet-singh-a5044155/), [Alix Vidal](/cdr-researcher-census/researchers/alix-vidal-a5059677/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/), [Jan Willem van Groenigen](/cdr-researcher-census/researchers/jan-willem-van-groenigen-a5048230/) and 10 more</small> | Enhanced Weathering | 10 |
-| 2023 | [Design and Construction of an Experimental Setup to Enhance Mineral Weathering through the Activity of Soil Organisms](https://doi.org/10.3791/65563)<br><small>Journal of Visualized Experiments · with [Tullia Calogiuri](/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/), [Anna Neubeck](/cdr-researcher-census/researchers/anna-neubeck-a5004740/), [Eric Struyf](/cdr-researcher-census/researchers/eric-struyf-a5029778/), Grant Loescher, Guillermo Ledesma Dominguez, [Harun Niron](/cdr-researcher-census/researchers/harun-niron-a5045276/) and 15 more</small> | Enhanced Weathering | 11 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="6" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2026.106685">Contribution of dissolved organic carbon to total alkalinity in Enhanced Weathering experiments</a><small>Applied Geochemistry · with <a href="/cdr-researcher-census/researchers/lukas-rieder-a5093245/">Lukas Rieder</a>, <a href="/cdr-researcher-census/researchers/abhijeet-singh-a5044155/">Abhijeet Singh</a>, <a href="/cdr-researcher-census/researchers/alix-vidal-a5059677/">Alix Vidal</a>, <a href="/cdr-researcher-census/researchers/anna-neubeck-a5004740/">Anna Neubeck</a> and 12 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">6</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.asoc.2026.115780">Bayesian optimal experiment design for enhanced mineral weathering with gradient boosted decision trees</a><small>with Thomas Servotte, Jakob Raymaekers, <a href="/cdr-researcher-census/researchers/tim-verdonck-a5085208/">Tim Verdonck</a></small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="5" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.12688/openreseurope.19252.3">Machine learning-based identification of key biotic and abiotic drivers of mineral weathering rate in a complex enhanced weathering experiment</a><small>Open Research Europe · with <a href="/cdr-researcher-census/researchers/abhijeet-singh-a5044155/">Abhijeet Singh</a>, <a href="/cdr-researcher-census/researchers/alix-vidal-a5059677/">Alix Vidal</a>, <a href="/cdr-researcher-census/researchers/anna-neubeck-a5004740/">Anna Neubeck</a>, <a href="/cdr-researcher-census/researchers/harun-niron-a5045276/">Harun Niron</a> and 15 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">5</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.63028/10067/2192350151162165141">Innovative data-driven approaches for environmental sciences</a></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="10" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2024.106271">How earthworms thrive and drive silicate rock weathering in an artificial organo-mineral system</a><small>Applied Geochemistry · with <a href="/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/">Tullia Calogiuri</a>, <a href="/cdr-researcher-census/researchers/abhijeet-singh-a5044155/">Abhijeet Singh</a>, <a href="/cdr-researcher-census/researchers/alix-vidal-a5059677/">Alix Vidal</a>, <a href="/cdr-researcher-census/researchers/anna-neubeck-a5004740/">Anna Neubeck</a> and 12 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">10</td></tr>
+<tr data-y="2023" data-c="11" data-pw="Enhanced Weathering"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3791/65563">Design and Construction of an Experimental Setup to Enhance Mineral Weathering through the Activity of Soil Organisms</a><small>Journal of Visualized Experiments · with <a href="/cdr-researcher-census/researchers/tullia-calogiuri-a5091603/">Tullia Calogiuri</a>, <a href="/cdr-researcher-census/researchers/anna-neubeck-a5004740/">Anna Neubeck</a>, <a href="/cdr-researcher-census/researchers/eric-struyf-a5029778/">Eric Struyf</a>, <a href="/cdr-researcher-census/researchers/harun-niron-a5045276/">Harun Niron</a> and 17 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">11</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

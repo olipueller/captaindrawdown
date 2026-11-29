@@ -1,9 +1,10 @@
 ---
 title: "Leon Merfort"
 description: "Leon Merfort, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 80 by activity, 638 by citations). 51 publications, h-index 12, 1,224 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/leon-merfort-a5010129/"
 layout: "researcher"
+lead: "Potsdam Institute for Climate Impact Research, Germany"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,30 +27,32 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Potsdam Institute for Climate Impact Research</td></tr>
-  <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 80 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 638 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>12</td></tr>
-  <tr><th>Citations</th><td>1,224</td></tr>
-  <tr><th>Publications</th><td>51</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-1704-6892">ORCID</a> · <a href="https://openalex.org/A5010129778">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>4</b> counted works since 2021</a></li><li><span><b>1,224</b> citations</span></li><li><span><b>12</b> h-index</span></li><li><span><b>51</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-1704-6892">ORCID</a> · <a href="https://openalex.org/A5010129778">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">80</a></td><td class="num off" title="beyond the end of the list">638</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: CDR in general 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: CDR in general 4.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal](https://doi.org/10.5194/esd-17-1341-2026)<br><small>with [Jörg Schwinger](/cdr-researcher-census/researchers/jorg-schwinger-a5026788/), Daniele Peano, Hanna Lee, [Helene Muri](/cdr-researcher-census/researchers/helene-muri-a5010735/), [Julia Pongratz](/cdr-researcher-census/researchers/julia-pongratz-a5054849/), Lars Nieradzik and 11 more</small> | CDR in general | 3 |
-| 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://doi.org/10.5281/zenodo.23210746)<br><small>preprint · with Osamu Nishiura, [Alexander Popp](/cdr-researcher-census/researchers/alexander-popp-a5088947/), [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza and 42 more</small> | CDR in general | 0 |
-| 2025 | [Separating CO2 emission from removal targets comes with limited cost impacts](https://doi.org/10.1038/s41467-025-60606-7)<br><small>Nature Communications · with [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Elmar Kriegler](/cdr-researcher-census/researchers/elmar-kriegler-a5023849/), Gabriel Medeiros Abrahão, Gunnar Luderer, [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/) and 2 more</small> | CDR in general | 26 |
-| 2025 | [Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300](https://doi.org/10.5281/zenodo.23187501)<br><small>with [Katsumasa Tanaka](/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/), Weiwei Xiong, [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/)</small> | CDR in general | 1 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="3" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/esd-17-1341-2026">Assessing Earth system responses in mitigation scenarios with activity-driven simulation of carbon dioxide removal</a><small>with <a href="/cdr-researcher-census/researchers/jorg-schwinger-a5026788/">Jörg Schwinger</a>, <a href="/cdr-researcher-census/researchers/helene-muri-a5010735/">Helene Muri</a>, <a href="/cdr-researcher-census/researchers/julia-pongratz-a5054849/">Julia Pongratz</a>, Daniele Peano and 13 more</small></td><td class="pw">CDR in general</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5281/zenodo.23210746">Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7</a><small>preprint · with <a href="/cdr-researcher-census/researchers/alexander-popp-a5088947/">Alexander Popp</a>, <a href="/cdr-researcher-census/researchers/anne-merfort-a5022363/">Anne Merfort</a>, <a href="/cdr-researcher-census/researchers/candelaria-bergero-a5081360/">Candelaria Bergero</a>, Osamu Nishiura and 44 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="26" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s41467-025-60606-7">Separating CO2 emission from removal targets comes with limited cost impacts</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/anne-merfort-a5022363/">Anne Merfort</a>, <a href="/cdr-researcher-census/researchers/elmar-kriegler-a5023849/">Elmar Kriegler</a>, <a href="/cdr-researcher-census/researchers/jessica-strefler-a5056511/">Jessica Strefler</a>, <a href="/cdr-researcher-census/researchers/nico-bauer-a5055801/">Nico Bauer</a> and 4 more</small></td><td class="pw">CDR in general</td><td class="num">26</td></tr>
+<tr data-y="2025" data-c="1" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.5281/zenodo.23187501">Emulating an Integrated Assessment Model to Project Long-Term Emissions and Carbon Dioxide Removal Pathways to 2300</a><small>with <a href="/cdr-researcher-census/researchers/katsumasa-tanaka-a5033739/">Katsumasa Tanaka</a>, Weiwei Xiong, <a href="/cdr-researcher-census/researchers/nico-bauer-a5055801/">Nico Bauer</a></small></td><td class="pw">CDR in general</td><td class="num">1</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

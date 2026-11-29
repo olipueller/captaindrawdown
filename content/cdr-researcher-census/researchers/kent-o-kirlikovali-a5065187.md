@@ -1,9 +1,10 @@
 ---
 title: "Kent O. Kirlikovali"
 description: "Kent O. Kirlikovali, Northwestern University, United States. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 243 by activity, 91 by citations). 248 publications, h-index 48, 8,749 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/kent-o-kirlikovali-a5065187/"
 layout: "researcher"
+lead: "Northwestern University, United States"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,30 +27,32 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Northwestern University</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 243 by activity (beyond the list), rank 91 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>48</td></tr>
-  <tr><th>Citations</th><td>8,749</td></tr>
-  <tr><th>Publications</th><td>248</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8329-1015">ORCID</a> · <a href="https://openalex.org/A5065187288">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>4</b> counted works since 2021</a></li><li><span><b>8,749</b> citations</span></li><li><span><b>48</b> h-index</span></li><li><span><b>248</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-8329-1015">ORCID</a> · <a href="https://openalex.org/A5065187288">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">243</td><td class="num"><a href="/data/researchers/dac/#most-cited-worldwide-top-100">91</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: DAC 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: DAC 4.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Electrified reversible surface mineralization of CO2 for direct air capture](https://doi.org/10.1038/s41560-026-01989-9)<br><small>Nature Energy · with Zeyan Liu, Bosi Peng, Charles B. Musgrave, Hengzhou Liu, Huajie Ze, Hyun Seung Jung and 6 more</small> | DAC | 16 |
-| 2026 | [Unlocking liquid chemisorption in solid matrices: immobilized deep eutectic solvent-ZIF-8 composites for next-generation CO <sub>2</sub> capture](https://doi.org/10.1039/d5ta07025b)<br><small>Journal of Materials Chemistry A · with Yunsung Yoo, Edward H. Sargent, Geun‐Ho Han, Haomiao Xie, Ji‐Yoon Song, Justin M. Notestein and 3 more</small> | DAC | 5 |
-| 2025 | [Architecting Metal–Organic Frameworks at Molecular Level toward Direct Air Capture](https://doi.org/10.1021/jacs.4c12200)<br><small>Journal of the American Chemical Society · with Zi‐Ming Ye, [Omar K. Farha](/cdr-researcher-census/researchers/omar-k-farha-a5017714/), Shengchang Xiang, Yi Xie, Banglin Chen</small> | DAC | 113 |
-| 2023 | [Challenges and Opportunities: Metal–Organic Frameworks for Direct Air Capture](https://doi.org/10.1002/adfm.202307478)<br><small>Advanced Functional Materials · with Saptasree Bose, Ali Sekizkardes, Debabrata Sengupta, Thomas M. Rayder, Timur İslamoğlu, Xiaoliang Wang and 1 more</small> | DAC | 224 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="16" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41560-026-01989-9">Electrified reversible surface mineralization of CO2 for direct air capture</a><small>Nature Energy · with Zeyan Liu, Bosi Peng, Charles B. Musgrave, Hengzhou Liu and 8 more</small></td><td class="pw">DAC</td><td class="num">16</td></tr>
+<tr data-y="2026" data-c="5" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1039/d5ta07025b">Unlocking liquid chemisorption in solid matrices: immobilized deep eutectic solvent-ZIF-8 composites for next-generation CO<sub>2</sub> capture</a><small>Journal of Materials Chemistry A · with Yunsung Yoo, Edward H. Sargent, Geun‐Ho Han, Haomiao Xie and 5 more</small></td><td class="pw">DAC</td><td class="num">5</td></tr>
+<tr data-y="2025" data-c="113" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/jacs.4c12200">Architecting Metal–Organic Frameworks at Molecular Level toward Direct Air Capture</a><small>Journal of the American Chemical Society · with <a href="/cdr-researcher-census/researchers/omar-k-farha-a5017714/">Omar K. Farha</a>, Zi‐Ming Ye, Shengchang Xiang, Yi Xie and 1 more</small></td><td class="pw">DAC</td><td class="num">113</td></tr>
+<tr data-y="2023" data-c="224" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/adfm.202307478">Challenges and Opportunities: Metal–Organic Frameworks for Direct Air Capture</a><small>Advanced Functional Materials · with Saptasree Bose, Ali Sekizkardes, Debabrata Sengupta, Thomas M. Rayder and 3 more</small></td><td class="pw">DAC</td><td class="num">224</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

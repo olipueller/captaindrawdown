@@ -1,9 +1,10 @@
 ---
 title: "Luping Tang"
 description: "Luping Tang, Chalmers University of Technology, Sweden. CDR Researcher Census top lists (2026-12.1): Mineralization (Europe rank 44 by citations). 264 publications, h-index 44, 6,886 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/luping-tang-a5049775/"
 layout: "researcher"
+lead: "Chalmers University of Technology, Sweden"
 pathway: "Biochar"
 pathway_row: "Mineralization"
 hiddenInHomeList: true
@@ -27,28 +28,30 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Chalmers University of Technology</td></tr>
-  <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>Europe: rank 44 <a href="/data/researchers/mineralization/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>44</td></tr>
-  <tr><th>Citations</th><td>6,886</td></tr>
-  <tr><th>Publications</th><td>264</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3401-4238">ORCID</a> · <a href="https://openalex.org/A5049775742">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>6,886</b> citations</span></li><li><span><b>44</b> h-index</span></li><li><span><b>264</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-3401-4238">ORCID</a> · <a href="https://openalex.org/A5049775742">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a></th><td class="num none">–</td><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/mineralization/#most-cited-europe-top-50">44</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2022 | [Application potential analysis of biochar as a carbon capture material in cementitious composites: A review](https://doi.org/10.1016/j.conbuildmat.2022.128715)<br><small>Construction and Building Materials · with [Jun Liu](/cdr-researcher-census/researchers/jun-liu-a5046292/), [Feng Xing](/cdr-researcher-census/researchers/feng-xing-a5100432/), Guang Liu, [Weizhuo Zhang](/cdr-researcher-census/researchers/weizhuo-zhang-a5045695/), [Zhenlin Li](/cdr-researcher-census/researchers/zhenlin-li-a5101755/)</small> | Biochar | 144 |
-| 2022 | [Exploring the carbon capture and sequestration performance of biochar-artificial aggregate using a new method](https://doi.org/10.1016/j.scitotenv.2022.160423)<br><small>The Science of The Total Environment · with [Jun Liu](/cdr-researcher-census/researchers/jun-liu-a5046292/), [Feng Xing](/cdr-researcher-census/researchers/feng-xing-a5100432/), Guang Liu, [Hesong Jin](/cdr-researcher-census/researchers/hesong-jin-a5076431/), [Weizhuo Zhang](/cdr-researcher-census/researchers/weizhuo-zhang-a5045695/), [Zhenlin Li](/cdr-researcher-census/researchers/zhenlin-li-a5101755/)</small> | Biochar; Mineralization | 62 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Mineralization</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2022" data-c="144" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2022.128715">Application potential analysis of biochar as a carbon capture material in cementitious composites: A review</a><small>Construction and Building Materials · with <a href="/cdr-researcher-census/researchers/jun-liu-a5046292/">Jun Liu</a>, <a href="/cdr-researcher-census/researchers/feng-xing-a5100432/">Feng Xing</a>, <a href="/cdr-researcher-census/researchers/weizhuo-zhang-a5045695/">Weizhuo Zhang</a>, <a href="/cdr-researcher-census/researchers/zhenlin-li-a5101755/">Zhenlin Li</a> and 1 more</small></td><td class="pw">Biochar</td><td class="num">144</td></tr>
+<tr data-y="2022" data-c="62" data-pw="Biochar; Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2022.160423">Exploring the carbon capture and sequestration performance of biochar-artificial aggregate using a new method</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/jun-liu-a5046292/">Jun Liu</a>, <a href="/cdr-researcher-census/researchers/feng-xing-a5100432/">Feng Xing</a>, <a href="/cdr-researcher-census/researchers/hesong-jin-a5076431/">Hesong Jin</a>, <a href="/cdr-researcher-census/researchers/weizhuo-zhang-a5045695/">Weizhuo Zhang</a> and 2 more</small></td><td class="pw">Biochar; Mineralization</td><td class="num">62</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

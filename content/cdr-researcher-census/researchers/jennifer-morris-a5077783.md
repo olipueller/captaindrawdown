@@ -1,9 +1,10 @@
 ---
 title: "Jennifer Morris"
 description: "Jennifer Morris, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 293 by activity, 14 by citations). 113 publications, h-index 29, 3,425 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/jennifer-morris-a5077783/"
 layout: "researcher"
+lead: "Massachusetts Institute of Technology, United States"
 pathway: "DAC"
 pathway_row: "BECCS"
 hiddenInHomeList: true
@@ -27,33 +28,35 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Massachusetts Institute of Technology</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 293 by activity (beyond the list), rank 14 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>29</td></tr>
-  <tr><th>Citations</th><td>3,425</td></tr>
-  <tr><th>Publications</th><td>113</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-7675-558X">ORCID</a> · <a href="https://openalex.org/A5077783726">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>3,425</b> citations</span></li><li><span><b>29</b> h-index</span></li><li><span><b>113</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-7675-558X">ORCID</a> · <a href="https://openalex.org/A5077783726">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a></th><td class="num off" title="beyond the end of the list">293</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">14</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 3, BECCS 2, CDR in general 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 3, BECCS 2, CDR in general 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Review of Bioenergy with Carbon Capture and Storage (BECCS): Progress, Challenges, and Future Outlook](https://doi.org/10.2139/ssrn.7076303)<br><small>preprint · with Nadine Moustafa, Emily Nishikawa, Koen H. van Dam, Mai Bui, [Sean McCoy](/cdr-researcher-census/researchers/sean-mccoy-a5001684/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/) and 1 more</small> | BECCS | 0 |
-| 2025 | [Integrated assessment of carbon dioxide removal portfolios: land, energy, and economic trade-offs for climate policy](https://doi.org/10.1088/1748-9326/ada4c0)<br><small>Environmental Research Letters · with [Solène Chiquier](/cdr-researcher-census/researchers/solene-chiquier-a5024511/), [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), Y.-H. Henry Chen, Yen-Heng Henry Chen, [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | CDR in general | 38 |
-| 2024 | [Getting real about capturing carbon from the air](https://doi.org/10.1016/j.oneear.2024.08.011)<br><small>One Earth · with [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | DAC | 26 |
-| 2024 | [Mutual reinforcement of land-based carbon dioxide removal and international emissions trading in deep decarbonization scenarios](https://doi.org/10.1038/s41467-024-49502-8)<br><small>Nature Communications · with [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), Bryan K. Mignone, Haroon S. Kheshgi, [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | CDR in general | 21 |
-| 2023 | [Deploying direct air capture at scale: How close to reality?](https://doi.org/10.1016/j.eneco.2023.107244)<br><small>Energy Economics · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/), Y.-H. Henry Chen, Yen-Heng Henry Chen and 1 more</small> | DAC | 40 |
-| 2023 | [Exploring the conditions and implications of deploying direct air capture at scale](https://hal.science/hal-04298491)<br><small>HAL (preprint) · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), Henry Chen, [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/), Y.-H. Henry Chen and 1 more</small> | DAC | 0 |
-| 2021 | [The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world](https://doi.org/10.1016/j.gloenvcha.2021.102262)<br><small>Global Environmental Change · with [Mathilde Fajardy](/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/), [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Howard J. Herzog](/cdr-researcher-census/researchers/howard-j-herzog-a5108415/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | BECCS | 429 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>BECCS</option><option>CDR in general</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.2139/ssrn.7076303">Review of Bioenergy with Carbon Capture and Storage (BECCS): Progress, Challenges, and Future Outlook</a><small>preprint · with <a href="/cdr-researcher-census/researchers/sean-mccoy-a5001684/">Sean McCoy</a>, <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a>, Nadine Moustafa, Emily Nishikawa and 3 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="38" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ada4c0">Integrated assessment of carbon dioxide removal portfolios: land, energy, and economic trade-offs for climate policy</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/solene-chiquier-a5024511/">Solène Chiquier</a>, <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a>, Y.-H. Henry Chen and 1 more</small></td><td class="pw">CDR in general</td><td class="num">38</td></tr>
+<tr data-y="2024" data-c="26" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.oneear.2024.08.011">Getting real about capturing carbon from the air</a><small>One Earth · with <a href="/cdr-researcher-census/researchers/howard-j-herzog-a5108415/">Howard J. Herzog</a>, <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a></small></td><td class="pw">DAC</td><td class="num">26</td></tr>
+<tr data-y="2024" data-c="21" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41467-024-49502-8">Mutual reinforcement of land-based carbon dioxide removal and international emissions trading in deep decarbonization scenarios</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, Bryan K. Mignone, Haroon S. Kheshgi, <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a></small></td><td class="pw">CDR in general</td><td class="num">21</td></tr>
+<tr data-y="2023" data-c="40" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.eneco.2023.107244">Deploying direct air capture at scale: How close to reality?</a><small>Energy Economics · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/howard-j-herzog-a5108415/">Howard J. Herzog</a>, <a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a>, Lucas Desport and 3 more</small></td><td class="pw">DAC</td><td class="num">40</td></tr>
+<tr data-y="2023" data-c="0" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://hal.science/hal-04298491">Exploring the conditions and implications of deploying direct air capture at scale</a><small>HAL (preprint) · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/howard-j-herzog-a5108415/">Howard J. Herzog</a>, <a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a>, Lucas Desport and 3 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2021" data-c="429" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a><small>Global Environmental Change · with <a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/howard-j-herzog-a5108415/">Howard J. Herzog</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a> and 1 more</small></td><td class="pw">BECCS</td><td class="num">429</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

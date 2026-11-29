@@ -1,9 +1,10 @@
 ---
 title: "Katrin Sievert"
 description: "Katrin Sievert, ETH Zurich, Switzerland. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 95 by activity, 153 by citations; Europe rank 23 by activity, 51 by citations). 19 publications, h-index 6, 276 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/katrin-sievert-a5094051/"
 layout: "researcher"
+lead: "ETH Zurich, Switzerland"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,33 +27,35 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>ETH Zurich</td></tr>
-  <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 95 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 153 by citations (beyond the list); Europe: rank 23 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 51 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>6</td></tr>
-  <tr><th>Citations</th><td>276</td></tr>
-  <tr><th>Publications</th><td>19</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-9090-0162">ORCID</a> · <a href="https://openalex.org/A5094051316">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>276</b> citations</span></li><li><span><b>6</b> h-index</span></li><li><span><b>19</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-9090-0162">ORCID</a> · <a href="https://openalex.org/A5094051316">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">95</a></td><td class="num off" title="beyond the end of the list">153</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">23</a></td><td class="num off" title="beyond the end of the list">51</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 6, BECCS 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 6, BECCS 1, CDR in general 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [How the EU can utilize its carbon market to scale up carbon dioxide removal](https://doi.org/10.1016/j.joule.2026.102395)<br><small>with Darius Sultani, [Bjarne Steffen](/cdr-researcher-census/researchers/bjarne-steffen-a5051413/), Claudia Günther, Michael Pahle, Sebastián Osorio, [Tobias S. Schmidt](/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/) and 1 more</small> | BECCS; DAC | 12 |
-| 2026 | [The Uncertain Policy Price of Scaling Direct Air Capture](https://doi.org/10.48550/arxiv.2603.19143)<br><small>preprint · with Leonardo Chiani, Bjerne Steffen, Laurent Drouet, Pietro Andreoni, [Tobias S. Schmidt](/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/), Massimo Tavoni</small> | DAC | 0 |
-| 2026 | [Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation](https://doi.org/10.1016/j.joule.2026.102707)<br><small>with Cyril Brunner, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), [Reto Knutti](/cdr-researcher-census/researchers/reto-knutti-a5063323/), [Tobias S. Schmidt](/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/), Yash Dubey, [Bjarne Steffen](/cdr-researcher-census/researchers/bjarne-steffen-a5051413/)</small> | DAC | 0 |
-| 2026 | [The scale of direct air capture in a net-zero California](https://doi.org/10.1016/j.ijggc.2026.104809)<br><small>with Dimitri M. Saad, Andea Scott, [Bjarne Steffen](/cdr-researcher-census/researchers/bjarne-steffen-a5051413/), Mathis Heyer, Mo Sodwatana, Adam R. Brandt</small> | DAC | 0 |
-| 2024 | [Considering technology characteristics to project future costs of direct air capture](https://doi.org/10.1016/j.joule.2024.02.005)<br><small>Joule · with [Tobias S. Schmidt](/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/), [Bjarne Steffen](/cdr-researcher-census/researchers/bjarne-steffen-a5051413/)</small> | DAC | 231 |
-| 2024 | [Utilizing CO<sub>2</sub> as a strategy to scale up direct air capture may face fewer short-term barriers than directly storing CO<sub>2</sub>](https://doi.org/10.1088/1748-9326/ad3b1f)<br><small>Environmental Research Letters · with [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), Anthony Patt, Christian Moretti, Johan Lilliestam</small> | DAC | 14 |
-| 2024 | [Sequencing Carbon Dioxide Removal into the EU ETS](https://doi.org/10.2139/ssrn.4875550)<br><small>SSRN Electronic Journal (repository) · with Darius Sultani, [Bjarne Steffen](/cdr-researcher-census/researchers/bjarne-steffen-a5051413/), Claudia Günther, Michael Pahle, Sebastián Osorio, [Tobias S. Schmidt](/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/) and 1 more</small> | CDR in general | 10 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>BECCS</option><option>CDR in general</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="12" data-pw="BECCS; DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.joule.2026.102395">How the EU can utilize its carbon market to scale up carbon dioxide removal</a><small>with <a href="/cdr-researcher-census/researchers/bjarne-steffen-a5051413/">Bjarne Steffen</a>, <a href="/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/">Tobias S. Schmidt</a>, Darius Sultani, Claudia Günther and 3 more</small></td><td class="pw">BECCS; DAC</td><td class="num">12</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.48550/arxiv.2603.19143">The Uncertain Policy Price of Scaling Direct Air Capture</a><small>preprint · with <a href="/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/">Tobias S. Schmidt</a>, Leonardo Chiani, Bjerne Steffen, Laurent Drouet and 2 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.joule.2026.102707">Cost effectiveness of synthetic fuel and CO2 removal for net-zero aviation</a><small>with <a href="/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/">Nicoletta Brazzola</a>, <a href="/cdr-researcher-census/researchers/reto-knutti-a5063323/">Reto Knutti</a>, <a href="/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/">Tobias S. Schmidt</a>, <a href="/cdr-researcher-census/researchers/bjarne-steffen-a5051413/">Bjarne Steffen</a> and 2 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104809">The scale of direct air capture in a net-zero California</a><small>with <a href="/cdr-researcher-census/researchers/bjarne-steffen-a5051413/">Bjarne Steffen</a>, Dimitri M. Saad, Andea Scott, Mathis Heyer and 2 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="231" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.joule.2024.02.005">Considering technology characteristics to project future costs of direct air capture</a><small>Joule · with <a href="/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/">Tobias S. Schmidt</a>, <a href="/cdr-researcher-census/researchers/bjarne-steffen-a5051413/">Bjarne Steffen</a></small></td><td class="pw">DAC</td><td class="num">231</td></tr>
+<tr data-y="2024" data-c="14" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ad3b1f">Utilizing CO<sub>2</sub> as a strategy to scale up direct air capture may face fewer short-term barriers than directly storing CO<sub>2</sub></a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/">Nicoletta Brazzola</a>, Anthony Patt, Christian Moretti, Johan Lilliestam</small></td><td class="pw">DAC</td><td class="num">14</td></tr>
+<tr data-y="2024" data-c="10" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4875550">Sequencing Carbon Dioxide Removal into the EU ETS</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/bjarne-steffen-a5051413/">Bjarne Steffen</a>, <a href="/cdr-researcher-census/researchers/tobias-s-schmidt-a5076520/">Tobias S. Schmidt</a>, Darius Sultani, Claudia Günther and 3 more</small></td><td class="pw">CDR in general</td><td class="num">10</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

@@ -1,9 +1,10 @@
 ---
 title: "Sean McCoy"
 description: "Sean McCoy, University of Calgary, Canada. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 36 by activity, 236 by citations). 91 publications, h-index 24, 3,416 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/sean-mccoy-a5001684/"
 layout: "researcher"
+lead: "University of Calgary, Canada"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,39 +27,41 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of Calgary</td></tr>
-  <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 36 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 236 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>24</td></tr>
-  <tr><th>Citations</th><td>3,416</td></tr>
-  <tr><th>Publications</th><td>91</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-0401-893X">ORCID</a> · <a href="https://openalex.org/A5001684164">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>13</b> counted works since 2021</a></li><li><span><b>3,416</b> citations</span></li><li><span><b>24</b> h-index</span></li><li><span><b>91</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-0401-893X">ORCID</a> · <a href="https://openalex.org/A5001684164">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">36</a></td><td class="num off" title="beyond the end of the list">236</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-13 CDR-relevant works since 2021, by pathway: DAC 11, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+13 CDR-relevant works since 2021, by pathway: DAC 11, BECCS 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Assessing carbon and energy balance in coupled direct air capture and underground CO2 sequestration via enhanced oil recovery](https://doi.org/10.1016/j.ijggc.2026.104641)<br><small>with Shima Bashti, Nader Mahinpey</small> | DAC | 0 |
-| 2026 | [Review of Bioenergy with Carbon Capture and Storage (BECCS): Progress, Challenges, and Future Outlook](https://doi.org/10.2139/ssrn.7076303)<br><small>preprint · with Nadine Moustafa, Emily Nishikawa, [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), Koen H. van Dam, Mai Bui, [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/) and 1 more</small> | BECCS | 0 |
-| 2026 | [How does spatio-temporal optimisation affect the siting and operation of direct air capture systems?](https://doi.org/10.26434/chemrxiv.15010123/v1)<br><small>preprint · with M. Glaser, Malte Glaser</small> | DAC | 0 |
-| 2026 | [Process-level uncertainties challenge system-level direct air capture assessments](https://doi.org/10.21203/rs.3.rs-11387567/v1)<br><small>preprint · with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), Aaron Jajjawi, Carsten Wedler, Christoph Winkler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/) and 14 more</small> | DAC | 0 |
-| 2025 | [How do ambient conditions influence sorbent selection in adsorption-based direct air capture?](https://doi.org/10.1039/d5se00681c)<br><small>Sustainable Energy & Fuels · with Marcus Glaser, Arvind Rajendran</small> | DAC | 12 |
-| 2024 | [The performance of solvent-based direct air capture across geospatial and temporal climate regimes](https://doi.org/10.3389/fclim.2024.1394728)<br><small>Frontiers in Climate · with B. Brooks, [Caleb H. Geissler](/cdr-researcher-census/researchers/caleb-h-geissler-a5003817/), [Keju An](/cdr-researcher-census/researchers/keju-an-a5040806/), Richard S. Middleton, Jonathan Ogland-Hand</small> | DAC | 30 |
-| 2024 | [Mapping the Weather-Water Nexus: Comparing the Performance, Weather Sensitivity and Water Consumption for Liquid-solvent Direct Air Capture](https://doi.org/10.2139/ssrn.5050029)<br><small>SSRN Electronic Journal (repository) · with Bjorn Brooks, [Caleb H. Geissler](/cdr-researcher-census/researchers/caleb-h-geissler-a5003817/), [Keju An](/cdr-researcher-census/researchers/keju-an-a5040806/), N. Hicks, Richard S. Middleton, Jonathan Ogland-Hand</small> | DAC | 0 |
-| 2023 | [Could the Post-SAGD Heat Recovery Supply the Direct Air CO2 Capture (DAC) Energy in a Net Negative Carbon Emission Environment?](https://doi.org/10.2118/212816-ms)<br><small>with Shima Bashti, Asghar Sadeghi, Nader Mahinpey</small> | DAC | 3 |
-| 2022 | [The impact of climate on solvent-based direct air capture systems](https://doi.org/10.1016/j.apenergy.2022.119895)<br><small>Applied Energy · with [Keju An](/cdr-researcher-census/researchers/keju-an-a5040806/), Azhar Uddin</small> | DAC | 130 |
-| 2022 | [Carbon and energy analysis of coupled direct air capture of CO2 with underground energy recovery](https://doi.org/10.2139/ssrn.4286560)<br><small>SSRN Electronic Journal (repository) · with Shima Bashti, Azhar Uddin, Nader Mahinpey</small> | DAC | 4 |
-| 2022 | [Achieving net negative CO2 emissions with sorbent direct air capture under different energy inputs and climate variations](https://doi.org/10.2139/ssrn.4285081)<br><small>SSRN Electronic Journal (repository) · with Ayesha Shaik, Anne M. Benneker</small> | DAC | 2 |
-| 2022 | [Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?](https://doi.org/10.2139/ssrn.4285794)<br><small>preprint · with [A. J. Simon](/cdr-researcher-census/researchers/a-j-simon-a5016160/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [John Dees](/cdr-researcher-census/researchers/john-dees-a5035642/), Kafayat Oke</small> | BECCS | 1 |
-| 2021 | [Exploratory Performance Modeling of the Sorbent-based Direct Air Capture System](https://doi.org/10.2139/ssrn.3818829)<br><small>SSRN Electronic Journal (repository) · with Ayesha Shaik, Anne M. Benneker</small> | DAC | 0 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ijggc.2026.104641">Assessing carbon and energy balance in coupled direct air capture and underground CO2 sequestration via enhanced oil recovery</a><small>with Shima Bashti, Nader Mahinpey</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.2139/ssrn.7076303">Review of Bioenergy with Carbon Capture and Storage (BECCS): Progress, Challenges, and Future Outlook</a><small>preprint · with <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a>, Nadine Moustafa, Emily Nishikawa and 3 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26434/chemrxiv.15010123/v1">How does spatio-temporal optimisation affect the siting and operation of direct air capture systems?</a><small>preprint · with M. Glaser, Malte Glaser</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-11387567/v1">Process-level uncertainties challenge system-level direct air capture assessments</a><small>preprint · with <a href="/cdr-researcher-census/researchers/henrik-wenzel-a5102746/">Henrik Wenzel</a>, <a href="/cdr-researcher-census/researchers/daniel-rezo-a5093964/">Daniel Rezo</a>, <a href="/cdr-researcher-census/researchers/jochen-linen-a5055909/">Jochen Linßen</a>, Aaron Jajjawi and 16 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="12" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1039/d5se00681c">How do ambient conditions influence sorbent selection in adsorption-based direct air capture?</a><small>Sustainable Energy &amp; Fuels · with Marcus Glaser, Arvind Rajendran</small></td><td class="pw">DAC</td><td class="num">12</td></tr>
+<tr data-y="2024" data-c="30" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.3389/fclim.2024.1394728">The performance of solvent-based direct air capture across geospatial and temporal climate regimes</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/caleb-h-geissler-a5003817/">Caleb H. Geissler</a>, <a href="/cdr-researcher-census/researchers/keju-an-a5040806/">Keju An</a>, B. Brooks, Richard S. Middleton and 1 more</small></td><td class="pw">DAC</td><td class="num">30</td></tr>
+<tr data-y="2024" data-c="0" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5050029">Mapping the Weather-Water Nexus: Comparing the Performance, Weather Sensitivity and Water Consumption for Liquid-solvent Direct Air Capture</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/caleb-h-geissler-a5003817/">Caleb H. Geissler</a>, <a href="/cdr-researcher-census/researchers/keju-an-a5040806/">Keju An</a>, Bjorn Brooks, N. Hicks and 2 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="3" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.2118/212816-ms">Could the Post-SAGD Heat Recovery Supply the Direct Air CO2 Capture (DAC) Energy in a Net Negative Carbon Emission Environment?</a><small>with Shima Bashti, Asghar Sadeghi, Nader Mahinpey</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
+<tr data-y="2022" data-c="130" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.apenergy.2022.119895">The impact of climate on solvent-based direct air capture systems</a><small>Applied Energy · with <a href="/cdr-researcher-census/researchers/keju-an-a5040806/">Keju An</a>, Azhar Uddin</small></td><td class="pw">DAC</td><td class="num">130</td></tr>
+<tr data-y="2022" data-c="4" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4286560">Carbon and energy analysis of coupled direct air capture of CO2 with underground energy recovery</a><small>SSRN Electronic Journal (repository) · with Shima Bashti, Azhar Uddin, Nader Mahinpey</small></td><td class="pw">DAC</td><td class="num">4</td></tr>
+<tr data-y="2022" data-c="2" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4285081">Achieving net negative CO2 emissions with sorbent direct air capture under different energy inputs and climate variations</a><small>SSRN Electronic Journal (repository) · with Ayesha Shaik, Anne M. Benneker</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
+<tr data-y="2022" data-c="1" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4285794">Emissions reduction pathways in ethanol mills: carbon capture and storage or electrification?</a><small>preprint · with <a href="/cdr-researcher-census/researchers/a-j-simon-a5016160/">A. J. Simon</a>, <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/john-dees-a5035642/">John Dees</a> and 1 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2021" data-c="0" data-pw="DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2139/ssrn.3818829">Exploratory Performance Modeling of the Sorbent-based Direct Air Capture System</a><small>SSRN Electronic Journal (repository) · with Ayesha Shaik, Anne M. Benneker</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

@@ -1,9 +1,10 @@
 ---
 title: "Hewen Zhou"
 description: "Hewen Zhou, Shandong University, China. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 648 by activity, 65 by citations). 30 publications, h-index 14, 1,342 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/hewen-zhou-a5064117/"
 layout: "researcher"
+lead: "Shandong University, China"
 pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Shandong University</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 648 by activity (beyond the list), rank 65 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>14</td></tr>
-  <tr><th>Citations</th><td>1,342</td></tr>
-  <tr><th>Publications</th><td>30</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0009-0009-2765-5369">ORCID</a> · <a href="https://openalex.org/A5064117773">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>1,342</b> citations</span></li><li><span><b>14</b> h-index</span></li><li><span><b>30</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0009-0009-2765-5369">ORCID</a> · <a href="https://openalex.org/A5064117773">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">648</td><td class="num"><a href="/data/researchers/biochar/#most-cited-worldwide-top-100">65</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Biochar 3, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 3, BECCS 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Life cycle assessment of the environmental sustainability of biomass pyrolysis polygeneration with a High-Aspect-Ratio reactor](https://doi.org/10.1016/j.fuel.2025.134321)<br><small>Fuel · with Sunwen Xia, Hongyuan Jiang, [Qie Sun](/cdr-researcher-census/researchers/qie-sun-a5100611/), [Qing Yang](/cdr-researcher-census/researchers/qing-yang-a5100605/), Haiping Yang</small> | Biochar | 5 |
-| 2024 | [The future of coal-fired power plants in China to retrofit with biomass and CCS: A plant-centered assessment framework considering land competition](https://doi.org/10.1016/j.apenergy.2024.124547)<br><small>with [Haiping Yang](/cdr-researcher-census/researchers/haiping-yang-a5024934/), [Hanping Chen](/cdr-researcher-census/researchers/hanping-chen-a5007450/), [Qing Yang](/cdr-researcher-census/researchers/qing-yang-a5100605/), Qingrui Wang, Wenchuan Meng, [Xi Lu](/cdr-researcher-census/researchers/xi-lu-a5005558/) and 1 more</small> | BECCS | 24 |
-| 2024 | [Integrated production of methanol and biochar from bagasse and plastic waste: A three-in-one solution for carbon sequestration, bioenergy production, and waste valorization](https://doi.org/10.1016/j.enconman.2024.118344)<br><small>Energy Conversion and Management · with Guangcan Su, Hwai Chyuan Ong, Nurin Wahidah Mohd Zulkifli, Peng Jiang, Shaliza Ibrahim</small> | Biochar | 21 |
-| 2023 | [Coal power decarbonization via biomass co-firing with carbon capture and storage: Tradeoff between exergy loss and GHG reduction](https://doi.org/10.1016/j.enconman.2023.117155)<br><small>with [Francesco Fantozzi](/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/), [Pietro Bartocci](/cdr-researcher-census/researchers/pietro-bartocci-a5082211/), [Qing Yang](/cdr-researcher-census/researchers/qing-yang-a5100605/), Qingrui Wang, Shize Xie</small> | BECCS | 48 |
-| 2021 | [Prospective contributions of biomass pyrolysis to China’s 2050 carbon reduction and renewable energy goals](https://doi.org/10.1038/s41467-021-21868-z)<br><small>Nature Communications · with [Qing Yang](/cdr-researcher-census/researchers/qing-yang-a5100605/), [Chris Nielsen](/cdr-researcher-census/researchers/chris-nielsen-a5047617/), [Chuguang Zheng](/cdr-researcher-census/researchers/chuguang-zheng-a5100294/), [Foster A. Agblevor](/cdr-researcher-census/researchers/foster-a-agblevor-a5001408/), [Francesco Fantozzi](/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/), [G.Q. Chen](/cdr-researcher-census/researchers/gq-chen-a5057491/) and 7 more</small> | Biochar | 447 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="5" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.fuel.2025.134321">Life cycle assessment of the environmental sustainability of biomass pyrolysis polygeneration with a High-Aspect-Ratio reactor</a><small>Fuel · with <a href="/cdr-researcher-census/researchers/qie-sun-a5100611/">Qie Sun</a>, <a href="/cdr-researcher-census/researchers/qing-yang-a5100605/">Qing Yang</a>, Sunwen Xia, Hongyuan Jiang and 1 more</small></td><td class="pw">Biochar</td><td class="num">5</td></tr>
+<tr data-y="2024" data-c="24" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.apenergy.2024.124547">The future of coal-fired power plants in China to retrofit with biomass and CCS: A plant-centered assessment framework considering land competition</a><small>with <a href="/cdr-researcher-census/researchers/haiping-yang-a5024934/">Haiping Yang</a>, <a href="/cdr-researcher-census/researchers/hanping-chen-a5007450/">Hanping Chen</a>, <a href="/cdr-researcher-census/researchers/qing-yang-a5100605/">Qing Yang</a>, <a href="/cdr-researcher-census/researchers/xi-lu-a5005558/">Xi Lu</a> and 3 more</small></td><td class="pw">BECCS</td><td class="num">24</td></tr>
+<tr data-y="2024" data-c="21" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2024.118344">Integrated production of methanol and biochar from bagasse and plastic waste: A three-in-one solution for carbon sequestration, bioenergy production, and waste valorization</a><small>Energy Conversion and Management · with Guangcan Su, Hwai Chyuan Ong, Nurin Wahidah Mohd Zulkifli, Peng Jiang and 1 more</small></td><td class="pw">Biochar</td><td class="num">21</td></tr>
+<tr data-y="2023" data-c="48" data-pw="BECCS"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.enconman.2023.117155">Coal power decarbonization via biomass co-firing with carbon capture and storage: Tradeoff between exergy loss and GHG reduction</a><small>with <a href="/cdr-researcher-census/researchers/francesco-fantozzi-a5081259/">Francesco Fantozzi</a>, <a href="/cdr-researcher-census/researchers/pietro-bartocci-a5082211/">Pietro Bartocci</a>, <a href="/cdr-researcher-census/researchers/qing-yang-a5100605/">Qing Yang</a>, Qingrui Wang and 1 more</small></td><td class="pw">BECCS</td><td class="num">48</td></tr>
+<tr data-y="2021" data-c="447" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/s41467-021-21868-z">Prospective contributions of biomass pyrolysis to China’s 2050 carbon reduction and renewable energy goals</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/qing-yang-a5100605/">Qing Yang</a>, <a href="/cdr-researcher-census/researchers/chris-nielsen-a5047617/">Chris Nielsen</a>, <a href="/cdr-researcher-census/researchers/chuguang-zheng-a5100294/">Chuguang Zheng</a>, <a href="/cdr-researcher-census/researchers/foster-a-agblevor-a5001408/">Foster A. Agblevor</a> and 9 more</small></td><td class="pw">Biochar</td><td class="num">447</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

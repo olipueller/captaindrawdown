@@ -1,9 +1,10 @@
 ---
 title: "Jongsoo Shin"
 description: "Jongsoo Shin, Woods Hole Oceanographic Institution, United States. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 54 by activity, 119 by citations). 71 publications, h-index 19, 1,080 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/jongsoo-shin-a5079999/"
 layout: "researcher"
+lead: "Woods Hole Oceanographic Institution, United States"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,34 +27,36 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Woods Hole Oceanographic Institution</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 54 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 119 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>19</td></tr>
-  <tr><th>Citations</th><td>1,080</td></tr>
-  <tr><th>Publications</th><td>71</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3199-7646">ORCID</a> · <a href="https://openalex.org/A5079999299">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>1,080</b> citations</span></li><li><span><b>19</b> h-index</span></li><li><span><b>71</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-3199-7646">ORCID</a> · <a href="https://openalex.org/A5079999299">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">54</a></td><td class="num off" title="beyond the end of the list">119</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 8. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 8.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Continued permafrost ecosystem carbon loss under net-zero and negative emissions](https://doi.org/10.1126/sciadv.adn8819)<br><small>Science Advances · with So‐Won Park, Hanna Lee, Jin-Hyuk Mun, Jung Soo Mun, [Norman Julius Steinert](/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 1 more</small> | CDR in general | 28 |
-| 2025 | [Asymmetric response of Northern Hemisphere near-surface wind speed to CO <sub>2</sub> removal](https://doi.org/10.5194/wcd-6-1107-2025)<br><small>Weather and Climate Dynamics · with Zhibo Li, Chao Liu, César Azorín-Molina, Deliang Chen, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), Xu Yang and 2 more</small> | CDR in general | 3 |
-| 2024 | [Pervasive fire danger continued under a negative emission scenario](https://doi.org/10.1038/s41467-024-54339-2)<br><small>Nature Communications · with Hyo-Jeong Kim, Jin‐Soo Kim, Ji‐Hoon Oh, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 11 |
-| 2024 | [Delayed recovery of Atlantic meridional ocean circulation threatens Europe-wide gross primary productivity under positive and negative CO2 emissions](http://dx.doi.org/10.21203/rs.3.rs-3831926/v1)<br><small>Research Square (preprint) · with Young‐Min Yang, Bin Wang, [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), June‐Yi Lee, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 2 more</small> | CDR in general | 0 |
-| 2023 | [Negative CO2 emissions mitigate extremes of the terrestrial hydrological cycle via a vegetation physiological feedback](https://doi.org/10.21203/rs.3.rs-3176943/v1)<br><small>Research Square (preprint) · with [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), Chang-Kyun Park, Hyoeun Oh, Jonghun Kam, [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/) and 3 more</small> | CDR in general | 1 |
-| 2022 | [Centennial Memory of the Arctic Ocean for Future Arctic Climate Recovery in Response to a Carbon Dioxide Removal](https://doi.org/10.1029/2022ef002804)<br><small>Earth s Future · with Ji‐Hoon Oh, [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 38 |
-| 2022 | [General circulation and global heat transport in a quadrupling CO2 pulse experiment](https://doi.org/10.1038/s41598-022-15905-0)<br><small>Scientific Reports · with [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), Seok‐Woo Son, So-Eun Park, Young‐Min Yang, [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/)</small> | CDR in general | 10 |
-| 2021 | [Global Cooling Hiatus Driven by an AMOC Overshoot in a Carbon Dioxide Removal Scenario](https://doi.org/10.1029/2021ef002165)<br><small>Earth s Future · with [Soon‐Il An](/cdr-researcher-census/researchers/soonil-an-a5033866/), [Jong‐Seong Kug](/cdr-researcher-census/researchers/jongseong-kug-a5091389/), [Sang‐Wook Yeh](/cdr-researcher-census/researchers/sangwook-yeh-a5031307/), Seok‐Woo Son, Seung‐Ki Min, Hyo-Jeong Kim and 1 more</small> | CDR in general | 88 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="28" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1126/sciadv.adn8819">Continued permafrost ecosystem carbon loss under net-zero and negative emissions</a><small>Science Advances · with <a href="/cdr-researcher-census/researchers/norman-julius-steinert-a5029222/">Norman Julius Steinert</a>, <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, So‐Won Park, Hanna Lee and 3 more</small></td><td class="pw">CDR in general</td><td class="num">28</td></tr>
+<tr data-y="2025" data-c="3" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.5194/wcd-6-1107-2025">Asymmetric response of Northern Hemisphere near-surface wind speed to CO<sub>2</sub> removal</a><small>Weather and Climate Dynamics · with <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, Zhibo Li, Chao Liu, César Azorín-Molina and 4 more</small></td><td class="pw">CDR in general</td><td class="num">3</td></tr>
+<tr data-y="2024" data-c="11" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41467-024-54339-2">Pervasive fire danger continued under a negative emission scenario</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, <a href="/cdr-researcher-census/researchers/jongseong-kug-a5091389/">Jong‐Seong Kug</a>, Hyo-Jeong Kim, Jin‐Soo Kim and 1 more</small></td><td class="pw">CDR in general</td><td class="num">11</td></tr>
+<tr data-y="2024" data-c="0" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="http://dx.doi.org/10.21203/rs.3.rs-3831926/v1">Delayed recovery of Atlantic meridional ocean circulation threatens Europe-wide gross primary productivity under positive and negative CO2 emissions</a><small>Research Square (preprint) · with <a href="/cdr-researcher-census/researchers/jongseong-kug-a5091389/">Jong‐Seong Kug</a>, <a href="/cdr-researcher-census/researchers/sangwook-yeh-a5031307/">Sang‐Wook Yeh</a>, <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, Young‐Min Yang and 4 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="1" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-3176943/v1">Negative CO2 emissions mitigate extremes of the terrestrial hydrological cycle via a vegetation physiological feedback</a><small>Research Square (preprint) · with <a href="/cdr-researcher-census/researchers/jongseong-kug-a5091389/">Jong‐Seong Kug</a>, <a href="/cdr-researcher-census/researchers/sangwook-yeh-a5031307/">Sang‐Wook Yeh</a>, <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, Chang-Kyun Park and 5 more</small></td><td class="pw">CDR in general</td><td class="num">1</td></tr>
+<tr data-y="2022" data-c="38" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1029/2022ef002804">Centennial Memory of the Arctic Ocean for Future Arctic Climate Recovery in Response to a Carbon Dioxide Removal</a><small>Earth s Future · with Ji‐Hoon Oh, <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, <a href="/cdr-researcher-census/researchers/jongseong-kug-a5091389/">Jong‐Seong Kug</a></small></td><td class="pw">CDR in general</td><td class="num">38</td></tr>
+<tr data-y="2022" data-c="10" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1038/s41598-022-15905-0">General circulation and global heat transport in a quadrupling CO2 pulse experiment</a><small>Scientific Reports · with <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, <a href="/cdr-researcher-census/researchers/sangwook-yeh-a5031307/">Sang‐Wook Yeh</a>, <a href="/cdr-researcher-census/researchers/jongseong-kug-a5091389/">Jong‐Seong Kug</a>, Seok‐Woo Son and 2 more</small></td><td class="pw">CDR in general</td><td class="num">10</td></tr>
+<tr data-y="2021" data-c="88" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1029/2021ef002165">Global Cooling Hiatus Driven by an AMOC Overshoot in a Carbon Dioxide Removal Scenario</a><small>Earth s Future · with <a href="/cdr-researcher-census/researchers/soonil-an-a5033866/">Soon‐Il An</a>, <a href="/cdr-researcher-census/researchers/jongseong-kug-a5091389/">Jong‐Seong Kug</a>, <a href="/cdr-researcher-census/researchers/sangwook-yeh-a5031307/">Sang‐Wook Yeh</a>, Seok‐Woo Son and 3 more</small></td><td class="pw">CDR in general</td><td class="num">88</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

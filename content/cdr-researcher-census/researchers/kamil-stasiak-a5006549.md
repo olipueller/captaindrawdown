@@ -1,9 +1,10 @@
 ---
 title: "Kamil Stasiak"
 description: "Kamil Stasiak, Gdańsk University of Technology, Poland. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 43 by activity, 312 by citations; Europe rank 30 by activity, 170 by citations). 18 publications, h-index 8, 217 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/kamil-stasiak-a5006549/"
 layout: "researcher"
+lead: "Gdańsk University of Technology, Poland"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Gdańsk University of Technology</td></tr>
-  <tr><th>Country</th><td>Poland</td></tr>
-  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 43 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 312 by citations (beyond the list); Europe: rank 30 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 170 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>8</td></tr>
-  <tr><th>Citations</th><td>217</td></tr>
-  <tr><th>Publications</th><td>18</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-8192-4448">ORCID</a> · <a href="https://openalex.org/A5006549829">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>217</b> citations</span></li><li><span><b>8</b> h-index</span></li><li><span><b>18</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-8192-4448">ORCID</a> · <a href="https://openalex.org/A5006549829">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">43</a></td><td class="num off" title="beyond the end of the list">312</td><td class="num"><a href="/data/researchers/beccs/#most-active-europe-top-50">30</a></td><td class="num off" title="beyond the end of the list">170</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: BECCS 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 5.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Comparative techno-economic analysis of novel bioenergy with carbon capture and storage plant versus combined cycle gas turbine with solvent-based CO2 absorption](https://doi.org/10.1016/j.energy.2026.140684)<br><small>Energy · with Chao Fu, Gonzalo del Alamo Serrano, Halina Pawlak-Kruczek, Krystian Krochmalny, Maja Kaszuba and 11 more</small> | BECCS | 1 |
-| 2024 | [Selected Aspects of Performance of Organic Rankine Cycles Incorporated Into Bioenergy With Carbon Capture and Storage Using Gasification of Sewage Sludge](https://doi.org/10.1115/1.4064196)<br><small>Journal of Energy Resources Technology · with [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), [Dariusz Mikielewicz](/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/)</small> | BECCS | 11 |
-| 2024 | [Exergy analysis and thermodynamic optimization of a bioenergy with carbon capture and storage gas power plant using Monte Carlo simulation of sewage sludge composition](https://doi.org/10.1016/j.applthermaleng.2024.125312)<br><small>Applied Thermal Engineering · with Ivar S. Ertesvåg, [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), [Dariusz Mikielewicz](/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/)</small> | BECCS | 8 |
-| 2024 | [Negative CO2 Emission Gas Power Plant As Technology for Utilization of Sewage Sludge, Production of Electrical Energy, and CO2 Capture - Case of Chamber Under Transpiration Cooling](https://doi.org/10.1115/gt2024-128805)<br><small>with [Dariusz Mikielewicz](/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/), [Mario Ditaranto](/cdr-researcher-census/researchers/mario-ditaranto-a5047661/), [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), Samuel Wiseman</small> | BECCS | 1 |
-| 2021 | [Mathematical modelling of gasification process of sewage sludge in reactor of negative CO2 emission power plant](https://doi.org/10.1016/j.energy.2021.122601)<br><small>Energy · with [Paweł Ziółkowski](/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/), Halina Pawlak-Kruczek, Jakub Mularski, Janusz Badur, Krystian Krochmalny, Milad Amiri and 3 more</small> | BECCS | 47 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2026.140684">Comparative techno-economic analysis of novel bioenergy with carbon capture and storage plant versus combined cycle gas turbine with solvent-based CO2 absorption</a><small>Energy · with Chao Fu, Gonzalo del Alamo Serrano, Halina Pawlak-Kruczek, Krystian Krochmalny and 12 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="11" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1115/1.4064196">Selected Aspects of Performance of Organic Rankine Cycles Incorporated Into Bioenergy With Carbon Capture and Storage Using Gasification of Sewage Sludge</a><small>Journal of Energy Resources Technology · with <a href="/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/">Paweł Ziółkowski</a>, <a href="/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/">Dariusz Mikielewicz</a></small></td><td class="pw">BECCS</td><td class="num">11</td></tr>
+<tr data-y="2024" data-c="8" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.applthermaleng.2024.125312">Exergy analysis and thermodynamic optimization of a bioenergy with carbon capture and storage gas power plant using Monte Carlo simulation of sewage sludge composition</a><small>Applied Thermal Engineering · with Ivar S. Ertesvåg, <a href="/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/">Paweł Ziółkowski</a>, <a href="/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/">Dariusz Mikielewicz</a></small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
+<tr data-y="2024" data-c="1" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1115/gt2024-128805">Negative CO2 Emission Gas Power Plant As Technology for Utilization of Sewage Sludge, Production of Electrical Energy, and CO2 Capture - Case of Chamber Under Transpiration Cooling</a><small>with <a href="/cdr-researcher-census/researchers/dariusz-mikielewicz-a5028768/">Dariusz Mikielewicz</a>, <a href="/cdr-researcher-census/researchers/mario-ditaranto-a5047661/">Mario Ditaranto</a>, <a href="/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/">Paweł Ziółkowski</a>, Samuel Wiseman</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2021" data-c="47" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2021.122601">Mathematical modelling of gasification process of sewage sludge in reactor of negative CO2 emission power plant</a><small>Energy · with <a href="/cdr-researcher-census/researchers/pawe-ziokowski-a5022146/">Paweł Ziółkowski</a>, Halina Pawlak-Kruczek, Jakub Mularski, Janusz Badur and 5 more</small></td><td class="pw">BECCS</td><td class="num">47</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

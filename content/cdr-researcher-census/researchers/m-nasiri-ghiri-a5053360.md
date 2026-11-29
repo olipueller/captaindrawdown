@@ -1,9 +1,10 @@
 ---
 title: "M. Nasiri Ghiri"
 description: "M. Nasiri Ghiri, University of Lancashire, United Kingdom. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 56 by activity, 1192 by citations; Europe rank 11 by activity, 289 by citations). 11 publications, h-index 4, 74 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/m-nasiri-ghiri-a5053360/"
 layout: "researcher"
+lead: "University of Lancashire, United Kingdom"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -23,33 +24,35 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of Lancashire</td></tr>
-  <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 56 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 1192 by citations (beyond the list); Europe: rank 11 <a href="/data/researchers/dac/#most-active-europe-top-50">by activity</a>, rank 289 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>4</td></tr>
-  <tr><th>Citations</th><td>74</td></tr>
-  <tr><th>Publications</th><td>11</td></tr>
-  <tr><th>Profiles</th><td><a href="https://openalex.org/A5053360217">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>74</b> citations</span></li><li><span><b>4</b> h-index</span></li><li><span><b>11</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5053360217">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">56</a></td><td class="num off" title="beyond the end of the list">1,192</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">11</a></td><td class="num off" title="beyond the end of the list">289</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: DAC 7. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: DAC 7.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Process-informed optimal design principles for cooperative step-isotherm adsorbents in direct air capture using ANN-accelerated TVSA modelling](https://doi.org/10.1016/j.ceja.2026.101283)<br><small>with [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), Leila Khajenoori, Mohammad Bagheri, Samira Mohammadkhani, Andrei Chamchine</small> | DAC | 0 |
-| 2026 | [How Adsorbent Thermodynamics Shape Direct Air Capture Performance: A Global Sensitivity Study](https://doi.org/10.3997/2214-4609.202622011)<br><small>with [H.R. Nasriani](/cdr-researcher-census/researchers/hr-nasriani-a5140669/), [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), [L. Khajehnoori](/cdr-researcher-census/researchers/l-khajehnoori-a5140697/), S. Khani Rasmussen</small> | DAC | 0 |
-| 2026 | [Mathematical Formulation of Sigmoidal Water Adsorption: Klotz vs Weighted Dual-Site Langmuir in mmen-Mg2(dobpdc)](https://doi.org/10.3997/2214-4609.202622006)<br><small>with [H.R. Nasriani](/cdr-researcher-census/researchers/hr-nasriani-a5140669/), [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), [L. Khajehnoori](/cdr-researcher-census/researchers/l-khajehnoori-a5140697/), S. Khani Rasmussen</small> | DAC | 0 |
-| 2026 | [Assessment of TVSA Cycle Configurations for Cooperative Adsorbents with Step-Shaped Isotherms under Direct Air Capture](https://doi.org/10.3997/2214-4609.202622005)<br><small>with [H.R. Nasriani](/cdr-researcher-census/researchers/hr-nasriani-a5140669/), [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), [L. Khajehnoori](/cdr-researcher-census/researchers/l-khajehnoori-a5140697/), S. Khani Rasmussen</small> | DAC | 0 |
-| 2025 | [Dynamic Temperature–Vacuum Swing Adsorption for Sustainable Direct Air Capture: Parametric Optimisation for High-Purity CO2 Removal](https://doi.org/10.3390/su17156796)<br><small>Sustainability · with [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), Leila Khajenoori, Samira Mohammadkhani, Karl Williams</small> | DAC | 26 |
-| 2025 | [Surrogate-assisted cyclic performance optimisation of direct air capture using amine-functionalised metal–organic frameworks](https://doi.org/10.1016/j.seppur.2025.136177)<br><small>Separation and Purification Technology · with [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), Leila Khajenoori, Samira Mohammadkhani, Søren K. Rasmussen, Karl Williams</small> | DAC | 13 |
-| 2025 | [Multi-Objective Optimization of CO2 Capture from Ambient Air via TVSA Process Modeling](https://doi.org/10.3997/2214-4609.202522131)<br><small>with [H.R. Nasriani](/cdr-researcher-census/researchers/hr-nasriani-a5140669/), [Hamid Reza Nasriani](/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/), K. S Williams, Karl Williams, [L. Khajehnoori](/cdr-researcher-census/researchers/l-khajehnoori-a5140697/), S. Mohammad Khani and 1 more</small> | DAC | 3 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ceja.2026.101283">Process-informed optimal design principles for cooperative step-isotherm adsorbents in direct air capture using ANN-accelerated TVSA modelling</a><small>with <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, Leila Khajenoori, Mohammad Bagheri, Samira Mohammadkhani and 1 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3997/2214-4609.202622011">How Adsorbent Thermodynamics Shape Direct Air Capture Performance: A Global Sensitivity Study</a><small>with <a href="/cdr-researcher-census/researchers/hr-nasriani-a5140669/">H.R. Nasriani</a>, <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, <a href="/cdr-researcher-census/researchers/l-khajehnoori-a5140697/">L. Khajehnoori</a>, S. Khani Rasmussen</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3997/2214-4609.202622006">Mathematical Formulation of Sigmoidal Water Adsorption: Klotz vs Weighted Dual-Site Langmuir in mmen-Mg2(dobpdc)</a><small>with <a href="/cdr-researcher-census/researchers/hr-nasriani-a5140669/">H.R. Nasriani</a>, <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, <a href="/cdr-researcher-census/researchers/l-khajehnoori-a5140697/">L. Khajehnoori</a>, S. Khani Rasmussen</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3997/2214-4609.202622005">Assessment of TVSA Cycle Configurations for Cooperative Adsorbents with Step-Shaped Isotherms under Direct Air Capture</a><small>with <a href="/cdr-researcher-census/researchers/hr-nasriani-a5140669/">H.R. Nasriani</a>, <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, <a href="/cdr-researcher-census/researchers/l-khajehnoori-a5140697/">L. Khajehnoori</a>, S. Khani Rasmussen</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="26" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3390/su17156796">Dynamic Temperature–Vacuum Swing Adsorption for Sustainable Direct Air Capture: Parametric Optimisation for High-Purity CO2 Removal</a><small>Sustainability · with <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, Leila Khajenoori, Samira Mohammadkhani, Karl Williams</small></td><td class="pw">DAC</td><td class="num">26</td></tr>
+<tr data-y="2025" data-c="13" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2025.136177">Surrogate-assisted cyclic performance optimisation of direct air capture using amine-functionalised metal–organic frameworks</a><small>Separation and Purification Technology · with <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, Leila Khajenoori, Samira Mohammadkhani, Søren K. Rasmussen and 1 more</small></td><td class="pw">DAC</td><td class="num">13</td></tr>
+<tr data-y="2025" data-c="3" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.3997/2214-4609.202522131">Multi-Objective Optimization of CO2 Capture from Ambient Air via TVSA Process Modeling</a><small>with <a href="/cdr-researcher-census/researchers/hr-nasriani-a5140669/">H.R. Nasriani</a>, <a href="/cdr-researcher-census/researchers/hamid-reza-nasriani-a5019937/">Hamid Reza Nasriani</a>, <a href="/cdr-researcher-census/researchers/l-khajehnoori-a5140697/">L. Khajehnoori</a>, K. S Williams and 3 more</small></td><td class="pw">DAC</td><td class="num">3</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

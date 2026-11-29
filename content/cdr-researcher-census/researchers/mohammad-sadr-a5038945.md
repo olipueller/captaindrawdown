@@ -1,9 +1,10 @@
 ---
 title: "Mohammad Sadr"
 description: "Mohammad Sadr, Helmholtz Centre for Environmental Research, Germany. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 34 by activity, 599 by citations; Europe rank 23 by activity, 289 by citations). 13 publications, h-index 6, 77 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/mohammad-sadr-a5038945/"
 layout: "researcher"
+lead: "Helmholtz Centre for Environmental Research, Germany"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Helmholtz Centre for Environmental Research</td></tr>
-  <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 34 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 599 by citations (beyond the list); Europe: rank 23 <a href="/data/researchers/beccs/#most-active-europe-top-50">by activity</a>, rank 289 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>6</td></tr>
-  <tr><th>Citations</th><td>77</td></tr>
-  <tr><th>Publications</th><td>13</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0009-0002-3626-3374">ORCID</a> · <a href="https://openalex.org/A5038945227">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>77</b> citations</span></li><li><span><b>6</b> h-index</span></li><li><span><b>13</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0009-0002-3626-3374">ORCID</a> · <a href="https://openalex.org/A5038945227">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">34</a></td><td class="num off" title="beyond the end of the list">599</td><td class="num"><a href="/data/researchers/beccs/#most-active-europe-top-50">23</a></td><td class="num off" title="beyond the end of the list">289</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: BECCS 4, Biochar 1, DAC 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: BECCS 4, Biochar 1, DAC 1, CDR in general 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Unleashing the combined potential of bio-based carbon dioxide removal in Germany’s path to net zero from the bioenergy system perspective](https://doi.org/10.1016/j.isci.2026.116852)<br><small>with [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/), [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/) and 2 more</small> | BECCS; Biochar | 5 |
-| 2026 | [Carbon Dioxide Removal Options for Energy Transitions: BECCS versus DACCS in Germany](https://doi.org/10.1109/eem68581.2026.11589592)<br><small>with [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/), Sandra Franziska Gutjahr, Sandra Gutjahr, [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/)</small> | BECCS; DAC | 3 |
-| 2025 | [Scenario Storylines for Carbon Dioxide Removal in Germany: Drawing From Regional Perspectives](https://doi.org/10.1111/gcbb.70075)<br><small>GCB Bioenergy · with [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Joshua Röbisch, [Nils Matzner](/cdr-researcher-census/researchers/nils-matzner-a5063403/), Nóra Szarka and 2 more</small> | CDR in general | 10 |
-| 2025 | [The role of BECCS in Germany: a key to sustainable and permanent CO<sub>2</sub> removal?](https://doi.org/10.1088/2515-7620/ae02ee)<br><small>Environmental Research Communications · with [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), Daniela Siedschlag, [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Kai Radtke, Katja Oehmichen, [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/) and 6 more</small> | BECCS | 8 |
-| 2024 | [A bottom–up regional potential assessment of bioenergy with carbon capture and storage in Germany](https://doi.org/10.1088/1748-9326/ad7edd)<br><small>Environmental Research Letters · with [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Matthias Jordan](/cdr-researcher-census/researchers/matthias-jordan-a5033535/), [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/)</small> | BECCS | 20 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>BECCS</option><option>Biochar</option><option>DAC</option><option>CDR in general</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="5" data-pw="BECCS; Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.isci.2026.116852">Unleashing the combined potential of bio-based carbon dioxide removal in Germany’s path to net zero from the bioenergy system perspective</a><small>with <a href="/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/">Danial Esmaeili Aliabadi</a>, <a href="/cdr-researcher-census/researchers/matthias-jordan-a5033535/">Matthias Jordan</a>, <a href="/cdr-researcher-census/researchers/ronja-wollnik-a5098773/">Ronja Wollnik</a> and 2 more</small></td><td class="pw">BECCS; Biochar</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="3" data-pw="BECCS; DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1109/eem68581.2026.11589592">Carbon Dioxide Removal Options for Energy Transitions: BECCS versus DACCS in Germany</a><small>with <a href="/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/">Danial Esmaeili Aliabadi</a>, <a href="/cdr-researcher-census/researchers/matthias-jordan-a5033535/">Matthias Jordan</a>, <a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a>, Sandra Franziska Gutjahr and 1 more</small></td><td class="pw">BECCS; DAC</td><td class="num">3</td></tr>
+<tr data-y="2025" data-c="10" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1111/gcbb.70075">Scenario Storylines for Carbon Dioxide Removal in Germany: Drawing From Regional Perspectives</a><small>GCB Bioenergy · with <a href="/cdr-researcher-census/researchers/ronja-wollnik-a5098773/">Ronja Wollnik</a>, <a href="/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/">Danial Esmaeili Aliabadi</a>, <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/nils-matzner-a5063403/">Nils Matzner</a> and 4 more</small></td><td class="pw">CDR in general</td><td class="num">10</td></tr>
+<tr data-y="2025" data-c="8" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/2515-7620/ae02ee">The role of BECCS in Germany: a key to sustainable and permanent CO<sub>2</sub> removal?</a><small>Environmental Research Communications · with <a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a>, <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/">Malgorzata Borchers</a>, Daniela Siedschlag and 8 more</small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
+<tr data-y="2024" data-c="20" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ad7edd">A bottom–up regional potential assessment of bioenergy with carbon capture and storage in Germany</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/">Danial Esmaeili Aliabadi</a>, <a href="/cdr-researcher-census/researchers/matthias-jordan-a5033535/">Matthias Jordan</a>, <a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a></small></td><td class="pw">BECCS</td><td class="num">20</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

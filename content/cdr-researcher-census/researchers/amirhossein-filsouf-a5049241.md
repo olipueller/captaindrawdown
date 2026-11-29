@@ -1,9 +1,10 @@
 ---
 title: "Amirhossein Filsouf"
 description: "Amirhossein Filsouf, Instituto de Carboquímica, Spain. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 67 by activity, 1039 by citations). 14 publications, h-index 4, 66 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/amirhossein-filsouf-a5049241/"
 layout: "researcher"
+lead: "Instituto de Carboquímica, Spain"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,29 +27,31 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Instituto de Carboquímica</td></tr>
-  <tr><th>Country</th><td>Spain</td></tr>
-  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 67 <a href="/data/researchers/beccs/#most-active-worldwide-top-100">by activity</a>, rank 1039 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>4</td></tr>
-  <tr><th>Citations</th><td>66</td></tr>
-  <tr><th>Publications</th><td>14</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2062-0149">ORCID</a> · <a href="https://openalex.org/A5049241547">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>66</b> citations</span></li><li><span><b>4</b> h-index</span></li><li><span><b>14</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-2062-0149">ORCID</a> · <a href="https://openalex.org/A5049241547">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">67</a></td><td class="num off" title="beyond the end of the list">1,039</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: BECCS 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: BECCS 3.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Low-cost copper ore oxygen carrier for Bio-CLOU systems: performance assessment and potential for negative-carbon bioenergy (BECCS)](https://doi.org/10.1016/j.biombioe.2026.109460)<br><small>with Tiago Roberto da Costa, Dulce Maria de Araújo Melo, [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), Renata Martins Braga, [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/)</small> | BECCS | 1 |
-| 2026 | [Advanced materials for Chemical Looping processes](https://openalex.org/W7219992176)<br><small>with [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), María Teresa Mendiara Negredo</small> | BECCS | 0 |
-| 2024 | [Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process](https://doi.org/10.1021/acs.energyfuels.4c02464)<br><small>with [Alberto Abad](/cdr-researcher-census/researchers/alberto-abad-a5100666/), [Iñaki Adánez-Rubio](/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/), [Juan Adánez](/cdr-researcher-census/researchers/juan-adanez-a5005651/), [Teresa Mendiara](/cdr-researcher-census/researchers/teresa-mendiara-a5039958/)</small> | BECCS | 12 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.biombioe.2026.109460">Low-cost copper ore oxygen carrier for Bio-CLOU systems: performance assessment and potential for negative-carbon bioenergy (BECCS)</a><small>with <a href="/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/">Iñaki Adánez-Rubio</a>, <a href="/cdr-researcher-census/researchers/juan-adanez-a5005651/">Juan Adánez</a>, Tiago Roberto da Costa, Dulce Maria de Araújo Melo and 1 more</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://openalex.org/W7219992176">Advanced materials for Chemical Looping processes</a><small>with <a href="/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/">Iñaki Adánez-Rubio</a>, María Teresa Mendiara Negredo</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="12" data-pw="BECCS"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acs.energyfuels.4c02464">Ash Interaction with Two Cu-Based Magnetic Oxygen Carriers during Biomass Combustion by the Chemical Looping with Oxygen Uncoupling Process</a><small>with <a href="/cdr-researcher-census/researchers/alberto-abad-a5100666/">Alberto Abad</a>, <a href="/cdr-researcher-census/researchers/inaki-adanez-rubio-a5091714/">Iñaki Adánez-Rubio</a>, <a href="/cdr-researcher-census/researchers/juan-adanez-a5005651/">Juan Adánez</a>, <a href="/cdr-researcher-census/researchers/teresa-mendiara-a5039958/">Teresa Mendiara</a></small></td><td class="pw">BECCS</td><td class="num">12</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

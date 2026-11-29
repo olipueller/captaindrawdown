@@ -1,9 +1,10 @@
 ---
 title: "Lijun Yu"
 description: "Lijun Yu, Shanghai Jiao Tong University, China. CDR Researcher Census top lists (2026-12.1): DAC (worldwide rank 89 by activity, 178 by citations). 89 publications, h-index 27, 2,434 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/lijun-yu-a5101774/"
 layout: "researcher"
+lead: "Shanghai Jiao Tong University, China"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,35 +27,37 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Shanghai Jiao Tong University</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 89 <a href="/data/researchers/dac/#most-active-worldwide-top-100">by activity</a>, rank 178 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>27</td></tr>
-  <tr><th>Citations</th><td>2,434</td></tr>
-  <tr><th>Publications</th><td>89</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0751-3189">ORCID</a> · <a href="https://openalex.org/A5101774453">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>9</b> counted works since 2021</a></li><li><span><b>2,434</b> citations</span></li><li><span><b>27</b> h-index</span></li><li><span><b>89</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-0751-3189">ORCID</a> · <a href="https://openalex.org/A5101774453">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">89</a></td><td class="num off" title="beyond the end of the list">178</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-9 CDR-relevant works since 2021, by pathway: DAC 9. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+9 CDR-relevant works since 2021, by pathway: DAC 9.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Critical Review on Feasibility and Challenges of Coupling Direct Air Capture with Renewable Energy](https://doi.org/10.1021/acsestengg.5c00184)<br><small>ACS ES&T Engineering · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Roman Selyanchyn, [Shigenori Fujikawa](/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/), Yuhang Liu, Zixin Zhang</small> | DAC | 24 |
-| 2025 | [Multi-dimensional process optimization of temperature-vacuum swing adsorption for CO2 capture from humid air](https://doi.org/10.1016/j.energy.2025.137733)<br><small>Energy · with Zixin Zhang, Shanke Liu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), [Zhuozhen Gan](/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/)</small> | DAC | 11 |
-| 2025 | [Research on the multi-timescale optimization scheduling of direct air capture systems driven by renewable energy](https://doi.org/10.1016/j.ccst.2025.100530)<br><small>Carbon Capture Science & Technology · with Lun Wang, Xi Gu, Yuhang Liu, Zhanhai Li</small> | DAC | 2 |
-| 2024 | [Wind curtailment powered flexible direct air capture](https://doi.org/10.1016/j.apenergy.2024.124402)<br><small>Applied Energy · with Yuhang Liu, Lun Wang, [Shigenori Fujikawa](/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/), [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Yuanfan Feng</small> | DAC | 27 |
-| 2024 | [Addressing solar power curtailment by integrating flexible direct air capture](https://doi.org/10.1016/j.ccst.2024.100304)<br><small>Carbon Capture Science & Technology · with Yuhang Liu, Lun Wang, [Shigenori Fujikawa](/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/), Xi Gu, [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Zhaoyang Li</small> | DAC | 25 |
-| 2023 | [Mixed Diethanolamine and Polyethyleneimine with Enhanced CO<sub>2</sub> Capture Capacity from Air](https://doi.org/10.1002/advs.202207253)<br><small>Advanced Science · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), [Bingyao Ge](/cdr-researcher-census/researchers/bingyao-ge-a5024012/), [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/), Shanke Liu, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), Yaozu Wang and 1 more</small> | DAC | 71 |
-| 2023 | [Additives enhancing supported amines performance in CO<sub>2</sub> capture from air](https://doi.org/10.1002/sus2.141)<br><small>SusMat · with Yaozu Wang, [Bingyao Ge](/cdr-researcher-census/researchers/bingyao-ge-a5024012/), [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/), Shanke Liu, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/) and 1 more</small> | DAC | 36 |
-| 2022 | [Minimizing the effect of oxygen on supported polyamine for direct air capture](https://doi.org/10.1016/j.seppur.2022.121583)<br><small>Separation and Purification Technology · with [Yihe Miao](/cdr-researcher-census/researchers/yihe-miao-a5086130/), Wei Chen, [Xuancan Zhu](/cdr-researcher-census/researchers/xuancan-zhu-a5072713/), Yaozu Wang, Zhijun He, [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/)</small> | DAC | 30 |
-| 2022 | [Cost Assessment of Direct Air Capture: Based on Learning Curve and Net Present Value](https://doi.org/10.2139/ssrn.4108848)<br><small>SSRN Electronic Journal (repository) · with E.A. Young, [Jia Li](/cdr-researcher-census/researchers/jia-li-a5100613/)</small> | DAC | 6 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="24" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acsestengg.5c00184">Critical Review on Feasibility and Challenges of Coupling Direct Air Capture with Renewable Energy</a><small>ACS ES&amp;T Engineering · with <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/">Shigenori Fujikawa</a>, Roman Selyanchyn, Yuhang Liu and 1 more</small></td><td class="pw">DAC</td><td class="num">24</td></tr>
+<tr data-y="2025" data-c="11" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.energy.2025.137733">Multi-dimensional process optimization of temperature-vacuum swing adsorption for CO2 capture from humid air</a><small>Energy · with Zixin Zhang, Shanke Liu, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/zhuozhen-gan-a5020127/">Zhuozhen Gan</a></small></td><td class="pw">DAC</td><td class="num">11</td></tr>
+<tr data-y="2025" data-c="2" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2025.100530">Research on the multi-timescale optimization scheduling of direct air capture systems driven by renewable energy</a><small>Carbon Capture Science &amp; Technology · with Lun Wang, Xi Gu, Yuhang Liu, Zhanhai Li</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
+<tr data-y="2024" data-c="27" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.apenergy.2024.124402">Wind curtailment powered flexible direct air capture</a><small>Applied Energy · with <a href="/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/">Shigenori Fujikawa</a>, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, Yuhang Liu, Lun Wang and 1 more</small></td><td class="pw">DAC</td><td class="num">27</td></tr>
+<tr data-y="2024" data-c="25" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2024.100304">Addressing solar power curtailment by integrating flexible direct air capture</a><small>Carbon Capture Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/shigenori-fujikawa-a5053164/">Shigenori Fujikawa</a>, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, Yuhang Liu, Lun Wang and 2 more</small></td><td class="pw">DAC</td><td class="num">25</td></tr>
+<tr data-y="2023" data-c="71" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/advs.202207253">Mixed Diethanolamine and Polyethyleneimine with Enhanced CO<sub>2</sub> Capture Capacity from Air</a><small>Advanced Science · with <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/bingyao-ge-a5024012/">Bingyao Ge</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a> and 3 more</small></td><td class="pw">DAC</td><td class="num">71</td></tr>
+<tr data-y="2023" data-c="36" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1002/sus2.141">Additives enhancing supported amines performance in CO<sub>2</sub> capture from air</a><small>SusMat · with <a href="/cdr-researcher-census/researchers/bingyao-ge-a5024012/">Bingyao Ge</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a>, <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a> and 3 more</small></td><td class="pw">DAC</td><td class="num">36</td></tr>
+<tr data-y="2022" data-c="30" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.seppur.2022.121583">Minimizing the effect of oxygen on supported polyamine for direct air capture</a><small>Separation and Purification Technology · with <a href="/cdr-researcher-census/researchers/yihe-miao-a5086130/">Yihe Miao</a>, <a href="/cdr-researcher-census/researchers/xuancan-zhu-a5072713/">Xuancan Zhu</a>, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a>, Wei Chen and 2 more</small></td><td class="pw">DAC</td><td class="num">30</td></tr>
+<tr data-y="2022" data-c="6" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.2139/ssrn.4108848">Cost Assessment of Direct Air Capture: Based on Learning Curve and Net Present Value</a><small>SSRN Electronic Journal (repository) · with E.A. Young, <a href="/cdr-researcher-census/researchers/jia-li-a5100613/">Jia Li</a></small></td><td class="pw">DAC</td><td class="num">6</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

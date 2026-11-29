@@ -1,9 +1,10 @@
 ---
 title: "Claudio Mondini"
 description: "Claudio Mondini, CREA Research Centre for Viticulture and Enology, Italy. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 42 by activity, 84 by citations). 111 publications, h-index 40, 5,661 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/claudio-mondini-a5039901/"
 layout: "researcher"
+lead: "CREA Research Centre for Viticulture and Enology, Italy"
 pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>CREA Research Centre for Viticulture and Enology</td></tr>
-  <tr><th>Country</th><td>Italy</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 42 <a href="/data/researchers/biochar/#most-active-europe-top-50">by activity</a>, rank 84 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>40</td></tr>
-  <tr><th>Citations</th><td>5,661</td></tr>
-  <tr><th>Publications</th><td>111</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1561-8036">ORCID</a> · <a href="https://openalex.org/A5039901876">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>5,661</b> citations</span></li><li><span><b>40</b> h-index</span></li><li><span><b>111</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-1561-8036">ORCID</a> · <a href="https://openalex.org/A5039901876">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/biochar/#most-active-europe-top-50">42</a></td><td class="num off" title="beyond the end of the list">84</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Biochar 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 5.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Challenges in soil carbon modelling and measurement: a decade of experimental data vs. RothC simulations in an organic olive grove](https://doi.org/10.5194/soil-12-773-2026)<br><small>with Francisco Contreras, Erika Ronchin, [María Luz Cayuela](/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/), María Sánchez-García, María Sánchez‐García and 1 more</small> | Biochar | 2 |
-| 2025 | [Efficiency of Plant Biomass Processing Pathways for Long‐Term Soil Carbon Storage](https://doi.org/10.1111/ejss.70074)<br><small>European Journal of Soil Science · with [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/), [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, César Plaza, Florent Levavasseur, Lars Elsgaard and 2 more</small> | Biochar | 12 |
-| 2023 | [The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice](https://doi.org/10.1111/ejss.13396)<br><small>European Journal of Soil Science · with Leonor Rodrigues, [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, César Plaza, Lars Elsgaard, [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/) and 1 more</small> | Biochar | 98 |
-| 2023 | [La puissance de la pyrolyse - Qualité et rendement du biochar pour la séquestration du carbone dans le sol en pratique](https://doi.org/10.5281/zenodo.14861265)<br><small>with Leonor Rodrigues, [Alice Budai](/cdr-researcher-census/researchers/alice-budai-a5036047/), Brieuc Hardy, César Plaza, Lars Elsgaard, [Sonja G. Keel](/cdr-researcher-census/researchers/sonja-g-keel-a5055705/) and 1 more</small> | Biochar | 1 |
-| 2021 | [Long-term effects of gasification biochar application on soil functions in a Mediterranean agroecosystem: Higher addition rates sequester more carbon but pose a risk to soil faunal communities](https://doi.org/10.1016/j.scitotenv.2021.149580)<br><small>The Science of The Total Environment · with Alba Llovet, Gabriel Gascó, Josep M. Alcañiz, Juan Salvador Chin-Pampillo, Laura Márquez, María J.I. Briones and 4 more</small> | Biochar | 25 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="2" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5194/soil-12-773-2026">Challenges in soil carbon modelling and measurement: a decade of experimental data vs. RothC simulations in an organic olive grove</a><small>with <a href="/cdr-researcher-census/researchers/maria-luz-cayuela-a5017889/">María Luz Cayuela</a>, Francisco Contreras, Erika Ronchin, María Sánchez-García and 2 more</small></td><td class="pw">Biochar</td><td class="num">2</td></tr>
+<tr data-y="2025" data-c="12" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1111/ejss.70074">Efficiency of Plant Biomass Processing Pathways for Long‐Term Soil Carbon Storage</a><small>European Journal of Soil Science · with <a href="/cdr-researcher-census/researchers/sonja-g-keel-a5055705/">Sonja G. Keel</a>, <a href="/cdr-researcher-census/researchers/alice-budai-a5036047/">Alice Budai</a>, Brieuc Hardy, César Plaza and 4 more</small></td><td class="pw">Biochar</td><td class="num">12</td></tr>
+<tr data-y="2023" data-c="98" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1111/ejss.13396">The importance of biochar quality and pyrolysis yield for soil carbon sequestration in practice</a><small>European Journal of Soil Science · with <a href="/cdr-researcher-census/researchers/alice-budai-a5036047/">Alice Budai</a>, <a href="/cdr-researcher-census/researchers/sonja-g-keel-a5055705/">Sonja G. Keel</a>, Leonor Rodrigues, Brieuc Hardy and 3 more</small></td><td class="pw">Biochar</td><td class="num">98</td></tr>
+<tr data-y="2023" data-c="1" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.5281/zenodo.14861265">La puissance de la pyrolyse - Qualité et rendement du biochar pour la séquestration du carbone dans le sol en pratique</a><small>with <a href="/cdr-researcher-census/researchers/alice-budai-a5036047/">Alice Budai</a>, <a href="/cdr-researcher-census/researchers/sonja-g-keel-a5055705/">Sonja G. Keel</a>, Leonor Rodrigues, Brieuc Hardy and 3 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
+<tr data-y="2021" data-c="25" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2021.149580">Long-term effects of gasification biochar application on soil functions in a Mediterranean agroecosystem: Higher addition rates sequester more carbon but pose a risk to soil faunal communities</a><small>The Science of The Total Environment · with Alba Llovet, Gabriel Gascó, Josep M. Alcañiz, Juan Salvador Chin-Pampillo and 6 more</small></td><td class="pw">Biochar</td><td class="num">25</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

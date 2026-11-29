@@ -1,9 +1,10 @@
 ---
 title: "Myles Allen"
 description: "Myles Allen, University of Oxford, United Kingdom. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 154 by activity, 29 by citations; Europe rank 97 by activity, 24 by citations). 422 publications, h-index 99, 45,307 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/myles-allen-a5090929/"
 layout: "researcher"
+lead: "University of Oxford, United Kingdom"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of Oxford</td></tr>
-  <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 154 by activity (beyond the list), rank 29 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 97 by activity (beyond the list), rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>99</td></tr>
-  <tr><th>Citations</th><td>45,307</td></tr>
-  <tr><th>Publications</th><td>422</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1721-7172">ORCID</a> · <a href="https://openalex.org/A5090929938">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>45,307</b> citations</span></li><li><span><b>99</b> h-index</span></li><li><span><b>422</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-1721-7172">ORCID</a> · <a href="https://openalex.org/A5090929938">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">154</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">29</a></td><td class="num off" title="beyond the end of the list">97</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">24</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 5, DAC 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Carbon storage portfolios for the transition to net zero](https://doi.org/10.1016/j.joule.2025.102164)<br><small>Joule · with Conor Hickey, Stuart Jenkins</small> | CDR in general | 6 |
-| 2024 | [Geological Net Zero and the need for disaggregated accounting for carbon sinks](https://doi.org/10.1038/s41586-024-08326-8)<br><small>Nature · with Andrew J. Weaver, [Bill Hare](/cdr-researcher-census/researchers/bill-hare-a5009552/), Chris Huntingford, [Chris Jones](/cdr-researcher-census/researchers/chris-jones-a5025928/), David J. Frame, [Giacomo Grassi](/cdr-researcher-census/researchers/giacomo-grassi-a5015410/) and 18 more</small> | CDR in general | 145 |
-| 2023 | [A review of commercialisation mechanisms for carbon dioxide removal](https://doi.org/10.3389/fclim.2022.1101525)<br><small>Frontiers in Climate · with Conor Hickey, Samuel Fankhauser, [Stephen M. Smith](/cdr-researcher-census/researchers/stephen-m-smith-a5066553/)</small> | CDR in general | 56 |
-| 2021 | [Operationalizing the net-negative carbon economy](https://doi.org/10.1038/s41586-021-03723-9)<br><small>Nature · with [Johannes Bednar](/cdr-researcher-census/researchers/johannes-bednar-a5005030/), [Artem Baklanov](/cdr-researcher-census/researchers/artem-baklanov-a5010965/), [Fabian Wagner](/cdr-researcher-census/researchers/fabian-wagner-a5009773/), Marcus J. Thomson, [Michael Obersteiner](/cdr-researcher-census/researchers/michael-obersteiner-a5025780/), [Oliver Geden](/cdr-researcher-census/researchers/oliver-geden-a5016996/) and 1 more</small> | CDR in general | 202 |
-| 2021 | [Upstream decarbonization through a carbon takeback obligation: An affordable backstop climate policy](https://doi.org/10.1016/j.joule.2021.10.012)<br><small>Joule · with Stuart Jenkins, Eli Mitchell-Larson, Matthew C. Ives, R. Stuart Haszeldine</small> | DAC | 76 |
-| 2021 | [Europe’s ‘green deal’ and carbon dioxide removal](https://doi.org/10.1038/d41586-020-03643-0)<br><small>Nature · with [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/), Ilkka Hannula, Tiina Koljonen, Wolfgang Lucht, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 5 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>DAC</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="6" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.joule.2025.102164">Carbon storage portfolios for the transition to net zero</a><small>Joule · with Conor Hickey, Stuart Jenkins</small></td><td class="pw">CDR in general</td><td class="num">6</td></tr>
+<tr data-y="2024" data-c="145" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08326-8">Geological Net Zero and the need for disaggregated accounting for carbon sinks</a><small>Nature · with <a href="/cdr-researcher-census/researchers/bill-hare-a5009552/">Bill Hare</a>, <a href="/cdr-researcher-census/researchers/chris-jones-a5025928/">Chris Jones</a>, <a href="/cdr-researcher-census/researchers/giacomo-grassi-a5015410/">Giacomo Grassi</a>, Andrew J. Weaver and 20 more</small></td><td class="pw">CDR in general</td><td class="num">145</td></tr>
+<tr data-y="2023" data-c="56" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.3389/fclim.2022.1101525">A review of commercialisation mechanisms for carbon dioxide removal</a><small>Frontiers in Climate · with Conor Hickey, Samuel Fankhauser, <a href="/cdr-researcher-census/researchers/stephen-m-smith-a5066553/">Stephen M. Smith</a></small></td><td class="pw">CDR in general</td><td class="num">56</td></tr>
+<tr data-y="2021" data-c="202" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/s41586-021-03723-9">Operationalizing the net-negative carbon economy</a><small>Nature · with <a href="/cdr-researcher-census/researchers/johannes-bednar-a5005030/">Johannes Bednar</a>, <a href="/cdr-researcher-census/researchers/artem-baklanov-a5010965/">Artem Baklanov</a>, <a href="/cdr-researcher-census/researchers/fabian-wagner-a5009773/">Fabian Wagner</a>, <a href="/cdr-researcher-census/researchers/michael-obersteiner-a5025780/">Michael Obersteiner</a> and 3 more</small></td><td class="pw">CDR in general</td><td class="num">202</td></tr>
+<tr data-y="2021" data-c="76" data-pw="DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.joule.2021.10.012">Upstream decarbonization through a carbon takeback obligation: An affordable backstop climate policy</a><small>Joule · with Stuart Jenkins, Eli Mitchell-Larson, Matthew C. Ives, R. Stuart Haszeldine</small></td><td class="pw">DAC</td><td class="num">76</td></tr>
+<tr data-y="2021" data-c="5" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/d41586-020-03643-0">Europe’s ‘green deal’ and carbon dioxide removal</a><small>Nature · with <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a>, Ilkka Hannula and 2 more</small></td><td class="pw">CDR in general</td><td class="num">5</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

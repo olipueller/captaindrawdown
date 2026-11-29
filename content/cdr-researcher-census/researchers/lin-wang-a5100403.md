@@ -1,9 +1,10 @@
 ---
 title: "Lin Wang"
 description: "Lin Wang, Fudan University, China. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 468 by activity, 39 by citations). 388 publications, h-index 66, 16,103 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/lin-wang-a5100403/"
 layout: "researcher"
+lead: "Fudan University, China"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,28 +27,30 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Fudan University</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>BECCS: Combining biomass energy with carbon capture and storage to achieve negative emissions.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 468 by activity (beyond the list), rank 39 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>66</td></tr>
-  <tr><th>Citations</th><td>16,103</td></tr>
-  <tr><th>Publications</th><td>388</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4905-3432">ORCID</a> · <a href="https://openalex.org/A5100403169">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>16,103</b> citations</span></li><li><span><b>66</b> h-index</span></li><li><span><b>388</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-4905-3432">ORCID</a> · <a href="https://openalex.org/A5100403169">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">468</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">39</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: BECCS 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2022 | [Delayed use of bioenergy crops might threaten climate and food security](https://doi.org/10.1038/s41586-022-05055-8)<br><small>Nature · with [Siqing Xu](/cdr-researcher-census/researchers/siqing-xu-a5101093/), [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/), [James H. Clark](/cdr-researcher-census/researchers/james-h-clark-a5007470/), [Jianmin Chen](/cdr-researcher-census/researchers/jianmin-chen-a5100665/), [Jordi Sardans](/cdr-researcher-census/researchers/jordi-sardans-a5061849/), [Josep Peñuelas](/cdr-researcher-census/researchers/josep-penuelas-a5016893/) and 9 more</small> | BECCS | 148 |
-| 2021 | [Spatially explicit analysis identifies significant potential for bioenergy with carbon capture and storage in China](https://doi.org/10.1038/s41467-021-23282-x)<br><small>Nature Communications · with [Xiaofan Xing](/cdr-researcher-census/researchers/xiaofan-xing-a5036107/), Bo Pan, [Daniel S. Goll](/cdr-researcher-census/researchers/daniel-s-goll-a5063381/), Gang Luo, Guofeng Shen, [Ivan A. Janssens](/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/) and 20 more</small> | BECCS | 135 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2022" data-c="148" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1038/s41586-022-05055-8">Delayed use of bioenergy crops might threaten climate and food security</a><small>Nature · with <a href="/cdr-researcher-census/researchers/siqing-xu-a5101093/">Siqing Xu</a>, <a href="/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/">Ivan A. Janssens</a>, <a href="/cdr-researcher-census/researchers/james-h-clark-a5007470/">James H. Clark</a>, <a href="/cdr-researcher-census/researchers/jianmin-chen-a5100665/">Jianmin Chen</a> and 11 more</small></td><td class="pw">BECCS</td><td class="num">148</td></tr>
+<tr data-y="2021" data-c="135" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/s41467-021-23282-x">Spatially explicit analysis identifies significant potential for bioenergy with carbon capture and storage in China</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/xiaofan-xing-a5036107/">Xiaofan Xing</a>, <a href="/cdr-researcher-census/researchers/daniel-s-goll-a5063381/">Daniel S. Goll</a>, <a href="/cdr-researcher-census/researchers/ivan-a-janssens-a5013418/">Ivan A. Janssens</a>, Bo Pan and 22 more</small></td><td class="pw">BECCS</td><td class="num">135</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

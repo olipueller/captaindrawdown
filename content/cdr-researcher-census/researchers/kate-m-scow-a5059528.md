@@ -1,9 +1,10 @@
 ---
 title: "Kate M. Scow"
 description: "Kate M. Scow, University of California, Davis, United States. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 91 by activity, 205 by citations). 356 publications, h-index 92, 28,533 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/kate-m-scow-a5059528/"
 layout: "researcher"
+lead: "University of California, Davis, United States"
 pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of California, Davis</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 91 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 205 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>92</td></tr>
-  <tr><th>Citations</th><td>28,533</td></tr>
-  <tr><th>Publications</th><td>356</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2649-1122">ORCID</a> · <a href="https://openalex.org/A5059528569">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>28,533</b> citations</span></li><li><span><b>92</b> h-index</span></li><li><span><b>356</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-2649-1122">ORCID</a> · <a href="https://openalex.org/A5059528569">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">91</a></td><td class="num off" title="beyond the end of the list">205</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Enhanced Weathering 5.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Organic co-amendments reshape soil microbial community responses to enhanced rock weathering in croplands](https://doi.org/10.70212/cdrxiv.2026553.v1)<br><small>preprint · with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony O’Geen, [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/), [Radomir Schmidt](/cdr-researcher-census/researchers/radomir-schmidt-a5029955/), [Seth Whiteaker](/cdr-researcher-census/researchers/seth-whiteaker-a5115658/)</small> | Enhanced Weathering | 1 |
-| 2026 | [Microbially mediated interactions between enhanced weathering and carbon inputs shift soil organic carbon dynamics](https://doi.org/10.1038/s43247-026-04143-1)<br><small>with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony O’Geen, [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/), Keith D. Morrison, [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), Peter Weber and 3 more</small> | Enhanced Weathering | 0 |
-| 2025 | [Combining organic amendments with enhanced rock weathering shifts soil carbon storage in croplands](https://doi.org/10.1016/j.scitotenv.2025.180179)<br><small>The Science of The Total Environment · with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony Debons, [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Heath Goertzen, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/), [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/) and 4 more</small> | Enhanced Weathering | 22 |
-| 2025 | [Synergistic effects of enhanced rock weathering and organic inputs on soil carbon accrual.](https://doi.org/10.70212/cdrxiv.2025418.v1)<br><small>with [Jaeeun Sohng](/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/), Anthony Debons, [Isabel P. Montañez](/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/), Keith D. Morrison, [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), Peter Weber and 3 more</small> | Enhanced Weathering | 1 |
-| 2024 | [Reduced accrual of mineral-associated organic matter after two years of enhanced rock weathering in cropland soils, though no net losses of soil organic carbon](https://doi.org/10.1007/s10533-024-01160-0)<br><small>Biogeochemistry · with [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), [Benjamin Z. Houlton](/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/), Emily K. Geoghegan, Eric Slessarev, Heath Goertzen, [Iris Holzer](/cdr-researcher-census/researchers/iris-holzer-a5020373/) and 7 more</small> | Enhanced Weathering | 57 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="1" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2026553.v1">Organic co-amendments reshape soil microbial community responses to enhanced rock weathering in croplands</a><small>preprint · with <a href="/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/">Jaeeun Sohng</a>, <a href="/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/">Isabel P. Montañez</a>, <a href="/cdr-researcher-census/researchers/radomir-schmidt-a5029955/">Radomir Schmidt</a>, <a href="/cdr-researcher-census/researchers/seth-whiteaker-a5115658/">Seth Whiteaker</a> and 1 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s43247-026-04143-1">Microbially mediated interactions between enhanced weathering and carbon inputs shift soil organic carbon dynamics</a><small>with <a href="/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/">Jaeeun Sohng</a>, <a href="/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/">Isabel P. Montañez</a>, <a href="/cdr-researcher-census/researchers/noah-w-sokol-a5011737/">Noah W. Sokol</a>, Anthony O’Geen and 5 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="22" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.scitotenv.2025.180179">Combining organic amendments with enhanced rock weathering shifts soil carbon storage in croplands</a><small>The Science of The Total Environment · with <a href="/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/">Jaeeun Sohng</a>, <a href="/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/">Benjamin Z. Houlton</a>, <a href="/cdr-researcher-census/researchers/iris-holzer-a5020373/">Iris Holzer</a>, <a href="/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/">Isabel P. Montañez</a> and 6 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">22</td></tr>
+<tr data-y="2025" data-c="1" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.70212/cdrxiv.2025418.v1">Synergistic effects of enhanced rock weathering and organic inputs on soil carbon accrual.</a><small>with <a href="/cdr-researcher-census/researchers/jaeeun-sohng-a5054138/">Jaeeun Sohng</a>, <a href="/cdr-researcher-census/researchers/isabel-p-montanez-a5081538/">Isabel P. Montañez</a>, <a href="/cdr-researcher-census/researchers/noah-w-sokol-a5011737/">Noah W. Sokol</a>, Anthony Debons and 5 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="57" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1007/s10533-024-01160-0">Reduced accrual of mineral-associated organic matter after two years of enhanced rock weathering in cropland soils, though no net losses of soil organic carbon</a><small>Biogeochemistry · with <a href="/cdr-researcher-census/researchers/noah-w-sokol-a5011737/">Noah W. Sokol</a>, <a href="/cdr-researcher-census/researchers/benjamin-z-houlton-a5072170/">Benjamin Z. Houlton</a>, <a href="/cdr-researcher-census/researchers/iris-holzer-a5020373/">Iris Holzer</a>, Emily K. Geoghegan and 9 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">57</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

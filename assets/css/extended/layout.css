@@ -176,3 +176,65 @@
   .cd-ps-adv > .cd-ps-filters > label.cd-ps-years { flex: 0 0 auto; }
   .cd-ps-filters select { width: 100%; min-width: 0; }
 }
+
+/* ═══ iterations 8 to 14 (2026-11-29) ═══ */
+
+/* — the row of the pathway on the page of one company or one researcher: one quiet line, not a box of six cells — */
+.cd-pwrow--one { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 22px; background: none; border: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); border-radius: 0; padding: 9px 0; margin: 0 0 var(--space-5); overflow: visible; }
+.cd-pwrow--one > * { padding: 0; border: 0; display: inline-flex; align-items: baseline; gap: 6px; text-align: left; background: none; box-shadow: none; }
+.cd-pwrow--one a:hover { background: none; }
+.cd-pwrow--one a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+.cd-pwrow--one small { display: inline; margin: 0; font-size: 12.5px; line-height: 18px; }
+.cd-pwrow--one .name { gap: 8px; align-items: baseline; }
+.cd-pwrow--one .name > span:last-child { display: inline-flex; align-items: baseline; gap: 8px; }
+.cd-pwrow--one .name .cd-dot { margin-top: 0; align-self: center; }
+.cd-pwrow--one .name b, .cd-pwrow--one .trend b, .cd-pwrow--one .cell b { display: inline; font-size: 14px; line-height: 20px; font-weight: 600; color: var(--ink); }
+.cd-pwrow--one .trend { gap: 6px; }
+.cd-pwrow--one .trend svg, .cd-pwrow--one .trend small br, .cd-pwrow--one .cell.none { display: none; }
+.cd-pwrow--one .trend > span { display: inline-flex; align-items: baseline; gap: 6px; }
+.cd-pwrow--one .cell.here { box-shadow: none; background: none; }
+.cd-pwrow--one .cell .yh { font-weight: 400; }
+.cd-pwrow--one .cell .yh::before { content: "("; } .cd-pwrow--one .cell .yh::after { content: ")"; }
+@media (max-width: 860px) { .cd-pwrow--one .trend, .cd-pwrow--one .name small { display: none; } .cd-pwrow--one .name, .cd-pwrow--one .trend { grid-column: auto; border-bottom: 0; } .cd-pwrow--one .cell { padding: 0; } }
+
+/* — a small note under a table or a line of figures — */
+.post-content .cd-tablenote, .post-content > p.cd-tablenote:first-of-type { font-family: var(--font-sans); font-size: 12.5px; line-height: 18px; color: var(--ink-muted); margin: 8px 0 var(--space-5); max-width: 86ch; }
+.post-content .cd-tablenote a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.post-content .cd-figs + .cd-figsnote { margin-top: calc(-1 * var(--space-3)); }
+
+/* — researcher profile: the ranks as one compact table — */
+.post-content table.cd-ranks { display: table; width: auto; min-width: min(100%, 620px); margin: 0; font-family: var(--font-sans); font-size: 14px; }
+.post-content table.cd-ranks th, .post-content table.cd-ranks td { padding: 8px 14px; white-space: nowrap; }
+.post-content table.cd-ranks thead th.grp { text-align: center; border-left: 1px solid var(--line); }
+.post-content table.cd-ranks .num { text-align: right; font-variant-numeric: tabular-nums; }
+.post-content table.cd-ranks tbody th { font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--ink); white-space: normal; }
+.post-content table.cd-ranks tbody th small { font-weight: 400; color: var(--ink-muted); font-size: 12px; margin-left: 6px; white-space: nowrap; }
+.post-content table.cd-ranks td.off, .post-content table.cd-ranks td.none { color: var(--ink-muted); }
+.post-content table.cd-ranks td a { font-weight: 600; }
+@media (max-width: 640px) { .post-content table.cd-ranks { width: 100%; min-width: 0; table-layout: fixed; } .post-content table.cd-ranks th, .post-content table.cd-ranks td { padding: 7px 6px; font-size: 12.5px; white-space: normal; } .post-content table.cd-ranks thead th { font-size: 10px; letter-spacing: 0.03em; } .post-content table.cd-ranks thead tr:first-child th:first-child { width: 36%; } .post-content table.cd-ranks tbody th small { display: block; margin: 0; } }
+
+/* — researcher profile: the counted papers, filtered and shortened by static/js/profile-papers.js — */
+.cd-pp-bar { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px 14px; margin: var(--space-4) 0 var(--space-3); font-family: var(--font-sans); }
+.cd-pp-bar label { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; line-height: 14px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); }
+.cd-pp-bar select { font: 400 14px/20px var(--font-sans); letter-spacing: 0; text-transform: none; color: var(--ink); background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-xs); padding: 6px 10px; min-width: 150px; }
+.cd-pp-n { margin-left: auto; font-size: 13px; line-height: 20px; color: var(--ink-muted); padding-bottom: 6px; }
+.post-content table.cd-pp-table { display: table; width: 100%; margin: 0; }
+.post-content table.cd-pp-table td.y, .post-content table.cd-pp-table td.num, .post-content table.cd-pp-table td.pw { font-family: var(--font-sans); font-size: 13.5px; white-space: nowrap; }
+.post-content table.cd-pp-table td.pw { white-space: normal; width: 17%; }
+.post-content table.cd-pp-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.post-content table.cd-pp-table td.t { font-family: var(--font-sans); font-size: 14.5px; line-height: 21px; }
+.post-content table.cd-pp-table td.t small { display: block; font-size: 12.5px; line-height: 18px; color: var(--ink-muted); margin-top: 3px; }
+.post-content table.cd-pp-table td.t small a { color: inherit; }
+.cd-pp-all { display: block; margin: var(--space-4) 0 0; font: 600 14px/20px var(--font-sans); color: var(--petrol); background: var(--surface-1); border: 1px solid var(--line); border-radius: var(--radius-xs); padding: 9px 16px; cursor: pointer; }
+.cd-pp-all:hover { border-color: var(--petrol); }
+@media (max-width: 640px) {
+  .post-content table.cd-pp-table thead { display: none; }
+  .post-content table.cd-pp-table, .post-content table.cd-pp-table tbody { display: block; border: 0; background: none; }
+  .post-content table.cd-pp-table tr { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "t t t" "y pw c"; gap: 4px 10px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+  .post-content table.cd-pp-table td { padding: 0 !important; border: 0 !important; background: none !important; }
+  .post-content table.cd-pp-table td.t { grid-area: t; } .post-content table.cd-pp-table td.y { grid-area: y; } .post-content table.cd-pp-table td.pw { grid-area: pw; width: auto; } .post-content table.cd-pp-table td.num { grid-area: c; }
+  .post-content table.cd-pp-table td.y, .post-content table.cd-pp-table td.pw, .post-content table.cd-pp-table td.num { font-size: 12.5px; color: var(--ink-muted); }
+  .post-content table.cd-pp-table td.num::after { content: " citations"; }
+  .post-content table.cd-pp-table .kw { display: none; }
+  .cd-pp-bar select { min-width: 0; } .cd-pp-bar label { flex: 1 1 30%; } .cd-pp-n { flex-basis: 100%; margin: 0; padding: 0; }
+}

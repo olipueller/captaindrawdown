@@ -1,9 +1,10 @@
 ---
 title: "Selene Cobo"
 description: "Selene Cobo, Universidad de Cantabria, Spain. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 385 by activity, 99 by citations). 37 publications, h-index 13, 827 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/selene-cobo-a5082806/"
 layout: "researcher"
+lead: "Universidad de Cantabria, Spain"
 pathway: "DAC"
 pathway_row: "BECCS"
 hiddenInHomeList: true
@@ -27,33 +28,35 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Universidad de Cantabria</td></tr>
-  <tr><th>Country</th><td>Spain</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 385 by activity (beyond the list), rank 99 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>13</td></tr>
-  <tr><th>Citations</th><td>827</td></tr>
-  <tr><th>Publications</th><td>37</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2879-6261">ORCID</a> · <a href="https://openalex.org/A5082806753">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>827</b> citations</span></li><li><span><b>13</b> h-index</span></li><li><span><b>37</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-2879-6261">ORCID</a> · <a href="https://openalex.org/A5082806753">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a></th><td class="num off" title="beyond the end of the list">385</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">99</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-7 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 3, DAC 3, Enhanced Weathering 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+7 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 3, DAC 3, Enhanced Weathering 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Negative emissions technologies and practices could challenge global resource supply and environmental limits](https://doi.org/10.1038/s43247-026-03348-8)<br><small>Communications Earth & Environment · with Ángel Galán-Martín, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Gonzalo Guillén-Gosálbez, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 5 |
-| 2026 | [Delayed Climate Benefits and Toxicity Risks Could Hinder the Sustainable Deployment of Enhanced Weathering](https://doi.org/10.1021/acs.est.6c08993)<br><small>with Gonzalo Guillén Gosalbez, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | Enhanced Weathering | 1 |
-| 2024 | [Responsible carbon dioxide removals and the EU’s 2040 climate target](https://doi.org/10.1088/1748-9326/ad6d83)<br><small>Environmental Research Letters · with [Kati Koponen](/cdr-researcher-census/researchers/kati-koponen-a5091330/), A. J. Paul, Alice Evatt, Chieh-Yu Lee, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), Fabian Levihn and 13 more</small> | CDR in general | 16 |
-| 2023 | [Sustainable scale-up of negative emissions technologies and practices: where to focus](https://doi.org/10.1088/1748-9326/acacb3)<br><small>Environmental Research Letters · with António Valente, [David Reiner](/cdr-researcher-census/researchers/david-reiner-a5085217/), [Lorie Hamelin](/cdr-researcher-census/researchers/lorie-hamelin-a5085714/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), Valentina Negri, [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | CDR in general | 59 |
-| 2022 | [Human and planetary health implications of negative emissions technologies](https://doi.org/10.1038/s41467-022-30136-7)<br><small>Nature Communications · with Mark A. J. Huijbregts, Víctor Tulus, [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS; DAC | 55 |
-| 2021 | [Delaying carbon dioxide removal in the European Union puts climate targets at risk](https://doi.org/10.1038/s41467-021-26680-3)<br><small>Nature Communications · with [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Daniel Vázquez, José A. Caballero, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS; DAC | 107 |
-| 2021 | [The consequences of inaction on carbon dioxide removal](https://doi.org/10.21203/rs.3.rs-422173/v1)<br><small>preprint · with [Ángel Galán‐Martín](/cdr-researcher-census/researchers/angel-galanmartin-a5067787/), Daniel Vázquez, José María Caballero, [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Gonzalo Guillén‐Gosálbez](/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/)</small> | BECCS; DAC | 3 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>BECCS</option><option>DAC</option><option>Enhanced Weathering</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="5" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s43247-026-03348-8">Negative emissions technologies and practices could challenge global resource supply and environmental limits</a><small>Communications Earth &amp; Environment · with Ángel Galán-Martín, <a href="/cdr-researcher-census/researchers/angel-galanmartin-a5067787/">Ángel Galán‐Martín</a>, Gonzalo Guillén-Gosálbez, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a></small></td><td class="pw">CDR in general</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c08993">Delayed Climate Benefits and Toxicity Risks Could Hinder the Sustainable Deployment of Enhanced Weathering</a><small>with Gonzalo Guillén Gosalbez, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a></small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="16" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ad6d83">Responsible carbon dioxide removals and the EU’s 2040 climate target</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/kati-koponen-a5091330/">Kati Koponen</a>, <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, A. J. Paul, Alice Evatt and 15 more</small></td><td class="pw">CDR in general</td><td class="num">16</td></tr>
+<tr data-y="2023" data-c="59" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/acacb3">Sustainable scale-up of negative emissions technologies and practices: where to focus</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/david-reiner-a5085217/">David Reiner</a>, <a href="/cdr-researcher-census/researchers/lorie-hamelin-a5085714/">Lorie Hamelin</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a>, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a> and 2 more</small></td><td class="pw">CDR in general</td><td class="num">59</td></tr>
+<tr data-y="2022" data-c="55" data-pw="BECCS; DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1038/s41467-022-30136-7">Human and planetary health implications of negative emissions technologies</a><small>Nature Communications · with Mark A. J. Huijbregts, Víctor Tulus, <a href="/cdr-researcher-census/researchers/angel-galanmartin-a5067787/">Ángel Galán‐Martín</a>, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a></small></td><td class="pw">BECCS; DAC</td><td class="num">55</td></tr>
+<tr data-y="2021" data-c="107" data-pw="BECCS; DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/s41467-021-26680-3">Delaying carbon dioxide removal in the European Union puts climate targets at risk</a><small>Nature Communications · with <a href="/cdr-researcher-census/researchers/angel-galanmartin-a5067787/">Ángel Galán‐Martín</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a>, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a>, Daniel Vázquez and 1 more</small></td><td class="pw">BECCS; DAC</td><td class="num">107</td></tr>
+<tr data-y="2021" data-c="3" data-pw="BECCS; DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-422173/v1">The consequences of inaction on carbon dioxide removal</a><small>preprint · with <a href="/cdr-researcher-census/researchers/angel-galanmartin-a5067787/">Ángel Galán‐Martín</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a>, <a href="/cdr-researcher-census/researchers/gonzalo-guillengosalbez-a5059336/">Gonzalo Guillén‐Gosálbez</a>, Daniel Vázquez and 1 more</small></td><td class="pw">BECCS; DAC</td><td class="num">3</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

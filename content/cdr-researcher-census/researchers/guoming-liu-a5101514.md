@@ -1,9 +1,10 @@
 ---
 title: "Guoming Liu"
 description: "Guoming Liu, Shandong University of Science and Technology, China. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 232 by activity, 36 by citations). 128 publications, h-index 26, 2,203 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/guoming-liu-a5101514/"
 layout: "researcher"
+lead: "Shandong University of Science and Technology, China"
 pathway: "Biochar"
 pathway_row: "Mineralization"
 hiddenInHomeList: true
@@ -27,28 +28,30 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Shandong University of Science and Technology</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 232 by activity (beyond the list), rank 36 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>26</td></tr>
-  <tr><th>Citations</th><td>2,203</td></tr>
-  <tr><th>Publications</th><td>128</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-3060-0977">ORCID</a> · <a href="https://openalex.org/A5101514262">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>2,203</b> citations</span></li><li><span><b>26</b> h-index</span></li><li><span><b>128</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-3060-0977">ORCID</a> · <a href="https://openalex.org/A5101514262">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a></th><td class="num off" title="beyond the end of the list">232</td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">36</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+2 CDR-relevant works since 2021, by pathway: Biochar 2, Mineralization 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2024 | [Investigating CO2 sequestration properties of biochar shotcrete](https://doi.org/10.1016/j.conbuildmat.2024.137779)<br><small>Construction and Building Materials · with Huamou Liu, Lu Liu, Huiying Zheng</small> | Biochar; Mineralization | 15 |
-| 2023 | [Application of biochar cement-based materials for carbon sequestration](https://doi.org/10.1016/j.conbuildmat.2023.133373)<br><small>Construction and Building Materials · with [Siyuan Song](/cdr-researcher-census/researchers/siyuan-song-a5036877/), [Xiangfei Cui](/cdr-researcher-census/researchers/xiangfei-cui-a5013229/), [Zhaoxia Liu](/cdr-researcher-census/researchers/zhaoxia-liu-a5100380/), [Jiahao Sun](/cdr-researcher-census/researchers/jiahao-sun-a5107209/)</small> | Biochar; Mineralization | 118 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Mineralization</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2024" data-c="15" data-pw="Biochar; Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2024.137779">Investigating CO2 sequestration properties of biochar shotcrete</a><small>Construction and Building Materials · with Huamou Liu, Lu Liu, Huiying Zheng</small></td><td class="pw">Biochar; Mineralization</td><td class="num">15</td></tr>
+<tr data-y="2023" data-c="118" data-pw="Biochar; Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.conbuildmat.2023.133373">Application of biochar cement-based materials for carbon sequestration</a><small>Construction and Building Materials · with <a href="/cdr-researcher-census/researchers/siyuan-song-a5036877/">Siyuan Song</a>, <a href="/cdr-researcher-census/researchers/xiangfei-cui-a5013229/">Xiangfei Cui</a>, <a href="/cdr-researcher-census/researchers/zhaoxia-liu-a5100380/">Zhaoxia Liu</a>, <a href="/cdr-researcher-census/researchers/jiahao-sun-a5107209/">Jiahao Sun</a></small></td><td class="pw">Biochar; Mineralization</td><td class="num">118</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

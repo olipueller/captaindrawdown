@@ -1,9 +1,10 @@
 ---
 title: "Tom Terlouw"
 description: "Tom Terlouw, PSI, Switzerland. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 24 by citations; Europe rank 20 by citations), DAC (worldwide rank 319 by activity, 77 by citations; Europe rank 77 by activity, 24 by citations). 52 publications, h-index 16, 3,198 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/tom-terlouw-a5036170/"
 layout: "researcher"
+lead: "PSI, Switzerland"
 pathway: "DAC"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>PSI</td></tr>
-  <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 24 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 20 <a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>Top lists, DAC</th><td>worldwide: rank 319 by activity (beyond the list), rank 77 <a href="/data/researchers/dac/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 77 by activity (beyond the list), rank 24 <a href="/data/researchers/dac/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>16</td></tr>
-  <tr><th>Citations</th><td>3,198</td></tr>
-  <tr><th>Publications</th><td>52</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-3744-9728">ORCID</a> · <a href="https://openalex.org/A5036170651">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>3,198</b> citations</span></li><li><span><b>16</b> h-index</span></li><li><span><b>52</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-3744-9728">ORCID</a> · <a href="https://openalex.org/A5036170651">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a></th><td class="num none">–</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">24</a></td><td class="num none">–</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-europe-top-50">20</a></td></tr><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">319</td><td class="num"><a href="/data/researchers/dac/#most-cited-worldwide-top-100">77</a></td><td class="num off" title="beyond the end of the list">77</td><td class="num"><a href="/data/researchers/dac/#most-cited-europe-top-50">24</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: DAC 4, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: DAC 4, CDR in general 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage](https://doi.org/10.26434/chemrxiv.15011130/v1)<br><small>preprint · with Vittoria Bolongaro, Gian Kaufmann, [Nicoletta Brazzola](/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/), Vincent Dufour‐Décieux, [André Bardow](/cdr-researcher-census/researchers/andre-bardow-a5054788/)</small> | DAC | 0 |
-| 2026 | [Process-level uncertainties challenge system-level direct air capture assessments](https://doi.org/10.21203/rs.3.rs-11387567/v1)<br><small>preprint · with [Henrik Wenzel](/cdr-researcher-census/researchers/henrik-wenzel-a5102746/), Aaron Jajjawi, Carsten Wedler, Christoph Winkler, [Daniel Rezo](/cdr-researcher-census/researchers/daniel-rezo-a5093964/), [Jochen Linßen](/cdr-researcher-census/researchers/jochen-linen-a5055909/) and 14 more</small> | DAC | 0 |
-| 2024 | [Assessment of Potential and Techno-Economic Performance of Solid Sorbent Direct Air Capture with CO<sub>2</sub> Storage in Europe](https://doi.org/10.1021/acs.est.3c10041)<br><small>Environmental Science & Technology · with Daniel Pokras, [Viola Becattini](/cdr-researcher-census/researchers/viola-becattini-a5055416/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 79 |
-| 2021 | [Life cycle assessment of carbon dioxide removal technologies: a critical review](https://doi.org/10.1039/d0ee03757e)<br><small>Energy & Environmental Science · with [Christian Bauer](/cdr-researcher-census/researchers/christian-bauer-a5014902/), [Lorenzo Rosa](/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | CDR in general | 418 |
-| 2021 | [Life Cycle Assessment of Direct Air Carbon Capture and Storage with Low-Carbon Energy Sources](https://doi.org/10.1021/acs.est.1c03263)<br><small>Environmental Science & Technology · with [Christian Bauer](/cdr-researcher-census/researchers/christian-bauer-a5014902/), [Karin Treyer](/cdr-researcher-census/researchers/karin-treyer-a5068272/), [Marco Mazzotti](/cdr-researcher-census/researchers/marco-mazzotti-a5038211/)</small> | DAC | 350 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>CDR in general</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26434/chemrxiv.15011130/v1">Where to Site Direct Air Capture? Optimal Global Supply Chains from Capture to Storage</a><small>preprint · with <a href="/cdr-researcher-census/researchers/nicoletta-brazzola-a5030128/">Nicoletta Brazzola</a>, <a href="/cdr-researcher-census/researchers/andre-bardow-a5054788/">André Bardow</a>, Vittoria Bolongaro, Gian Kaufmann and 1 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="DAC"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-11387567/v1">Process-level uncertainties challenge system-level direct air capture assessments</a><small>preprint · with <a href="/cdr-researcher-census/researchers/henrik-wenzel-a5102746/">Henrik Wenzel</a>, <a href="/cdr-researcher-census/researchers/daniel-rezo-a5093964/">Daniel Rezo</a>, <a href="/cdr-researcher-census/researchers/jochen-linen-a5055909/">Jochen Linßen</a>, Aaron Jajjawi and 16 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="79" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acs.est.3c10041">Assessment of Potential and Techno-Economic Performance of Solid Sorbent Direct Air Capture with CO<sub>2</sub> Storage in Europe</a><small>Environmental Science &amp; Technology · with Daniel Pokras, <a href="/cdr-researcher-census/researchers/viola-becattini-a5055416/">Viola Becattini</a>, <a href="/cdr-researcher-census/researchers/marco-mazzotti-a5038211/">Marco Mazzotti</a></small></td><td class="pw">DAC</td><td class="num">79</td></tr>
+<tr data-y="2021" data-c="418" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1039/d0ee03757e">Life cycle assessment of carbon dioxide removal technologies: a critical review</a><small>Energy &amp; Environmental Science · with <a href="/cdr-researcher-census/researchers/christian-bauer-a5014902/">Christian Bauer</a>, <a href="/cdr-researcher-census/researchers/lorenzo-rosa-a5027453/">Lorenzo Rosa</a>, <a href="/cdr-researcher-census/researchers/marco-mazzotti-a5038211/">Marco Mazzotti</a></small></td><td class="pw">CDR in general</td><td class="num">418</td></tr>
+<tr data-y="2021" data-c="350" data-pw="DAC"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1021/acs.est.1c03263">Life Cycle Assessment of Direct Air Carbon Capture and Storage with Low-Carbon Energy Sources</a><small>Environmental Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/christian-bauer-a5014902/">Christian Bauer</a>, <a href="/cdr-researcher-census/researchers/karin-treyer-a5068272/">Karin Treyer</a>, <a href="/cdr-researcher-census/researchers/marco-mazzotti-a5038211/">Marco Mazzotti</a></small></td><td class="pw">DAC</td><td class="num">350</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

@@ -1,9 +1,10 @@
 ---
 title: "Herbert T. Schaef"
 description: "Herbert T. Schaef, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 13 by activity, 56 by citations). 241 publications, h-index 49, 9,319 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/"
 layout: "researcher"
+lead: "Pacific Northwest National Laboratory, United States"
 pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Pacific Northwest National Laboratory</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 13 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 56 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>49</td></tr>
-  <tr><th>Citations</th><td>9,319</td></tr>
-  <tr><th>Publications</th><td>241</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-4546-3979">ORCID</a> · <a href="https://openalex.org/A5038521146">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>9,319</b> citations</span></li><li><span><b>49</b> h-index</span></li><li><span><b>241</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-4546-3979">ORCID</a> · <a href="https://openalex.org/A5038521146">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/mineralization/#most-active-worldwide-top-100">13</a></td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">56</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Mineralization 5. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Mineralization 5.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest](https://doi.org/10.1021/acssusresmgt.4c00541)<br><small>with Brad T. Gooch, C. Heath Stanfield, Ellen G. Polites, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/), Jian Liu, Joshua Silverstein and 6 more</small> | Mineralization | 23 |
-| 2025 | [Complex carbonate phases drive geologic CO2 mineralization](https://doi.org/10.1038/s43247-025-02273-6)<br><small>Communications Earth & Environment · with [Nabajit Lahiri](/cdr-researcher-census/researchers/nabajit-lahiri-a5064240/), Charles T. Depp, Eugene S. Ilton, Jarrod V. Crum, Libor Kovařík, [Quin R. S. Miller](/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/) and 1 more</small> | Mineralization | 20 |
-| 2025 | [CO<sub>2</sub>-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation](https://doi.org/10.1021/acs.estlett.5c00603)<br><small>Environmental Science & Technology Letters · with Madeline Murchland, Alexandra B. Nagurney, C. Heath Stanfield, Connor Mulcahy, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/), Joshua Silverstein and 4 more</small> | Mineralization | 11 |
-| 2025 | [Top-down life cycle assessment protocols for all mineralization-based CO2 removal methods](https://doi.org/10.2139/ssrn.5070948)<br><small>SSRN Electronic Journal (repository) · with [Corey Myers](/cdr-researcher-census/researchers/corey-myers-a5065047/), [Chinmayee V. Subban](/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/), [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), [Jessica Cross](/cdr-researcher-census/researchers/jessica-cross-a5031991/), Matt Villante, [Emily T. Nienhuis](/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/)</small> | Mineralization | 0 |
-| 2022 | [Exotic Carbonate Mineralization Recovered from a Deep Basalt Carbon Storage Demonstration](https://doi.org/10.1021/acs.est.2c03269)<br><small>Environmental Science & Technology · with Ellen G. Polites, Antoinette T. Owen, B. Peter McGrail, Jade E. Holliman, Jake A. Horner, [Quin R. S. Miller](/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/)</small> | Mineralization | 59 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, Brad T. Gooch, C. Heath Stanfield, Ellen G. Polites and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
+<tr data-y="2025" data-c="20" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s43247-025-02273-6">Complex carbonate phases drive geologic CO2 mineralization</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/nabajit-lahiri-a5064240/">Nabajit Lahiri</a>, <a href="/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/">Quin R. S. Miller</a>, Charles T. Depp, Eugene S. Ilton and 3 more</small></td><td class="pw">Mineralization</td><td class="num">20</td></tr>
+<tr data-y="2025" data-c="11" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.estlett.5c00603">CO<sub>2</sub>-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation</a><small>Environmental Science &amp; Technology Letters · with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, Madeline Murchland, Alexandra B. Nagurney, C. Heath Stanfield and 6 more</small></td><td class="pw">Mineralization</td><td class="num">11</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5070948">Top-down life cycle assessment protocols for all mineralization-based CO2 removal methods</a><small>SSRN Electronic Journal (repository) · with <a href="/cdr-researcher-census/researchers/corey-myers-a5065047/">Corey Myers</a>, <a href="/cdr-researcher-census/researchers/chinmayee-v-subban-a5062579/">Chinmayee V. Subban</a>, <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/jessica-cross-a5031991/">Jessica Cross</a> and 2 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2022" data-c="59" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1021/acs.est.2c03269">Exotic Carbonate Mineralization Recovered from a Deep Basalt Carbon Storage Demonstration</a><small>Environmental Science &amp; Technology · with <a href="/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/">Quin R. S. Miller</a>, Ellen G. Polites, Antoinette T. Owen, B. Peter McGrail and 2 more</small></td><td class="pw">Mineralization</td><td class="num">59</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

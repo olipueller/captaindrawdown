@@ -1,9 +1,10 @@
 ---
 title: "Howard J. Herzog"
 description: "Howard J. Herzog, Massachusetts Institute of Technology, United States. CDR Researcher Census top lists (2026-12.1): BECCS (worldwide rank 14 by citations). 268 publications, h-index 45, 15,952 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/howard-j-herzog-a5108415/"
 layout: "researcher"
+lead: "Massachusetts Institute of Technology, United States"
 pathway: "DAC"
 pathway_row: "BECCS"
 hiddenInHomeList: true
@@ -24,34 +25,36 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Massachusetts Institute of Technology</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>DAC: Removing CO₂ directly from ambient air using chemical sorbents or solvents.</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 14 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>45</td></tr>
-  <tr><th>Citations</th><td>15,952</td></tr>
-  <tr><th>Publications</th><td>268</td></tr>
-  <tr><th>Profiles</th><td><a href="https://openalex.org/A5108415660">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>15,952</b> citations</span></li><li><span><b>45</b> h-index</span></li><li><span><b>268</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5108415660">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a></th><td class="num none">–</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">14</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: DAC 6, CDR in general 1, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: DAC 6, CDR in general 1, BECCS 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Carbon Removal](https://doi.org/10.7551/mitpress/15312.001.0001)<br><small>The MIT Press eBooks · with [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/)</small> | CDR in general | 3 |
-| 2024 | [Getting real about capturing carbon from the air](https://doi.org/10.1016/j.oneear.2024.08.011)<br><small>One Earth · with [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | DAC | 26 |
-| 2024 | [Optimization of a combined power plant CO<sub>2</sub> capture and direct air capture concept for flexible power plant operation](https://doi.org/10.1039/d4ee00309h)<br><small>Energy & Environmental Science · with Edward J. Graham, Adam Goff, Dharik S. Mallapragada, Emre Gençer, James Custer, Moataz Sheha and 2 more</small> | DAC | 25 |
-| 2023 | [Deploying direct air capture at scale: How close to reality?](https://doi.org/10.1016/j.eneco.2023.107244)<br><small>Energy Economics · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/), Y.-H. Henry Chen, Yen-Heng Henry Chen and 1 more</small> | DAC | 40 |
-| 2023 | [Techno-economic analysis of a combined power plant CO2 capture and direct air capture concept for flexible power plant operation](https://doi.org/10.1016/j.compchemeng.2023.108472)<br><small>Computers & Chemical Engineering · with Moataz Sheha, Adam Goff, Dharik S. Mallapragada, Edward J. Graham, Emre Gençer, James Custer and 2 more</small> | DAC | 6 |
-| 2023 | [Exploring the conditions and implications of deploying direct air capture at scale](https://hal.science/hal-04298491)<br><small>HAL (preprint) · with Lucas Desport, [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), Henry Chen, [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Sandrine Selosse](/cdr-researcher-census/researchers/sandrine-selosse-a5067314/), Y.-H. Henry Chen and 1 more</small> | DAC | 0 |
-| 2022 | [Direct Air Capture](https://doi.org/10.1039/9781839165245-00115) | DAC | 32 |
-| 2021 | [The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world](https://doi.org/10.1016/j.gloenvcha.2021.102262)<br><small>Global Environmental Change · with [Mathilde Fajardy](/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/), [Angelo Gurgel](/cdr-researcher-census/researchers/angelo-gurgel-a5086031/), [Jennifer Morris](/cdr-researcher-census/researchers/jennifer-morris-a5077783/), [Niall Mac Dowell](/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/), [Sergey Paltsev](/cdr-researcher-census/researchers/sergey-paltsev-a5010348/)</small> | BECCS | 429 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>DAC</option><option>CDR in general</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="3" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.7551/mitpress/15312.001.0001">Carbon Removal</a><small>The MIT Press eBooks · with <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a></small></td><td class="pw">CDR in general</td><td class="num">3</td></tr>
+<tr data-y="2024" data-c="26" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1016/j.oneear.2024.08.011">Getting real about capturing carbon from the air</a><small>One Earth · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a></small></td><td class="pw">DAC</td><td class="num">26</td></tr>
+<tr data-y="2024" data-c="25" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d4ee00309h">Optimization of a combined power plant CO<sub>2</sub> capture and direct air capture concept for flexible power plant operation</a><small>Energy &amp; Environmental Science · with Edward J. Graham, Adam Goff, Dharik S. Mallapragada, Emre Gençer and 4 more</small></td><td class="pw">DAC</td><td class="num">25</td></tr>
+<tr data-y="2023" data-c="40" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.eneco.2023.107244">Deploying direct air capture at scale: How close to reality?</a><small>Energy Economics · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a>, Lucas Desport and 3 more</small></td><td class="pw">DAC</td><td class="num">40</td></tr>
+<tr data-y="2023" data-c="6" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.compchemeng.2023.108472">Techno-economic analysis of a combined power plant CO2 capture and direct air capture concept for flexible power plant operation</a><small>Computers &amp; Chemical Engineering · with Moataz Sheha, Adam Goff, Dharik S. Mallapragada, Edward J. Graham and 4 more</small></td><td class="pw">DAC</td><td class="num">6</td></tr>
+<tr data-y="2023" data-c="0" data-pw="DAC"><td class="y">2023</td><td class="t"><a href="https://hal.science/hal-04298491">Exploring the conditions and implications of deploying direct air capture at scale</a><small>HAL (preprint) · with <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/sandrine-selosse-a5067314/">Sandrine Selosse</a>, Lucas Desport and 3 more</small></td><td class="pw">DAC</td><td class="num">0</td></tr>
+<tr data-y="2022" data-c="32" data-pw="DAC"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/9781839165245-00115">Direct Air Capture</a></td><td class="pw">DAC</td><td class="num">32</td></tr>
+<tr data-y="2021" data-c="429" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a><small>Global Environmental Change · with <a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/angelo-gurgel-a5086031/">Angelo Gurgel</a>, <a href="/cdr-researcher-census/researchers/jennifer-morris-a5077783/">Jennifer Morris</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a> and 1 more</small></td><td class="pw">BECCS</td><td class="num">429</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

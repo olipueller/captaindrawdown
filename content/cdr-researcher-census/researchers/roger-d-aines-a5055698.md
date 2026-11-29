@@ -1,9 +1,10 @@
 ---
 title: "Roger D. Aines"
 description: "Roger D. Aines, Lawrence Livermore National Laboratory, United States. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 22 by citations). 173 publications, h-index 37, 5,068 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/roger-d-aines-a5055698/"
 layout: "researcher"
+lead: "Lawrence Livermore National Laboratory, United States"
 pathway: "CDR in general"
 pathway_row: "Biomass Burial"
 hiddenInHomeList: true
@@ -24,32 +25,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Lawrence Livermore National Laboratory</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 22 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>37</td></tr>
-  <tr><th>Citations</th><td>5,068</td></tr>
-  <tr><th>Publications</th><td>173</td></tr>
-  <tr><th>Profiles</th><td><a href="https://openalex.org/A5055698634">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>5,068</b> citations</span></li><li><span><b>37</b> h-index</span></li><li><span><b>173</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5055698634">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a></th><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">22</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 2, Biomass Burial 1, Mineralization 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 2, Biomass Burial 1, Mineralization 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal](https://doi.org/10.2172/3022913)<br><small>with Caspar Donnison</small> | CDR in general | 0 |
-| 2023 | [Roads to Removal: Options for Carbon Dioxide Removal in the United States](https://doi.org/10.2172/2301853)<br><small>with [Jennifer Pett‐Ridge](/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/), Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump, Alina Ho, Allegra Mayer and 72 more</small> | CDR in general | 75 |
-| 2021 | [Biomass Carbon Removal and Storage (BiRCS) Roadmap](https://doi.org/10.2172/1763937)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), [Daniel L. Sanchez](/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/)</small> | BECCS; Biomass Burial | 70 |
-| 2021 | [Transport Cost for Carbon Removal Projects With Biomass and CO2 Storage](https://doi.org/10.3389/fenrg.2021.639943)<br><small>with [Hannah Goldstein](/cdr-researcher-census/researchers/hannah-goldstein-a5078253/), Joshuah K. Stolaroff, Sarah E. Baker, [Simon H. Pang](/cdr-researcher-census/researchers/simon-h-pang-a5037709/), Wenqin Li, Whitney Kirkendall</small> | BECCS | 61 |
-| 2021 | [Carbon Mineralization Roadmap Draft October 2021](https://openalex.org/W4286910708)<br><small>with [David Sandalow](/cdr-researcher-census/researchers/david-sandalow-a5000876/), Briana Schmidt, [Colin McCormick](/cdr-researcher-census/researchers/colin-mccormick-a5064487/), [Ian Power](/cdr-researcher-census/researchers/ian-power-a5058336/), [Julio Friedmann](/cdr-researcher-census/researchers/julio-friedmann-a5085135/), P. B. Kelemen and 1 more</small> | Mineralization | 38 |
-| 2021 | [Misconceptions and myths surrounding “negative emissions”](https://doi.org/10.1016/j.chempr.2021.10.002)<br><small>with [Christopher W. Jones](/cdr-researcher-census/researchers/christopher-w-jones-a5052807/), Jordi Cabana, Rachel D. Davidson, Sarbajit Banerjee</small> | CDR in general | 3 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>BECCS</option><option>Biomass Burial</option><option>Mineralization</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2023</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.2172/3022913">Preparing California’s Cap-and-Trade Program for 2045: Integrating Carbon Dioxide Removal</a><small>with Caspar Donnison</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2023" data-c="75" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.2172/2301853">Roads to Removal: Options for Carbon Dioxide Removal in the United States</a><small>with <a href="/cdr-researcher-census/researchers/jennifer-pettridge-a5002194/">Jennifer Pett‐Ridge</a>, Abby Lunstrum, Alexander J. Stanley, Alexander P. Bump and 74 more</small></td><td class="pw">CDR in general</td><td class="num">75</td></tr>
+<tr data-y="2021" data-c="70" data-pw="BECCS; Biomass Burial"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.2172/1763937">Biomass Carbon Removal and Storage (BiRCS) Roadmap</a><small>with <a href="/cdr-researcher-census/researchers/david-sandalow-a5000876/">David Sandalow</a>, <a href="/cdr-researcher-census/researchers/colin-mccormick-a5064487/">Colin McCormick</a>, <a href="/cdr-researcher-census/researchers/julio-friedmann-a5085135/">Julio Friedmann</a>, <a href="/cdr-researcher-census/researchers/daniel-l-sanchez-a5016864/">Daniel L. Sanchez</a></small></td><td class="pw">BECCS; Biomass Burial</td><td class="num">70</td></tr>
+<tr data-y="2021" data-c="61" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2021.639943">Transport Cost for Carbon Removal Projects With Biomass and CO2 Storage</a><small>with <a href="/cdr-researcher-census/researchers/hannah-goldstein-a5078253/">Hannah Goldstein</a>, <a href="/cdr-researcher-census/researchers/simon-h-pang-a5037709/">Simon H. Pang</a>, Joshuah K. Stolaroff, Sarah E. Baker and 2 more</small></td><td class="pw">BECCS</td><td class="num">61</td></tr>
+<tr data-y="2021" data-c="38" data-pw="Mineralization"><td class="y">2021</td><td class="t"><a href="https://openalex.org/W4286910708">Carbon Mineralization Roadmap Draft October 2021</a><small>with <a href="/cdr-researcher-census/researchers/david-sandalow-a5000876/">David Sandalow</a>, <a href="/cdr-researcher-census/researchers/colin-mccormick-a5064487/">Colin McCormick</a>, <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/julio-friedmann-a5085135/">Julio Friedmann</a> and 3 more</small></td><td class="pw">Mineralization</td><td class="num">38</td></tr>
+<tr data-y="2021" data-c="3" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.chempr.2021.10.002">Misconceptions and myths surrounding “negative emissions”</a><small>with <a href="/cdr-researcher-census/researchers/christopher-w-jones-a5052807/">Christopher W. Jones</a>, Jordi Cabana, Rachel D. Davidson, Sarbajit Banerjee</small></td><td class="pw">CDR in general</td><td class="num">3</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

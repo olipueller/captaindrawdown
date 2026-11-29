@@ -1,9 +1,10 @@
 ---
 title: "Nils Matzner"
 description: "Nils Matzner, Technical University of Munich, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 73 by activity, 668 by citations; Europe rank 49 by activity, 319 by citations). 45 publications, h-index 5, 88 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/nils-matzner-a5063403/"
 layout: "researcher"
+lead: "Technical University of Munich, Germany"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,34 +27,36 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Technical University of Munich</td></tr>
-  <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 73 <a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">by activity</a>, rank 668 by citations (beyond the list); Europe: rank 49 <a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">by activity</a>, rank 319 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>5</td></tr>
-  <tr><th>Citations</th><td>88</td></tr>
-  <tr><th>Publications</th><td>45</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-7142-8512">ORCID</a> · <a href="https://openalex.org/A5063403115">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>88</b> citations</span></li><li><span><b>5</b> h-index</span></li><li><span><b>45</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-7142-8512">ORCID</a> · <a href="https://openalex.org/A5063403115">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">73</a></td><td class="num off" title="beyond the end of the list">668</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-europe-top-50">49</a></td><td class="num off" title="beyond the end of the list">319</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: CDR in general 5, Biochar 2, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: CDR in general 5, Biochar 2, BECCS 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2025 | [Scenario Storylines for Carbon Dioxide Removal in Germany: Drawing From Regional Perspectives](https://doi.org/10.1111/gcbb.70075)<br><small>GCB Bioenergy · with [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/), [Danial Esmaeili Aliabadi](/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/), [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Joshua Röbisch, [Mohammad Sadr](/cdr-researcher-census/researchers/mohammad-sadr-a5038945/), Nóra Szarka and 2 more</small> | CDR in general | 10 |
-| 2025 | [The role of BECCS in Germany: a key to sustainable and permanent CO<sub>2</sub> removal?](https://doi.org/10.1088/2515-7620/ae02ee)<br><small>Environmental Research Communications · with [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), Daniela Siedschlag, [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Kai Radtke, Katja Oehmichen, [Malgorzata Borchers](/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/) and 6 more</small> | BECCS | 8 |
-| 2025 | [Bisher mehr Hürden als Chancen für bio-CDR: Berichte aus Stakeholder-Workshops zu biomassebasiertem Carbon Dioxide Removal (CDR)](https://hdl.handle.net/10419/315204)<br><small>Econstor (repository) · with Christine Polzin, Daniela Siedschlag, [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Jennifer Hauck, Johannes Förster, [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/) and 1 more</small> | Biochar | 1 |
-| 2025 | [Hurdles still outweigh opportunities for bioCDR](https://doi.org/10.4126/frl01-006528155)<br><small>with [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Christine Polzin, Daniela Siedschlag, [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), Jennifer Hauck, Johannes Förster and 2 more</small> | CDR in general | 1 |
-| 2025 | [Bisher mehr Hürden als Chancen für bio-CDR](https://doi.org/10.4126/frl01-006527360)<br><small>with [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Christine Polzin, Daniela Siedschlag, [Daniela Thrän](/cdr-researcher-census/researchers/daniela-thran-a5012569/), Jennifer Hauck, Johannes Förster and 2 more</small> | CDR in general | 0 |
-| 2025 | [Berichte aus Stakeholder-Workshops zu biomassebasiertem Carbon Dioxide Removal (CDR)](https://openalex.org/W7140009529)<br><small>with [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Christine Polzin, Daniela Siedschlag, Daniela Thrän, Jennifer Hauck, Johannes Förster and 2 more</small> | CDR in general | 0 |
-| 2025 | [Hurdles still outweigh opportunities for bioCDR: Reports from stakeholder workshops on biomass-based carbon dioxide removal (CDR)](https://openalex.org/W7162610453)<br><small>with Christine Polzin, Daniela Siedschlag, [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/), Jennifer Hauck, Johannes Förster, [Ronja Wollnik](/cdr-researcher-census/researchers/ronja-wollnik-a5098773/) and 1 more</small> | Biochar | 0 |
-| 2024 | [Let Us Get Regional: Exploring Prospects for Biomass-Based Carbon Dioxide Removal on the Ground](https://doi.org/10.3390/c10010025)<br><small>C – Journal of Carbon Research · with [Danny Otto](/cdr-researcher-census/researchers/danny-otto-a5034418/)</small> | CDR in general | 16 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>Biochar</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2025" data-c="10" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1111/gcbb.70075">Scenario Storylines for Carbon Dioxide Removal in Germany: Drawing From Regional Perspectives</a><small>GCB Bioenergy · with <a href="/cdr-researcher-census/researchers/ronja-wollnik-a5098773/">Ronja Wollnik</a>, <a href="/cdr-researcher-census/researchers/danial-esmaeili-aliabadi-a5029647/">Danial Esmaeili Aliabadi</a>, <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/mohammad-sadr-a5038945/">Mohammad Sadr</a> and 4 more</small></td><td class="pw">CDR in general</td><td class="num">10</td></tr>
+<tr data-y="2025" data-c="8" data-pw="BECCS"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/2515-7620/ae02ee">The role of BECCS in Germany: a key to sustainable and permanent CO<sub>2</sub> removal?</a><small>Environmental Research Communications · with <a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a>, <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/malgorzata-borchers-a5078304/">Malgorzata Borchers</a>, Daniela Siedschlag and 8 more</small></td><td class="pw">BECCS</td><td class="num">8</td></tr>
+<tr data-y="2025" data-c="1" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://hdl.handle.net/10419/315204">Bisher mehr Hürden als Chancen für bio-CDR: Berichte aus Stakeholder-Workshops zu biomassebasiertem Carbon Dioxide Removal (CDR)</a><small>Econstor (repository) · with <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/ronja-wollnik-a5098773/">Ronja Wollnik</a>, Christine Polzin, Daniela Siedschlag and 3 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="1" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.4126/frl01-006528155">Hurdles still outweigh opportunities for bioCDR</a><small>with <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a>, Christine Polzin, Daniela Siedschlag and 4 more</small></td><td class="pw">CDR in general</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="0" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.4126/frl01-006527360">Bisher mehr Hürden als Chancen für bio-CDR</a><small>with <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/daniela-thran-a5012569/">Daniela Thrän</a>, Christine Polzin, Daniela Siedschlag and 4 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://openalex.org/W7140009529">Berichte aus Stakeholder-Workshops zu biomassebasiertem Carbon Dioxide Removal (CDR)</a><small>with <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, Christine Polzin, Daniela Siedschlag, Daniela Thrän and 4 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2025" data-c="0" data-pw="Biochar"><td class="y">2025</td><td class="t"><a href="https://openalex.org/W7162610453">Hurdles still outweigh opportunities for bioCDR: Reports from stakeholder workshops on biomass-based carbon dioxide removal (CDR)</a><small>with <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a>, <a href="/cdr-researcher-census/researchers/ronja-wollnik-a5098773/">Ronja Wollnik</a>, Christine Polzin, Daniela Siedschlag and 3 more</small></td><td class="pw">Biochar</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="16" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.3390/c10010025">Let Us Get Regional: Exploring Prospects for Biomass-Based Carbon Dioxide Removal on the Ground</a><small>C – Journal of Carbon Research · with <a href="/cdr-researcher-census/researchers/danny-otto-a5034418/">Danny Otto</a></small></td><td class="pw">CDR in general</td><td class="num">16</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

@@ -1,9 +1,10 @@
 ---
 title: "Eelco J. Rohling"
 description: "Eelco J. Rohling, Universiteit Utrecht, Netherlands. CDR Researcher Census top lists (2026-12.1): Biochar (Europe rank 238 by activity, 47 by citations). 597 publications, h-index 91, 32,709 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/eelco-j-rohling-a5076761/"
 layout: "researcher"
+lead: "Universiteit Utrecht, Netherlands"
 pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Universiteit Utrecht</td></tr>
-  <tr><th>Country</th><td>Netherlands</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>Europe: rank 238 by activity (beyond the list), rank 47 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>91</td></tr>
-  <tr><th>Citations</th><td>32,709</td></tr>
-  <tr><th>Publications</th><td>597</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-5349-2158">ORCID</a> · <a href="https://openalex.org/A5076761974">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>32,709</b> citations</span></li><li><span><b>91</b> h-index</span></li><li><span><b>597</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-5349-2158">ORCID</a> · <a href="https://openalex.org/A5076761974">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num off" title="beyond the end of the list">238</td><td class="num"><a href="/data/researchers/biochar/#most-cited-europe-top-50">47</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: Biochar 3, Enhanced Weathering 2, Ocean CDR 1, CDR in general 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: Biochar 3, Enhanced Weathering 2, Ocean CDR 1, CDR in general 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2024 | [Applying minerals to soil to draw down atmospheric carbon dioxide through synergistic organic and inorganic pathways](https://doi.org/10.1038/s43247-024-01771-3)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), [Heath Hasemer](/cdr-researcher-census/researchers/heath-hasemer-a5080400/), [Noah W. Sokol](/cdr-researcher-census/researchers/noah-w-sokol-a5011737/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/)</small> | Biochar; Enhanced Weathering | 67 |
-| 2023 | [Marine methods for carbon dioxide removal: fundamentals and myth-busting for the wider community](https://doi.org/10.1093/oxfclm/kgad004)<br><small>Oxford Open Climate Change</small> | Ocean CDR | 11 |
-| 2022 | [Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal](https://doi.org/10.1038/s43247-022-00394-w)<br><small>Communications Earth & Environment · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Christian Wurzer, [David A.C. Manning](/cdr-researcher-census/researchers/david-ac-manning-a5016005/), [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/), [Ondřej Mašek](/cdr-researcher-census/researchers/ondrej-masek-a5087096/)</small> | Biochar | 140 |
-| 2021 | [Enhancing natural cycles in agro-ecosystems to boost plant carbon capture and soil storage](https://doi.org/10.1093/oxfclm/kgab006)<br><small>Oxford Open Climate Change · with [Wolfram Buss](/cdr-researcher-census/researchers/wolfram-buss-a5038598/), Kirsty Yeates, [Justin Borevitz](/cdr-researcher-census/researchers/justin-borevitz-a5081111/)</small> | Biochar; Enhanced Weathering | 21 |
-| 2021 | [The New Kid on the Block: Negative Emissions through Greenhouse Gas Removal](https://doi.org/10.1093/oso/9780197502556.003.0004) | CDR in general | 0 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Enhanced Weathering</option><option>Ocean CDR</option><option>CDR in general</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2024</option><option>2023</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2024" data-c="67" data-pw="Biochar; Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s43247-024-01771-3">Applying minerals to soil to draw down atmospheric carbon dioxide through synergistic organic and inorganic pathways</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/wolfram-buss-a5038598/">Wolfram Buss</a>, <a href="/cdr-researcher-census/researchers/heath-hasemer-a5080400/">Heath Hasemer</a>, <a href="/cdr-researcher-census/researchers/noah-w-sokol-a5011737/">Noah W. Sokol</a>, <a href="/cdr-researcher-census/researchers/justin-borevitz-a5081111/">Justin Borevitz</a></small></td><td class="pw">Biochar; Enhanced Weathering</td><td class="num">67</td></tr>
+<tr data-y="2023" data-c="11" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1093/oxfclm/kgad004">Marine methods for carbon dioxide removal: fundamentals and myth-busting for the wider community</a><small>Oxford Open Climate Change</small></td><td class="pw">Ocean CDR</td><td class="num">11</td></tr>
+<tr data-y="2022" data-c="140" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1038/s43247-022-00394-w">Mineral-enriched biochar delivers enhanced nutrient recovery and carbon dioxide removal</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/wolfram-buss-a5038598/">Wolfram Buss</a>, <a href="/cdr-researcher-census/researchers/david-ac-manning-a5016005/">David A.C. Manning</a>, <a href="/cdr-researcher-census/researchers/justin-borevitz-a5081111/">Justin Borevitz</a>, <a href="/cdr-researcher-census/researchers/ondrej-masek-a5087096/">Ondřej Mašek</a> and 1 more</small></td><td class="pw">Biochar</td><td class="num">140</td></tr>
+<tr data-y="2021" data-c="21" data-pw="Biochar; Enhanced Weathering"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1093/oxfclm/kgab006">Enhancing natural cycles in agro-ecosystems to boost plant carbon capture and soil storage</a><small>Oxford Open Climate Change · with <a href="/cdr-researcher-census/researchers/wolfram-buss-a5038598/">Wolfram Buss</a>, Kirsty Yeates, <a href="/cdr-researcher-census/researchers/justin-borevitz-a5081111/">Justin Borevitz</a></small></td><td class="pw">Biochar; Enhanced Weathering</td><td class="num">21</td></tr>
+<tr data-y="2021" data-c="0" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1093/oso/9780197502556.003.0004">The New Kid on the Block: Negative Emissions through Greenhouse Gas Removal</a></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

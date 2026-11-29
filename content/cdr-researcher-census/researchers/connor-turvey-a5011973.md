@@ -1,9 +1,10 @@
 ---
 title: "Connor Turvey"
 description: "Connor Turvey, University of Alberta, Canada. CDR Researcher Census top lists (2026-12.1): Mineralization (worldwide rank 25 by activity, 79 by citations). 54 publications, h-index 16, 878 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/connor-turvey-a5011973/"
 layout: "researcher"
+lead: "University of Alberta, Canada"
 pathway: "Mineralization"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,30 +27,32 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of Alberta</td></tr>
-  <tr><th>Country</th><td>Canada</td></tr>
-  <tr><th>Primary pathway</th><td>Mineralization: Binding CO₂ as carbonate in rock, mine tailings, slag or concrete, in reactors, heaps or by injection underground.</td></tr>
-  <tr><th>Top lists, Mineralization</th><td>worldwide: rank 25 <a href="/data/researchers/mineralization/#most-active-worldwide-top-100">by activity</a>, rank 79 <a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>16</td></tr>
-  <tr><th>Citations</th><td>878</td></tr>
-  <tr><th>Publications</th><td>54</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-3097-4626">ORCID</a> · <a href="https://openalex.org/A5011973759">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>4</b> counted works since 2021</a></li><li><span><b>878</b> citations</span></li><li><span><b>16</b> h-index</span></li><li><span><b>54</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-3097-4626">ORCID</a> · <a href="https://openalex.org/A5011973759">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/mineralization/#most-active-worldwide-top-100">25</a></td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">79</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-4 CDR-relevant works since 2021, by pathway: Mineralization 4. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+4 CDR-relevant works since 2021, by pathway: Mineralization 4.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Net negative carbon dioxide nickel mining examined through prospective technoeconomic assessment](https://doi.org/10.21203/rs.3.rs-8049102/v1)<br><small>preprint · with [Phil Renforth](/cdr-researcher-census/researchers/phil-renforth-a5011758/), [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Andrew J. Frierdich](/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/), [Annah Moyo](/cdr-researcher-census/researchers/annah-moyo-a5085585/), [Arif Hussain](/cdr-researcher-census/researchers/arif-hussain-a5021502/), [Dan Su](/cdr-researcher-census/researchers/dan-su-a5103193/) and 9 more</small> | Mineralization | 2 |
-| 2026 | [Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery](https://doi.org/10.1021/acs.est.6c02916)<br><small>with Adam Majusiak, [Amy McBride](/cdr-researcher-census/researchers/amy-mcbride-a5104254/), [Andrew J. Frierdich](/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/), [Annah Moyo](/cdr-researcher-census/researchers/annah-moyo-a5085585/), [Arif Hussain](/cdr-researcher-census/researchers/arif-hussain-a5021502/), Ben Kronholm and 11 more</small> | Mineralization | 0 |
-| 2022 | [Rate and capacity of cation release from ultramafic mine tailings for carbon capture and storage](https://doi.org/10.1016/j.apgeochem.2022.105285)<br><small>with Xueya Lu, Kate Carroll, [Gregory M. Dipple](/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/)</small> | Mineralization | 63 |
-| 2022 | [Cation Exchange in Smectites as a New Approach to Mineral Carbonation](https://doi.org/10.3389/fclim.2022.913632)<br><small>Frontiers in Climate · with [Nina Zeyen](/cdr-researcher-census/researchers/nina-zeyen-a5054079/), [Amanda Stubbs](/cdr-researcher-census/researchers/amanda-stubbs-a5041395/), Antonio Lanzirotti, [Baolin Wang](/cdr-researcher-census/researchers/baolin-wang-a5100648/), [Carlos Paulo](/cdr-researcher-census/researchers/carlos-paulo-a5077581/), [David Paterson](/cdr-researcher-census/researchers/david-paterson-a5009233/) and 8 more</small> | Mineralization | 38 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="2" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.21203/rs.3.rs-8049102/v1">Net negative carbon dioxide nickel mining examined through prospective technoeconomic assessment</a><small>preprint · with <a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a>, <a href="/cdr-researcher-census/researchers/amy-mcbride-a5104254/">Amy McBride</a>, <a href="/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/">Andrew J. Frierdich</a>, <a href="/cdr-researcher-census/researchers/annah-moyo-a5085585/">Annah Moyo</a> and 11 more</small></td><td class="pw">Mineralization</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c02916">Acid Leaching for Carbon Sequestration with Prospects for Critical Metal Recovery</a><small>with <a href="/cdr-researcher-census/researchers/amy-mcbride-a5104254/">Amy McBride</a>, <a href="/cdr-researcher-census/researchers/andrew-j-frierdich-a5013085/">Andrew J. Frierdich</a>, <a href="/cdr-researcher-census/researchers/annah-moyo-a5085585/">Annah Moyo</a>, <a href="/cdr-researcher-census/researchers/arif-hussain-a5021502/">Arif Hussain</a> and 13 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
+<tr data-y="2022" data-c="63" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1016/j.apgeochem.2022.105285">Rate and capacity of cation release from ultramafic mine tailings for carbon capture and storage</a><small>with Xueya Lu, Kate Carroll, <a href="/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/">Gregory M. Dipple</a></small></td><td class="pw">Mineralization</td><td class="num">63</td></tr>
+<tr data-y="2022" data-c="38" data-pw="Mineralization"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fclim.2022.913632">Cation Exchange in Smectites as a New Approach to Mineral Carbonation</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/nina-zeyen-a5054079/">Nina Zeyen</a>, <a href="/cdr-researcher-census/researchers/amanda-stubbs-a5041395/">Amanda Stubbs</a>, <a href="/cdr-researcher-census/researchers/baolin-wang-a5100648/">Baolin Wang</a>, <a href="/cdr-researcher-census/researchers/carlos-paulo-a5077581/">Carlos Paulo</a> and 10 more</small></td><td class="pw">Mineralization</td><td class="num">38</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

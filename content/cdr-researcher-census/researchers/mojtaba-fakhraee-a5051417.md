@@ -1,9 +1,10 @@
 ---
 title: "Mojtaba Fakhraee"
 description: "Mojtaba Fakhraee, University of Connecticut, United States. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 60 by activity, 190 by citations). 69 publications, h-index 22, 1,574 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/mojtaba-fakhraee-a5051417/"
 layout: "researcher"
+lead: "University of Connecticut, United States"
 pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,34 +27,36 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of Connecticut</td></tr>
-  <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 60 <a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">by activity</a>, rank 190 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>22</td></tr>
-  <tr><th>Citations</th><td>1,574</td></tr>
-  <tr><th>Publications</th><td>69</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-2461-6374">ORCID</a> · <a href="https://openalex.org/A5051417333">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>8</b> counted works since 2021</a></li><li><span><b>1,574</b> citations</span></li><li><span><b>22</b> h-index</span></li><li><span><b>69</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-2461-6374">ORCID</a> · <a href="https://openalex.org/A5051417333">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/ocean-cdr/">Ocean CDR</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">60</a></td><td class="num off" title="beyond the end of the list">190</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-8 CDR-relevant works since 2021, by pathway: Ocean CDR 6, Enhanced Weathering 2, Biochar 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+8 CDR-relevant works since 2021, by pathway: Ocean CDR 6, Enhanced Weathering 2, Biochar 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [In-situ deep ocean monitoring reveals rapid kelp degradation limits marine biomass-based carbon sequestration potential and alters benthic ecosystems](https://doi.org/10.1038/s43247-026-03342-0)<br><small>Communications Earth & Environment · with Kohen W. Bauer, A. K. Tune, Alex L. Slonimer, Alex Lupin, Anna C. Savage, Bradley Rochlin and 3 more</small> | Ocean CDR | 6 |
-| 2026 | [Coupling Acid Neutralization and Resource Recovery to Scale Ocean Alkalinity Enhancement](https://doi.org/10.1021/acs.est.6c01719)<br><small>with Rocco D’Ascanio, Joachim Katchinoff, [Matthew D. Eisaman](/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/), Nicolas Theunissen, [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Ocean CDR | 3 |
-| 2026 | [Seaweed farms enhance alkalinity production and carbon capture](https://doi.org/10.1038/s44458-025-00004-8)<br><small>Communications Sustainability · with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Ocean CDR | 2 |
-| 2026 | [Bridging carbon removal time lags in agricultural enhanced weathering via methane emission reduction](https://doi.org/10.1088/1748-9326/ae74e7)<br><small>with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), Beck Woollen, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Ella Milliken](/cdr-researcher-census/researchers/ella-milliken-a5117487/), [Yoshiki Kanzaki](/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Enhanced Weathering | 1 |
-| 2026 | [Bridging time lags in durable carbon removal on working lands](https://doi.org/10.22541/essoar.175855457.77763746/v2)<br><small>with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), Beck Woollen, [David J. Beerling](/cdr-researcher-census/researchers/david-j-beerling-a5073877/), [Ella Milliken](/cdr-researcher-census/researchers/ella-milliken-a5117487/), [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Biochar; Enhanced Weathering | 0 |
-| 2026 | [Carbon dioxide removal through manipulation of the ocean carbonate system: Fundamentals, opportunities, and challenges](https://doi.org/10.1016/j.crsus.2026.100858)<br><small>with [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/), Annalisa Bracco, M. Fakhraee, MJ Realff, [Matthew J. Realff](/cdr-researcher-census/researchers/matthew-j-realff-a5078923/), T. Ito and 3 more</small> | Ocean CDR | 0 |
-| 2024 | [Enhanced sulfide burial in low-oxygen aquatic environments could offset the carbon footprint of aquaculture production](https://doi.org/10.1038/s43016-024-01077-9)<br><small>with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/)</small> | Ocean CDR | 5 |
-| 2023 | [A biogeochemical model of mineral-based ocean alkalinity enhancement: impacts on the biological pump and ocean carbon uptake](https://doi.org/10.1088/1748-9326/acc9d4)<br><small>Environmental Research Letters · with [Noah J. Planavsky](/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/), Zijian Li, [Christopher T. Reinhard](/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/)</small> | Ocean CDR | 86 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Ocean CDR</option><option>Enhanced Weathering</option><option>Biochar</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="6" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s43247-026-03342-0">In-situ deep ocean monitoring reveals rapid kelp degradation limits marine biomass-based carbon sequestration potential and alters benthic ecosystems</a><small>Communications Earth &amp; Environment · with Kohen W. Bauer, A. K. Tune, Alex L. Slonimer, Alex Lupin and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">6</td></tr>
+<tr data-y="2026" data-c="3" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1021/acs.est.6c01719">Coupling Acid Neutralization and Resource Recovery to Scale Ocean Alkalinity Enhancement</a><small>with <a href="/cdr-researcher-census/researchers/matthew-d-eisaman-a5005365/">Matthew D. Eisaman</a>, <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a>, Rocco D’Ascanio, Joachim Katchinoff and 1 more</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
+<tr data-y="2026" data-c="2" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s44458-025-00004-8">Seaweed farms enhance alkalinity production and carbon capture</a><small>Communications Sustainability · with <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a></small></td><td class="pw">Ocean CDR</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ae74e7">Bridging carbon removal time lags in agricultural enhanced weathering via methane emission reduction</a><small>with <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a>, <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/ella-milliken-a5117487/">Ella Milliken</a>, <a href="/cdr-researcher-census/researchers/yoshiki-kanzaki-a5017547/">Yoshiki Kanzaki</a> and 2 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Biochar; Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.22541/essoar.175855457.77763746/v2">Bridging time lags in durable carbon removal on working lands</a><small>with <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a>, <a href="/cdr-researcher-census/researchers/david-j-beerling-a5073877/">David J. Beerling</a>, <a href="/cdr-researcher-census/researchers/ella-milliken-a5117487/">Ella Milliken</a>, <a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a> and 1 more</small></td><td class="pw">Biochar; Enhanced Weathering</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.crsus.2026.100858">Carbon dioxide removal through manipulation of the ocean carbonate system: Fundamentals, opportunities, and challenges</a><small>with <a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a>, <a href="/cdr-researcher-census/researchers/matthew-j-realff-a5078923/">Matthew J. Realff</a>, Annalisa Bracco, M. Fakhraee and 5 more</small></td><td class="pw">Ocean CDR</td><td class="num">0</td></tr>
+<tr data-y="2024" data-c="5" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s43016-024-01077-9">Enhanced sulfide burial in low-oxygen aquatic environments could offset the carbon footprint of aquaculture production</a><small>with <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a></small></td><td class="pw">Ocean CDR</td><td class="num">5</td></tr>
+<tr data-y="2023" data-c="86" data-pw="Ocean CDR"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/acc9d4">A biogeochemical model of mineral-based ocean alkalinity enhancement: impacts on the biological pump and ocean carbon uptake</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/noah-j-planavsky-a5031830/">Noah J. Planavsky</a>, Zijian Li, <a href="/cdr-researcher-census/researchers/christopher-t-reinhard-a5061963/">Christopher T. Reinhard</a></small></td><td class="pw">Ocean CDR</td><td class="num">86</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

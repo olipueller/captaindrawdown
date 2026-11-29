@@ -1,9 +1,10 @@
 ---
 title: "Feifei Zhu"
 description: "Feifei Zhu, Chinese Academy of Sciences, China. CDR Researcher Census top lists (2026-12.1): Enhanced Weathering (worldwide rank 67 by activity, 296 by citations). 59 publications, h-index 24, 1,694 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/feifei-zhu-a5055232/"
 layout: "researcher"
+lead: "Chinese Academy of Sciences, China"
 pathway: "Enhanced Weathering"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,32 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Chinese Academy of Sciences</td></tr>
-  <tr><th>Country</th><td>China</td></tr>
-  <tr><th>Primary pathway</th><td>Enhanced Weathering: Accelerating natural weathering reactions to capture CO₂ and store it in carbonate minerals.</td></tr>
-  <tr><th>Top lists, Enhanced Weathering</th><td>worldwide: rank 67 <a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">by activity</a>, rank 296 by citations (beyond the list) (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>24</td></tr>
-  <tr><th>Citations</th><td>1,694</td></tr>
-  <tr><th>Publications</th><td>59</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-0843-5872">ORCID</a> · <a href="https://openalex.org/A5055232571">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>1,694</b> citations</span></li><li><span><b>24</b> h-index</span></li><li><span><b>59</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-0843-5872">ORCID</a> · <a href="https://openalex.org/A5055232571">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/enhanced-weathering/">Enhanced Weathering</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/enhanced-weathering/#most-active-worldwide-top-100">67</a></td><td class="num off" title="beyond the end of the list">296</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Enhanced Weathering 6.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Effects of wollastonite application doses on rice yield and soil carbon sequestration](https://doi.org/10.1016/j.agee.2026.110728)<br><small>with Fangna Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Jin Xie, [Ronghua Kang](/cdr-researcher-census/researchers/ronghua-kang-a5032068/), Xin Chen, Xinwen Zhang and 5 more</small> | Enhanced Weathering | 2 |
-| 2026 | [Wollastonite enhances microbial diversity and ecological network stability](https://doi.org/10.1016/j.apsoil.2026.106894)<br><small>Applied Soil Ecology · with Yanzhi Wang, A. Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Chang Liu, [Chenxia Su](/cdr-researcher-census/researchers/chenxia-su-a5036178/), Chunjie Tian and 9 more</small> | Enhanced Weathering | 1 |
-| 2025 | [Similar mineral-associated organic carbon formation but distinct efficiencies by powdered wollastonite addition between two soils](https://doi.org/10.1016/j.soilbio.2025.109979)<br><small>Soil Biology and Biochemistry · with Yongxue Yan, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Liming Yin, Shaobin Yan, Weidong Zhang, Yanfeng Bai and 2 more</small> | Enhanced Weathering | 8 |
-| 2025 | [Wollastonite improves soybean yield without toxic trace elements enrichment](https://doi.org/10.1007/s10705-025-10437-1)<br><small>Nutrient Cycling in Agroecosystems · with Yanzhi Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Chang Liu, Chao Gong, [Chenxia Su](/cdr-researcher-census/researchers/chenxia-su-a5036178/), Dong Liu and 7 more</small> | Enhanced Weathering | 4 |
-| 2024 | [Wollastonite powder application increases rice yield and CO2 sequestration in a paddy field in Northeast China](https://doi.org/10.1007/s11104-024-06570-5)<br><small>Plant and Soil · with Fangna Wang, [Ang Wang](/cdr-researcher-census/researchers/ang-wang-a5055145/), Deze Liu, Dong Liu, Erik A. Hobbie, [Guochen Li](/cdr-researcher-census/researchers/guochen-li-a5006651/) and 7 more</small> | Enhanced Weathering | 37 |
-| 2024 | [(Effect of enhanced silicate minerals weathering on carbon sequestration by plant-soil systems in rice fields).](https://doi.org/10.13287/j.1001-9332.202410.017)<br><small>PubMed · with Fei Wang, De-zhi LIU, Jin Xie, Wenchao Wang, Yinghua Li, Yingying Wang and 3 more</small> | Enhanced Weathering | 1 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2025</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="2" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.agee.2026.110728">Effects of wollastonite application doses on rice yield and soil carbon sequestration</a><small>with <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a>, <a href="/cdr-researcher-census/researchers/ronghua-kang-a5032068/">Ronghua Kang</a>, Fangna Wang, Jin Xie and 7 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="1" data-pw="Enhanced Weathering"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.apsoil.2026.106894">Wollastonite enhances microbial diversity and ecological network stability</a><small>Applied Soil Ecology · with <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a>, <a href="/cdr-researcher-census/researchers/chenxia-su-a5036178/">Chenxia Su</a>, Yanzhi Wang, A. Wang and 11 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="8" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1016/j.soilbio.2025.109979">Similar mineral-associated organic carbon formation but distinct efficiencies by powdered wollastonite addition between two soils</a><small>Soil Biology and Biochemistry · with <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a>, Yongxue Yan, Liming Yin, Shaobin Yan and 4 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">8</td></tr>
+<tr data-y="2025" data-c="4" data-pw="Enhanced Weathering"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1007/s10705-025-10437-1">Wollastonite improves soybean yield without toxic trace elements enrichment</a><small>Nutrient Cycling in Agroecosystems · with <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a>, <a href="/cdr-researcher-census/researchers/chenxia-su-a5036178/">Chenxia Su</a>, Yanzhi Wang, Chang Liu and 9 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">4</td></tr>
+<tr data-y="2024" data-c="37" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1007/s11104-024-06570-5">Wollastonite powder application increases rice yield and CO2 sequestration in a paddy field in Northeast China</a><small>Plant and Soil · with <a href="/cdr-researcher-census/researchers/ang-wang-a5055145/">Ang Wang</a>, <a href="/cdr-researcher-census/researchers/guochen-li-a5006651/">Guochen Li</a>, Fangna Wang, Deze Liu and 9 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">37</td></tr>
+<tr data-y="2024" data-c="1" data-pw="Enhanced Weathering"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.13287/j.1001-9332.202410.017">[Effect of enhanced silicate minerals weathering on carbon sequestration by plant-soil systems in rice fields].</a><small>PubMed · with Fei Wang, De-zhi LIU, Jin Xie, Wenchao Wang and 5 more</small></td><td class="pw">Enhanced Weathering</td><td class="num">1</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

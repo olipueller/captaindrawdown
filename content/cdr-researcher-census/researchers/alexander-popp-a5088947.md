@@ -1,9 +1,10 @@
 ---
 title: "Alexander Popp"
 description: "Alexander Popp, Potsdam Institute for Climate Impact Research, Germany. CDR Researcher Census top lists (2026-12.1): CDR in general (worldwide rank 305 by activity, 88 by citations). 344 publications, h-index 95, 43,263 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:25+00:00
+date: 2026-11-29T02:00:10+00:00
 url: "/cdr-researcher-census/researchers/alexander-popp-a5088947/"
 layout: "researcher"
+lead: "Potsdam Institute for Climate Impact Research, Germany"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,31 +27,33 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Potsdam Institute for Climate Impact Research</td></tr>
-  <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Primary pathway</th><td>CDR in general: Research on carbon removal as a whole: comparisons of methods, policy, markets, verification.</td></tr>
-  <tr><th>Top lists, CDR in general</th><td>worldwide: rank 305 by activity (beyond the list), rank 88 <a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>95</td></tr>
-  <tr><th>Citations</th><td>43,263</td></tr>
-  <tr><th>Publications</th><td>344</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0001-9500-1986">ORCID</a> · <a href="https://openalex.org/A5088947425">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>43,263</b> citations</span></li><li><span><b>95</b> h-index</span></li><li><span><b>344</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-9500-1986">ORCID</a> · <a href="https://openalex.org/A5088947425">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">305</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">88</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-5 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 2. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+5 CDR-relevant works since 2021, by pathway: CDR in general 3, BECCS 2.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Biodiversity implications of land-intensive carbon dioxide removal](https://doi.org/10.1038/s41558-026-02557-5)<br><small>Nature Climate Change · with [Ruben Prütz](/cdr-researcher-census/researchers/ruben-prutz-a5011946/), Andrey Lessa Derci Augustynczik, [Florian Humpenöder](/cdr-researcher-census/researchers/florian-humpenoder-a5060104/), Florian Kraxner, [Gaurav Ganti](/cdr-researcher-census/researchers/gaurav-ganti-a5002533/), [Jeff Price](/cdr-researcher-census/researchers/jeff-price-a5073398/) and 12 more</small> | BECCS | 23 |
-| 2026 | [Biodiversity conservation policies alter the solution space of climate mitigation scenarios](https://doi.org/10.31223/x5wf80)<br><small>preprint · with Jan Steinhauser, Di Sheng, [Florian Humpenöder](/cdr-researcher-census/researchers/florian-humpenoder-a5060104/), Florian Maczek, Jan Philipp Dietrich, [Keywan Riahi](/cdr-researcher-census/researchers/keywan-riahi-a5035238/) and 5 more</small> | BECCS | 0 |
-| 2026 | [Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7](https://doi.org/10.5281/zenodo.23210746)<br><small>preprint · with Osamu Nishiura, [Anne Merfort](/cdr-researcher-census/researchers/anne-merfort-a5022363/), [Candelaria Bergero](/cdr-researcher-census/researchers/candelaria-bergero-a5081360/), Christoph Bertram, Cindy G. Azuero-Pedraza, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/) and 42 more</small> | CDR in general | 0 |
-| 2021 | [Carbon dioxide removal technologies are not born equal](https://doi.org/10.1088/1748-9326/ac0a11)<br><small>Environmental Research Letters · with [Jessica Strefler](/cdr-researcher-census/researchers/jessica-strefler-a5056511/), David Klein, [Florian Humpenöder](/cdr-researcher-census/researchers/florian-humpenoder-a5060104/), [Nico Bauer](/cdr-researcher-census/researchers/nico-bauer-a5055801/), [Elmar Kriegler](/cdr-researcher-census/researchers/elmar-kriegler-a5023849/)</small> | CDR in general | 161 |
-| 2021 | [Land-based implications of early climate actions without global net-negative emissions](https://doi.org/10.1038/s41893-021-00772-w)<br><small>Nature Sustainability · with Tomoko Hasegawa, Anique-Marie Cabardos, Bas van Ruijven, Christoph Bertram, [Detlef P. van Vuuren](/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/), Florian Fosse and 17 more</small> | CDR in general | 78 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>CDR in general</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="23" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1038/s41558-026-02557-5">Biodiversity implications of land-intensive carbon dioxide removal</a><small>Nature Climate Change · with <a href="/cdr-researcher-census/researchers/ruben-prutz-a5011946/">Ruben Prütz</a>, <a href="/cdr-researcher-census/researchers/florian-humpenoder-a5060104/">Florian Humpenöder</a>, <a href="/cdr-researcher-census/researchers/gaurav-ganti-a5002533/">Gaurav Ganti</a>, <a href="/cdr-researcher-census/researchers/jeff-price-a5073398/">Jeff Price</a> and 14 more</small></td><td class="pw">BECCS</td><td class="num">23</td></tr>
+<tr data-y="2026" data-c="0" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.31223/x5wf80">Biodiversity conservation policies alter the solution space of climate mitigation scenarios</a><small>preprint · with <a href="/cdr-researcher-census/researchers/florian-humpenoder-a5060104/">Florian Humpenöder</a>, <a href="/cdr-researcher-census/researchers/keywan-riahi-a5035238/">Keywan Riahi</a>, Jan Steinhauser, Di Sheng and 7 more</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.5281/zenodo.23210746">Carbon dioxide removal deployment and sustainability assessment in the low emission scenarios for CMIP7</a><small>preprint · with <a href="/cdr-researcher-census/researchers/anne-merfort-a5022363/">Anne Merfort</a>, <a href="/cdr-researcher-census/researchers/candelaria-bergero-a5081360/">Candelaria Bergero</a>, <a href="/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/">Detlef P. van Vuuren</a>, Osamu Nishiura and 44 more</small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
+<tr data-y="2021" data-c="161" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ac0a11">Carbon dioxide removal technologies are not born equal</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/jessica-strefler-a5056511/">Jessica Strefler</a>, <a href="/cdr-researcher-census/researchers/florian-humpenoder-a5060104/">Florian Humpenöder</a>, <a href="/cdr-researcher-census/researchers/nico-bauer-a5055801/">Nico Bauer</a>, <a href="/cdr-researcher-census/researchers/elmar-kriegler-a5023849/">Elmar Kriegler</a> and 1 more</small></td><td class="pw">CDR in general</td><td class="num">161</td></tr>
+<tr data-y="2021" data-c="78" data-pw="CDR in general"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1038/s41893-021-00772-w">Land-based implications of early climate actions without global net-negative emissions</a><small>Nature Sustainability · with <a href="/cdr-researcher-census/researchers/detlef-p-van-vuuren-a5082748/">Detlef P. van Vuuren</a>, Tomoko Hasegawa, Anique-Marie Cabardos, Bas van Ruijven and 19 more</small></td><td class="pw">CDR in general</td><td class="num">78</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

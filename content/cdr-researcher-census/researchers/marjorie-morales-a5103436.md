@@ -1,9 +1,10 @@
 ---
 title: "Marjorie Morales"
 description: "Marjorie Morales, Luxembourg Institute of Science and Technology, Luxembourg. CDR Researcher Census top lists (2026-12.1): Biomass Burial (worldwide rank 9 by citations; Europe rank 6 by citations). 30 publications, h-index 16, 1,301 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/marjorie-morales-a5103436/"
 layout: "researcher"
+lead: "Luxembourg Institute of Science and Technology, Luxembourg"
 pathway: "Biochar"
 pathway_row: "Biomass Burial"
 hiddenInHomeList: true
@@ -24,27 +25,29 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Luxembourg Institute of Science and Technology</td></tr>
-  <tr><th>Country</th><td>Luxembourg</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biomass Burial</th><td>worldwide: rank 9 <a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 6 <a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>16</td></tr>
-  <tr><th>Citations</th><td>1,301</td></tr>
-  <tr><th>Publications</th><td>30</td></tr>
-  <tr><th>Profiles</th><td><a href="https://openalex.org/A5103436104">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>1</b> counted work since 2021</a></li><li><span><b>1,301</b> citations</span></li><li><span><b>16</b> h-index</span></li><li><span><b>30</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5103436104">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a></th><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">9</a></td><td class="num none">–</td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">6</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-1 CDR-relevant work since 2021, by pathway: Biochar 1, Biomass Burial 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+1 CDR-relevant work since 2021, by pathway: Biochar 1, Biomass Burial 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2021 | [Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture](https://doi.org/10.1016/j.resconrec.2021.106030)<br><small>Resources Conservation and Recycling · with [Alexandre Tisserant](/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/), [Adam O’Toole](/cdr-researcher-census/researchers/adam-otoole-a5026418/), [Daniel P. Rasse](/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/), [Otávio Cavalett](/cdr-researcher-census/researchers/otavio-cavalett-a5024402/), [Simon Weldon](/cdr-researcher-census/researchers/simon-weldon-a5061594/), [Francesco Cherubini](/cdr-researcher-census/researchers/francesco-cherubini-a5074207/)</small> | Biochar; Biomass Burial | 92 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Biochar</option><option>Biomass Burial</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2021" data-c="92" data-pw="Biochar; Biomass Burial"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.1016/j.resconrec.2021.106030">Life-cycle assessment to unravel co-benefits and trade-offs of large-scale biochar deployment in Norwegian agriculture</a><small>Resources Conservation and Recycling · with <a href="/cdr-researcher-census/researchers/alexandre-tisserant-a5077376/">Alexandre Tisserant</a>, <a href="/cdr-researcher-census/researchers/adam-otoole-a5026418/">Adam O’Toole</a>, <a href="/cdr-researcher-census/researchers/daniel-p-rasse-a5060395/">Daniel P. Rasse</a>, <a href="/cdr-researcher-census/researchers/otavio-cavalett-a5024402/">Otávio Cavalett</a> and 2 more</small></td><td class="pw">Biochar; Biomass Burial</td><td class="num">92</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

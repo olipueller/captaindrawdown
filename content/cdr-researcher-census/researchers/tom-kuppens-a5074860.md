@@ -1,9 +1,10 @@
 ---
 title: "Tom Kuppens"
 description: "Tom Kuppens, Hasselt University, Belgium. CDR Researcher Census top lists (2026-12.1): Biochar (worldwide rank 335 by activity, 80 by citations; Europe rank 81 by activity, 22 by citations). 145 publications, h-index 23, 2,108 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/tom-kuppens-a5074860/"
 layout: "researcher"
+lead: "Hasselt University, Belgium"
 pathway: "Biochar"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,29 +27,31 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>Hasselt University</td></tr>
-  <tr><th>Country</th><td>Belgium</td></tr>
-  <tr><th>Primary pathway</th><td>Biochar: Producing and deploying biochar: charred biomass that keeps its carbon in soil and in products.</td></tr>
-  <tr><th>Top lists, Biochar</th><td>worldwide: rank 335 by activity (beyond the list), rank 80 <a href="/data/researchers/biochar/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 81 by activity (beyond the list), rank 22 <a href="/data/researchers/biochar/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>23</td></tr>
-  <tr><th>Citations</th><td>2,108</td></tr>
-  <tr><th>Publications</th><td>145</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0002-1392-6393">ORCID</a> · <a href="https://openalex.org/A5074860406">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>2,108</b> citations</span></li><li><span><b>23</b> h-index</span></li><li><span><b>145</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-1392-6393">ORCID</a> · <a href="https://openalex.org/A5074860406">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">335</td><td class="num"><a href="/data/researchers/biochar/#most-cited-worldwide-top-100">80</a></td><td class="num off" title="beyond the end of the list">81</td><td class="num"><a href="/data/researchers/biochar/#most-cited-europe-top-50">22</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-3 CDR-relevant works since 2021, by pathway: Biochar 3. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+3 CDR-relevant works since 2021, by pathway: Biochar 3.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Lifecycle environmental impacts of biochar in Belgium: The influence of biochar feedstocks, production temperatures, and applications](https://doi.org/10.1016/j.biortech.2026.135219)<br><small>with [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/), Bo P. Weidema, Malina Robert, [Robert Malina](/cdr-researcher-census/researchers/robert-malina-a5063845/), [Tobias Pape Thomsen](/cdr-researcher-census/researchers/tobias-pape-thomsen-a5019632/)</small> | Biochar | 1 |
-| 2024 | [Biochar’s effect on the soil carbon cycle: a rapid review and meta-analysis](https://doi.org/10.1007/s42773-024-00381-8)<br><small>Biochar · with [Madina Bekchanova](/cdr-researcher-census/researchers/madina-bekchanova-a5051291/), Ann Cuypers, Marijke Jozefczak, [Robert Malina](/cdr-researcher-census/researchers/robert-malina-a5063845/)</small> | Biochar | 103 |
-| 2023 | [The costs and benefits of biochar production and use: A systematic review](https://doi.org/10.1016/j.jclepro.2023.137138)<br><small>Journal of Cleaner Production · with [Luca Campion](/cdr-researcher-census/researchers/luca-campion-a5066955/), [Madina Bekchanova](/cdr-researcher-census/researchers/madina-bekchanova-a5051291/), [Robert Malina](/cdr-researcher-census/researchers/robert-malina-a5063845/)</small> | Biochar | 321 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2023</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="1" data-pw="Biochar"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.biortech.2026.135219">Lifecycle environmental impacts of biochar in Belgium: The influence of biochar feedstocks, production temperatures, and applications</a><small>with <a href="/cdr-researcher-census/researchers/luca-campion-a5066955/">Luca Campion</a>, <a href="/cdr-researcher-census/researchers/robert-malina-a5063845/">Robert Malina</a>, <a href="/cdr-researcher-census/researchers/tobias-pape-thomsen-a5019632/">Tobias Pape Thomsen</a>, Bo P. Weidema and 1 more</small></td><td class="pw">Biochar</td><td class="num">1</td></tr>
+<tr data-y="2024" data-c="103" data-pw="Biochar"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1007/s42773-024-00381-8">Biochar’s effect on the soil carbon cycle: a rapid review and meta-analysis</a><small>Biochar · with <a href="/cdr-researcher-census/researchers/madina-bekchanova-a5051291/">Madina Bekchanova</a>, Ann Cuypers, Marijke Jozefczak, <a href="/cdr-researcher-census/researchers/robert-malina-a5063845/">Robert Malina</a></small></td><td class="pw">Biochar</td><td class="num">103</td></tr>
+<tr data-y="2023" data-c="321" data-pw="Biochar"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1016/j.jclepro.2023.137138">The costs and benefits of biochar production and use: A systematic review</a><small>Journal of Cleaner Production · with <a href="/cdr-researcher-census/researchers/luca-campion-a5066955/">Luca Campion</a>, <a href="/cdr-researcher-census/researchers/madina-bekchanova-a5051291/">Madina Bekchanova</a>, <a href="/cdr-researcher-census/researchers/robert-malina-a5063845/">Robert Malina</a></small></td><td class="pw">Biochar</td><td class="num">321</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>

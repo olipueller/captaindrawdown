@@ -1,9 +1,10 @@
 ---
 title: "Phillip Williamson"
 description: "Phillip Williamson, University of East Anglia, United Kingdom. CDR Researcher Census top lists (2026-12.1): Ocean CDR (worldwide rank 100 by activity, 48 by citations; Europe rank 48 by activity, 26 by citations), BECCS (worldwide rank 88 by citations). 93 publications, h-index 32, 4,523 citations (OpenAlex, all fields)."
-date: 2026-11-28T23:52:26+00:00
+date: 2026-11-29T02:00:11+00:00
 url: "/cdr-researcher-census/researchers/phillip-williamson-a5039444/"
 layout: "researcher"
+lead: "University of East Anglia, United Kingdom"
 pathway: "Ocean CDR"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -26,33 +27,34 @@ robots: "index, follow"
 }
 </script>
 
-<table class="company-facts cd-facts">
-  <tr><th>Institution</th><td>University of East Anglia</td></tr>
-  <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Primary pathway</th><td>Ocean CDR: Leveraging ocean alkalinity, nutrient cycling, or seaweed farming to sequester carbon in the ocean.</td></tr>
-  <tr><th>Top lists, Ocean CDR</th><td>worldwide: rank 100 by activity (beyond the list), rank 48 <a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">by citations</a>; Europe: rank 48 <a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">by activity</a>, rank 26 <a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>Top lists, BECCS</th><td>worldwide: rank 88 <a href="/data/researchers/beccs/#most-cited-worldwide-top-100">by citations</a> (2026-12.1)</td></tr>
-  <tr><th>h-index</th><td>32</td></tr>
-  <tr><th>Citations</th><td>4,523</td></tr>
-  <tr><th>Publications</th><td>93</td></tr>
-  <tr><th>Profiles</th><td><a href="https://orcid.org/0000-0003-4149-5110">ORCID</a> · <a href="https://openalex.org/A5039444837">OpenAlex</a></td></tr>
-</table>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>4,523</b> citations</span></li><li><span><b>32</b> h-index</span></li><li><span><b>93</b> publications</span></li></ul>
+<p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-4149-5110">ORCID</a> · <a href="https://openalex.org/A5039444837">OpenAlex</a>.</p>
 
-<p class="cd-note-line">Metrics are OpenAlex author metrics across all fields; the census counts only the CDR-relevant papers since 2021 listed below. Corrections and removal: <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.1</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/ocean-cdr/">Ocean CDR</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">100</td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">48</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-active-europe-top-50">48</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-europe-top-50">26</a></td></tr><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a></th><td class="num none">–</td><td class="num"><a href="/data/researchers/beccs/#most-cited-worldwide-top-100">88</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+
+<p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-6 CDR-relevant works since 2021, by pathway: Ocean CDR 6, BECCS 1. A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work ([how a work is counted](/cdr-researcher-census/method/#what-a-work-is)). The [top lists](/data/researchers/) of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.
+6 CDR-relevant works since 2021, by pathway: Ocean CDR 6, BECCS 1.
 
-| Year | Paper | Pathway | Citations |
-|---|---|---|---:|
-| 2026 | [Scientific evidence does not support oyster farming as a marine carbon dioxide removal strategy for climate mitigation](https://doi.org/10.1073/pnas.2533459123)<br><small>Proceedings of the National Academy of Sciences · with [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Christopher J. Gobler, [Cliff S. Law](/cdr-researcher-census/researchers/cliff-s-law-a5017572/), Frédéric Gazeau, [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/), Marc Métian and 4 more</small> | Ocean CDR | 5 |
-| 2026 | [A system-based analysis of carbon fluxes shows that bivalve aquaculture cannot be considered a marine carbon dioxide removal strategy](https://doi.org/10.1093/icesjms/fsag073)<br><small>with [Fabrice Pernet](/cdr-researcher-census/researchers/fabrice-pernet-a5076989/), Frédéric Gazeau</small> | Ocean CDR | 3 |
-| 2024 | [Implementation of marine CO2 removal for climate mitigation: The challenges of additionality, predictability, and governability](https://doi.org/10.1525/elementa.2023.00034)<br><small>Elementa Science of the Anthropocene · with [Lennart T. Bach](/cdr-researcher-census/researchers/lennart-t-bach-a5044360/), [Cliff S. Law](/cdr-researcher-census/researchers/cliff-s-law-a5017572/), [Naomi E. Vaughan](/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/)</small> | Ocean CDR | 41 |
-| 2024 | [Limited understanding of basic ocean processes is hindering progress in marine carbon dioxide removal](https://doi.org/10.1088/1748-9326/ad502f)<br><small>Environmental Research Letters · with [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/), [Catriona L. Hurd](/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/), [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/)</small> | Ocean CDR | 28 |
-| 2022 | [Feasibility of Using Biologically-based Processes in the Open Ocean and Coastal Seas for Atmospheric CO2 Removal](https://doi.org/10.1039/9781839165245-00291)<br><small>with Daniel P. Harrison, Nick Reynard, [Philip W. Boyd](/cdr-researcher-census/researchers/philip-w-boyd-a5091179/), Ali Mashayek</small> | Ocean CDR | 11 |
-| 2021 | [The Potential for Ocean-Based Climate Action: Negative Emissions Technologies and Beyond](https://doi.org/10.3389/fclim.2020.575716)<br><small>Frontiers in Climate · with [Jean‐Pierre Gattuso](/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/), [Carlos M. Duarte](/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/), [Alexandre Magnan](/cdr-researcher-census/researchers/alexandre-magnan-a5090450/)</small> | BECCS; Ocean CDR | 170 |
+<details class="cd-more"><summary>How this list is counted</summary>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.1 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+</details>
 
----
+<div class="cd-pp" data-first="10">
+<div class="cd-pp-bar" hidden><label>Pathway <select data-f="pw"><option value="">All pathways</option><option>Ocean CDR</option><option>BECCS</option></select></label><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option><option>2022</option><option>2021</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
+<table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="5" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1073/pnas.2533459123">Scientific evidence does not support oyster farming as a marine carbon dioxide removal strategy for climate mitigation</a><small>Proceedings of the National Academy of Sciences · with <a href="/cdr-researcher-census/researchers/fabrice-pernet-a5076989/">Fabrice Pernet</a>, <a href="/cdr-researcher-census/researchers/cliff-s-law-a5017572/">Cliff S. Law</a>, <a href="/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/">Jean‐Pierre Gattuso</a>, Christopher J. Gobler and 6 more</small></td><td class="pw">Ocean CDR</td><td class="num">5</td></tr>
+<tr data-y="2026" data-c="3" data-pw="Ocean CDR"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1093/icesjms/fsag073">A system-based analysis of carbon fluxes shows that bivalve aquaculture cannot be considered a marine carbon dioxide removal strategy</a><small>with <a href="/cdr-researcher-census/researchers/fabrice-pernet-a5076989/">Fabrice Pernet</a>, Frédéric Gazeau</small></td><td class="pw">Ocean CDR</td><td class="num">3</td></tr>
+<tr data-y="2024" data-c="41" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1525/elementa.2023.00034">Implementation of marine CO2 removal for climate mitigation: The challenges of additionality, predictability, and governability</a><small>Elementa Science of the Anthropocene · with <a href="/cdr-researcher-census/researchers/lennart-t-bach-a5044360/">Lennart T. Bach</a>, <a href="/cdr-researcher-census/researchers/cliff-s-law-a5017572/">Cliff S. Law</a>, <a href="/cdr-researcher-census/researchers/naomi-e-vaughan-a5022069/">Naomi E. Vaughan</a></small></td><td class="pw">Ocean CDR</td><td class="num">41</td></tr>
+<tr data-y="2024" data-c="28" data-pw="Ocean CDR"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ad502f">Limited understanding of basic ocean processes is hindering progress in marine carbon dioxide removal</a><small>Environmental Research Letters · with <a href="/cdr-researcher-census/researchers/philip-w-boyd-a5091179/">Philip W. Boyd</a>, <a href="/cdr-researcher-census/researchers/catriona-l-hurd-a5042866/">Catriona L. Hurd</a>, <a href="/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/">Jean‐Pierre Gattuso</a></small></td><td class="pw">Ocean CDR</td><td class="num">28</td></tr>
+<tr data-y="2022" data-c="11" data-pw="Ocean CDR"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.1039/9781839165245-00291">Feasibility of Using Biologically-based Processes in the Open Ocean and Coastal Seas for Atmospheric CO2 Removal</a><small>with Daniel P. Harrison, Nick Reynard, <a href="/cdr-researcher-census/researchers/philip-w-boyd-a5091179/">Philip W. Boyd</a>, Ali Mashayek</small></td><td class="pw">Ocean CDR</td><td class="num">11</td></tr>
+<tr data-y="2021" data-c="170" data-pw="BECCS; Ocean CDR"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fclim.2020.575716">The Potential for Ocean-Based Climate Action: Negative Emissions Technologies and Beyond</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/jeanpierre-gattuso-a5079156/">Jean‐Pierre Gattuso</a>, <a href="/cdr-researcher-census/researchers/carlos-m-duarte-a5087569/">Carlos M. Duarte</a>, <a href="/cdr-researcher-census/researchers/alexandre-magnan-a5090450/">Alexandre Magnan</a></small></td><td class="pw">BECCS; Ocean CDR</td><td class="num">170</td></tr>
+</tbody></table>
+<button type="button" class="cd-pp-all" hidden></button>
+</div>
+<script src="/js/profile-papers.js" defer></script>
 
-Part of the [CDR Researcher Census](/cdr-researcher-census/): [top lists per pathway](/data/researchers/) · [lookup](/cdr-researcher-census/lookup/) · [data and API](/data/researchers/)
+<p class="cd-fine">Part of the <a href="/cdr-researcher-census/">CDR Researcher Census</a>: <a href="/data/researchers/">top lists per pathway</a> · <a href="/cdr-researcher-census/lookup/">lookup</a> · <a href="/data/researchers/">data and API</a></p>
