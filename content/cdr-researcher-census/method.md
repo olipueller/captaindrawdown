@@ -4,9 +4,13 @@ description: "How the CDR Researcher Census decides which scientific works are a
 url: "/cdr-researcher-census/method/"
 ---
 
+<details class="cd-toc" open><summary>On this page</summary><ul><li><a href="#how-each-number-is-counted">How each number is counted</a></li><li><a href="#what-carbon-dioxide-removal-means-here">What carbon dioxide removal means here</a></li><li><a href="#finding-the-works">Finding the works</a></li><li><a href="#reading-every-work">Reading every work</a></li><li><a href="#pathways">Pathways</a></li><li><a href="#what-a-work-is">What a work is</a></li><li><a href="#top-lists">How the top lists rank</a></li><li><a href="#who-is-a-researcher">Who is a researcher</a></li><li><a href="#what-is-read-out-of-each-abstract">What is read out of each abstract</a></li><li><a href="#how-the-projection-works">How the projection works</a></li><li><a href="#charts-and-their-pictures">Charts and their pictures</a></li><li><a href="#how-the-quality-is-checked">How the quality is checked</a></li><li><a href="#limits">Limits</a></li></ul></details>
+<script>if (window.matchMedia('(max-width: 980px)').matches) document.querySelector('details.cd-toc').open = false;</script>
+<ul class="cd-figs cd-figs--method"><li><a href="#how-the-quality-is-checked"><b>759</b> works in the check</a></li><li><a href="#how-the-quality-is-checked"><b>94.9 %</b> same verdict, removal or not</a></li><li><a href="#how-the-quality-is-checked"><b>92.0 %</b> same level</a></li><li><a href="#how-the-quality-is-checked"><b>97.6 %</b> same main pathway</a></li></ul>
+
 The [CDR Researcher Census](/cdr-researcher-census/) and the [pathway pages](/cdr-researcher-census/pathways/) rest on one decision per work: is carbon dioxide removal its subject, and which pathway. This page says how I make it, and how every number on the site is counted.
 
-## How each number is counted
+## How each number is counted {#how-each-number-is-counted}
 
 The numbers on the [homepage](/), the pathway pages and the data pages link to their paragraph here.
 
@@ -38,7 +42,7 @@ Works of the last complete year divided by the works of the year five years earl
 
 An estimate of what the running year will hold twelve months after the cut-off day, drawn as a dashed outline on the yearly chart of a pathway and nowhere else. Tables, key numbers and headlines carry the counted number. More: [how the projection works](#how-the-projection-works).
 
-## What carbon dioxide removal means here
+## What carbon dioxide removal means here {#what-carbon-dioxide-removal-means-here}
 
 Taking CO2 out of the atmosphere, or the surface ocean, and storing it durably, for decades or longer. If the carbon ends up back in the air, it is not removal. Two tests follow from that, and they hold for every pathway.
 
@@ -58,11 +62,11 @@ The storage has to last for decades or longer. Carbon in living biomass or in an
 
 Both tests have applied since 28 November 2026. The works they could touch were read again, with one more document where the abstract left the answer open ([below](#reading-every-work)).
 
-## Finding the works
+## Finding the works {#finding-the-works}
 
 Search phrases per pathway run against [OpenAlex](https://openalex.org/) every month and bring candidates: 89,704 so far, published since 2010. A search phrase only nominates a work. Nothing is classified by keywords, because the vocabulary overlaps with other fields: "weathering" is mostly geology, "carbon mineralization" mostly soil biology, "biochar" mostly water treatment and agronomy.
 
-## Reading every work
+## Reading every work {#reading-every-work}
 
 A language model reads the title and the abstract of every candidate and assigns one of three levels.
 
@@ -76,7 +80,7 @@ Only core works count, for the paper numbers, the researchers and the top lists.
 
 Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 124 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
 
-## Pathways
+## Pathways {#pathways}
 
 A work gets one to three pathways. A work on two pathways counts for both.
 
@@ -93,7 +97,7 @@ A work gets one to three pathways. A work on two pathways counts for both.
 
 Minerals put into the sea are Ocean CDR and not also enhanced weathering. Soil carbon through management and forests, peatland and blue carbon are classified but not published as pathways.
 
-## What a work is
+## What a work is {#what-a-work-is}
 
 OpenAlex files many things as "article" or "report" that are no scientific work. The line I draw:
 
@@ -125,15 +129,15 @@ From release 2026-12.1 on:
 
 Carbon Drawdown Initiative publishes this website and has researchers of its own in the census. They are counted and ranked by the same rules, and the lists and their profile pages say so.
 
-## Who is a researcher
+## Who is a researcher {#who-is-a-researcher}
 
 Every author of a counted work, in the year of that work; a preprint and its journal version count in the year of the published version, with the authors of the published version. Author records that belong to the same person count once. When OpenAlex puts one author of a paper on it twice, under two records with the same name, the paper is credited once: to the record whose institution the co-authors share, and a namesake in another field loses the paper. Records that OpenAlex has deleted and organisations that appear as authors are left out. The pathway pages, the flow charts on the [history page](/directory/history/) and the chart of active researchers on the [census page](/cdr-researcher-census/) all use this one count.
 
-## What is read out of each abstract
+## What is read out of each abstract {#what-is-read-out-of-each-abstract}
 
 For every core work with an abstract, the strong model also notes the main kind of work (field trial, laboratory, model, assessment, policy, review), the strongest evidence on the removal that the work itself reports, and the variant of the method. The pathway pages show these as shares per period. One such label is weak evidence, an abstract advertises its results; the shares over many works are the measure. Read twice by the same model, 838 works got the same kind of work in 96 % and the same evidence class in 94 % of cases.
 
-## How the projection works
+## How the projection works {#how-the-projection-works}
 
 The census runs behind the calendar. OpenAlex adds a work weeks to months after it appears, and some records years later. Two rules follow, both measured on the day OpenAlex created each record.
 
@@ -166,11 +170,11 @@ Over all pathways the same test for the years before: 2023 projected 1,001, held
 
 Years that are over still grow: 2024 held 1,264 works twelve months after its cut-off day and holds 1,345 today (enhanced weathering: 86 and 94). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
-## Charts and their pictures
+## Charts and their pictures {#charts-and-their-pictures}
 
 The bar and line charts of the pathway pages are interactive: values under the pointer, series switched on and off, a table view, the data as CSV. Each chart also exists as a picture, which is what loads without JavaScript and what the download gives. Picture and interactive chart are drawn from the same numbers by the same code, so they cannot show different things.
 
-## How the quality is checked
+## How the quality is checked {#how-the-quality-is-checked}
 
 A fixed benchmark runs before every release: 761 sampled works with a verdict that two strong readings agree on, and the works of T. J. Suhrhoff's [Bibliography of Enhanced Weathering literature](https://doi.org/10.5281/zenodo.15797187) (CC BY 4.0) that the census holds, which must never come out as "none". The run fails below fixed thresholds. The census as it stands, against that benchmark:
 
@@ -184,7 +188,7 @@ A fixed benchmark runs before every release: 761 sampled works with a verdict th
 | Works of the enhanced weathering bibliography not rejected (466 works) | 98.9 % | 95 % |
 | Benchmark works that carry a verdict | 99.7 % | 98 % |
 
-## Limits
+## Limits {#limits}
 
 - OpenAlex is the only source of candidates; a work it does not index, or that no search phrase reaches, is missing. An audit of alternative phrases in November 2026 found about one core work in eight missing; the phrases that found them are now part of the search.
 - The abstract is all the model reads, except where one more document settles what happens to the carbon. Abstracts, publisher pages and full texts are read and analysed and not republished.

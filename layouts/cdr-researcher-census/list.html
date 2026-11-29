@@ -3,10 +3,9 @@
 {{ partial "page-head.html" (dict "page" .) }}
 
 {{ partial "section-subnav.html" . }}
-{{- /* The pathway overview opens with the navigation table (navigation concept 2026-11-28). */}}
-{{- if eq .RelPermalink "/cdr-researcher-census/pathways/" }}
-{{ partial "pathway-matrix.html" . }}
-{{- end }}
+{{- /* The comparison of the research no longer opens with the navigation table (layout pass 2026-11-29): the table
+       stands on /pathways/, one step up, and this page has its own table with the same pathways; two tables with
+       nearly the same numbers stood under each other. */}}
 
 {{- if .Content }}
 <div class="post-content">
