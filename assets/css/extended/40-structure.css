@@ -99,7 +99,10 @@ a.cd-tile { display: grid; gap: 6px; padding: 12px 0 0; border-top: 2px solid va
 /* where the three lines of a tile meet: a ring at the base year and 100%, with the label above (Dirk, 2026-11-29) */
 .cd-tile .gfx { position: relative; display: block; }
 .cd-tile .mk { position: absolute; width: 10px; height: 10px; margin: -5px 0 0 -5px; box-sizing: border-box; border-radius: 50%; background: var(--surface-1); border: 2px solid var(--ink); }
-.cd-tile .mk .t { position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); font: 400 10px/12px var(--font-sans); color: var(--ink-muted); white-space: nowrap; background: var(--surface-1); padding: 0 2px; border-radius: 2px; }
+/* the label in two lines, the year above the value; mk--<place> puts it where it covers no line */
+.cd-tile .mk .t { position: absolute; bottom: 9px; left: 50%; transform: translateX(-50%); font: 400 10px/11px var(--font-sans); color: var(--ink-muted); white-space: nowrap; text-align: center; background: rgba(255, 255, 255, 0.92); padding: 1px 3px; border-radius: 2px; }
+.cd-tile .mk--top-left .t, .cd-tile .mk--bottom-left .t { left: auto; right: 7px; transform: none; }
+.cd-tile .mk--bottom .t, .cd-tile .mk--bottom-left .t { bottom: auto; top: 9px; }
 .cd-tile .mk .t b { font-weight: 600; color: var(--ink); }
 /* the three letters of a shop's rating beside its name in the price overview */
 .cd-prices .nm small b.cd-rate3 { font: 600 11px/16px var(--font-sans); letter-spacing: 0.08em; color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius-xs); padding: 0 4px; margin-right: 4px; background: var(--surface-1); }

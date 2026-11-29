@@ -29,7 +29,7 @@
         <path class="r" d="{{ .researchers_path }}"/>
         <path class="p" d="{{ .papers_path }}"/>
       </svg>
-      {{- if .mark_x }}<span class="mk" style="{{ printf "left: %v%%; top: %v%%" .mark_x .mark_y | safeCSS }}" aria-hidden="true"><span class="t"><b>100%</b> {{ .base }}</span></span>{{ end }}
+      {{- if .mark_x }}<span class="mk mk--{{ .mark_place | default "top" }}" style="{{ printf "left: %v%%; top: %v%%" .mark_x .mark_y | safeCSS }}" aria-hidden="true"><span class="t">{{ .base }}:<br><b>100%</b></span></span>{{ end }}
       </span>
       <span class="nums"><span><b>{{ lang.FormatNumber 0 .papers }}</b> papers</span><span><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers</span><span title="Companies whose core business is carbon removal and whose start year is known"><b>{{ lang.FormatNumber 0 .companies }}</b> core companies</span></span>
       <span class="what">{{ .what }}</span>

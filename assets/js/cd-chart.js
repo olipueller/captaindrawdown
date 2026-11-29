@@ -193,15 +193,25 @@
       series[0].markLine = {silent: true, symbol: "none", animation: false, label: {show: false},
                             lineStyle: {color: t.muted, width: 1, type: [2, 3]}, data: [{yAxis: spec.baseline}]};
     }
-    // the point where the lines of an index meet: a ring on top of the lines with its label ("100%") above it,
+    // the point where the lines of an index meet: a ring on top of the lines with its label ("2020:" / "100%") at it,
     // so that the chart says by itself where every line starts (Dirk, 2026-11-29)
     var bm = spec.base_mark;
     if (bm && series.length && cats[bm.index] != null) {
       series.push({type: "scatter", name: "", silent: true, animation: false, z: 10, tooltip: {show: false},
         data: [[cats[bm.index], bm.value]], symbol: "circle", symbolSize: 13 * big,
         itemStyle: {color: "#ffffff", borderColor: t.ink, borderWidth: 2 * big, opacity: 1},
-        label: {show: !!bm.label, formatter: bm.label, position: "top", distance: 5 * big, color: t.ink,
-                fontSize: 12 * big, fontWeight: 600, fontFamily: t.sans, backgroundColor: "#ffffff", padding: [1, 3], borderRadius: 2}});
+        // two lines, the year above the value ("2020:" / "100%"), on a white ground; `place` puts the label where
+        // it covers no line: above or below the ring, centred or drawn to the left
+        label: (function () {
+          var parts = String(bm.label || "").split("\n"), place = bm.place || "top", left = /left$/.test(place);
+          return {show: !!bm.label, position: /^bottom/.test(place) ? "bottom" : "top", distance: 5 * big,
+                  offset: left ? [-24 * big, 0] : [0, 0], align: "center",
+                  formatter: parts.length > 1 ? "{y|" + parts[0] + "}\n{v|" + parts.slice(1).join(" ") + "}" : parts[0],
+                  rich: {y: {color: t.muted, fontSize: 11 * big, fontWeight: 500, fontFamily: t.sans, lineHeight: 14 * big, align: "center"},
+                         v: {color: t.ink, fontSize: 12 * big, fontWeight: 600, fontFamily: t.sans, lineHeight: 15 * big, align: "center"}},
+                  color: t.ink, fontSize: 12 * big, fontWeight: 600, fontFamily: t.sans,
+                  backgroundColor: "rgba(255,255,255,0.92)", padding: [1, 4], borderRadius: 2};
+        })()});
     }
     var unit = (spec.y && spec.y.unit) || "";
     var tip = Object.assign(tooltipBase(), {
