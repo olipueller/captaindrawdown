@@ -26,7 +26,7 @@
 .cd-pwfilter details.chg li a.all { color: var(--petrol); padding-left: 28px; }
 .cd-pwfilter .about { margin-left: auto; color: var(--petrol); font-weight: 500; text-decoration: none; }
 .cd-pwfilter .about:hover { text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 640px) { .cd-pwfilter .about { margin-left: 0; flex-basis: 100%; } }
+@media (max-width: 640px) { .cd-pwfilter { padding: 10px 12px; } .cd-pwfilter .lbl { display: none; } .cd-pwfilter .chip { flex-basis: auto; } .cd-pwfilter .about { margin-left: auto; } }
 
 /* ── doors: the ways on from a bird's-eye view, each with a line on what is behind it ── */
 .cd-doors, .post-content .cd-doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0 var(--space-5); margin: var(--space-5) 0 var(--space-6); font-family: var(--font-sans); }

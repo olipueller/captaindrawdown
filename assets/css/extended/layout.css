@@ -155,8 +155,10 @@
 
 /* — hub of a pathway: key statements as a plain list (the coloured bar at the left of each line is gone),
      three key figures per row on a phone so the first chart starts in the first screen — */
-.cd-hub-body ul.cd-keys { gap: 0; border-top: 1px solid var(--line); max-width: var(--width-read); }
-.cd-hub-body ul.cd-keys li { border-left: 0; padding: 8px 0; border-bottom: 1px solid var(--line); }
+/* key statements of a pathway: two columns that stand over the two halves (Research left, Industry right) */
+.cd-hub-body ul.cd-keys { gap: 0 48px; border-top: 0; max-width: none; }
+@media (min-width: 761px) { .cd-hub-body ul.cd-keys { grid-template-rows: repeat(2, auto); grid-auto-flow: column; } }
+.cd-hub-body ul.cd-keys li { border-left: 0; padding: 10px 0; border-top: 1px solid var(--line); max-width: none; }
 .cd-hub .cd-headlead { max-width: 64ch; }
 @media (max-width: 640px) {
   .cd-hub .cd-figs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 12px; margin-bottom: var(--space-4); }
