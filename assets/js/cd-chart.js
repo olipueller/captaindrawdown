@@ -190,7 +190,11 @@
         lineStyle: {color: s.color, width: 2.2 * big, type: [4, 4], opacity: 0.8}}));
     });
     if (spec.baseline != null && series.length) {
-      series[0].markLine = {silent: true, symbol: "none", animation: false, label: {show: false},
+      // `baseline_label`: a word at the right end of the line ("half" at 50%)
+      series[0].markLine = {silent: true, symbol: "none", animation: false,
+                            label: spec.baseline_label
+                              ? {show: true, position: "end", formatter: spec.baseline_label, color: t.muted, fontSize: 11 * big, fontFamily: t.sans, distance: 4}
+                              : {show: false},
                             lineStyle: {color: t.muted, width: 1, type: [2, 3]}, data: [{yAxis: spec.baseline}]};
     }
     // the point where the lines of an index meet: a ring on top of the lines with its label ("2020:" / "100%") at it,
@@ -220,13 +224,16 @@
         var i = ps[0].dataIndex;
         var rows = vis.map(function (s) { return {s: s, v: (s.real || s.values)[i]}; });
         if (!vis.some(function (s) { return s.real; })) rows.sort(function (a, b) { return (b.v || 0) - (a.v || 0); });
+        // `tooltip_both`: the value with its unit and the count behind it ("41% · 135"), largest share first
+        if (spec.tooltip_both) rows.sort(function (a, b) { return (b.s.values[i] || 0) - (a.s.values[i] || 0); });
         return "<b>" + esc((spec.x.tooltip_labels || cats)[i]) + "</b><br>" + rows.map(function (r) {
-          return dot(r.s.color) + esc(r.s.name) + ' <b style="float:right;margin-left:14px">' + fmt(r.v) + "</b>";
+          var val = spec.tooltip_both && r.s.real ? fmt(Math.round(r.s.values[i])) + unit + " · " + fmt(r.v) : fmt(r.v);
+          return dot(r.s.color) + esc(r.s.name) + ' <b style="float:right;margin-left:14px">' + val + "</b>";
         }).join("<br>");
       }
     });
     return {
-      grid: {left: 8, right: (ends && !(df != null && vis.every(function (s) { return s.end && !s.solid; })) ? room : 18) * big, top: (df == null ? 14 : 22) * big, bottom: 4, containLabel: true}, tooltip: tip,
+      grid: {left: 8, right: (ends && !(df != null && vis.every(function (s) { return s.end && !s.solid; })) ? room : spec.baseline_label ? 40 : 18) * big, top: (bm && spec.y && spec.y.max != null && bm.value >= spec.y.max ? 44 : df == null ? 14 : 22) * big, bottom: 4, containLabel: true}, tooltip: tip,
       xAxis: {type: "category", boundaryGap: false, data: cats, axisTick: {show: false}, axisLine: {lineStyle: {color: t.ink}},
               axisLabel: Object.assign(axisLabel(12 * big), {hideOverlap: true})},
       yAxis: {type: "value", max: (spec.y && spec.y.max) || undefined, axisTick: {show: false},
@@ -381,8 +388,9 @@
       var sw = '<span class="cdc-sw" style="background-color:' + s.color + '"></span>';
       return toggles
         ? '<button type="button" class="cdc-key" data-k="' + esc(s.name) + '" aria-pressed="' + (st.on[s.name] !== false) + '">' + sw + esc(s.name)
-          + (s.end_short ? '<span class="cdc-key-n"> ' + esc(s.end_short) + "</span>" : "") + "</button>"
-        : plain(sw, s.name);
+          + (s.end_short ? '<span class="cdc-key-n"> ' + esc(s.end_short) + "</span>" : "")
+          + (s.key ? '<span class="cdc-key-x"> ' + esc(s.key) + "</span>" : "") + "</button>"
+        : '<span class="cdc-key">' + sw + esc(s.name) + (s.key ? '<span class="cdc-key-x"> ' + esc(s.key) + "</span>" : "") + "</span>";
     }) : [];
     if (spec.dashed_from != null && spec.dashed_label) {
       out.push(plain('<span class="cdc-sw cdc-sw--dash"></span>', spec.dashed_label));

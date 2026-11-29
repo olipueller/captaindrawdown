@@ -15,17 +15,17 @@ _Note on the striped bars: the most recent ~3 years are visibly understated. Sta
 
 ## Founding waves per pathway
 
-The same founding years, split by each company's primary pathway. Reading down one year shows what that cohort of founders bet on; reading along one pathway shows when its wave arrived.
+The chart sets each pathway's count of today to 100% and shows what share of those companies already existed in each year. Read along one line to see when a pathway's companies arrived; where two lines part, one pathway was founded earlier than the other.
 
-Three patterns in my data: DAC and mineralization have a long shoulder back to the early 2010s, the first pathways with a credible engineering route and founders before a purchase market existed. Biochar is the opposite, a recent boom almost entirely 2020 to 2024, carried by cheap registry methods and short cycles from feedstock to credit. Enhanced weathering, ocean CDR and biomass burial sit between: most of their companies were founded in the last five years.
+BECCS was there first: 48% of its 82 companies had registered their domain by 2015, and half of them by 2017. Ocean CDR came last: 18% of its 34 companies existed by 2020, and half by 2022. The other 6 pathways reach their half between 2020 and 2022. For BECCS the proxy runs early: many of its companies are energy and industrial firms whose domain is older than their removal project.
 
 {{< chart "history-founding-years-by-pathway" >}}
 
-_Note on the striped bars: the most recent ~3 years are visibly understated. Startups that registered their domains in 2024–2026 are often still too small to show up in my discovery sources, so they are not in the database yet. Do not read the recent dip as a real slowdown._
+_Note on the dashed stretch: the last 3 years are still filling. Companies that registered their domain then are often not in the directory yet, so every line will bend down a little in those years once they are added. Do not read the flat end as a real slowdown._
 
 ## Academic attention: works per pathway
 
-Scientific works per year that have the pathway as their subject, from my [CDR Researcher Census](/cdr-researcher-census/). Every work is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/)), which keeps out the thousands of agricultural biochar papers that never mention removal. A preprint and its journal version count once, a work on two pathways counts for both. The series start in 2010 and end with the last complete year. Growth, kind of work, evidence and funders of each pathway are on [research by pathway](/pathways/compare/).
+Scientific works per year that have the pathway as their subject, from my [CDR Researcher Census](/cdr-researcher-census/). Every work is read, title and abstract, before it counts ([method](/cdr-researcher-census/method/)), which keeps out the thousands of agricultural biochar papers that never mention removal. A preprint and its journal version count once, a work on two pathways counts for both. The series start in 2010 and end with the last complete year. Growth, kind of work, evidence and funders of each pathway are on [the pathway pages](/pathways/) and in the [comparison](/pathways/compare/).
 
 ![Works per year by pathway since 2010](/charts/pathways/all-works-per-year.png)
 
