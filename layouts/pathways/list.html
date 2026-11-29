@@ -1,15 +1,11 @@
 {{- define "main" }}
 {{- /* /pathways/: the eight pathways with the navigation table; each name leads to its hub. */ -}}
-<header class="page-header">
-  <h1>{{ .Title }}</h1>
-  {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
-</header>
+{{ partial "page-head.html" (dict "page" .) }}
 {{ partial "pathway-matrix.html" . }}
 {{- if .Content }}
 <div class="post-content">
   {{ .Content }}
 </div>
 {{- end }}
-{{ partial "as-of.html" . }}
 {{ partial "cite-box.html" . }}
 {{- end }}

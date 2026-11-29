@@ -10,10 +10,7 @@
 {{- with site.Data.pathway_matrix }}{{ range .rows }}{{ if eq .hub_slug $.Params.hub }}{{ $row = . }}{{ end }}{{ end }}{{ end }}
 {{- $m := site.Data.pathway_matrix }}
 <article class="post-single cd-hub"{{ with $row }} style="--c: var(--pathway-{{ .token }})"{{ end }}>
-  <header class="post-header cd-hub-head">
-    <h1 class="post-title"><span class="cd-pw cd-pw--lg cd-pw--{{ .Params.hub }}" aria-hidden="true"></span>{{ .Title }}</h1>
-    {{- with .Description }}<p class="cd-hub-lead">{{ . }}</p>{{ end }}
-  </header>
+  {{ partial "page-head.html" (dict "page" . "class" "post-header cd-hub-head" "mark" (printf `<span class="cd-pw cd-pw--lg cd-pw--%s" aria-hidden="true"></span>` .Params.hub)) }}
   {{- with $row }}
   {{ partial "pathway-tabs.html" (dict "row" . "here" "overview" "plain" true) }}
   <ul class="cd-figs" aria-label="Key figures">
@@ -34,7 +31,6 @@
   <div class="post-content cd-hub-body">
     {{ .Content }}
   </div>
-  {{ partial "as-of.html" . }}
   {{ partial "cite-box.html" . }}
 </article>
 {{- end }}

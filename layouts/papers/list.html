@@ -6,10 +6,7 @@
   the hubs link to /papers/?pathway=<slug>. With a pathway chosen the page shows that pathway's tab bar.
 */ -}}
 {{- $m := site.Data.pathway_matrix }}
-<header class="page-header">
-  <h1>{{ .Title }}</h1>
-  {{- with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
-</header>
+{{ partial "page-head.html" (dict "page" .) }}
 {{ partial "section-subnav.html" . }}
 {{- with $m }}{{ range .rows }}
 {{ partial "pathway-tabs.html" (dict "row" . "here" "papers" "hidden" true) }}
@@ -37,7 +34,6 @@
   <noscript><p class="cd-ps-empty">The search runs in your browser and needs JavaScript. Without it: the <a href="/papers/most-cited/">most cited works per pathway</a>, the <a href="/papers/landmarks/">landmarks</a> and the <a href="/data/papers/">paper files</a>.</p></noscript>
   <p class="cd-ps-note">Each row is one work the census counts as research on carbon removal: a journal article, review, book chapter, preprint, thesis or report (<a href="/cdr-researcher-census/method/#what-a-work-is">what counts as a work</a>). Citations as OpenAlex counts them. Authors stand as the bibliographic record names them; the record keeps the first and the last author, those between them are listed by name. A name is a link where the researcher is on a top list. Abstracts are not shown. Corrections and removal: <a href="/privacy/">privacy notice</a>.</p>
 </section>
-{{ partial "as-of.html" . }}
 {{ partial "cite-box.html" . }}
 <script defer src="/js/paper-search.js?v={{ with site.Data.release_facts }}{{ .version }}{{ end }}-2"></script>
 {{- end }}

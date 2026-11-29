@@ -43,12 +43,16 @@
         {{- /* The longest menu URL that prefixes the page wins, so /data/shops/ lights
                "Shops" alone and not "Data" as well (Dirk 2026-11-05). */}}
         {{- $best := "" }}
+        {{- $sec := partial "page-section.html" . }}
         {{- range site.Menus.main }}
             {{- $u := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}
             {{- if or (eq $u $page_url) (and (ne .URL "/") (hasPrefix $page_url $u)) }}
                 {{- if gt (len $u) (len $best) }}{{ $best = $u }}{{ end }}
             {{- end }}
         {{- end }}
+        {{- /* A page can live elsewhere in the menu than its address says (top lists under /data/ belong to
+               Researchers, a page with the tab bar of a pathway to Pathways): partials/page-section.html. */}}
+        {{- with $sec.menu }}{{ $best = . | absLangURL }}{{ end }}
         <ul id="menu">
             {{- range site.Menus.main }}
             {{- $menu_item_url := (cond (strings.HasSuffix .URL "/") .URL (printf "%s/" .URL) ) | absLangURL }}

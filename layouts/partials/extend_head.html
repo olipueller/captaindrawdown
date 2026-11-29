@@ -17,8 +17,10 @@
 {{- $dataSections := slice "data" "directory" "cdr-researcher-census" "api" "pathways" "papers" }}
 {{- $wide := or (in $dataSections .Section) (and .IsHome true) (eq .Kind "404") }}
 {{- with .Params.wide }}{{ $wide = . }}{{ end }}
+{{- /* One frame for every page (layout pass 2026-11-29): header, footer and the left edge of the content are
+       always as wide as a data page; a reading page only shortens its measure (assets/css/extended/layout.css). */ -}}
 {{- if $wide }}
-<style>:root { --main-width: var(--width-data); --hsearch-w: 132px; }</style>
+<style>:root { --measure: var(--width-data); }</style>
 {{- end }}
 
 {{- /* Interactive charts (shortcode "chart"): the component is loaded only on pages that hold one, and it

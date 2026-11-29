@@ -1,0 +1,24 @@
+{{- /*
+  The head of every page that is not the homepage (layout pass 2026-11-29): the way back up,
+  the title, one sentence, and on a page of data the status line of the release. One block,
+  one left edge, the same spacing everywhere; the pills or tabs of the section follow it.
+  Dirk's examples of 2026-11-28 had the status line, the author line and a second lead
+  hanging between head and content: the status line is part of the head now, the author
+  line stands on posts only (single.html), and the sentence under the title is the only lead.
+  Call: partial "page-head.html" (dict "page" . ["class" "post-header"] ["rss" true] ["mark" "<html>"])
+*/ -}}
+{{- $p := .page }}{{ $s := partial "page-section.html" $p }}
+<header class="cd-head {{ .class | default "page-header" }}">
+  {{- with $s.trail }}
+  <nav class="breadcrumbs cd-crumbs" aria-label="Breadcrumb">
+    {{- range $i, $t := . }}{{ if $i }}<span class="sep" aria-hidden="true">›</span>{{ end }}<a href="{{ $t.url }}">{{ $t.name }}</a>{{ end }}
+  </nav>
+  {{- end }}
+  <h1 class="post-title">{{ with .mark }}{{ . | safeHTML }}{{ end }}{{ $p.Title }}
+    {{- if .rss }}{{ with $p.OutputFormats.Get "rss" }} <a class="cd-rss" href="{{ .RelPermalink }}" title="RSS" aria-label="RSS"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" height="20"><path d="M4 11a9 9 0 0 1 9 9" /><path d="M4 4a16 16 0 0 1 16 16" /><circle cx="5" cy="19" r="1" /></svg></a>{{ end }}{{ end }}
+    {{- if $p.Draft }} <span class="entry-hint" title="Draft">draft</span>{{ end }}</h1>
+  {{- with $p.Description }}
+  <p class="post-description cd-headlead">{{ . | markdownify }}</p>
+  {{- end }}
+  {{ partial "as-of.html" $p }}
+</header>
