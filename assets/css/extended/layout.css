@@ -443,3 +443,6 @@ table[data-sortable] thead th[aria-sort="descending"]::after { content: " \2193"
 .cd-404 { padding: 0 0 var(--space-7); }
 .cd-404 .cd-crumbs span:last-child { color: var(--ink-muted); }
 .cd-404 .cd-404-search { margin-top: var(--space-5); }
+
+/* the minifier drops the space before the line break of the growth cell: the years carry their own gap */
+.cd-pwrow--one .trend small .yrs { margin-left: 0.3em; }
