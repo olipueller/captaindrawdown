@@ -51,7 +51,6 @@ Carboniferous places densified crop byproducts (biomass) in the hypersaline and 
 - **2026-11-28:** Pathway changed from Ocean CDR to Biomass Burial; Method set to Biomass sinking at sea ([source](https://www.carboniferous.co/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Pathway changed from Biomass Burial to Ocean CDR ([source](https://www.carboniferous.co/orca-basin-research))
-- **2026-04-19:** Classified as Biomass Burial, supplier ([source](https://www.carboniferous.co/orca-basin-research))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 
 </div>
@@ -66,4 +65,4 @@ Carboniferous places densified crop byproducts (biomass) in the hypersaline and 
 </div>
 </div>
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

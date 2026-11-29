@@ -39,10 +39,8 @@ G6T Group is a think tank based in the United Arab Emirates that develops busine
 
 - **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Services and field building)
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://g6tgroup.com/))
-- **2026-11-28:** Method changed from Biochar production to Services and field building; Role is now enabling ([source](https://g6tgroup.com/))
-- **2026-11-28:** Method set to Biochar production ([source](https://g6tgroup.com/))
+- **2026-11-28:** Method set to Services and field building ([source](https://g6tgroup.com/))
 - **2026-11-16:** Pathway changed from Enabling Tech to Biochar, supplier ([source](https://g6tgroup.com/))
-- **2026-11-16:** Classified as Enabling Tech
 - **2026-11-16:** Added to the directory
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

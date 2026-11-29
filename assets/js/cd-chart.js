@@ -382,7 +382,7 @@
       '<button type="button" data-v="chart" aria-pressed="true">Chart</button><button type="button" data-v="table" aria-pressed="false">Table</button></div>' +
       (spec.kind === "map" ? '<div class="cdc-seg cdc-mapz" role="group" aria-label="Map zoom"><button type="button" data-z="in" aria-label="Zoom in">+</button>' +
         '<button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="reset">Reset</button></div>' : "") +
-      '<button type="button" class="cdc-btn cdc-zoom" aria-expanded="false"><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div>';
+      '<button type="button" class="cdc-btn cdc-zoom" aria-expanded="false" title="Zoom to full"><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div>';
     var actions = st.fixed ? "" :
       '<div class="cdc-actions"><a class="cdc-act" href="' + esc(spec.png) + '" download>Download PNG</a>' +
       '<button type="button" class="cdc-act cdc-csv">Download CSV</button>' +
@@ -462,7 +462,7 @@
     }
     st.full = on;
     btn.setAttribute("aria-expanded", String(on));
-    btn.querySelector(".cdc-zoom-t").textContent = on ? "Close" : "Zoom to full";
+    btn.querySelector(".cdc-zoom-t").textContent = on ? "Close" : "Zoom to full"; btn.title = on ? "Close" : "Zoom to full";
     btn.firstElementChild.textContent = on ? "×" : "⤢";
     btn.focus();
     if (st.chart) st.chart.resize();
@@ -603,7 +603,7 @@
       }
       full = on;
       btn.setAttribute("aria-expanded", String(on));
-      btn.querySelector(".cdc-zoom-t").textContent = on ? "Close" : "Zoom to full";
+      btn.querySelector(".cdc-zoom-t").textContent = on ? "Close" : "Zoom to full"; btn.title = on ? "Close" : "Zoom to full";
       btn.firstElementChild.textContent = on ? "×" : "⤢";
       btn.focus();
     };

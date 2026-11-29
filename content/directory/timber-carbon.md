@@ -41,8 +41,7 @@ Timber Carbon is a Swiss company that turns timber buildings into carbon removal
 ### The entry
 
 - **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biomass in building materials)
-- **2026-11-28:** Method changed from Services and field building to Biomass in building materials; Role is now supplier ([source](https://timbercarbon.ch/technology))
-- **2026-11-28:** Method set to Services and field building ([source](https://timbercarbon.ch/))
+- **2026-11-28:** Method set to Biomass in building materials ([source](https://timbercarbon.ch/technology))
 - **2026-11-16:** company correction: Timber Carbon is the carbon entity (timbercarbon.ch, linkedin timbercarbon); reactivated, Timber Finance record merged into it (e-mail from the company, 2026-11-16)
 - **2026-04-19:** Classified as Biomass Burial, enabling company ([source](https://timberfinance.ch/en/carbon/))
 - **2026-04-19:** Added to the directory ([source](https://www.cdrjobs.earth/job-board))
@@ -57,4 +56,4 @@ Timber Carbon is a Swiss company that turns timber buildings into carbon removal
 </div>
 </div>
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

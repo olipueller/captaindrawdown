@@ -53,7 +53,6 @@ Carbon Centric is a Norwegian carbon-capture developer founded in 2021 that buil
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Merged with a duplicate entry: Carbon Centric AS, Carbon Centric (SOLER Group)
 - **2026-04-19:** Pathway changed from Biochar to BECCS, supplier ([source](https://www.carboncentric.no/en/rakkestad-ccus))
-- **2026-04-19:** Pathway changed from BECCS to Biochar, division of a larger company ([source](https://carbon-centric.fr/))
 - **2026-04-19:** Website address added
 - **2026-04-18:** Classified as BECCS, supplier ([source](https://www.carboncentric.no/en/post/dnv-og-carbon-centric-enter-into-agreement-on-carbon-removal))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
@@ -71,4 +70,4 @@ Carbon Centric is a Norwegian carbon-capture developer founded in 2021 that buil
 </div>
 </div>
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

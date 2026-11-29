@@ -70,6 +70,25 @@
       }
     }
     if (empty) empty.hidden = shown > 0;
+    // The numbers on the bars follow the table: each bar counts what the other filters (role included) leave,
+    // so the head and the rows never disagree (the table opens with the suppliers).
+    if (facets) {
+      const n = { pathway: {}, region: {}, status: {} };
+      for (const r of rows) {
+        const d = r.dataset;
+        if (!((!term || d.text.indexOf(term) !== -1) && (!me || d.method === me) && (!co || d.country === co) && (!sz || d.size === sz) && (!ro || d.role === ro))) continue;
+        const okPw = !pw || d.pathway === pw, okSt = !st || d.status === st, okRe = !region || d.region === region;
+        if (okSt && okRe) n.pathway[d.pathway] = (n.pathway[d.pathway] || 0) + 1;
+        if (okPw && okSt) n.region[d.region] = (n.region[d.region] || 0) + 1;
+        if (okPw && okRe) n.status[d.status] = (n.status[d.status] || 0) + 1;
+      }
+      for (const seg of facets.querySelectorAll('.cd-seg')) {
+        const c = n[seg.closest('.cd-facet').dataset.facet][seg.dataset.value] || 0, num = seg.querySelector('b');
+        if (num) num.textContent = c.toLocaleString('en');
+        seg.style.flexGrow = String(c);
+        seg.classList.toggle('cd-seg--none', c === 0);
+      }
+    }
     const params = new URLSearchParams();
     if (selRole && ro !== roleDefault) params.set('role', ro || 'all');
     if (term) params.set('q', term);

@@ -46,12 +46,10 @@ Biokolprodukter is a Swedish biochar company established in 2019 that partners w
 
 - **2026-11-28:** Now listed as supplier: the company is a supplier by its method (Biochar as a co-product)
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://biokolprodukter.se/))
-- **2026-11-28:** Method changed from Biochar products to Biochar as a co-product; Role is now supplier ([source](https://biokolprodukter.se/))
-- **2026-11-28:** Now listed as enabling company: the company is an enabling company by its method (Biochar products)
-- **2026-11-28:** Method set to Biochar products ([source](https://biokolprodukter.se/))
+- **2026-11-28:** Method set to Biochar as a co-product ([source](https://biokolprodukter.se/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://biokolprodukter.se/))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

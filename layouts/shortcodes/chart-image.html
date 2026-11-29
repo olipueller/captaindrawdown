@@ -11,7 +11,7 @@
 {{- else -}}
 {{- $img := imageConfig $file -}}
 <figure class="cdc cdc--live cdc--image" id="chart-{{ path.Base $name }}" data-title="{{ $alt }}">
-<div class="cdc-bar">{{ with $how }}<p class="cdc-sub">{{ . }}</p>{{ end }}<div class="cdc-tools"><button type="button" class="cdc-btn cdc-zoom" aria-expanded="false" hidden><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div></div>
+<div class="cdc-bar">{{ with $how }}<p class="cdc-sub">{{ . }}</p>{{ end }}<div class="cdc-tools"><button type="button" class="cdc-btn cdc-zoom" aria-expanded="false" title="Zoom to full" hidden><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div></div>
 <div class="cdc-pic"><img src="/charts/{{ $name }}.png" alt="{{ $alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy"></div>
 <div class="cdc-foot"><div class="cdc-srcbox"><div class="cdc-actions"><a class="cdc-act" href="/charts/{{ $name }}.png" download>Download PNG</a></div></div></div>
 </figure>

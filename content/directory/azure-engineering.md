@@ -45,11 +45,9 @@ Azure Engineering LLC is a US engineering consultancy that designs and supports 
 ### The entry
 
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://azure-eng.com/))
-- **2026-11-28:** Method changed from Pyrolysis equipment to Services and field building ([source](https://azure-eng.com/))
-- **2026-11-28:** Method set to Pyrolysis equipment ([source](https://azure-eng.com/))
+- **2026-11-28:** Method set to Services and field building ([source](https://azure-eng.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Pathway changed from Enabling Tech to Biochar, side business ([source](https://azure-eng.com/))
-- **2026-11-16:** Classified as Enabling Tech ([source](https://learn.microsoft.com/en-us/azure/well-architected/sustainability/sustainability-design-methodology))
 - **2026-11-16:** Added to the directory
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

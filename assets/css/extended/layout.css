@@ -504,3 +504,9 @@ details.cd-sec > summary h2 { margin: 0; }
   .cd-hub-body details.cd-sec[open] { padding-bottom: var(--space-4); }
   .cd-hub-body .cd-rank li:nth-child(n+4) { display: none; }
 }
+
+/* ── iteration 16: directory ── */
+.cd-seg--none { opacity: .4; }
+.cd-table--companies .cd-col-size { white-space: nowrap; }
+.cd-view .cd-chartgrid { align-items: stretch; }
+.cd-view .cd-chartgrid > figure.cdc { margin: 0; }

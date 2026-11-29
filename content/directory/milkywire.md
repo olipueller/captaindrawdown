@@ -48,9 +48,8 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 
 ### The entry
 
-- **2026-11-28:** Method changed from Advisory and project development to Finance and investment ([source](https://www.milkywire.com/carbon-removal/get-started))
+- **2026-11-28:** Method set to Finance and investment ([source](https://www.milkywire.com/carbon-removal/get-started))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Method set to Advisory and project development ([source](https://www.milkywire.com))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.milkywire.com/articles/open-call))
 - **2026-04-18:** Added to the directory ([source](https://medium.com/milkywire/why-is-it-so-difficult-to-fund-projects-that-reduce-emissions-ef1f85c08fc7))
@@ -71,4 +70,4 @@ Stockholm-based Milkywire is an impact platform that channels corporate funding 
 </div>
 </div>
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

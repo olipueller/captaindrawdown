@@ -52,7 +52,6 @@ Tamu Group is a Kenya-based (Singapore-incorporated) holding company that builds
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.tamu-group.com))
 - **2026-11-28:** Method set to Biochar production ([source](https://www.tamu-group.com))
 - **2026-04-19:** Pathway changed from Enhanced Weathering to Biochar ([source](https://www.tamu-group.com))
-- **2026-04-19:** Classified as Enhanced Weathering, supplier ([source](https://www.tamu-group.com/about-us))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
 
@@ -67,4 +66,4 @@ Tamu Group is a Kenya-based (Singapore-incorporated) holding company that builds
 </div>
 </div>
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

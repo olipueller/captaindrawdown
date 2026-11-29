@@ -49,11 +49,10 @@ Bynamic Group is a Canadian consultancy and carbon credit broker that connects p
 
 - **2026-11-28:** Name changed from "Bynamic Group Inc." to "Bynamic Group"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.bynamicgroup.com))
-- **2026-11-28:** Method changed from Advisory and project development to Marketplace and broker; Focus set to side business ([source](https://www.bynamicgroup.com/carboncredittrading))
+- **2026-11-28:** Method set to Marketplace and broker ([source](https://www.bynamicgroup.com/carboncredittrading))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
-- **2026-11-28:** Method set to Advisory and project development ([source](https://www.bynamicgroup.com))
 - **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed ([the rule](/data/companies/#status))
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.bynamicgroup.com))
 - **2026-04-19:** Added to the directory
 
-<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. Size class from LinkedIn size bands. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>
