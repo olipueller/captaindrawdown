@@ -220,6 +220,25 @@
     });
   }
 
+  /* The chart of all works above the list (cd-chart.js, a cloud of dots) carries no titles. It asks here for the
+     title of a dot, and a click on a dot searches for that work. The rows are the ones the search loads anyway. */
+  var byId = null, indexing = false;
+  window.CD_POINT_INFO = function (kind, id) {
+    if (kind !== "papers" || !meta) return null;
+    if (!byId) {
+      if (!indexing) { indexing = true; loadAll().then(function (rows) { var m = {}; rows.forEach(function (w) { m[w.id] = w; }); byId = m; }); }
+      return null;
+    }
+    var w = byId["W" + id];
+    return w ? {title: String(w.title).replace(/<[^>]+>/g, ""), link: w.link} : null;
+  };
+  document.addEventListener("cdc:point", function (ev) {
+    var d = ev.detail || {}, info = d.info === "papers" ? window.CD_POINT_INFO("papers", d.id) : null;
+    if (!info) return;
+    state.q = info.title; fillControls(); apply();
+    var list = document.getElementById("results"); if (list && list.scrollIntoView) list.scrollIntoView({block: "start"});
+  });
+
   el.count.textContent = "Loading the papers …";   // set here, so a page without JavaScript shows no loading line
   getJSON("meta.json").then(function (m) {
     meta = m;
@@ -230,5 +249,6 @@
     var adv = document.getElementById("ps-adv");
     if (adv && window.matchMedia && window.matchMedia("(max-width: 720px)").matches && !(state.from || state.to || state.kind || state.study || state.evidence)) adv.open = false;
     apply();
+    if (!state.pathway) window.CD_POINT_INFO("papers", 0);      // the titles for the dots of the chart, from the rows this view loads anyway
   }, function () { el.count.textContent = "The paper files could not be loaded. Please reload the page."; });
 })();

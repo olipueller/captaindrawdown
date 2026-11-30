@@ -13,7 +13,7 @@
 {{ partial "pathway-filter.html" (dict "row" . "kind" "papers" "hidden" true) }}
 {{- end }}{{ end }}
 {{- /* Entry page of the Papers database (structure of 2026-11-29): the key figures, the search field as part of the
-       head (who comes here wants to search), then the bird's-eye view (works per year and pathway) and the doors.
+       head (who comes here wants to search), then the bird's-eye view (every work as a dot: year and citations, lib/paper_cloud) and the doors.
        Overview and doors give way to the list as soon as the visitor searches or filters (paper-search.js). */}}
 {{- $e := site.Data.papers_entry }}{{ $rel := site.Data.release }}
 <section class="cd-ps" id="cd-ps" data-base="/data/papers/">
@@ -32,7 +32,7 @@
   </ul>
     <ul class="cd-figs" id="ps-figs-pw" aria-label="Key figures of the chosen pathway" hidden></ul>
   <div class="cd-ps-landing" id="ps-landing">
-    {{ partial "chart-figure.html" (dict "name" "pathways/all-works-per-year") }}
+    {{ partial "chart-figure.html" (dict "name" "papers/all-works") }}
     {{ partial "doors.html" (dict "label" "The paper database" "items" (slice
       (dict "title" "Most cited" "url" "/papers/most-cited/" "text" "The 25 most cited works of each pathway, as OpenAlex counts citations.")
       (dict "title" "Landmarks" "url" "/papers/landmarks/" "text" "The most cited work of each year and pathway since 2010, as a timeline.")
@@ -60,5 +60,5 @@
   <p class="cd-ps-note">Each row is one work the census counts as research on carbon removal: a journal article, review, book chapter, preprint, thesis or report (<a href="/cdr-researcher-census/method/#what-a-work-is">what counts as a work</a>). Citations as OpenAlex counts them. Authors stand as the bibliographic record names them; where the record holds no order of the authors, the row gives their number and lists them by name. A name is a link where the researcher is on a top list. Abstracts are not shown. Corrections and removal: <a href="/privacy/">privacy notice</a>.</p>
 </section>
 {{ partial "cite-box.html" . }}
-<script defer src="/js/paper-search.js?v={{ with site.Data.release_facts }}{{ .version }}{{ end }}-3"></script>
+<script defer src="/js/paper-search.js?v={{ with site.Data.release_facts }}{{ .version }}{{ end }}-4"></script>
 {{- end }}

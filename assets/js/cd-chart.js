@@ -243,7 +243,71 @@
     };
   }
 
-  function pointsOption(spec, st) {
+  /* A cloud (spec.cloud): thousands of dots from a file of their own, rows [x, y, id]. x is spread within its year,
+     so the dots of one year do not stand in a line; a y of 0 has no place on a logarithmic axis and is drawn in a
+     band below 1. The slider zooms the years; wheel, pinch and drag work in the full view only, so the page still
+     scrolls past the chart. */
+  function spread(i) { return (((i * 2654435761) >>> 0) % 1000) / 1000 - 0.5; }
+  function cloudData(spec) {
+    if (spec._cloud) return spec._cloud;
+    spec._cloud = (spec.series || []).map(function (s, si) {
+      return (s.points || []).map(function (p, i) {
+        var k = i * 7 + si * 101 + p[0] * 13 + p[1];
+        return [p[0] + spread(k) * 0.84, p[1] > 0 ? p[1] : 0.5 * Math.pow(1.5, spread(k * 31 + 5)), p[2], p[0], p[1]];
+      });
+    });
+    return spec._cloud;
+  }
+  function cloudZoom(st) {             // the zoomed range survives a redraw
+    if (st.cz === 0) { st.cz = null; return [{}, {}, {}]; }
+    var o = st.chart && st.chart.getOption && st.chart.getOption();
+    var keep = function (z) { return z && (z.start > 0.01 || z.end < 99.99) ? {start: z.start, end: z.end} : {}; };
+    return o && o.dataZoom && o.dataZoom.length >= 2 ? [keep(o.dataZoom[0]), keep(o.dataZoom[1]), keep(o.dataZoom[0])] : [{}, {}, {}];
+  }
+  function cloudOption(spec, st, wide) {
+    var t = tokens(), big = st.scale || 1, x = spec.x || {}, y = spec.y || {}, c = spec.cloud, data = cloudData(spec);
+    var unit = c.unit || "", zoom = cloudZoom(st), slider = !st.fixed;
+    var known = function (id) { return window.CD_POINT_INFO ? window.CD_POINT_INFO(c.info, id) : null; };
+    var series = [], marks = [];
+    (spec.series || []).forEach(function (s, si) {
+      if (st.on[s.name] === false) return;
+      // from 4 pixels on the large mode of ECharts draws circles, below it squares
+      series.push({type: "scatter", name: s.name, data: data[si], symbolSize: (wide ? 4.6 : 4) * big, large: true, largeThreshold: 600,
+                   progressive: 0, itemStyle: {color: s.color, opacity: wide ? 0.5 : 0.42}, emphasis: {scale: 2.2, itemStyle: {opacity: 1, borderColor: t.ink, borderWidth: 1}}});
+    });
+    (c.marks || []).forEach(function (m) {
+      var s = spec.series[m[0]], p = data[m[0]] && data[m[0]][m[1]];
+      if (!s || !p || !wide || st.on[s.name] === false) return;          // a phone has no room for names; the tooltip has them
+      marks.push({value: p, name: s.name, title: m[2], label: {position: m[3] || "right"}});
+    });
+    var cut = 40;
+    series.push({type: "scatter", name: "named", data: marks, symbolSize: 11 * big, z: 5,
+                 itemStyle: {color: "rgba(0,0,0,0)", borderColor: t.ink, borderWidth: 1.4 * big},
+                 label: {show: true, distance: 6 * big, color: t.ink, fontSize: (wide ? 11.5 : 10.5) * big, fontFamily: t.sans, textBorderColor: t.surface, textBorderWidth: 3 * big,
+                         formatter: function (p) { var n = p.data.title || ""; return n.length > cut ? n.slice(0, cut - 1).replace(/\s+$/, "") + "…" : n; }},
+                 labelLayout: {hideOverlap: true}});
+    var pow10 = function (v) { var l = Math.log(v) / Math.LN10; return Math.abs(l - Math.round(l)) < 1e-6; };
+    return {
+      grid: {left: 8, right: 14 * big, top: (y.name ? 30 : 12) * big, bottom: (slider ? 40 : 6) * big, containLabel: true},
+      tooltip: Object.assign(tooltipBase(), {trigger: "item", formatter: function (p) {
+        var d = p.data.value || p.data, info = p.data.title ? {title: p.data.title} : known(d[2]);
+        return (info && info.title ? "<b>" + esc(info.title) + "</b><br>" : "") + esc(d[3]) + " · " + esc(p.data.value ? p.name : p.seriesName) + " · <b>" + fmt(d[4]) + "</b> " + esc(unit);
+      }}),
+      xAxis: {type: "value", min: x.min, max: x.max, minInterval: 1, axisTick: {show: false}, axisLine: {lineStyle: {color: t.ink}}, splitLine: {show: false},
+              axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return Math.abs(v - Math.round(v)) < 0.01 ? String(Math.round(v)) : ""; }})},
+      yAxis: {type: "log", min: y.min, max: y.max, axisTick: {show: false}, axisLine: {show: false}, splitLine: {lineStyle: {color: t.line}},
+              name: y.name || "", nameLocation: "end", nameGap: 12 * big, nameTextStyle: {color: t.muted, fontSize: 12 * big, fontFamily: t.sans, align: "left"},
+              axisLabel: Object.assign(axisLabel(12 * big), {formatter: function (v) { return v < 1 ? "0" : pow10(v) ? fmt(v) : ""; }})},
+      dataZoom: [Object.assign({type: "inside", xAxisIndex: 0, filterMode: "none", disabled: !st.full}, zoom[0]),
+                 Object.assign({type: "inside", yAxisIndex: 0, filterMode: "none", disabled: !st.full}, zoom[1])].concat(slider ? [
+                 Object.assign({type: "slider", xAxisIndex: 0, filterMode: "none", height: 16, bottom: 8, borderColor: t.line, fillerColor: alpha(t.petrol, 0.12),
+                                handleStyle: {color: t.petrol}, moveHandleSize: 0, showDetail: false, showDataShadow: false, brushSelect: false}, zoom[2])] : []),
+      series: series
+    };
+  }
+
+  function pointsOption(spec, st, wide) {
+    if (spec.cloud) return cloudOption(spec, st, wide);
     var t = tokens(), vis = visibleSeries(spec, st), big = st.scale || 1, x = spec.x || {}, y = spec.y || {};
     var lab = spec.labels === "all";
     var tip = Object.assign(tooltipBase(), {trigger: "item", formatter: function (p) {
@@ -274,18 +338,28 @@
     var t = tokens(), cols = spec.x.categories, rows = spec.y.categories, big = st.scale || 1, n = spec.scale.length;
     var colNames = !wide && spec.x.short ? spec.x.short : cols, rowNames = !wide && spec.y.short ? spec.y.short : rows;
     var step = function (v) { var p = spec.max ? (v || 0) / spec.max : 0; return spec.scale[Math.max(0, Math.min(n - 1, Math.round(p * (n - 1))))]; };
-    var data = [];
+    var data = [], empty = [], inc = {}, cellUnit = spec.unit === "%" ? "%" : "";
+    (spec.incomplete_cells || []).forEach(function (rc) { inc[rc[0] + ":" + rc[1]] = true; });
     rows.forEach(function (_, r) { cols.forEach(function (_, c) {
       var v = spec.values[r][c];
-      data.push({value: [c, r, v], label: {color: isDark(step(v)) ? t.surface : t.ink}});
+      if (v === null || v === undefined) { empty.push([c, r, 0]); return; }      // a cell without a number: a year that has not happened
+      var d = {value: [c, r, v], label: {color: isDark(step(v)) ? t.surface : t.ink}};
+      // a cell that rests on a period still filling up: a dashed outline, as the lines of unfinished years are dashed
+      if (inc[r + ":" + c]) d.itemStyle = {borderColor: t.ink, borderWidth: 1.3 * big, borderType: [4 * big, 3 * big]};
+      data.push(d);
     }); });
+    // outlined cells are drawn last, so no neighbour paints over an edge of their outline
+    data.sort(function (a, b) { return (a.itemStyle ? 1 : 0) - (b.itemStyle ? 1 : 0); });
+    var show = function (v) { return spec.decimals ? (Math.round(v * Math.pow(10, spec.decimals)) / Math.pow(10, spec.decimals)).toLocaleString("en-US") : fmt(v); };
     return {
       grid: {left: 8, right: 8, top: 6, bottom: 4, containLabel: true},
       tooltip: Object.assign(tooltipBase(), {trigger: "item", formatter: function (p) {
-        return "<b>" + esc(rows[p.value[1]]) + "</b><br>" + esc(cols[p.value[0]]) + " <b>" + fmt(p.value[2]) + esc(spec.unit || "") + "</b>";
+        if (p.seriesIndex === 1) return "";
+        return "<b>" + esc(rows[p.value[1]]) + "</b><br>" + esc(cols[p.value[0]]) + " <b>" + show(p.value[2]) + esc(spec.unit || "") + "</b>" +
+               (inc[p.value[1] + ":" + p.value[0]] && spec.incomplete_label ? "<br>" + esc(spec.incomplete_label) : "");
       }}),
       // the scale of the spec (Crameri steps written by lib/chart_spec), from 0 to the largest value
-      visualMap: {show: false, type: "continuous", min: 0, max: spec.max || 1, dimension: 2, inRange: {color: spec.scale}},
+      visualMap: {show: false, type: "continuous", min: 0, max: spec.max || 1, dimension: 2, seriesIndex: 0, inRange: {color: spec.scale}},
       xAxis: {type: "category", data: cols, position: "top", axisTick: {show: false}, axisLine: {show: false}, splitArea: {show: false},
               axisLabel: Object.assign(axisLabel((wide ? 12 : 11) * big), {interval: 0, width: (wide ? 130 : 52) * big, overflow: "break", lineHeight: 15 * big,
                                                                              formatter: function (v, i) { return colNames[i]; }})},
@@ -293,8 +367,9 @@
               axisLabel: Object.assign(axisLabel((wide ? 12 : 11) * big), {interval: 0, width: wide ? undefined : 96, overflow: wide ? undefined : "truncate",
                                                                              formatter: function (v, i) { return rowNames[i]; }})},
       series: [{type: "heatmap", data: data, itemStyle: {borderColor: t.surface, borderWidth: 2},
-                label: {show: true, fontSize: (wide ? 12.5 : 11) * big, fontFamily: t.sans, formatter: function (p) { return fmt(Math.round(p.value[2])); }},
-                emphasis: {itemStyle: {borderColor: t.ink, borderWidth: 1.5}}}]
+                label: {show: true, fontSize: (wide ? 12.5 : 11) * big, fontFamily: t.sans, formatter: function (p) { return fmt(Math.round(p.value[2])) + cellUnit; }},
+                emphasis: {itemStyle: {borderColor: t.ink, borderWidth: 1.5}}},
+               {type: "heatmap", data: empty, silent: true, itemStyle: {color: t.surface2, borderColor: t.surface, borderWidth: 2}, label: {show: false}, emphasis: {disabled: true}}]
     };
   }
 
@@ -369,7 +444,7 @@
 
   function option(spec, st, width) {
     var wide = width >= WIDE * (st.scale || 1) * 0.999;
-    var o = spec.kind === "lines" ? linesOption(spec, st, wide) : spec.kind === "points" ? pointsOption(spec, st)
+    var o = spec.kind === "lines" ? linesOption(spec, st, wide) : spec.kind === "points" ? pointsOption(spec, st, wide)
           : spec.kind === "heatmap" ? heatmapOption(spec, st, wide) : spec.kind === "map" ? mapOption(spec, st) : barsOption(spec, st, wide);
     o.animation = !(reduce || st.fixed);
     o.animationDuration = 350;
@@ -405,6 +480,9 @@
       spec.bins.forEach(function (b) { out.push(plain('<span class="cdc-sw" style="background-color:' + b.color + '"></span>', b.label)); });
       out.push(plain('<span class="cdc-sw cdc-sw--none"></span>', "none"));
     }
+    if (spec.kind === "heatmap" && (spec.incomplete_cells || []).length && spec.incomplete_label) {
+      out.push(plain('<span class="cdc-sw cdc-sw--dash"></span>', spec.incomplete_label));
+    }
     if (spec.kind === "heatmap") {
       out.push(plain('<span class="cdc-ramp" style="background-image:linear-gradient(90deg,' + spec.scale.join(",") + ')"></span>', "0 to " + fmt(spec.max) + (spec.unit || "")));
     }
@@ -435,6 +513,7 @@
       '<button type="button" data-v="chart" aria-pressed="true">Chart</button><button type="button" data-v="table" aria-pressed="false">Table</button></div>' +
       (spec.kind === "map" ? '<div class="cdc-seg cdc-mapz" role="group" aria-label="Map zoom"><button type="button" data-z="in" aria-label="Zoom in">+</button>' +
         '<button type="button" data-z="out" aria-label="Zoom out">−</button><button type="button" data-z="reset">Reset</button></div>' : "") +
+      (spec.cloud ? '<div class="cdc-seg cdc-mapz" role="group" aria-label="Zoom"><button type="button" data-z="reset">Reset zoom</button></div>' : "") +
       '<button type="button" class="cdc-btn cdc-zoom" aria-expanded="false" title="Zoom to full"><span aria-hidden="true">⤢</span> <span class="cdc-zoom-t">Zoom to full</span></button></div>';
     var actions = st.fixed ? "" :
       '<div class="cdc-actions"><a class="cdc-act" href="' + esc(spec.png) + '" download>Download PNG</a>' +
@@ -466,6 +545,7 @@
     var mapz = fig.querySelector(".cdc-mapz");
     if (mapz) mapz.addEventListener("click", function (ev) {
       var b = ev.target.closest("button"); if (!b || !st.chart) return;
+      if (spec.cloud) { st.cz = 0; draw(spec, st); return; }
       var z = mapView(st), how = b.getAttribute("data-z");
       if (how === "reset") { z.zoom = 1; z.center = null; } else z.zoom = Math.max(1, Math.min(12, z.zoom * (how === "in" ? 1.6 : 1 / 1.6)));
       if (z.zoom === 1) z.center = null;
@@ -551,6 +631,15 @@
           st.fig.dispatchEvent(new CustomEvent("cdc:select", {bubbles: true, detail: {code: c.code, name: c.name, value: c.value}}));
         });
       }
+      if (spec.cloud && !st.fixed && window.matchMedia && window.matchMedia("(hover: hover)").matches) {
+        // a click on a dot is announced to the page (the paper search shows the work); a tap on a phone opens the tooltip instead
+        st.chart.on("click", function (p) {
+          var d = p.data && (p.data.value || p.data); if (!d) return;
+          if (st.full) zoom(st, false);
+          st.fig.dispatchEvent(new CustomEvent("cdc:point", {bubbles: true, detail: {info: spec.cloud.info, id: d[2], x: d[3], y: d[4]}}));
+        });
+        st.chart.getZr().on("mousemove", function (e) { st.chart.getZr().setCursorStyle(e.target ? "pointer" : "default"); });
+      }
       if (window.ResizeObserver && !st.fixed) {
         new ResizeObserver(function () {
           if (!st.chart || st.plot.hidden) return;
@@ -581,7 +670,9 @@
     build(fig, spec, st);
     var start = function () {
       st.near = true;
-      Promise.all([loadEcharts(), spec.kind === "map" ? loadWorld() : null]).then(function () { draw(spec, st); }, function () { failed(st); });
+      var dots = spec.cloud ? fetch(BASE + spec.cloud.data).then(function (r) { if (!r.ok) throw new Error("points " + r.status); return r.json(); })
+        .then(function (j) { spec.series.forEach(function (s, i) { s.points = j.series[i] || []; }); }) : null;
+      Promise.all([loadEcharts(), spec.kind === "map" ? loadWorld() : null, dots]).then(function () { draw(spec, st); }, function () { failed(st); });
     };
     if (window.IntersectionObserver) {
       var io = new IntersectionObserver(function (es) {
