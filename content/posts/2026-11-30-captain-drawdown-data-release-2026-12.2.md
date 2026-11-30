@@ -3,7 +3,7 @@ title: "Data release 2026-12.2: stricter counting, eight pathways and a table of
 date: 2026-11-30T10:08:23.527592+01:00
 slug: "captain-drawdown-data-release-2026-12.2"
 description: "Release 2026-12.2 of Captain Drawdown's CDR Databases, data to 28 November 2026: 903 companies, 22,866 researchers, 9,634 papers and 14 shops, and what changed since the first release of 5 November."
-tags: ["data", "release"]
+tags: ["data", "release", "Announcement"]
 content_type: "type17_announcement"
 hand_written: "true"
 cover:
