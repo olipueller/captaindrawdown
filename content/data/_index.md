@@ -123,7 +123,7 @@ Use `latest`, the API or the MCP server for current numbers; pin `/data/v1/2026-
 
 > Captain Drawdown and Dirk Paessler (2026). Captain Drawdown's CDR Databases, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/ (CC licence, see page).
 
-A single table has its own citation and DOI: open "Cite this data" at the end of this page or of the table's page. Zenodo archives the tables as three records ([companies](https://doi.org/10.5281/zenodo.23957359), [researchers and papers](https://doi.org/10.5281/zenodo.23957367), [shops](https://doi.org/10.5281/zenodo.23957405)).
+A single table has its own citation and DOI: open "Cite this data" at the end of this page or of the table's page. Zenodo archives the tables as three records; each link leads to the newest archived version ([companies](https://doi.org/10.5281/zenodo.23957358), [researchers and papers](https://doi.org/10.5281/zenodo.23957366), [shops](https://doi.org/10.5281/zenodo.23957404)).
 
 ## How the tables are made
 

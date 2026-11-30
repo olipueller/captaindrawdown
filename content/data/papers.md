@@ -103,9 +103,9 @@ Titles, years and citation counts are bibliographic facts from [OpenAlex](https:
 
 ## Licence and citation {#licence}
 
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the papers table is part of the researcher census. DOI of all versions: [10.5281/zenodo.23957366](https://doi.org/10.5281/zenodo.23957366) (Zenodo; the archive holds version 2026-11.4, release 2026-12.2 follows). Cite as:
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the papers table is part of the researcher census. DOI: [10.5281/zenodo.24677329](https://doi.org/10.5281/zenodo.24677329) (Zenodo, this release). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)
+> Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.24677329
 
 All four tables, the release and the changelog: [Data](/data/).
 

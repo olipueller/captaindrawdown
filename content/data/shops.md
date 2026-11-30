@@ -92,9 +92,9 @@ A shop is listed when it has a live checkout and sells removal that a third part
 
 ## Licence and citation {#licence}
 
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI of all versions: [10.5281/zenodo.23957404](https://doi.org/10.5281/zenodo.23957404) (Zenodo; the archive holds version 2026-11.4, release 2026-12.2 follows). Cite as:
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: [10.5281/zenodo.24677420](https://doi.org/10.5281/zenodo.24677420) (Zenodo, this release). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957404 (all versions)
+> Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.24677420
 
 All four tables, the release and the changelog: [Data](/data/).
 
