@@ -35,6 +35,10 @@ url: "/cdr-researcher-census/"
 </div>
 </div>
 
+## Who publishes a second time {#again}
+
+{{< chart "census-cohorts" >}}
+
 ## Active researchers per pathway {#active}
 
 {{< chart "census-active-by-pathway" >}}
