@@ -97,7 +97,7 @@ hideChildren: true
 
 <table class="cd-datasets"><thead><tr><th>Table</th><th>Rows</th><th>What is in it</th><th>Joined by</th><th>Licence</th></tr></thead><tbody><tr><th scope="row"><a href="/data/companies/">Company table</a></th><td class="n"><b>903</b> <span>companies</span></td><td class="what">644 suppliers and 259 enabling companies in 68 countries, each with pathway, method and status, 34 closed companies in a file of their own</td><td class="join"><code class="cd-key">pathway</code> · <code>slug</code></td><td class="lic">CC BY-NC-SA 4.0</td></tr><tr><th scope="row"><a href="/data/researchers/">Researcher tables</a></th><td class="n"><b>22,866</b> <span>researchers</span></td><td class="what">aggregates by country, pathway and sector for 125 countries; the most active and most cited per pathway by name</td><td class="join"><code class="cd-key">pathway</code> · <code>openalex_id</code></td><td class="lic">CC BY 4.0</td></tr><tr><th scope="row"><a href="/data/papers/">Paper table</a></th><td class="n"><b>9,634</b> <span>works since 2010</span></td><td class="what">every counted work with title, year, kind, authors, pathways and citations; 2,600 of them are listed by title behind the top lists</td><td class="join"><code class="cd-key">pathway</code> · <code>paper_id</code></td><td class="lic">CC BY 4.0</td></tr><tr><th scope="row"><a href="/data/shops/">Shop table</a></th><td class="n"><b>14</b> <span>shops</span></td><td class="what">where a person can buy certified removal, with price and certifier</td><td class="join"><code class="cd-key">pathway</code> · <code>slug</code> of the company</td><td class="lic">CC BY 4.0</td></tr></tbody></table>
 
-<p class="cd-tablenote">The pathway is the key the four tables share: a company, a top list of researchers, a paper and a shop each carry one of the eight pathways, so a question about a pathway can be asked of all four. Earlier releases stay online as they were published; corrections and removals apply from the release in which they are made.</p>
+<p class="cd-tablenote">The pathway is the key the four tables share: a company, a top list of researchers, a paper and a shop each carry one of the eight pathways, so a question about a pathway can be asked of all four.</p>
 
 <nav class="cd-doors" aria-label="Where to go from here"><a class="cd-door" href="#get"><span class="t">Use the data <span class="go" aria-hidden="true">→</span></span><span class="d">Files per release, the GitHub repository, Hugging Face, and three lines of code to load a table.</span></a><a class="cd-door" href="/api/"><span class="t">API and MCP <span class="go" aria-hidden="true">→</span></span><span class="d">The same tables as read-only JSON, and as tools for Claude, ChatGPT and Cursor.</span></a><a class="cd-door" href="/data/changelog/"><span class="t">Changelog <span class="go" aria-hidden="true">→</span></span><span class="d">What changed with each release, and why a number moved.</span></a></nav>
 
@@ -114,6 +114,10 @@ Rscript -e "head(read.csv('https://captaindrawdown.com/data/v1/latest/companies.
 ```
 
 Use `latest`, the API or the MCP server for current numbers; pin `/data/v1/2026-12.2/` for a result that must not change.
+
+## Change since the release before {#delta}
+
+{{< release-delta >}}
 
 ## Licence {#licence}
 
@@ -133,7 +137,7 @@ A single table has its own citation and DOI: open "Cite this data" at the end of
 
 ## Corrections and removal
 
-Write to [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Captain%20Drawdown%20data%20correction). Personal data: see the [privacy notice](/privacy/).
+Write to [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de?subject=Captain%20Drawdown%20data%20correction). Personal data: see the [privacy notice](/privacy/). Earlier releases stay online as they were published; corrections and removals apply from the release in which they are made.
 
 <script>
 document.addEventListener('click', function (e) {

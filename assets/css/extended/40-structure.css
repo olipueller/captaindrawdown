@@ -258,3 +258,17 @@ h2.cd-ps-h { margin-top: var(--space-5); }
 .cd-facet-rows:has([aria-pressed="true"]) .cd-seg:not([aria-pressed="true"]) { opacity: .6; }
 .cd-facets.cd-facets--rows p.cd-facet-note, .post-content .cd-facets.cd-facets--rows p.cd-facet-note { grid-column: 1 / -1; margin: 0; }
 @media (max-width: 640px) { .cd-facets.cd-facets--rows { grid-template-columns: minmax(0, 1fr); } }
+
+/* Details nobody needs every day stand below or behind (Dirk 2026-11-30). The start page: the reading notes of the
+   table are one folded line after the doors; the change against the release before is a sentence on /data/. */
+.cd-home details.cd-about-numbers { margin: var(--space-5) 0 0; font-family: var(--font-sans); }
+.cd-home details.cd-about-numbers > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; line-height: 20px; color: var(--ink-muted); }
+.cd-home details.cd-about-numbers > summary::-webkit-details-marker { display: none; }
+.cd-home details.cd-about-numbers > summary::before { content: "+"; flex: none; width: 16px; height: 16px; line-height: 15px; text-align: center; border: 1px solid var(--line); border-radius: 50%; font-size: 12px; }
+.cd-home details.cd-about-numbers[open] > summary::before { content: "\2212"; }
+.cd-home details.cd-about-numbers > summary:hover { color: var(--petrol); }
+.cd-home details.cd-about-numbers .cd-mx-note { margin-top: var(--space-2); }
+.cd-home details.cd-about-numbers + .cd-by { margin-top: var(--space-3); }
+.post-content p.cd-delta { display: block; max-width: 72ch; font-size: 15px; line-height: 24px; margin: 0 0 var(--space-4); }
+.post-content p.cd-delta .v { font-weight: 600; font-variant-numeric: tabular-nums; }
+.post-content p.cd-delta .why { display: block; font-size: 13.5px; line-height: 21px; color: var(--ink-muted); }

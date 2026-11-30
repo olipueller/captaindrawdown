@@ -6,33 +6,28 @@
   then the stream of the newest posts (list.html renders it compactly below
   this partial). Every number comes from data/release.json,
   data/pathway_matrix.json or data/release_facts.json, all written with each
-  release; the line under the table gives the change against the release before.
+  release. The start page explains no way of counting (Dirk 2026-11-30): the change against the release before
+  stands on /data/, how to read the table in a folded line at the end of the block.
 */ -}}
 {{- $r := site.Data.release }}
 {{- $m := site.Data.pathway_matrix }}
 <section class="cd-home">
   <h1 class="cd-h1">Carbon removal in data</h1>
   <p class="cd-lead">Who researches it, who builds it, who sells it: eight pathways in four tables, every number a link.</p>
-  {{- /* Key figures of the four tables with their change against the release before (layout of 2026-11-29: the
-         change stood in a paragraph under the table). The numbers are the headline of the release, the changes
-         data/release_facts.json; a star leads to the note under the table that says what a change of method is. */}}
-  {{- $d := dict }}{{ with site.Data.release_facts }}{{ with .delta }}{{ $d = .items }}{{ end }}{{ end }}
+  {{- /* Key figures of the four tables, the headline of the release; nothing beside them. */}}
   {{- with $r }}
   <ul class="cd-figs cd-figs--home" aria-label="Key figures">
     {{- range (slice (dict "k" "companies" "n" .headline.companies.published "l" "companies" "u" "/directory/")
                      (dict "k" "researchers" "n" .headline.researchers.total "l" "researchers" "u" "/cdr-researcher-census/")
                      (dict "k" "papers" "n" .headline.researchers.papers_total "l" "papers since 2021" "u" "/papers/")
                      (dict "k" "shops" "n" .headline.shops.count "l" "shops" "u" "/shops/")) }}
-    {{- $it := index $d .k }}
-    <li><a href="{{ .u }}"><b>{{ lang.FormatNumber 0 .n }}</b> {{ .l }}</a>{{ with $it }}{{ if .delta }} <a class="d" href="#cd-delta-method" title="Change since the release before{{ if .method }}: a change of method{{ end }}">{{ .text }}{{ if .method }}*{{ end }}</a>{{ end }}{{ end }}</li>
+    <li><a href="{{ .u }}"><b>{{ lang.FormatNumber 0 .n }}</b> {{ .l }}</a></li>
     {{- end }}
   </ul>
   {{- end }}
-  {{- /* The table of pathways and databases; what changed since the release before and how to read the table stand
-         under it. No chart here (Dirk 2026-11-29): "Works per year by pathway" lives on /pathways/ and the census page. */}}
+  {{- /* The table of pathways and databases, nothing under it but the questions. No chart here (Dirk 2026-11-29):
+         "Works per year by pathway" lives on /pathways/ and the census page. */}}
   {{ partial "pathway-matrix.html" (dict "notes" false) }}
-  <div class="cd-home-notes">{{ partial "release-delta.html" . }}
-  {{ partial "pathway-matrix-note.html" . }}</div>
   <h2 class="cd-q-title">Start with a question</h2>
   {{- $fast := slice }}
   {{- with $m }}{{ $fast = first 2 (sort (where .rows "growth_factor" "gt" 0) "growth_factor" "desc") }}{{ end }}
@@ -51,6 +46,9 @@
   {{- if fileExists "static/images/hero.jpg" }}
   <figure class="cd-hero-band cd-hero-band--slim"><img src="/images/hero.jpg" alt="Captain Drawdown, a globe wearing sunglasses, at a control desk in front of three panels: a grid of company tiles, a network of researchers, a row of shop price tags; small carbon removal scenes around the desk" width="2100" height="467" loading="lazy"></figure>
   {{- end }}
-  <p class="cd-by"><a href="https://www.carbon-drawdown.de/" aria-label="Carbon Drawdown Initiative"><img src="/images/cdi-logo-320.png" alt="Carbon Drawdown Initiative" width="69" height="34"></a><span>A project of the Carbon Drawdown Initiative{{ with site.Data.release_facts }} · release {{ .version }} · {{ .asof_line }}{{ end }} · <a href="/data/changelog/">what changed</a> · <a href="/data/v1/latest/manifest.json">manifest and downloads</a> · <a href="/about/">who runs this</a> · <a href="/privacy/">privacy and removal</a></span></p>
+  {{- /* What a visitor does not need every day: how the table is scaled and counted, folded, after the doors. */}}
+  <details class="cd-more cd-about-numbers"><summary>About these numbers</summary>
+  {{ partial "pathway-matrix-note.html" . }}</details>
+  <p class="cd-by"><a href="https://www.carbon-drawdown.de/" aria-label="Carbon Drawdown Initiative"><img src="/images/cdi-logo-320.png" alt="Carbon Drawdown Initiative" width="69" height="34"></a><span>A project of the Carbon Drawdown Initiative{{ with site.Data.release_facts }} · {{ index (split .asof_line " · ") 0 }}{{ end }} · <a href="/data/#delta">what changed</a> · <a href="/about/">who runs this</a> · <a href="/privacy/">privacy and removal</a></span></p>
 </section>
 <h2 class="cd-stream-title">Latest: CDR Week, release notes, essays</h2>

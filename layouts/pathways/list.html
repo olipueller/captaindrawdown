@@ -17,7 +17,7 @@
 {{- end }}
 {{- with $tiles }}
 <section class="cd-pwtiles" aria-label="The eight pathways over the years">
-  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· each line starts at 100% in {{ .base_note }} (the ring), each chart on its own scale; the numbers are the real counts of {{ .year_done }}; companies: those whose core business is carbon removal</span></p>
+  <p class="cd-tilekey"><span class="k k--p"></span>Papers <span class="k k--r"></span>Researchers <span class="k k--c"></span>Companies <span class="cd-fine">· growth since {{ .base_note }}, counts of {{ .year_done }}</span></p>
   <div class="cd-tiles">
     {{- range .tiles }}
     <a class="cd-tile" href="{{ .url }}" style="--c: var(--pathway-{{ .token }})">
@@ -45,5 +45,8 @@
 {{- end }}
 <h2 class="cd-h" id="table">The pathways in the four databases</h2>
 {{ partial "pathway-matrix.html" . }}
+{{- with $tiles }}
+<p class="cd-mx-note" id="about-tiles"><span>The small charts at the top: each line starts at 100% in {{ .base_note }} (the ring) and each chart has its own scale; the numbers are the real counts of {{ .year_done }}; companies are those whose core business is carbon removal and whose start year is known.</span></p>
+{{- end }}
 {{ partial "cite-box.html" . }}
 {{- end }}

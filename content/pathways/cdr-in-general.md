@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>189 works</b> appeared in 2025, 2.9 times the 66 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>368 of the 563 researchers</b> who published in 2025 had not published on carbon removal in general before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>52 of today's 112 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>52 of today's 112 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>139 enabling companies</b> serve several pathways in 21 countries; 92 of the 139 show dated evidence of the last twelve months. The largest group is marketplace and broker (51). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

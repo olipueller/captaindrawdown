@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>22 works</b> appeared in 2025; 2020 had none. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>83 of the 88 researchers</b> who published in 2025 had not published on biomass burial before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>7 of today's 23 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>7 of today's 23 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>31 suppliers</b> and 1 enabling company are listed in 11 countries; 23 of the 32 show dated evidence of the last twelve months. The most common method is biomass burial on land (19). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

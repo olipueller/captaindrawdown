@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>475 works</b> appeared in 2025, 3.7 times the 129 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>1,885 of the 2,360 researchers</b> who published in 2025 had not published on biochar carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>83 of today's 251 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>83 of today's 251 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>357 suppliers</b> and 64 enabling companies are listed in 58 countries; 165 of the 421 show dated evidence of the last twelve months. The most common method is biochar production (293). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

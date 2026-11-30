@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>171 works</b> appeared in 2025, 14.2 times the 12 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>549 of the 763 researchers</b> who published in 2025 had not published on ocean carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>5 of today's 32 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>5 of today's 32 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>26 suppliers</b> and 9 enabling companies are listed in 9 countries; 25 of the 35 show dated evidence of the last twelve months. The most common method is ocean alkalinity enhancement (13). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

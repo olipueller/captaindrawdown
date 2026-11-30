@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>481 works</b> appeared in 2025, 5.8 times the 83 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>1,352 of the 1,912 researchers</b> who published in 2025 had not published on direct air capture before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>24 of today's 84 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>24 of today's 84 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>85 suppliers</b> and 27 enabling companies are listed in 24 countries; 59 of the 112 show dated evidence of the last twelve months. The most common method is solid sorbent (42). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

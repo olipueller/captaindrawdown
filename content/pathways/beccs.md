@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>150 works</b> appeared in 2025, 1.5 times the 103 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>457 of the 612 researchers</b> who published in 2025 had not published on BECCS before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>13 of today's 31 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>13 of today's 31 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>76 suppliers</b> and 11 enabling companies are listed in 16 countries; 35 of the 87 show dated evidence of the last twelve months. The most common method is fermentation CO2 with storage (21). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

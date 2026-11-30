@@ -1,19 +1,15 @@
 {{- /*
-  Change of the totals against the release this one is compared with, under the
-  navigation table of the homepage. Numbers and reasons from
-  data/release_facts.json (lib/release_facts.delta): a difference that comes from
-  a change of method is marked and explained, with the way to the changelog.
+  Change of the totals against the release this one is compared with: one sentence with the four numbers, what
+  a star means when a difference comes from a change of method, and the way to the changelog. Numbers and
+  reasons from data/release_facts.json (lib/release_facts.delta). It stands on /data/ (shortcode
+  "release-delta"); until 2026-11-30 the numbers stood beside the key figures of the homepage with an
+  explaining sentence under the table (Dirk: too much depth of detail for a start page).
   Call: partial "release-delta.html" .
 */ -}}
-{{- with site.Data.release_facts }}{{ $v := .version }}{{ with .delta }}
-{{- $items := .items }}
-<p class="cd-delta" id="cd-delta-method">
-  {{- /* the numbers of the change stand beside the key figures above the table (home_info.html); here stands what they
-         compare with and why (one whole sentence, 2026-11-29) */}}
-  {{- with .method_change }}
-  <span class="why">The small numbers beside the key figures are the <b>change since release {{ $.against }}</b> of {{ $.against_date }}. * A change of method, not of the field: {{ delimit . "; " }}. <a href="/data/changelog/">What changed in {{ $v }}</a>.</span>
-  {{- else }}
-  <span class="why">The small numbers beside the key figures are the <b>change since release {{ .against }}</b> of {{ .against_date }}: <a href="/data/changelog/">what changed in {{ $v }}</a>.</span>
-  {{- end }}
-</p>
+{{- with site.Data.release_facts }}{{ $v := .version }}{{ with .delta }}{{ $dl := . }}
+<p class="cd-delta" id="cd-delta-method">Against release <b>{{ .against }}</b> of {{ .against_date }}:
+  {{- $first := true }}
+  {{- range $k := slice "companies" "researchers" "papers" "shops" }}{{ with index $dl.items $k }}{{ if not $first }},{{ end }}{{ $first = false }} {{ .label }} <span class="v">{{ .text }}</span>{{ if .method }}*{{ end }}{{ end }}{{ end }}.
+  {{- with .method_change }} <span class="why">* A change of method, not of the field: {{ delimit . "; " }}.</span>{{ end }}
+  <a href="{{ .changelog | default "/data/changelog/" }}">What changed in {{ $v }}</a>.</p>
 {{- end }}{{ end }}

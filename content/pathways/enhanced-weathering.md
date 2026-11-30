@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>151 works</b> appeared in 2025, 8.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>460 of the 643 researchers</b> who published in 2025 had not published on enhanced rock weathering before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>9 of today's 37 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>9 of today's 37 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>35 suppliers</b> and 8 enabling companies are listed in 18 countries; 23 of the 43 show dated evidence of the last twelve months. The most common method is cropland rock application (30). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 

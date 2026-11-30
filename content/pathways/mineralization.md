@@ -13,7 +13,7 @@ hideMeta: true
 <ul class="cd-keys">
 <li><b>100 works</b> appeared in 2025, 5.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>360 of the 430 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>12 of today's 28 companies</b> with a known start existed in 2020 (companies whose core business is carbon removal, by the year their domain was registered). <a href="#company-starts">company starts ↓</a></li>
+<li><b>12 of today's 28 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>34 suppliers</b> are listed in 14 countries; 24 of the 34 show dated evidence of the last twelve months. The most common method is carbonation of waste and tailings (14). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
