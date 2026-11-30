@@ -366,7 +366,8 @@
       yAxis: {type: "category", data: rows, inverse: true, axisTick: {show: false}, axisLine: {show: false}, splitArea: {show: false},
               axisLabel: Object.assign(axisLabel((wide ? 12 : 11) * big), {interval: 0, width: wide ? undefined : 96, overflow: wide ? undefined : "truncate",
                                                                              formatter: function (v, i) { return rowNames[i]; }})},
-      series: [{type: "heatmap", data: data, itemStyle: {borderColor: t.surface, borderWidth: 2},
+      // the cells with numbers lie above the empty ones, whose border would paint over a dashed outline beside them
+      series: [{type: "heatmap", data: data, z: 3, itemStyle: {borderColor: t.surface, borderWidth: 2},
                 label: {show: true, fontSize: (wide ? 12.5 : 11) * big, fontFamily: t.sans, formatter: function (p) { return fmt(Math.round(p.value[2])) + cellUnit; }},
                 emphasis: {itemStyle: {borderColor: t.ink, borderWidth: 1.5}}},
                {type: "heatmap", data: empty, silent: true, itemStyle: {color: t.surface2, borderColor: t.surface, borderWidth: 2}, label: {show: false}, emphasis: {disabled: true}}]
