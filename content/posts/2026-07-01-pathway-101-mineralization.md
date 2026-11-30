@@ -29,14 +29,14 @@ Energy intensity, kinetics, and feedstock logistics — not chemistry — are wh
 
 ## Who's doing it
 
-- [**44.01**](https://4401.earth) (Oman, ~168 FTE) injects dissolved CO₂ into peridotite in the Hajar Mountains; probably the largest in-situ peridotite operator.
+- [**44.01**](https://4401.earth) (Oman, medium-sized, 50 to 249 employees) injects dissolved CO₂ into peridotite in the Hajar Mountains; probably the largest in-situ peridotite operator.
 - [**Cella Mineral Storage**](https://www.cellamineralstorage.com/) (US/Kenya) runs a comparable in-situ approach in Rift Valley basalts, partnered with several direct air capture (DAC) suppliers.
-- [**CarbonCure**](https://www.carboncure.com/) (Canada, ~81 FTE) is the most widely deployed concrete-injection licensor, retrofitted into hundreds of ready-mix plants.
+- [**CarbonCure**](https://www.carboncure.com/) (Canada, medium-sized, 50 to 249 employees) is the most widely deployed concrete-injection licensor, retrofitted into hundreds of ready-mix plants.
 - [**Paebbl**](https://paebbl.com/) (Netherlands) reacts CO₂ with crushed olivine ex-situ to make a supplementary cementitious material — a bet that mineralization pays for itself via the cement market.
 - [**Neustark**](https://www.neustark.com) (Switzerland) captures biogenic CO₂ from biogas plants and mineralizes it into demolition concrete aggregate, coupling a biogenic source to a waste-mineral sink.
 - [**Travertine**](https://travertinetech.com/) (US) uses an electrochemical process on sulfate wastes (phosphogypsum, tailings) that co-produces sulfuric acid; a Frontier pre-purchase recipient.
 - [**Arca**](https://arcaclimate.com/) (Canada) targets ultramafic mine tailings with churning rovers, aiming to slot into existing mining operations rather than build greenfield sites.
-- [**Andes**](https://www.andes.bio/) (US, ~219 FTE) sits at the enhanced-weathering/soil-microbiome boundary, applying microorganisms with crop seeds to accelerate silicate weathering in the root zone — the most agronomic approach in the directory.
+- [**Andes**](https://www.andes.bio/) (US, medium-sized, 50 to 249 employees) sits at the enhanced-weathering/soil-microbiome boundary, applying microorganisms with crop seeds to accelerate silicate weathering in the root zone — the most agronomic approach in the directory.
 
 Smaller entrants such as [Carbonaide](https://carbonaide.com/), [CarbiCrete](https://carbicrete.com/), [Blue Planet](https://www.blueplanetsystems.com/), [C-Crete](https://ccretetech.com/), and [Anvil](https://www.anvilcarbon.com) illustrate the range of feedstocks (slag, olivine, non-carbonate rocks, ores) and formats (blocks, aggregate, binder, direct air mineralization).
 
@@ -56,3 +56,5 @@ On paper, mineralization is the most durable CDR pathway: carbonate minerals are
 - Whether the ex-situ mineralized-SCM route (Paebbl, Co-reactive, Carbonaide) can compete on cost with unmodified Portland cement replacement, or requires a carbon-price floor to clear.
 - How much of the cost curve for in-situ injection is driven by CO₂ supply versus subsurface engineering — i.e., whether 44.01-style operations get cheaper on their own or wait on cheaper DAC.
 - Whether concrete-injection removals are counted as removal or as avoided emissions, an accounting boundary
+
+*Edited on 30 November 2026: staff numbers of single companies were replaced by size classes.*

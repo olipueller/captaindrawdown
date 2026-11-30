@@ -21,7 +21,7 @@ On the visible map this month: about **970 organisations** in the [directory](/d
 
 Most of this month's movement is bookkeeping, not industry boom. We rebuilt the database from the ground up, and the headline change is that "Enabling Tech" is now a pathway in its own right - 179 companies that used to sit awkwardly in "supplier" or "unclassified". Counting them as their own thing makes the rest of the map honest. Biochar is roughly flat at 377 companies (up from 372). BECCS is flat at 85. The big-shape story under the rebuild: the field is not growing in headcount this month; it is being seen more accurately.
 
-Genuine new pure-play entries worth naming: **FS Fueling Sustainability** (Brazil, 1,642 employees, BECCS) is the largest new addition and a useful reminder that Brazilian ethanol-with-capture is scaling faster than Western press tends to cover. **Kanadevia** (the company formerly called Hitachi Zosen) and **Öresundskraft** add industrial BECCS heft in Japan and Sweden. On the reclassification side, **CyanoCapture** moved both pathway and focus, and **Carbon Lockdown** and **Arrhenius** shifted primary pathway - worth a look if you track specific suppliers in the [directory](/directory/).
+Genuine new pure-play entries worth naming: **FS Fueling Sustainability** (Brazil, a large company with 250 or more employees, BECCS) is the largest new addition and a useful reminder that Brazilian ethanol-with-capture is scaling faster than Western press tends to cover. **Kanadevia** (the company formerly called Hitachi Zosen) and **Öresundskraft** add industrial BECCS heft in Japan and Sweden. On the reclassification side, **CyanoCapture** moved both pathway and focus, and **Carbon Lockdown** and **Arrhenius** shifted primary pathway - worth a look if you track specific suppliers in the [directory](/directory/).
 
 So-what for the field: if you have been citing total directory counts as a proxy for industry growth, switch to the pure-play pathway counts instead. They are the number the people doing the actual work would recognise.
 
@@ -50,3 +50,5 @@ So-what for the field: if you have been citing total directory counts as a proxy
 - [Read the Making-of companion post →](/posts/cdr-industry-making-of-2026-04/) — how we find companies, classify them, and decide what counts as "pure-play".
 
 _Chart as published on 23 April 2026. Current data: [CDR Company Directory](/directory/)._
+
+*Edited on 30 November 2026: staff numbers of single companies were replaced by size classes.*

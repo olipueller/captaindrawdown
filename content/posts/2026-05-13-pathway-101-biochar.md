@@ -30,7 +30,7 @@ Hydrothermal carbonisation (hydrochar) is an adjacent process for wet feedstocks
 
 The supplier base is unusually geographically distributed because feedstock is local and shipping biochar is uneconomic.
 
-- [NetZero](https://netzero.green/en/) (France, ~207 FTE) runs decentralised >600 °C pyrolysis plants in Cameroon, Brazil and elsewhere, processing coffee husks and sugarcane residues.
+- [NetZero](https://netzero.green/en/) (France, medium-sized, 50 to 249 employees) runs decentralised >600 °C pyrolysis plants in Cameroon, Brazil and elsewhere, processing coffee husks and sugarcane residues.
 - [Pyreg](https://pyreg.com/) (Germany) sells modular PX500/PX1500 reactors designed for sewage sludge and biomass; the company has been a default hardware vendor for European EBC-certified projects since 2009.
 - [MASH Makes](https://www.mashmakes.com/) (Denmark/India) operates containerised plants converting cashew-industry waste in Karnataka, with biofuel as a co-product.
 - [Aymium](https://aymium.com/) (US) targets a different market entirely — high-purity "biocarbon" as a drop-in replacement for metallurgical coke, with a joint venture (TerraForge) announced in late 2025.
@@ -60,3 +60,5 @@ measurement, reporting, and verification (MRV) is consequently production-side: 
 - Whether the metallurgical biocarbon route (Aymium, CHAR Technologies, Airex) scales meaningfully — it could pull biochar economics away from agronomic markets entirely.
 - Sewage-sludge biochar regulation in the EU, where phosphorus recovery and PFAS destruction are becoming co-arguments.
 - The fate of price: durable biochar credits have transacted between roughly $130 and $600/tonne in 2023–2025. Whether that band tight
+
+*Edited on 30 November 2026: staff numbers of single companies were replaced by size classes.*
