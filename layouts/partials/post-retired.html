@@ -1,0 +1,13 @@
+{{- /* Is this post one of the automated formats that ended on 4 November 2026 (Captain's Log, Daily Digest,
+       data-viz post)? One answer for the head (noindex, follow), the sitemap, the feeds, the JSON list and the
+       search index (Dirk 2026-11-30: out of the index, still reachable through /archive/). News write-ups,
+       essays, notes, CDR Week and release notes are not retired. The same rule in Python: scripts/lib/post_kinds.py. */ -}}
+{{- $retired := false }}
+{{- if and (eq .Kind "page") (eq .Section "posts") }}
+  {{- $tags := .Params.tags | default slice }}
+  {{- $kept := or (eq (printf "%v" .Params.hand_written) "true") (in $tags "cdr-week") (in $tags "Announcement") (in $tags "announcement") }}
+  {{- $name := "" }}{{ with .File }}{{ $name = .ContentBaseName }}{{ end }}
+  {{- $auto := or (in $tags "captains-log") (in $tags "digest") (in $tags "daily-digest") (in $tags "data-viz") (eq (printf "%v" (.Param "content_type")) "type7_dataviz") (in $name "daily-digest") }}
+  {{- $retired = and $auto (not $kept) }}
+{{- end }}
+{{- return $retired }}

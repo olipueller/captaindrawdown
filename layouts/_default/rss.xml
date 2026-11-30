@@ -33,6 +33,10 @@
 {{- $pages = $pctx.Pages }}
 {{- end }}
 {{- $pages = where $pages "Params.hiddenInRss" "!=" true -}}
+{{- /* The automated formats that ended on 4 November 2026 are in no feed (partials/post-retired.html). */}}
+{{- $kept := first 0 $pages }}{{/* an empty list of pages, not a plain slice: the feed sorts it by .ByLastmod */}}
+{{- range $pages }}{{ if not (partial "post-retired.html" .) }}{{ $kept = $kept | append . }}{{ end }}{{ end }}
+{{- $pages = $kept -}}
 {{- $limit := site.Config.Services.RSS.Limit }}
 {{- if ge $limit 1 }}
 {{- $pages = $pages | first $limit }}

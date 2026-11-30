@@ -6,6 +6,9 @@
 {{- if or .IsHome (and (eq .Kind "section") (eq .RelPermalink "/posts/")) }}{{ $paged = gt (partial "list-paginator.html" .).PageNumber 1 }}{{ end }}
 {{- if $paged }}
 <meta name="robots" content="noindex, follow">
+{{- else if partial "post-retired.html" . }}
+{{- /* Captain's Logs, Daily Digests and data-viz posts: reachable through /archive/, not in search engines (Dirk 2026-11-30). */}}
+<meta name="robots" content="noindex, follow">
 {{- else if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) | and (ne .Kind "404") | and (not (in (slice "taxonomy" "term") .Kind)) }}
 <meta name="robots" content="index, follow">
 {{- else }}

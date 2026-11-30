@@ -49,7 +49,6 @@
 {{- range $weeks }}
 - [{{ .Title }}]({{ .Permalink }}) — {{ .Date.Format "2006-01-02" }}
 {{- end }}
-- [CDR Log archive](/tags/captains-log/) — the daily Log that ran from #107 (2026-04-14) to #308 (2026-11-04); replaced by the weekly CDR Week summary.
 
 ## CDR companies + history
 
