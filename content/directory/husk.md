@@ -14,7 +14,7 @@ company_country: "Singapore"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-12-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.huskventures.com/" target="_blank" rel="noopener">huskventures.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/huskventures/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,7 +23,7 @@ company_country: "Singapore"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>

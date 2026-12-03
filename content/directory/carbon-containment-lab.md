@@ -7,14 +7,14 @@ url: "/directory/carbon-containment-lab/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Containment Lab: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://carboncontainmentlab.org/"
 company_linkedin: "https://www.linkedin.com/company/carbon-containment-lab/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-12-03 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carboncontainmentlab.org/" target="_blank" rel="noopener">carboncontainmentlab.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-containment-lab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -24,7 +24,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Research and field building.</strong> Non-profits, alliances and research organisations that build the field.</p></details>

@@ -30,8 +30,8 @@ hideMeta: true
       }
     }
   ],
-  "version": "2026-12.2",
-  "dateModified": "2026-11-28",
+  "version": "2026-12.3",
+  "dateModified": "2026-12-03",
   "keywords": [
     "carbon dioxide removal",
     "papers",
@@ -42,23 +42,23 @@ hideMeta: true
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.2/cdr_papers_by_year.csv"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.3/cdr_papers_by_year.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/zip",
-      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip"
+      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip"
     }
   ],
   "sameAs": [
-    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2"
+    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3"
   ]
 }
 </script>
 
-<p class="cd-keyline"><a href="#download"><b>7,198</b><span>counted works since 2021</span></a><a href="#by-pathway"><b>2,600</b><span>listed by title</span></a><a href="/pathways/compare/"><b>8</b><span>pathways</span></a></p>
+<p class="cd-keyline"><a href="#download"><b>7,247</b><span>counted works since 2021</span></a><a href="#by-pathway"><b>2,664</b><span>listed by title</span></a><a href="/pathways/compare/"><b>8</b><span>pathways</span></a></p>
 
-A work counts when carbon removal is its subject, each work once ([how a work counts](/cdr-researcher-census/method/#work)). 2,600 works are listed by title: every work that counts for a researcher on one of the top lists, one row per person and work.
+A work counts when carbon removal is its subject, each work once ([how a work counts](/cdr-researcher-census/method/#work)). 2,664 works are listed by title: every work that counts for a researcher on one of the top lists, one row per person and work.
 
 Works per year since 2010 with their kind and evidence stand on the [pathway pages](/pathways/compare/). Every counted work since 2010 can be searched by title, author and journal in the [paper search](/papers/); its rows are the files under /data/papers/ that [meta.json](/data/papers/meta.json) names, and the table of all counted works joins the release files with the next release.
 
@@ -66,31 +66,31 @@ Works per year since 2010 with their kind and evidence stand on the [pathway pag
 
 | Pathway | Works of the listed researchers | See also |
 |---|---|---|
-| DAC | [CSV](/data/v1/2026-12.2/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.2/top100_dac_papers.json) | [top researchers](/data/researchers/dac/) · [pathway page](/pathways/dac/#research) |
-| BECCS | [CSV](/data/v1/2026-12.2/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.2/top100_beccs_papers.json) | [top researchers](/data/researchers/beccs/) · [pathway page](/pathways/beccs/#research) |
-| Enhanced Weathering | [CSV](/data/v1/2026-12.2/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.2/top100_enhanced-weathering_papers.json) | [top researchers](/data/researchers/enhanced-weathering/) · [pathway page](/pathways/enhanced-weathering/#research) |
-| Ocean CDR | [CSV](/data/v1/2026-12.2/top100_ocean-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_ocean-cdr_papers.json) | [top researchers](/data/researchers/ocean-cdr/) · [pathway page](/pathways/ocean-cdr/#research) |
-| Biochar | [CSV](/data/v1/2026-12.2/top100_biochar_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biochar_papers.json) | [top researchers](/data/researchers/biochar/) · [pathway page](/pathways/biochar/#research) |
-| Mineralization | [CSV](/data/v1/2026-12.2/top100_mineralization_papers.csv) · [JSON](/data/v1/2026-12.2/top100_mineralization_papers.json) | [top researchers](/data/researchers/mineralization/) · [pathway page](/pathways/mineralization/#research) |
-| Biomass Burial | [CSV](/data/v1/2026-12.2/top100_biomass-burial_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biomass-burial_papers.json) | [top researchers](/data/researchers/biomass-burial/) · [pathway page](/pathways/biomass-burial/#research) |
-| CDR in general | [CSV](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.json) | [top researchers](/data/researchers/cross-cutting-cdr/) · [pathway page](/pathways/cdr-in-general/#research) |
+| DAC | [CSV](/data/v1/2026-12.3/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.3/top100_dac_papers.json) | [top researchers](/data/researchers/dac/) · [pathway page](/pathways/dac/#research) |
+| BECCS | [CSV](/data/v1/2026-12.3/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.3/top100_beccs_papers.json) | [top researchers](/data/researchers/beccs/) · [pathway page](/pathways/beccs/#research) |
+| Enhanced Weathering | [CSV](/data/v1/2026-12.3/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.3/top100_enhanced-weathering_papers.json) | [top researchers](/data/researchers/enhanced-weathering/) · [pathway page](/pathways/enhanced-weathering/#research) |
+| Ocean CDR | [CSV](/data/v1/2026-12.3/top100_ocean-cdr_papers.csv) · [JSON](/data/v1/2026-12.3/top100_ocean-cdr_papers.json) | [top researchers](/data/researchers/ocean-cdr/) · [pathway page](/pathways/ocean-cdr/#research) |
+| Biochar | [CSV](/data/v1/2026-12.3/top100_biochar_papers.csv) · [JSON](/data/v1/2026-12.3/top100_biochar_papers.json) | [top researchers](/data/researchers/biochar/) · [pathway page](/pathways/biochar/#research) |
+| Mineralization | [CSV](/data/v1/2026-12.3/top100_mineralization_papers.csv) · [JSON](/data/v1/2026-12.3/top100_mineralization_papers.json) | [top researchers](/data/researchers/mineralization/) · [pathway page](/pathways/mineralization/#research) |
+| Biomass Burial | [CSV](/data/v1/2026-12.3/top100_biomass-burial_papers.csv) · [JSON](/data/v1/2026-12.3/top100_biomass-burial_papers.json) | [top researchers](/data/researchers/biomass-burial/) · [pathway page](/pathways/biomass-burial/#research) |
+| CDR in general | [CSV](/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.csv) · [JSON](/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.json) | [top researchers](/data/researchers/cross-cutting-cdr/) · [pathway page](/pathways/cdr-in-general/#research) |
 
 ## Download {#download}
 
-All files of release 2026-12.2 on GitHub: [folder `v1/2026-12.2/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.2) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.2/captaindrawdown-data-2026-12.2.zip) · [manifest](/data/v1/2026-12.2/manifest.json). The links below are the same files served by this site.
+All files of release 2026-12.3 on GitHub: [folder `v1/2026-12.3/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip) · [manifest](/data/v1/2026-12.3/manifest.json). The links below are the same files served by this site.
 
 | File | Rows | Size | Format |
 |---|---|---|---|
-| cdr_papers_by_year | 6 | < 1 KB | [CSV](/data/v1/2026-12.2/cdr_papers_by_year.csv) · [JSON](/data/v1/2026-12.2/cdr_papers_by_year.json) |
-| papers | 9,634 | 3,364 KB | [CSV](/data/v1/2026-12.2/papers.csv) · [JSON](/data/v1/2026-12.2/papers.json) |
-| top100_dac_papers | 1,490 | 355 KB | [CSV](/data/v1/2026-12.2/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.2/top100_dac_papers.json) |
-| top100_beccs_papers | 715 | 179 KB | [CSV](/data/v1/2026-12.2/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.2/top100_beccs_papers.json) |
-| top100_enhanced-weathering_papers | 1,197 | 315 KB | [CSV](/data/v1/2026-12.2/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.2/top100_enhanced-weathering_papers.json) |
-| top100_ocean-cdr_papers | 1,049 | 262 KB | [CSV](/data/v1/2026-12.2/top100_ocean-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_ocean-cdr_papers.json) |
-| top100_biochar_papers | 1,069 | 273 KB | [CSV](/data/v1/2026-12.2/top100_biochar_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biochar_papers.json) |
-| top100_mineralization_papers | 536 | 138 KB | [CSV](/data/v1/2026-12.2/top100_mineralization_papers.csv) · [JSON](/data/v1/2026-12.2/top100_mineralization_papers.json) |
-| top100_biomass-burial_papers | 177 | 46 KB | [CSV](/data/v1/2026-12.2/top100_biomass-burial_papers.csv) · [JSON](/data/v1/2026-12.2/top100_biomass-burial_papers.json) |
-| top100_cross-cutting-cdr_papers | 974 | 234 KB | [CSV](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.csv) · [JSON](/data/v1/2026-12.2/top100_cross-cutting-cdr_papers.json) |
+| cdr_papers_by_year | 6 | < 1 KB | [CSV](/data/v1/2026-12.3/cdr_papers_by_year.csv) · [JSON](/data/v1/2026-12.3/cdr_papers_by_year.json) |
+| papers | 9,683 | 3,383 KB | [CSV](/data/v1/2026-12.3/papers.csv) · [JSON](/data/v1/2026-12.3/papers.json) |
+| top100_dac_papers | 1,554 | 370 KB | [CSV](/data/v1/2026-12.3/top100_dac_papers.csv) · [JSON](/data/v1/2026-12.3/top100_dac_papers.json) |
+| top100_beccs_papers | 756 | 190 KB | [CSV](/data/v1/2026-12.3/top100_beccs_papers.csv) · [JSON](/data/v1/2026-12.3/top100_beccs_papers.json) |
+| top100_enhanced-weathering_papers | 1,215 | 320 KB | [CSV](/data/v1/2026-12.3/top100_enhanced-weathering_papers.csv) · [JSON](/data/v1/2026-12.3/top100_enhanced-weathering_papers.json) |
+| top100_ocean-cdr_papers | 1,082 | 271 KB | [CSV](/data/v1/2026-12.3/top100_ocean-cdr_papers.csv) · [JSON](/data/v1/2026-12.3/top100_ocean-cdr_papers.json) |
+| top100_biochar_papers | 1,109 | 284 KB | [CSV](/data/v1/2026-12.3/top100_biochar_papers.csv) · [JSON](/data/v1/2026-12.3/top100_biochar_papers.json) |
+| top100_mineralization_papers | 541 | 140 KB | [CSV](/data/v1/2026-12.3/top100_mineralization_papers.csv) · [JSON](/data/v1/2026-12.3/top100_mineralization_papers.json) |
+| top100_biomass-burial_papers | 68 | 17 KB | [CSV](/data/v1/2026-12.3/top100_biomass-burial_papers.csv) · [JSON](/data/v1/2026-12.3/top100_biomass-burial_papers.json) |
+| top100_cross-cutting-cdr_papers | 990 | 238 KB | [CSV](/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.csv) · [JSON](/data/v1/2026-12.3/top100_cross-cutting-cdr_papers.json) |
 
 ## Fields
 
@@ -103,9 +103,9 @@ Titles, years and citation counts are bibliographic facts from [OpenAlex](https:
 
 ## Licence and citation {#licence}
 
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the papers table is part of the researcher census. DOI: [10.5281/zenodo.24677329](https://doi.org/10.5281/zenodo.24677329) (Zenodo, this release). Cite as:
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the papers table is part of the researcher census. DOI of all versions: [10.5281/zenodo.23957366](https://doi.org/10.5281/zenodo.23957366) (Zenodo; the archive holds version 2026-12.2, release 2026-12.3 follows). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.2. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.24677329
+> Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)
 
 All four tables, the release and the changelog: [Data](/data/).
 

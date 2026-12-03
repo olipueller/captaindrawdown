@@ -1,7 +1,7 @@
 ---
 title: "Loren L. Looger"
-description: "Loren L. Looger. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 253 by activity, 56 by citations). 280 publications, h-index 83, 38,607 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:10+00:00
+description: "Loren L. Looger. CDR Researcher Census top lists (2026-12.3): Mineralization (worldwide rank 258 by activity, 37 by citations). 280 publications, h-index 83, 38,607 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/loren-l-looger-a5054436/"
 layout: "researcher"
 lead: ""
@@ -27,7 +27,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>38,607</b> citations</span></li><li><span><b>83</b> h-index</span></li><li><span><b>280</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-7531-1757">ORCID</a> · <a href="https://openalex.org/A5054436322">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a></th><td class="num off" title="beyond the end of the list">253</td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">56</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a></th><td class="num off" title="beyond the end of the list">258</td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">37</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -37,7 +37,7 @@ robots: "index, follow"
 2 CDR-relevant works since 2021, by pathway: Enhanced Weathering 2, Mineralization 2, Ocean CDR 2.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

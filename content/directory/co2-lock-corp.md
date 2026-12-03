@@ -1,0 +1,45 @@
+---
+title: "CO2 Lock"
+layout: "single"
+type: "directory"
+description: "Injects CO2 into brucite-rich ultramafic rock, where it reacts to form solid carbonate minerals, and also runs an ex-situ mineralization pilot on bulk rock samples."
+url: "/directory/co2-lock-corp/"
+pathway: "Mineralization"
+liveliness: "No recent evidence"
+seo_title: "CO2 Lock: mineralization company, Canada | Captain Drawdown"
+lastmod: "2026-12-03"
+company_url: "https://www.co2lockcorp.com"
+company_linkedin: "https://www.linkedin.com/company/co2-lock-corporation/"
+company_country: "Canada"
+---
+
+
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.co2lockcorp.com" target="_blank" rel="noopener">co2lockcorp.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/co2-lock-corporation/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+
+<table class="company-facts cd-cfacts">
+  <tr><th>Pathway</th><td>Mineralization</td></tr>
+  <tr><th>Role</th><td>Supplier</td></tr>
+  <tr><th>Method</th><td>In-situ mineralization</td></tr>
+  <tr><th>Country</th><td>Canada</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Carbon removal is</th><td>the core business</td></tr>
+</table>
+<details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>In-situ mineralization.</strong> Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</p></details>
+
+## About
+
+CO2 Lock Corp. is a Vancouver company that develops permanent carbon storage projects based on in-situ mineralization in brucite-rich ultramafic rock. FPX Nickel created it as a subsidiary. Its flagship SAM project lies about 50 km southwest of Prince George, British Columbia, where CO2 was injected into brucite-rich rock in a 2023 field program. In May 2025 the company announced a pilot field program at SAM and a letter of intent with EmitIQ to buy up to a third of the project's carbon credits.
+
+
+
+## History
+
+### The entry
+
+- **2026-12-03:** name without the legal form: CO2 Lock ([source](https://www.co2lockcorp.com))
+- **2026-12-03:** checked at the company's own website: In-situ mineralization in British Columbia; CO2 injected in a field programme in 2023, pilot announced in 2025 ([source](https://www.co2lockcorp.com))
+- **2026-12-03:** Classified as Mineralization, supplier ([source](https://www.newsfilecorp.com/release/253800/CO2-Lock-Enters-GotoMarket-Phase-Ready-to-Launch-Pilot-Field-Program-at-Flagship-Sam-Site-and-Solidifies-Strategic-Partnerships))
+- **2026-12-03:** Added to the directory ([source](https://intelligence.carboncurve.co/archive/entity/co2-lock-corp))
+
+<p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

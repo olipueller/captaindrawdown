@@ -1,7 +1,7 @@
 ---
 title: "P.V. Aravind"
-description: "P.V. Aravind, University of Groningen, Netherlands. CDR Researcher Census top lists (2026-12.2): Biochar (Europe rank 120 by activity, 48 by citations). 205 publications, h-index 38, 5,631 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:10+00:00
+description: "P.V. Aravind, University of Groningen, Netherlands. CDR Researcher Census top lists (2026-12.3): Biochar (Europe rank 121 by activity, 38 by citations). 205 publications, h-index 38, 5,631 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/pv-aravind-a5103248/"
 layout: "researcher"
 lead: "University of Groningen, Netherlands"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>5,631</b> citations</span></li><li><span><b>38</b> h-index</span></li><li><span><b>205</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-8644-5147">ORCID</a> · <a href="https://openalex.org/A5103248078">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num off" title="beyond the end of the list">120</td><td class="num"><a href="/data/researchers/biochar/#most-cited-europe-top-50">48</a></td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biochar/">Biochar</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num off" title="beyond the end of the list">121</td><td class="num"><a href="/data/researchers/biochar/#most-cited-europe-top-50">38</a></td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 6 CDR-relevant works since 2021, by pathway: Biochar 5, BECCS 3.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
@@ -50,7 +50,7 @@ robots: "index, follow"
 <tr data-y="2022" data-c="9" data-pw="BECCS; Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2022.826227">Negative emission power plants: Techno-economic analysis of a biomass-based integrated gasification solid oxide fuel cell/gas turbine system for power, heat, and biochar co-production—part 2</a><small>Frontiers in Energy Research · with Girigan Gopi, N. Jaiganesh, Po‐Chih Kuo, R. Ajith Kumar and 1 more</small></td><td class="pw">BECCS; Biochar</td><td class="num">9</td></tr>
 <tr data-y="2022" data-c="6" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2022.806435">Negative emissions at negative cost-an opportunity for a scalable niche</a><small>Frontiers in Energy Research · with A. Sukesh, A.B. Smit, Biju Illathukandy, Girigan Gopi and 11 more</small></td><td class="pw">Biochar</td><td class="num">6</td></tr>
 <tr data-y="2022" data-c="6" data-pw="Biochar"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2022.731191">Thermodynamic analysis of a novel integrated biomass pyrolysis-solid oxide fuel cells-combined heat and power system for co-generation of biochar and power</a><small>Frontiers in Energy Research · with Biju Illathukandy, Faruk Özdemir, Po‐Chih Kuo, Theo Woudstra</small></td><td class="pw">Biochar</td><td class="num">6</td></tr>
-<tr data-y="2021" data-c="197" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2021.710766">Review of Large-Scale Biochar Field-Trials for Soil Amendment and the Observed Influences on Crop Yield Variations</a><small>Frontiers in Energy Research · with Vandit Vijay, Girigan Gopi, Julia Gebert, Komalkant Adlak and 6 more</small></td><td class="pw">Biochar</td><td class="num">197</td></tr>
+<tr data-y="2021" data-c="199" data-pw="Biochar"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2021.710766">Review of Large-Scale Biochar Field-Trials for Soil Amendment and the Observed Influences on Crop Yield Variations</a><small>Frontiers in Energy Research · with Vandit Vijay, Girigan Gopi, Julia Gebert, Komalkant Adlak and 6 more</small></td><td class="pw">Biochar</td><td class="num">199</td></tr>
 <tr data-y="2021" data-c="18" data-pw="BECCS"><td class="y">2021</td><td class="t"><a href="https://doi.org/10.3389/fenrg.2021.626538">Negative CO2 Emissions for Transportation</a><small>Frontiers in Energy Research · with B.C. Jaspers, Amogh Amladi, Po‐Chih Kuo, Wouter van Neerbos</small></td><td class="pw">BECCS</td><td class="num">18</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

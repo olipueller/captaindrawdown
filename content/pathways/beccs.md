@@ -12,15 +12,15 @@ hideMeta: true
 
 <ul class="cd-keys">
 <li><b>150 works</b> appeared in 2025, 1.5 times the 103 of 2020. <a href="#works-per-year">works per year ↓</a></li>
-<li><b>457 of the 612 researchers</b> who published in 2025 had not published on BECCS before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>13 of today's 31 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
-<li><b>76 suppliers</b> and 11 enabling companies are listed in 16 countries; 35 of the 87 show dated evidence of the last twelve months. The most common method is fermentation CO2 with storage (21). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>459 of the 618 researchers</b> who published in 2025 had not published on BECCS before. <a href="#researchers-per-year">researchers per year ↓</a></li>
+<li><b>13 of today's 29 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
+<li><b>69 suppliers</b> and 11 enabling companies are listed in 16 countries; 35 of the 80 show dated evidence of the last twelve months. The most common method is biomass power and heat with CCS (19). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">1,254 works · 2,433 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">1,256 works · 3,256 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 41 % of 407 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 41 % of 409 works.
 
 {{< chart "pathways/beccs-kind-of-work" >}}
 
@@ -67,7 +67,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <div class="cd-blk"><h3 id="papers">Most cited works</h3>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,382</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,383</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1039/c7ee00465f" rel="noopener">Can BECCS deliver sustainable and resource efficient negative emissions?</a></span><span class="v"><b>469</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a> · 2017 · Energy &amp; Environmental Science</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262" rel="noopener">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a></span><span class="v"><b>429</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a> … <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a> (6 authors) · 2021 · Global Environmental Change</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">Vera Heck … <a href="/cdr-researcher-census/researchers/alexander-popp-a5088947/">Alexander Popp</a> (4 authors) · 2018 · Nature Climate Change</span></li>
@@ -88,12 +88,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on BECCS"><a class="cd-door" href="/data/researchers/beccs/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,433 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=beccs"><span class="t">Search the 1,254 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on BECCS"><a class="cd-door" href="/data/researchers/beccs/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 3,256 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=beccs"><span class="t">Search the 1,256 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">76 suppliers · 11 enabling</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">69 suppliers · 11 enabling</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -132,18 +132,18 @@ Active: dated evidence about the company from the last twelve months. No recent 
 <div class="cd-blk"><h3 id="companies">Companies with the newest evidence</h3>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/arbor/">Arbor</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biomass power and heat with CCS · United States</span></li>
-<li><span class="t"><a href="/directory/reverion/">Reverion</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biogas and biomethane with CCS · Germany</span></li>
-<li><span class="t"><a href="/directory/svante/">Svante</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Project developer · Canada</span></li>
-<li><span class="t"><a href="/directory/drax/">Drax</a></span><span class="v">evidence of 27 Nov 2026</span><span class="m">Biomass power and heat with CCS · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/evero-energy/">Evero Energy</a></span><span class="v">evidence of 23 Nov 2026</span><span class="m">Biomass power and heat with CCS · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/arbor/">Arbor</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biomass power and heat with CCS · United States</span></li>
+<li><span class="t"><a href="/directory/inherit/">Inherit</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biogas and biomethane with CCS · Norway</span></li>
+<li><span class="t"><a href="/directory/reverion/">Reverion</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biogas and biomethane with CCS · Germany</span></li>
+<li><span class="t"><a href="/directory/svante/">Svante</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Project developer · Canada</span></li>
+<li><span class="t"><a href="/directory/aemetis/">Aemetis</a></span><span class="v">evidence of 2 Dec 2026</span><span class="m">Fermentation CO2 with storage · United States</span></li>
 </ul>
 
 </div>
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>3</b> of the 87 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>3</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>3</b> of the 80 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>3</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
@@ -153,7 +153,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of BECCS"><a class="cd-door" href="/directory/beccs/?role=all"><span class="t">All 87 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of BECCS"><a class="cd-door" href="/directory/beccs/?role=all"><span class="t">All 80 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 

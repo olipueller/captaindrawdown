@@ -7,9 +7,9 @@ url: "/directory/miraia/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Miraïa: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://miraia.fr/en/home/"
-company_linkedin: "https://www.linkedin.com/company/mira%C3%AFa/"
+company_linkedin: "https://www.linkedin.com/company/miraïa/"
 company_country: "France"
 aliases: ["/directory/miraïa/"]
 ---
@@ -18,7 +18,7 @@ aliases: ["/directory/miraïa/"]
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar applied to soils and the credits sold for it count as durable removal. The biocarbon used as a reductant in metallurgical furnaces, the bio-fuels and the energy from pyrolysis gases release their carbon again and do not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-18</span> <span class="why">Rests on news about the company of 2025-12-18.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://miraia.fr/en/home/" target="_blank" rel="noopener">miraia.fr/en/home <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/mira%C3%AFa/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://miraia.fr/en/home/" target="_blank" rel="noopener">miraia.fr/en/home <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/miraïa/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

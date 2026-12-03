@@ -15,7 +15,7 @@ aliases: ["/directory/decarbon/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-28</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-28 (&quot;Another milestone reached! 🚀 Decarbontek has successfully completed parametric testing of …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/decarbontek/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.decarbon.tech/" target="_blank" rel="noopener">decarbon.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/decarbontek/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -24,7 +24,6 @@ aliases: ["/directory/decarbon/"]
   <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
   <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Sorbents and components.</strong> Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</p></details>

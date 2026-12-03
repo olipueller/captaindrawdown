@@ -7,14 +7,14 @@ url: "/directory/tierra-prieta/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Tierra Prieta: biochar company, Mexico | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.tierraprieta.org/en"
 company_linkedin: "https://www.linkedin.com/company/tierra-prieta/"
 company_country: "Mexico"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-05-31 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-05-31 (registry read 2026-12-03) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.tierraprieta.org/en" target="_blank" rel="noopener">tierraprieta.org/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tierra-prieta/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -65,6 +65,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
+- **2026-12-01:** Today Puro.earth issued our third batch of CORCs, 980 credits. That brings Tierra ... ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
 - **2026-09-04:** Proud to share that Tierra Prieta is featured in the 2026 cCarbon CDR Compass Report ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
 - **2026-09-04:** The Latin America Carbon Removal Investment Roadmap is live. https://lnkd.in/eTHYBP ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))
 - **2026-07-27:** Latin America Gets A New Carbon Removal Investment Roadmap Carbon Business Council ([LinkedIn page](https://www.linkedin.com/company/tierra-prieta/))

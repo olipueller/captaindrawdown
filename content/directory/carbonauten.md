@@ -25,7 +25,6 @@ company_country: "Germany"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
   <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
-  <tr><th>Related entries</th><td><a href="/directory/climatecarbon/">ClimateCarbon</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>

@@ -7,7 +7,7 @@ url: "/directory/carbon-standards/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Standards: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.carbon-standards.com/en/home"
 company_linkedin: "https://www.linkedin.com/company/carbon-standards/"
 company_country: "Switzerland"
@@ -44,6 +44,9 @@ Carbon Standards, based in Frick, Switzerland, writes certification standards fo
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Name changed from "Carbon Standards (C-Sink)" to "Carbon Standards"
@@ -53,5 +56,15 @@ Carbon Standards, based in Frick, Switzerland, writes certification standards fo
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.carbon-standards.com/en/home))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-11-30:** Company milestone reached: 50,000 tonnes of carbon removal issued across ... ([LinkedIn page](https://www.linkedin.com/company/carbon-standards/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

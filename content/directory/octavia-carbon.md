@@ -7,7 +7,7 @@ url: "/directory/octavia-carbon/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Octavia Carbon: direct air capture company, Kenya | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-11-30"
 company_url: "https://www.octaviacarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/octavia-carbon/"
 company_country: "Kenya"
@@ -57,13 +57,13 @@ Octavia Carbon is a Kenyan company, operating since June 2022, that develops, ma
 
 ### News that name the company
 
+- **2026-11-30:** Exciting news: we have completed Phase 1 of Project Hummingbird! Meet Carbon ... ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
 - **2026-10-26:** A strong carbon market is built on trust, and trust is built on clear rules ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
 - **2026-09-21:** We won the Everything and the Carbon Sink carbon credit RFP. Thanks a ton, Noah ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
 - **2026-07-27:** Big things are happening across the Global South. In the past week alone: Kenya's ... (found in the feed of Flux) ([LinkedIn page](https://www.linkedin.com/company/flux-earth/))
 - **2026-07-27:** We are proud to have unveiled Africa's first real-world green concrete deployment, ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
-- **2026-07-27:** Big News: Octavia Carbon Is One of 16 Winners of Tencent 's CarbonX Program 2.0, a ([LinkedIn page](https://www.linkedin.com/company/octavia-carbon/))
 
-<details class="cd-older-news"><summary>Older news (5)</summary><ul><li><strong>2026-07-27:</strong> The Office of the Special Envoy for Climate Change congratulates Zen Carbon and Octavia (found in the feed of ZEN Carbon) (<a href="https://www.linkedin.com/company/clitruct/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-02:</strong> Octavia Carbon Community Clean Up Event | Octavia Carbon (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7478401010361794560/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> Meet Ibrahim Njathi, Chemical Engineer for Climate Change | Octavia Carbon posted on the topic | ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7473337157009539072/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Octavia Carbon And Cella Celebrate First Underground CO2 Injection (<a href="https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> HR Associate Job Octavia Carbon - Corporate Staffing Services (<a href="https://www.corporatestaffing.co.ke/vacancy/hr-associate-job-octavia-carbon/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (6)</summary><ul><li><strong>2026-07-27:</strong> Big News: Octavia Carbon Is One of 16 Winners of Tencent 's CarbonX Program 2.0, a (<a href="https://www.linkedin.com/company/octavia-carbon/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-27:</strong> The Office of the Special Envoy for Climate Change congratulates Zen Carbon and Octavia (found in the feed of ZEN Carbon) (<a href="https://www.linkedin.com/company/clitruct/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-02:</strong> Octavia Carbon Community Clean Up Event | Octavia Carbon (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7478401010361794560/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> Meet Ibrahim Njathi, Chemical Engineer for Climate Change | Octavia Carbon posted on the topic | ... (<a href="https://www.linkedin.com/feed/update/urn:li:share:7473337157009539072/" rel="noopener nofollow">source</a>)</li><li><strong>2026-05-12:</strong> Octavia Carbon And Cella Celebrate First Underground CO2 Injection (<a href="https://carbonherald.com/octavia-carbon-and-cella-celebrate-first-underground-co2-injection/" rel="noopener nofollow">source</a>)</li><li><strong>2026-04-23:</strong> HR Associate Job Octavia Carbon - Corporate Staffing Services (<a href="https://www.corporatestaffing.co.ke/vacancy/hr-associate-job-octavia-carbon/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

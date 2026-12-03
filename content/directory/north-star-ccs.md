@@ -7,14 +7,15 @@ url: "/directory/north-star-ccs/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "North Star CCS: BECCS division, Canada | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.carbonalpha.com/northstar"
+company_linkedin: "https://www.linkedin.com/company/carbon-alpha/"
 company_country: "Canada"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">carbonalpha.com/northstar <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonalpha.com/northstar" target="_blank" rel="noopener">carbonalpha.com/northstar <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-alpha/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>

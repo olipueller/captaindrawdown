@@ -7,7 +7,7 @@ url: "/directory/cormetech/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "CORMETECH: direct air capture equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.cormetech.com/"
 company_linkedin: "https://www.linkedin.com/company/cormetech/"
 company_country: "United States"
@@ -23,7 +23,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Open roles</th><td>12 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>9 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Sorbents and components.</strong> Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</p></details>

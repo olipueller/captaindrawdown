@@ -5,16 +5,16 @@ type: "directory"
 description: "Develops coastal ocean alkalinity enhancement by adding ground silicate minerals to seawater so that CO2 is turned into dissolved carbonates."
 url: "/directory/ephemeral/"
 pathway: "Ocean CDR"
-liveliness: "Active"
+liveliness: "Likely dead"
 seo_title: "Ephemeral: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://ephemeralcarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/ephemeral-carbon/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post dated 2026-11-28 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://ephemeralcarbon.com/" target="_blank" rel="noopener">ephemeralcarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/ephemeral-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -38,6 +38,7 @@ Ephemeral Carbon Inc. is an early-stage company in Santa Clara, California, that
 
 ### The entry
 
+- **2026-12-03:** Status: Active → Likely dead. No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03)
 - **2026-11-28:** Pathway changed from Enhanced Weathering to Ocean CDR; Method set to Ocean alkalinity enhancement ([source](https://ephemeralcarbon.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Pathway changed from Ocean CDR to Enhanced Weathering ([source](https://ephemeralcarbon.com/))

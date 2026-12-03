@@ -7,22 +7,22 @@ url: "/directory/sylva-fertilis/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Sylva Fertilis: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://terrafertilis.com/"
-company_linkedin: "https://www.linkedin.com/company/terra-fertilis/"
+company_linkedin: "https://www.linkedin.com/company/terrafertilis/"
 company_country: "France"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-13</span> <span class="why">Rests on a public mention on 2026-08-13 (&quot;Sylva Fertilis, Argentan, FR - Puro.earth&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/sylva-fertilis-argentan-fr/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://terrafertilis.com/" target="_blank" rel="noopener">terrafertilis.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terra-fertilis/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://terrafertilis.com/" target="_blank" rel="noopener">terrafertilis.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terrafertilis/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>France</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>

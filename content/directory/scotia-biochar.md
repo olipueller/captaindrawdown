@@ -7,7 +7,7 @@ url: "/directory/scotia-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Scotia BioChar: biochar company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_linkedin: "https://www.linkedin.com/company/scotia-biochar-inc/"
 company_country: "Canada"
 ---

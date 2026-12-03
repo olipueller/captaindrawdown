@@ -7,7 +7,7 @@ url: "/directory/repair/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "RepAir: direct air capture company, Israel | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.repair-carbon.com/"
 company_linkedin: "https://www.linkedin.com/company/repair-carbon/"
 company_country: "Israel"
@@ -22,7 +22,7 @@ company_country: "Israel"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Electrochemical</td></tr>
   <tr><th>Country</th><td>Israel</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Electrochemical.</strong> Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</p></details>

@@ -7,7 +7,7 @@ url: "/directory/aquatic-labs/"
 pathway: "Ocean CDR"
 liveliness: "No recent evidence"
 seo_title: "Aquatic Labs: ocean CDR services, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.aquatic-labs.com/"
 company_linkedin: "https://www.linkedin.com/company/aquatic-labs/"
 company_country: "United States"
@@ -24,7 +24,7 @@ company_country: "United States"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the ocean CDR pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>

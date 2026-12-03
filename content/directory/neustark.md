@@ -7,14 +7,14 @@ url: "/directory/neustark/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Neustark: mineralization company, Switzerland | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.neustark.com"
 company_linkedin: "https://www.linkedin.com/company/neustark/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-09-10 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-09-10 (registry read 2026-12-03) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.neustark.com" target="_blank" rel="noopener">neustark.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/neustark/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

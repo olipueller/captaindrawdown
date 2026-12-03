@@ -7,14 +7,14 @@ url: "/directory/truecoco-ghana/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Truecoco Ghana: biochar as a side business, Ghana | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.truecococarbon.green/"
 company_linkedin: "https://www.linkedin.com/company/truecoco-ghana-ltd/"
 company_country: "Ghana"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-12-03) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.truecococarbon.green/" target="_blank" rel="noopener">truecococarbon.green <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/truecoco-ghana-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

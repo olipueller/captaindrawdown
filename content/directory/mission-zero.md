@@ -7,14 +7,14 @@ url: "/directory/mission-zero/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Mission Zero: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.missionzero.tech/"
 company_linkedin: "https://www.linkedin.com/company/missionzerotech/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a post dated 2026-11-25 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-02</span> <span class="why">Rests on a post dated 2026-12-02 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.missionzero.tech/" target="_blank" rel="noopener">missionzero.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/missionzerotech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

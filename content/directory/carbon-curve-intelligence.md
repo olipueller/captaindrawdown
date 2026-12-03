@@ -7,7 +7,7 @@ url: "/directory/carbon-curve-intelligence/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Curve Intelligence: carbon removal services across pathways, Canada | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://intelligence.carboncurve.co"
 company_country: "Canada"
 ---

@@ -26,7 +26,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "India",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "323ppm",
@@ -102,34 +104,12 @@
     "status": "Active"
   },
   {
-    "name": "ACT Group",
-    "slug": "act-group",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Marketplace and broker",
-    "country": "Netherlands",
-    "status": "Active",
-    "size_class": "Large (250+)",
-    "size_rank": 4
-  },
-  {
     "name": "ADM",
     "slug": "adm",
     "category": "BECCS",
     "role": "supplier",
     "method": "Fermentation CO2 with storage",
     "country": "United States",
-    "status": "No recent evidence",
-    "size_class": "Large (250+)",
-    "size_rank": 4
-  },
-  {
-    "name": "ADNOC",
-    "slug": "adnoc",
-    "category": "DAC",
-    "role": "enabling",
-    "method": "Services and field building",
-    "country": "United Arab Emirates",
     "status": "No recent evidence",
     "size_class": "Large (250+)",
     "size_rank": 4
@@ -163,7 +143,9 @@
     "role": "enabling",
     "method": "Capture technology",
     "country": "Austria",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "APChemi",
@@ -181,7 +163,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Switzerland",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "ARC",
@@ -294,7 +278,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Aemetis",
@@ -303,7 +289,7 @@
     "role": "supplier",
     "method": "Fermentation CO2 with storage",
     "country": "United States",
-    "status": "No recent evidence",
+    "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
   },
@@ -314,16 +300,9 @@
     "role": "supplier",
     "method": "Electrochemical",
     "country": "Canada",
-    "status": "No recent evidence"
-  },
-  {
-    "name": "Aerial",
-    "slug": "aerial",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Marketplace and broker",
-    "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Africa Climate Ventures",
@@ -352,7 +331,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "AgroCCS",
@@ -364,6 +345,17 @@
     "status": "No recent evidence",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
+  },
+  {
+    "name": "Agrotech Bioenergy",
+    "slug": "agrotech-bioenergy",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "Malaysia",
+    "status": "No recent evidence",
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "AiS",
@@ -459,8 +451,8 @@
     "method": "Solid sorbent",
     "country": "United States",
     "status": "Active",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Airex Energy",
@@ -531,7 +523,9 @@
     "role": "supplier",
     "method": "Wastewater alkalinity enhancement",
     "country": "India",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "AlliedOffsets",
@@ -540,7 +534,9 @@
     "role": "enabling",
     "method": "Software and data",
     "country": "United Kingdom",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Alpine X",
@@ -576,17 +572,6 @@
     "size_rank": 1
   },
   {
-    "name": "Alto",
-    "slug": "alto",
-    "category": "BECCS",
-    "role": "supplier",
-    "method": "Fermentation CO2 with storage",
-    "country": "United States",
-    "status": "Active",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
-  },
-  {
     "name": "American BioCarbon",
     "slug": "american-biocarbon",
     "category": "Biochar",
@@ -604,7 +589,9 @@
     "role": "enabling",
     "method": "Biochar products",
     "country": "United States",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Ample Carbon",
@@ -726,6 +713,15 @@
     "size_rank": 4
   },
   {
+    "name": "Aqualibre Africa",
+    "slug": "aqualibre-africa",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "South Africa",
+    "status": "No recent evidence"
+  },
+  {
     "name": "Aquarry",
     "slug": "aquarry",
     "category": "Enhanced Weathering",
@@ -744,8 +740,8 @@
     "method": "Services and field building",
     "country": "United States",
     "status": "No recent evidence",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Arbon",
@@ -787,7 +783,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Arca",
@@ -799,15 +797,6 @@
     "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
-  },
-  {
-    "name": "Arianne Phosphate",
-    "slug": "arianne-phosphate",
-    "category": "Mineralization",
-    "role": "supplier",
-    "method": "Carbonation of waste and tailings",
-    "country": "Canada",
-    "status": "No recent evidence"
   },
   {
     "name": "Aries Clean Technologies",
@@ -837,6 +826,17 @@
     "method": "Biomass burial on land",
     "country": "Switzerland",
     "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
+  },
+  {
+    "name": "Artio",
+    "slug": "artio",
+    "category": "CDR in general",
+    "role": "enabling",
+    "method": "Rating and insurance",
+    "country": "United Kingdom",
+    "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -889,7 +889,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Morocco",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "AtmosClear",
@@ -918,7 +920,7 @@
     "role": "enabling",
     "method": "Marketplace and broker",
     "country": "Sweden",
-    "status": "Active"
+    "status": "Likely dead"
   },
   {
     "name": "Atoco",
@@ -952,26 +954,6 @@
     "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
-  },
-  {
-    "name": "Aymium",
-    "slug": "aymium",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "United States",
-    "status": "Active",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
-  },
-  {
-    "name": "Azure Engineering",
-    "slug": "azure-engineering",
-    "category": "Biochar",
-    "role": "enabling",
-    "method": "Services and field building",
-    "country": "United States",
-    "status": "No recent evidence"
   },
   {
     "name": "Azzera",
@@ -1084,7 +1066,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Vietnam",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "Banyu Carbon",
@@ -1144,7 +1128,7 @@
     "role": "supplier",
     "method": "Smallholder kiln projects",
     "country": "India",
-    "status": "Active",
+    "status": "No recent evidence",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
   },
@@ -1270,15 +1254,6 @@
     "size_rank": 1
   },
   {
-    "name": "BioCarbon",
-    "slug": "biocarbon",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "Australia",
-    "status": "No recent evidence"
-  },
-  {
     "name": "BioCirc",
     "slug": "biocirc",
     "category": "BECCS",
@@ -1372,7 +1347,9 @@
     "role": "enabling",
     "method": "Biochar products",
     "country": "United Kingdom",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Biochar Life",
@@ -1422,15 +1399,6 @@
     "method": "Biochar as a co-product",
     "country": "Switzerland",
     "status": "Active"
-  },
-  {
-    "name": "Biofine",
-    "slug": "biofine",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar as a co-product",
-    "country": "United States",
-    "status": "No recent evidence"
   },
   {
     "name": "Biokolprodukter",
@@ -1527,7 +1495,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Canada",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Blue Flint Ethanol",
@@ -1536,7 +1506,9 @@
     "role": "supplier",
     "method": "Fermentation CO2 with storage",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Blue Planet",
@@ -1627,7 +1599,9 @@
     "role": "enabling",
     "method": "Biochar products",
     "country": "Australia",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "C-Capsule",
@@ -1661,15 +1635,6 @@
     "status": "No recent evidence"
   },
   {
-    "name": "CAESG Platform",
-    "slug": "caesg-platform",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "Kazakhstan",
-    "status": "No recent evidence"
-  },
-  {
     "name": "CAWA",
     "slug": "cawa",
     "category": "CDR in general",
@@ -1687,7 +1652,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Germany",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "CDR.fyi",
@@ -1723,12 +1690,13 @@
     "size_rank": 1
   },
   {
-    "name": "CERES",
-    "slug": "ceres",
+    "name": "CERES-CERT",
+    "slug": "ceres-cert",
     "category": "Biochar",
     "role": "enabling",
     "method": "Services and field building",
-    "country": "Germany",
+    "country": "Switzerland",
+    "country_code": "CH",
     "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
@@ -1741,6 +1709,17 @@
     "method": "Biochar production",
     "country": "Canada",
     "status": "Active"
+  },
+  {
+    "name": "CO2 Lock",
+    "slug": "co2-lock-corp",
+    "category": "Mineralization",
+    "role": "supplier",
+    "method": "In-situ mineralization",
+    "country": "Canada",
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "CO2-Sync",
@@ -1859,7 +1838,9 @@
     "role": "enabling",
     "method": "Sorbents and components",
     "country": "Australia",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Calyx Global",
@@ -1882,15 +1863,6 @@
     "status": "No recent evidence"
   },
   {
-    "name": "Cap Clean",
-    "slug": "cap-clean",
-    "category": "BECCS",
-    "role": "supplier",
-    "method": "Biomass to hydrogen or fuels with CCS",
-    "country": "Canada",
-    "status": "No recent evidence"
-  },
-  {
     "name": "CapChar",
     "slug": "capchar",
     "category": "Biochar",
@@ -1909,7 +1881,9 @@
     "method": "Biochar production",
     "country": "United States",
     "country_code": "US",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Captur Tower",
@@ -2092,7 +2066,9 @@
     "role": "supplier",
     "method": "Solid sorbent",
     "country": "France",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Carbon America",
@@ -2122,8 +2098,8 @@
     "method": "Research and field building",
     "country": "United States",
     "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Carbon Capital",
@@ -2137,34 +2113,12 @@
     "size_rank": 1
   },
   {
-    "name": "Carbon Capture Coalition",
-    "slug": "carbon-capture-coalition",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Research and field building",
-    "country": "United States",
-    "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
     "name": "Carbon Cell",
     "slug": "carbon-cell",
     "category": "Biochar",
     "role": "supplier",
     "method": "Biochar in materials",
     "country": "United Kingdom",
-    "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
-  },
-  {
-    "name": "Carbon Centric",
-    "slug": "carbon-centric",
-    "category": "BECCS",
-    "role": "supplier",
-    "method": "Project developer",
-    "country": "Norway",
     "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
@@ -2425,7 +2379,9 @@
     "role": "enabling",
     "method": "Research and field building",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Carbon Remove",
@@ -2507,7 +2463,7 @@
     "role": "supplier",
     "method": "Ocean alkalinity enhancement",
     "country": "France",
-    "status": "Active",
+    "status": "Likely dead",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -2550,6 +2506,17 @@
     "method": "Pyrolysis equipment",
     "country": "Germany",
     "status": "No recent evidence"
+  },
+  {
+    "name": "Carbon350",
+    "slug": "carbon350",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "United Kingdom",
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "CarbonBlue",
@@ -2625,7 +2592,9 @@
     "method": "Rating and insurance",
     "country": "Italy",
     "country_code": "IT",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "CarbonPlan",
@@ -2766,7 +2735,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "France",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Carboneyes",
@@ -2803,17 +2774,6 @@
     "size_rank": 1
   },
   {
-    "name": "Carbonified",
-    "slug": "carbonified",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "Canada",
-    "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
     "name": "Carbonity",
     "slug": "carbonity",
     "category": "Biochar",
@@ -2831,7 +2791,9 @@
     "role": "supplier",
     "method": "Biochar as a co-product",
     "country": "France",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Carbonmark",
@@ -2852,6 +2814,15 @@
     "method": "Biochar production",
     "country": "Chile",
     "status": "Active"
+  },
+  {
+    "name": "Carbonpave",
+    "slug": "carbonpave",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar in materials",
+    "country": "Singapore",
+    "status": "No recent evidence"
   },
   {
     "name": "Carbonplace",
@@ -2915,7 +2886,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "New Zealand",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Carborok",
@@ -2944,7 +2917,7 @@
     "role": "supplier",
     "method": "Fermentation CO2 with storage",
     "country": "United States",
-    "status": "Suspect",
+    "status": "No recent evidence",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
   },
@@ -3091,6 +3064,17 @@
     "size_rank": 1
   },
   {
+    "name": "Circular Spring",
+    "slug": "circular-spring",
+    "category": "Biochar",
+    "role": "enabling",
+    "method": "Services and field building",
+    "country": "United States",
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
+  },
+  {
     "name": "Circularity2",
     "slug": "circularity2",
     "category": "Biochar",
@@ -3214,7 +3198,9 @@
     "role": "enabling",
     "method": "Marketplace and broker",
     "country": "Singapore",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Climate Vault Solutions",
@@ -3226,15 +3212,6 @@
     "status": "No recent evidence",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
-  },
-  {
-    "name": "ClimateCarbon",
-    "slug": "climatecarbon",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "Germany",
-    "status": "No recent evidence"
   },
   {
     "name": "ClimeCo",
@@ -3336,15 +3313,15 @@
     "size_rank": 2
   },
   {
-    "name": "Coal Products Limited",
-    "slug": "coal-products-limited",
+    "name": "Cochrane BioChar",
+    "slug": "cochrane-biochar-inc",
     "category": "Biochar",
     "role": "supplier",
-    "method": "Hydrothermal carbonization",
-    "country": "United Kingdom",
+    "method": "Biochar production",
+    "country": "Canada",
     "status": "No recent evidence",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Compensate",
@@ -3422,17 +3399,6 @@
     "status": "No recent evidence"
   },
   {
-    "name": "CtrlZ Climate Corporation",
-    "slug": "ctrlz-climate-corporation",
-    "category": "DAC",
-    "role": "supplier",
-    "method": "Not disclosed",
-    "country": "United States",
-    "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
     "name": "Cula",
     "slug": "cula",
     "category": "CDR in general",
@@ -3440,17 +3406,6 @@
     "method": "Measurement and verification",
     "country": "Germany",
     "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
-  },
-  {
-    "name": "CyanoCapture",
-    "slug": "cyanocapture",
-    "category": "Biomass Burial",
-    "role": "supplier",
-    "method": "Biomass burial on land",
-    "country": "United Kingdom",
-    "status": "Likely dead",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
   },
@@ -3499,24 +3454,13 @@
     "size_rank": 1
   },
   {
-    "name": "Dair Capture",
-    "slug": "dair-capture",
-    "category": "DAC",
-    "role": "enabling",
-    "method": "Capture units",
+    "name": "Dakota Biochar",
+    "slug": "dakota-biochar",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
     "country": "United States",
     "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
-    "name": "Danube Carbon Storage",
-    "slug": "danube-carbon-storage",
-    "category": "BECCS",
-    "role": "supplier",
-    "method": "Fermentation CO2 with storage",
-    "country": "Hungary",
-    "status": "Suspect",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -3530,15 +3474,6 @@
     "status": "No recent evidence",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
-  },
-  {
-    "name": "DeCarbo Cleantech",
-    "slug": "decarbo-cleantech",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "India",
-    "status": "No recent evidence"
   },
   {
     "name": "DeCarbon Tech",
@@ -3638,17 +3573,6 @@
     "size_rank": 3
   },
   {
-    "name": "Dowmann",
-    "slug": "dowmann",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "Ireland",
-    "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
     "name": "Down to Earth",
     "slug": "down-to-earth",
     "category": "Biochar",
@@ -3708,7 +3632,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Germany",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Earth Foundries",
@@ -3772,7 +3698,9 @@
     "role": "supplier",
     "method": "Biomass in building materials",
     "country": "Finland",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "EcoChar",
@@ -3826,17 +3754,6 @@
     "size_rank": 1
   },
   {
-    "name": "Ecologi",
-    "slug": "ecologi",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Marketplace and broker",
-    "country": "United Kingdom",
-    "status": "Active",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
-  },
-  {
     "name": "Ecological Carbon Offset Partners",
     "slug": "ecological-carbon-offset-partners",
     "category": "Biomass Burial",
@@ -3884,15 +3801,6 @@
     "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
-  },
-  {
-    "name": "Eleryc",
-    "slug": "eleryc",
-    "category": "DAC",
-    "role": "supplier",
-    "method": "Electrochemical",
-    "country": "United States",
-    "status": "No recent evidence"
   },
   {
     "name": "Elimini",
@@ -3975,17 +3883,6 @@
     "status": "No recent evidence"
   },
   {
-    "name": "Energnist CaptureCo",
-    "slug": "energnist-captureco",
-    "category": "BECCS",
-    "role": "supplier",
-    "method": "Waste-to-energy with CCS",
-    "country": "Denmark",
-    "status": "No recent evidence",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
-  },
-  {
     "name": "Energy Farmers",
     "slug": "energy-farmers",
     "category": "Biochar",
@@ -4036,7 +3933,7 @@
     "role": "supplier",
     "method": "Ocean alkalinity enhancement",
     "country": "United States",
-    "status": "Active",
+    "status": "Likely dead",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -4047,7 +3944,7 @@
     "role": "supplier",
     "method": "Direct ocean removal",
     "country": "United States",
-    "status": "Active",
+    "status": "No recent evidence",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
   },
@@ -4072,15 +3969,6 @@
     "status": "Active",
     "size_class": "Large (250+)",
     "size_rank": 4
-  },
-  {
-    "name": "Erda Illumine",
-    "slug": "erda-illumine",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Smallholder kiln projects",
-    "country": "India",
-    "status": "No recent evidence"
   },
   {
     "name": "Erguvan",
@@ -4140,7 +4028,9 @@
     "role": "enabling",
     "method": "Registry and standard",
     "country": "United Kingdom",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Exomad Green",
@@ -4152,6 +4042,17 @@
     "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
+  },
+  {
+    "name": "Exothermite",
+    "slug": "exothermite",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "United Kingdom",
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Explocom",
@@ -4232,17 +4133,6 @@
     "status": "No recent evidence",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
-  },
-  {
-    "name": "Forge Minerals",
-    "slug": "forge-minerals",
-    "category": "Mineralization",
-    "role": "supplier",
-    "method": "Mineral carbonation process",
-    "country": "United Kingdom",
-    "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
   },
   {
     "name": "Freeze Carbon",
@@ -4326,7 +4216,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Denmark",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "G2E",
@@ -4335,15 +4227,6 @@
     "role": "enabling",
     "method": "Pyrolysis equipment",
     "country": "Mexico",
-    "status": "No recent evidence"
-  },
-  {
-    "name": "G6Tgroup",
-    "slug": "g6tgroup",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Advisory and project development",
-    "country": "United Arab Emirates",
     "status": "No recent evidence"
   },
   {
@@ -4387,17 +4270,6 @@
     "size_rank": 1
   },
   {
-    "name": "Genvision",
-    "slug": "genvision",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Software and data",
-    "country": "Belgium",
-    "status": "No recent evidence",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
-  },
-  {
     "name": "German Biochar Association",
     "slug": "german-biochar-association",
     "category": "Biochar",
@@ -4415,7 +4287,7 @@
     "role": "supplier",
     "method": "Fermentation CO2 with storage",
     "country": "United States",
-    "status": "No recent evidence",
+    "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
   },
@@ -4614,6 +4486,17 @@
     "size_rank": 1
   },
   {
+    "name": "Green Valley Biochar",
+    "slug": "green-valley-biochar",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "United Arab Emirates",
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
+  },
+  {
     "name": "GreenCap Solutions",
     "slug": "greencap-solutions",
     "category": "DAC",
@@ -4631,7 +4514,9 @@
     "role": "supplier",
     "method": "Biochar as a co-product",
     "country": "Netherlands",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "GreenChar Climate Solutions",
@@ -4673,7 +4558,9 @@
     "role": "supplier",
     "method": "Smallholder kiln projects",
     "country": "India",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Greenlyte Carbon Technologies",
@@ -4685,15 +4572,6 @@
     "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
-  },
-  {
-    "name": "Groh Land Air & Water",
-    "slug": "groh-land-air-water",
-    "category": "Biochar",
-    "role": "enabling",
-    "method": "Biochar products",
-    "country": "United States",
-    "status": "Suspect"
   },
   {
     "name": "Ground Up",
@@ -4764,7 +4642,9 @@
     "role": "supplier",
     "method": "Fermentation CO2 with storage",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Heartyculture Natural Products",
@@ -4785,17 +4665,6 @@
     "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
-  },
-  {
-    "name": "Hemp Carbon Standard",
-    "slug": "hemp-carbon-standard",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Registry and standard",
-    "country": "Canada",
-    "status": "No recent evidence",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
   },
   {
     "name": "HerbaCarbo",
@@ -4829,6 +4698,15 @@
     "size_rank": 1
   },
   {
+    "name": "Hjelmsäter",
+    "slug": "hjelms-ater",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "Sweden",
+    "status": "No recent evidence"
+  },
+  {
     "name": "Hjelmsäters Egendom",
     "slug": "hjelmsaters-egendom",
     "category": "Biochar",
@@ -4844,7 +4722,9 @@
     "role": "enabling",
     "method": "Services and field building",
     "country": "United States",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Hovyu",
@@ -4952,7 +4832,9 @@
     "role": "supplier",
     "method": "Biogas and biomethane with CCS",
     "country": "Norway",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Inkan Negro",
@@ -5037,15 +4919,6 @@
     "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
-  },
-  {
-    "name": "International Tie Disposal",
-    "slug": "international-tie-disposal",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar production",
-    "country": "United States",
-    "status": "No recent evidence"
   },
   {
     "name": "Iroquois Bio",
@@ -5298,24 +5171,13 @@
     "size_rank": 2
   },
   {
-    "name": "LapWall",
-    "slug": "lapwall",
-    "category": "Biomass Burial",
+    "name": "Landforce",
+    "slug": "landforce",
+    "category": "Biochar",
     "role": "supplier",
-    "method": "Biomass in building materials",
-    "country": "Finland",
+    "method": "Biochar production",
+    "country": "United States",
     "status": "No recent evidence"
-  },
-  {
-    "name": "Leilac",
-    "slug": "leilac",
-    "category": "DAC",
-    "role": "enabling",
-    "method": "Sorbents and components",
-    "country": "Australia",
-    "status": "No recent evidence",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
   },
   {
     "name": "Liferaft",
@@ -5453,22 +5315,13 @@
     "status": "No recent evidence"
   },
   {
-    "name": "MARINIX Ocean Tech",
-    "slug": "marinix-ocean-tech",
-    "category": "Ocean CDR",
-    "role": "supplier",
-    "method": "Ocean fertilization",
-    "country": "Norway",
-    "status": "No recent evidence"
-  },
-  {
     "name": "MASH Makes",
     "slug": "mash-makes",
     "category": "Biochar",
     "role": "supplier",
     "method": "Biochar production",
     "country": "Denmark",
-    "status": "Active",
+    "status": "Likely dead",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
   },
@@ -5684,7 +5537,7 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United States",
-    "status": "Active",
+    "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -5737,7 +5590,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Nara Climate",
@@ -5746,7 +5601,9 @@
     "role": "supplier",
     "method": "Smallholder kiln projects",
     "country": "United Kingdom",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Nature Broking",
@@ -5822,8 +5679,8 @@
     "method": "Biochar production",
     "country": "United States",
     "status": "Likely dead",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Neutura.Earth",
@@ -6121,7 +5978,9 @@
     "role": "enabling",
     "method": "Services and field building",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Octavia Carbon",
@@ -6163,7 +6022,9 @@
     "role": "enabling",
     "method": "Rating and insurance",
     "country": "United States",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Omiti Biochar",
@@ -6256,7 +6117,7 @@
     "role": "supplier",
     "method": "Solid sorbent",
     "country": "United Kingdom",
-    "status": "No recent evidence"
+    "status": "Active"
   },
   {
     "name": "Oregon Biochar Solutions",
@@ -6316,15 +6177,6 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Poland",
-    "status": "No recent evidence"
-  },
-  {
-    "name": "PCA",
-    "slug": "pca",
-    "category": "BECCS",
-    "role": "supplier",
-    "method": "Pulp and paper with CCS",
-    "country": "United States",
     "status": "No recent evidence"
   },
   {
@@ -6438,6 +6290,17 @@
     "size_rank": 1
   },
   {
+    "name": "Patio Drummond",
+    "slug": "patio-drummond",
+    "category": "Mineralization",
+    "role": "supplier",
+    "method": "CO2 in concrete and building materials",
+    "country": "Canada",
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
+  },
+  {
     "name": "Pelican Renewables",
     "slug": "pelican-renewables",
     "category": "BECCS",
@@ -6447,15 +6310,6 @@
     "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
-  },
-  {
-    "name": "Pennsaco Technologies",
-    "slug": "pennsaco-technologies",
-    "category": "Biochar",
-    "role": "supplier",
-    "method": "Biochar as a co-product",
-    "country": "United States",
-    "status": "No recent evidence"
   },
   {
     "name": "Perivoli Climate Trust",
@@ -6540,8 +6394,8 @@
     "method": "Smallholder kiln projects",
     "country": "United States",
     "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Plantd Materials",
@@ -6594,7 +6448,9 @@
     "role": "supplier",
     "method": "Cropland rock application",
     "country": "India",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Pratt Energy",
@@ -6654,7 +6510,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "India",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "ProE Bioenergie",
@@ -6762,8 +6620,8 @@
     "method": "Biochar production",
     "country": "Germany",
     "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "PyroGenesys",
@@ -6938,7 +6796,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Portugal",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Reclimate",
@@ -6980,7 +6840,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United Kingdom",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Regen Agri-Source",
@@ -7008,7 +6870,9 @@
     "method": "Biochar production",
     "country": "United Kingdom",
     "country_code": "GB",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Relae",
@@ -7092,7 +6956,9 @@
     "role": "supplier",
     "method": "Waste-to-energy with CCS",
     "country": "Sweden",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "Renual",
@@ -7101,7 +6967,9 @@
     "role": "supplier",
     "method": "Cropland rock application",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "RepAir",
@@ -7111,8 +6979,8 @@
     "method": "Electrochemical",
     "country": "Israel",
     "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Residual Carbon",
@@ -7199,8 +7067,8 @@
     "method": "Biogas and biomethane with CCS",
     "country": "Germany",
     "status": "Active",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "Reverse Carbon",
@@ -7229,7 +7097,7 @@
     "role": "supplier",
     "method": "Carbonation of waste and tailings",
     "country": "United States",
-    "status": "Active",
+    "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -7294,17 +7162,6 @@
     "method": "Rock and input supply",
     "country": "Denmark",
     "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
-    "name": "Rockburst Technologies",
-    "slug": "rockburst-technologies",
-    "category": "Mineralization",
-    "role": "supplier",
-    "method": "Carbonation of waste and tailings",
-    "country": "Canada",
-    "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -7417,15 +7274,6 @@
     "size_rank": 1
   },
   {
-    "name": "SQUAKE",
-    "slug": "squake",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Marketplace and broker",
-    "country": "Germany",
-    "status": "No recent evidence"
-  },
-  {
     "name": "SRCNatura Sure",
     "slug": "srcnatura-sure",
     "category": "Biochar",
@@ -7452,7 +7300,9 @@
     "role": "supplier",
     "method": "Biochar as a co-product",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Safi Organics",
@@ -7519,17 +7369,6 @@
     "size_rank": 2
   },
   {
-    "name": "Seafields",
-    "slug": "seafields",
-    "category": "Biochar",
-    "role": "enabling",
-    "method": "Biochar products",
-    "country": "United Kingdom",
-    "status": "No recent evidence",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
-  },
-  {
     "name": "Senken",
     "slug": "senken",
     "category": "CDR in general",
@@ -7547,7 +7386,9 @@
     "role": "supplier",
     "method": "Biomass burial on land",
     "country": "Saudi Arabia",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Sequestra",
@@ -7611,7 +7452,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "Belize",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Silver Bullet Biochar",
@@ -7632,7 +7475,9 @@
     "role": "supplier",
     "method": "Cropland rock application",
     "country": "Ghana",
-    "status": "No recent evidence"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Sinkco Labs",
@@ -7781,8 +7626,8 @@
     "method": "Biochar production",
     "country": "Sweden",
     "status": "No recent evidence",
-    "size_class": "Large (250+)",
-    "size_rank": 4
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Sonnenerde",
@@ -7897,7 +7742,9 @@
     "role": "enabling",
     "method": "Marketplace and broker",
     "country": "Netherlands",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Stiesdal",
@@ -7918,8 +7765,8 @@
     "method": "Research and field building",
     "country": "Switzerland",
     "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Stockholm Exergi",
@@ -7931,17 +7778,6 @@
     "status": "Active",
     "size_class": "Large (250+)",
     "size_rank": 4
-  },
-  {
-    "name": "Storegga",
-    "slug": "storegga",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "CO2 transport and storage",
-    "country": "United Kingdom",
-    "status": "Likely dead",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
   },
   {
     "name": "Strategic Biofuels",
@@ -8080,8 +7916,8 @@
     "method": "Biochar production",
     "country": "France",
     "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Sylvera",
@@ -8198,7 +8034,9 @@
     "role": "enabling",
     "method": "CO2 transport and storage",
     "country": "United States",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "Tambora",
@@ -8230,15 +8068,6 @@
     "method": "Biochar production",
     "country": "India",
     "status": "No recent evidence"
-  },
-  {
-    "name": "Taranis",
-    "slug": "taranis",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Finance and investment",
-    "country": "France",
-    "status": "Active"
   },
   {
     "name": "Tau Carbon",
@@ -8377,7 +8206,9 @@
     "role": "enabling",
     "method": "Finance and investment",
     "country": "United States",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Terrasols",
@@ -8386,7 +8217,7 @@
     "role": "supplier",
     "method": "Cropland rock application",
     "country": "India",
-    "status": "No recent evidence",
+    "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
   },
@@ -8419,7 +8250,9 @@
     "role": "supplier",
     "method": "Smallholder kiln projects",
     "country": "Unknown",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "The Biochar Impact Company",
@@ -8459,7 +8292,9 @@
     "role": "supplier",
     "method": "Biochar production",
     "country": "United States",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "The New Black Biochar",
@@ -8480,8 +8315,8 @@
     "method": "Biochar production",
     "country": "Switzerland",
     "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "The Swiss Carbon Removal Platform",
@@ -8490,7 +8325,9 @@
     "role": "enabling",
     "method": "Research and field building",
     "country": "Switzerland",
-    "status": "Active"
+    "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Three Mountains Cocoa",
@@ -8500,17 +8337,6 @@
     "method": "Services and field building",
     "country": "Ghana",
     "status": "No recent evidence"
-  },
-  {
-    "name": "Tierra Foods",
-    "slug": "tierra-foods",
-    "category": "Mineralization",
-    "role": "supplier",
-    "method": "Biological mineralization",
-    "country": "United Kingdom",
-    "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
   },
   {
     "name": "Tierra Prieta",
@@ -8531,8 +8357,8 @@
     "method": "Services and field building",
     "country": "Switzerland",
     "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "TimberTurn",
@@ -8617,22 +8443,15 @@
     "status": "No recent evidence"
   },
   {
-    "name": "Treehouse California Almonds",
-    "slug": "treehouse-california-almonds",
-    "category": "Biochar",
-    "role": "enabling",
-    "method": "Biochar products",
-    "country": "United States",
-    "status": "No recent evidence"
-  },
-  {
     "name": "Triochar",
     "slug": "triochar",
     "category": "Biochar",
     "role": "supplier",
     "method": "Smallholder kiln projects",
     "country": "Germany",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "Tropicarbon",
@@ -8743,15 +8562,6 @@
     "size_rank": 1
   },
   {
-    "name": "United Earth Energy",
-    "slug": "united-earth-energy",
-    "category": "Biochar",
-    "role": "enabling",
-    "method": "Pyrolysis equipment",
-    "country": "United States",
-    "status": "Suspect"
-  },
-  {
     "name": "Unyte",
     "slug": "unyte",
     "category": "Biochar",
@@ -8778,6 +8588,17 @@
     "role": "supplier",
     "method": "Biochar as a co-product",
     "country": "United States",
+    "status": "No recent evidence",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
+  },
+  {
+    "name": "VELDO",
+    "slug": "veldo",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "Turkey",
     "status": "No recent evidence",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
@@ -8853,7 +8674,7 @@
     "role": "enabling",
     "method": "CO2 transport and storage",
     "country": "Canada",
-    "status": "No recent evidence",
+    "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
   },
@@ -8869,13 +8690,15 @@
     "size_rank": 3
   },
   {
-    "name": "Verbio",
-    "slug": "verbio",
-    "category": "BECCS",
+    "name": "Verde AgriTech",
+    "slug": "verde-agritech",
+    "category": "Enhanced Weathering",
     "role": "supplier",
-    "method": "Fermentation CO2 with storage",
-    "country": "Germany",
-    "status": "No recent evidence"
+    "method": "Cropland rock application",
+    "country": "Brazil",
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Verde Resources",
@@ -8914,8 +8737,8 @@
     "method": "Registry and standard",
     "country": "United States",
     "status": "Active",
-    "size_class": "Large (250+)",
-    "size_rank": 4
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Vesta",
@@ -9041,7 +8864,9 @@
     "role": "supplier",
     "method": "Smallholder kiln projects",
     "country": "Malaysia",
-    "status": "No recent evidence"
+    "status": "No recent evidence",
+    "size_class": "Medium (50 to 249)",
+    "size_rank": 3
   },
   {
     "name": "Wilson Biochar",
@@ -9120,8 +8945,8 @@
     "method": "Marketplace and broker",
     "country": "United States",
     "status": "Active",
-    "size_class": "Medium (50 to 249)",
-    "size_rank": 3
+    "size_class": "Large (250+)",
+    "size_rank": 4
   },
   {
     "name": "Yama",
@@ -9133,17 +8958,6 @@
     "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
-  },
-  {
-    "name": "Yellow Duck",
-    "slug": "yellow-duck",
-    "category": "DAC",
-    "role": "supplier",
-    "method": "Electrochemical",
-    "country": "Japan",
-    "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
   },
   {
     "name": "Yuanchu Technology",
@@ -9164,15 +8978,6 @@
     "status": "Active",
     "size_class": "Micro (under 10)",
     "size_rank": 1
-  },
-  {
-    "name": "ZS2",
-    "slug": "zs2",
-    "category": "Mineralization",
-    "role": "supplier",
-    "method": "CO2 in concrete and building materials",
-    "country": "Canada",
-    "status": "No recent evidence"
   },
   {
     "name": "ZeoDAC",
@@ -9203,17 +9008,6 @@
     "role": "supplier",
     "method": "Cropland rock application",
     "country": "Germany",
-    "status": "Active",
-    "size_class": "Small (10 to 49)",
-    "size_rank": 2
-  },
-  {
-    "name": "ZeroMission",
-    "slug": "zeromission",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Marketplace and broker",
-    "country": "Sweden",
     "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
@@ -9259,8 +9053,8 @@
     "method": "Services and field building",
     "country": "United States",
     "status": "No recent evidence",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
   },
   {
     "name": "atmosfair",
@@ -9369,17 +9163,6 @@
     "method": "Cropland rock application",
     "country": "Netherlands",
     "status": "Active",
-    "size_class": "Micro (under 10)",
-    "size_rank": 1
-  },
-  {
-    "name": "greentrade.tech",
-    "slug": "greentradetech",
-    "category": "CDR in general",
-    "role": "enabling",
-    "method": "Marketplace and broker",
-    "country": "Germany",
-    "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },

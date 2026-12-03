@@ -7,18 +7,21 @@ url: "/directory/terraset/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Terraset: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
+company_linkedin: "https://www.linkedin.com/company/terraset/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-24</span> <span class="why">Rests on a public mention on 2026-11-24 (&quot;PlantVillage+ and Terraset partnering to scale African biochar&quot;).</span> <a href="https://terraset.substack.com/p/plantvillage-and-terraset-partnering" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-30</span> <span class="why">Rests on a public mention on 2026-11-30 (&quot;The Terraset and Commons Opportunity Fund - Terraset&quot;).</span> <a href="https://terraset.substack.com/p/the-terraset-and-commons-opportunity" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terraset/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Finance and investment</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Finance and investment.</strong> Funds removal projects or companies, or structures the purchase agreements.</p></details>
@@ -47,6 +50,7 @@ Terraset is a US 501(c)(3) nonprofit founded in October 2022 by Alex Roetter and
 
 ### News that name the company
 
+- **2026-12-01:** The Terraset and Commons Opportunity Fund - Terraset ([source](https://terraset.substack.com/p/the-terraset-and-commons-opportunity))
 - **2026-11-24:** PlantVillage+ and Terraset partnering to scale African biochar ([source](https://terraset.substack.com/p/plantvillage-and-terraset-partnering))
 
 </div>

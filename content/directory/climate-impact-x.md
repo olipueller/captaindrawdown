@@ -7,8 +7,9 @@ url: "/directory/climate-impact-x/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Climate Impact X: carbon removal services across pathways, Singapore | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.climateimpactx.com/"
+company_linkedin: "https://www.linkedin.com/company/climate-impact-x/"
 company_country: "Singapore"
 ---
 
@@ -16,13 +17,14 @@ company_country: "Singapore"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the trading of durable carbon removal credits, such as those in its removals contract series, supports durable removal. Most of its trading covers other carbon credits and environmental commodities that are not durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-27</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-08-27 (&quot;Two of the most institutionally backed platforms in carbon markets are merging: Climate …&quot;).</span> <a href="https://www.linkedin.com/company/carbonmeld/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.climateimpactx.com/" target="_blank" rel="noopener">climateimpactx.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.climateimpactx.com/" target="_blank" rel="noopener">climateimpactx.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climate-impact-x/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>Singapore</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/carbonplace/">Carbonplace</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>

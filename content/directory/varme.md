@@ -7,7 +7,7 @@ url: "/directory/varme/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Varme: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.varme.ca/"
 company_linkedin: "https://www.linkedin.com/company/varme-energy/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the captured CO2 from the biogenic share of the waste counts as durable carbon removal. The captured CO2 from fossil-based waste such as plastics is avoided emissions, not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06-29</span> <span class="why">Rests on a public mention on 2026-06-29 (&quot;Varme Energy and Torchlight Face Project Cancellations Following Revised Federal and …&quot;) and 1 more dated sign.</span> <a href="https://biochartoday.com/news/varme-energy-and-torchlight-face-project-cancellations-following-revised-federal-and-alberta-industrial-carbon-tax-agreement/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06-29</span> <span class="why">Rests on a public mention on 2026-06-29 (&quot;Varme Energy and Torchlight Face Project Cancellations Following Revised Federal and …&quot;).</span> <a href="https://biochartoday.com/news/varme-energy-and-torchlight-face-project-cancellations-following-revised-federal-and-alberta-industrial-carbon-tax-agreement/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.varme.ca/" target="_blank" rel="noopener">varme.ca <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/varme-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

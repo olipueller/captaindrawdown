@@ -7,17 +7,17 @@ url: "/directory/brineworks/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Brineworks: direct air capture company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://brineworks.tech"
-company_linkedin: "https://www.linkedin.com/company/brine-works/"
+company_linkedin: "https://www.linkedin.com/company/brineworks/"
 company_country: "Netherlands"
 ---
 
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO₂ that Brineworks captures and puts into durable storage, such as the tonnes behind the Milkywire pre-purchase, counts as carbon removal here. CO₂ supplied for e-fuels, plastics or other uses where it is released again does not count.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-03 (&quot;What happens when you take a DAC system out of the lab and into the real world? 🌍 Four …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/brine-works/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://brineworks.tech" target="_blank" rel="noopener">brineworks.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/brine-works/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-03</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-11-03 (&quot;What happens when you take a DAC system out of the lab and into the real world? 🌍 Four …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/brine-works/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://brineworks.tech" target="_blank" rel="noopener">brineworks.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/brineworks/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

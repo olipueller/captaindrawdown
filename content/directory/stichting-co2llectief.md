@@ -7,14 +7,15 @@ url: "/directory/stichting-co2llectief/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Stichting CO2llectief: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://co2llectief.nl/"
+company_linkedin: "https://www.linkedin.com/company/stichting-co2llectief/"
 company_country: "Netherlands"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://co2llectief.nl/" target="_blank" rel="noopener">co2llectief.nl <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://co2llectief.nl/" target="_blank" rel="noopener">co2llectief.nl <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/stichting-co2llectief/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,6 +23,7 @@ company_country: "Netherlands"
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Marketplace and broker</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/sinkit/">Sinkit</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>

@@ -7,9 +7,9 @@ url: "/directory/relae/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Relae: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://relae.co"
-company_linkedin: "https://www.linkedin.com/company/carbon-direct/"
+company_linkedin: "https://www.linkedin.com/company/relae/"
 company_country: "United States"
 aliases: ["/directory/carbon-direct/"]
 ---
@@ -17,8 +17,8 @@ aliases: ["/directory/carbon-direct/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its diligence of removal projects and its advice to buyers of removal credits enable durable carbon removal. Its power and energy advisory and its work on forest and other nature-based credits do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://relae.co" target="_blank" rel="noopener">relae.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-direct/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-12-03 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://relae.co" target="_blank" rel="noopener">relae.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/relae/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -26,7 +26,7 @@ aliases: ["/directory/carbon-direct/"]
   <tr><th>Method</th><td>Advisory and project development</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Advisory and project development.</strong> Advises buyers or suppliers, or develops projects across several pathways.</p></details>
@@ -63,13 +63,9 @@ Relae, called Carbon Direct until September 2026, is a US advisory firm founded 
 
 ### News that name the company
 
-- **2026-11-27:** At a COP31 that failed to enhance climate finance or decarbonisation commitments ... ([LinkedIn page](https://www.linkedin.com/company/carbon-direct/))
 - **2026-11-27:** The New Nasdaq Issuance Calendar Advances Transparency in the Carbon Removal Market / Relae ... ([source](https://relae.co/blog/the-new-nasdaq-issuance-calendar-advances-transparency-in-the-carbon-removal-market))
 - **2026-09-23:** Relae, Microsoft Publish New High-Quality CDR Criteria, Addressing Delivery Risk For The First ... ([source](https://carbonherald.com/relae-microsoft-publish-new-high-quality-cdr-criteria-addressing-delivery-risk-for-the-first-time/))
 - **2026-09-22:** Carbon Direct Rebrands As Relae To Reflect Broader Climate And Energy Focus ([source](https://carbonherald.com/carbon-direct-rebrands-as-relae-to-reflect-broader-climate-and-energy-focus/))
-- **2026-09-02:** New case study: In March 2025, the Stockholm Exergi bioenergy with carbon captur ([LinkedIn page](https://www.linkedin.com/company/carbon-direct/))
-
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-26:</strong> Carbon Direct is proud that our scientist Katherine Vaz Gomes contributed to t (<a href="https://www.linkedin.com/company/carbon-direct/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-21:</strong> We’re excited to announce our first agroforestry deal: carbon removal offtakes with T (<a href="https://www.linkedin.com/company/carbon-direct/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

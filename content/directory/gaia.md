@@ -7,8 +7,9 @@ url: "/directory/gaia/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Gaia: BECCS division, Denmark | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.gaia-ccs.dk/"
+company_linkedin: "https://www.linkedin.com/company/gaia-online/"
 company_country: "Denmark"
 ---
 
@@ -16,7 +17,7 @@ company_country: "Denmark"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 from the biogenic share of the incinerated waste counts as durable carbon removal. Capture and storage of the fossil share is an emissions reduction, and the district heating is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.gaia-ccs.dk/" target="_blank" rel="noopener">gaia-ccs.dk <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.gaia-ccs.dk/" target="_blank" rel="noopener">gaia-ccs.dk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gaia-online/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>

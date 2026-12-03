@@ -5,7 +5,7 @@ build:
   list: never
 ---
 
-#### 430 researchers published in 2025, 360 of them for the first time {#researchers-per-year}
+#### 441 researchers published in 2025, 371 of them for the first time {#researchers-per-year}
 
 In 2020 it was 62 researchers. The lighter part of each bar is who had not published on carbon mineralization before.
 
@@ -13,35 +13,35 @@ In 2020 it was 62 researchers. The lighter part of each bar is who had not publi
 
 #### Works per quarter {#works-per-quarter}
 
-Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 59 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 4 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 64 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
 {{< chart "pathways/mineralization-works-per-quarter" >}}
 
 #### Variants {#variants}
 
-What the 599 works with an abstract are about, by variant of the method.
+What the 603 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
-| Industrial waste | 113 | 19 % |
+| Industrial waste | 114 | 19 % |
 | Mine tailings | 101 | 17 % |
-| Cement and concrete | 94 | 16 % |
+| Cement and concrete | 95 | 16 % |
 | Minerals in a reactor | 59 | 10 % |
-| In-situ injection | 36 | 6 % |
+| In-situ injection | 37 | 6 % |
 | Several variants | 28 | 5 % |
-| Other | 32 | 5 % |
+| Other | 33 | 5 % |
 | Not specified | 136 | 23 % |
 
 #### Funders named most often {#funders-named}
 
-309 of 503 works since 2021 name a funder (61 %). Share of those works that name at least one funder from the region: EU and member states 19 %, United States 25 %, China 22 %, United Kingdom 9 %, Other 41 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+310 of 506 works since 2021 name a funder (61 %). Share of those works that name at least one funder from the region: EU and member states 19 %, United States 24 %, China 22 %, United Kingdom 9 %, Other 41 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
-| National Natural Science Foundation of China | 55 |
+| National Natural Science Foundation of China | 56 |
 | U.S. Department of Energy | 38 |
 | Natural Sciences and Engineering Research Council of Canada | 25 |
-| National Key Research and Development Program of China | 20 |
+| National Key Research and Development Program of China | 21 |
 | National Science Foundation | 19 |
 | European Commission | 16 |
 | Engineering and Physical Sciences Research Council | 14 |

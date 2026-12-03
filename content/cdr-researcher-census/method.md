@@ -20,7 +20,7 @@ The numbers on the [homepage](/), the pathway pages and the data pages link to t
 
 ### Researcher {#researcher}
 
-Every author of a counted work. Author records of the same person count once; organisations that appear as authors and records OpenAlex deleted are left out. Two spans are in use and each number says which: the table of the homepage, the row of a pathway and the top lists count researchers **with a work since 2021**; a pathway page counts everyone with a work **since 2010**, so its total is larger. More: [who is a researcher](#who-is-a-researcher).
+Every author of a counted work. Author records of the same person count once; organisations that appear as authors and records OpenAlex deleted are left out. One span for the count, one for the rankings: every number of researchers (the homepage table, the row of a pathway, countries, sectors, the pathway pages) counts everyone with a work **since 2010**; the top lists rank by the works **since 2021**, and a list page says how many of the pathway's researchers have such a work. More: [who is a researcher](#who-is-a-researcher).
 
 ### Active researcher {#active-researcher}
 
@@ -64,7 +64,7 @@ Both tests have applied since 28 November 2026. The works they could touch were 
 
 ## Finding the works {#finding-the-works}
 
-Search phrases per pathway run against [OpenAlex](https://openalex.org/) every month and bring candidates: 89,712 so far, published since 2010. A search phrase only nominates a work. Nothing is classified by keywords, because the vocabulary overlaps with other fields: "weathering" is mostly geology, "carbon mineralization" mostly soil biology, "biochar" mostly water treatment and agronomy.
+Search phrases per pathway run against [OpenAlex](https://openalex.org/) every month and bring candidates: 90,078 so far, published since 2010. A search phrase only nominates a work. Nothing is classified by keywords, because the vocabulary overlaps with other fields: "weathering" is mostly geology, "carbon mineralization" mostly soil biology, "biochar" mostly water treatment and agronomy.
 
 ## Reading every work {#reading-every-work}
 
@@ -76,9 +76,9 @@ A language model reads the title and the abstract of every candidate and assigns
 | Peripheral | Removal is a real part but not the subject: one option among several, or underlying science the work frames as informing a method. | 19 % |
 | None | Not about removal, even when the vocabulary matches. | 59 % |
 
-Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 9,634 counted works on the published pathways, 659 (6.8 %) were judged from the title alone.
+Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 9,683 counted works on the published pathways, 663 (6.8 %) were judged from the title alone.
 
-Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 124 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
+Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 127 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
 
 ## Pathways {#pathways}
 
@@ -114,7 +114,7 @@ OpenAlex files many things as "article" or "report" that are no scientific work.
 | | Withdrawn and retracted records, repository entries with no text behind them |
 | | Datasets, code archives, supplements, news items, corrections, editorials |
 
-The rule reads what the record itself says: DOI, type, title, venue and the first words of the abstract. The rule is written down in the code, one line per kind. On the census as it stands, 1,602 records that the reading called core are left out this way, 1,209 of them meeting abstracts.
+The rule reads what the record itself says: DOI, type, title, venue and the first words of the abstract. The rule is written down in the code, one line per kind. On the census as it stands, 1,605 records that the reading called core are left out this way, 1,210 of them meeting abstracts.
 
 A preprint, its journal version and a repository copy are one work: records that OpenAlex has merged, that carry the same DOI, or that have the same title and share an author. A copy whose title lost its spaces or gained a version mark is the same title, and a deposit under a new title is the same work when it has the same authors and the same text. The published version stands for the work, with its authors, the highest citation count of the versions and the year of the earliest published version.
 
@@ -127,7 +127,7 @@ The chapters of one book count as one work of an author who wrote several of the
 From release 2026-12.1 on:
 
 - Equal value, equal rank. Two researchers with the same activity score share a rank, shown as =12; the next rank is the one after the block (1, 2, 2, 4).
-- The most-active list needs at least two counted works. One paper is no activity ranking. The most-cited list has no such minimum.
+- A list needs at least two counted works, the most-active and the most-cited list alike. One paper is no ranking of a person (for the most-cited lists since the release of 15 December 2026).
 - A list ends where the tie at its cut-off begins. If place 100 and place 101 share a score, nobody with that score is on the list. A list can therefore be shorter than 100 (or 50 for Europe), and its heading says how long it is.
 - Who is on no list has no profile page.
 
@@ -145,32 +145,32 @@ For every core work with an abstract, the strong model also notes the main kind 
 
 The census runs behind the calendar. OpenAlex adds a work weeks to months after it appears, and some records years later. Two rules follow, both measured on the day OpenAlex created each record.
 
-**Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 59 days after its end a quarter held 93 % of the works it holds a year or more later, after 424 days 96 %. Today 4 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
+**Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 64 days after its end a quarter held 93 % of the works it holds a year or more later, after 337 days 95 %. Today 3 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
 
-**The projection.** On 28 Nov of 2022 to 2025 the census would have shown 74 to 87 % of what each of those years held twelve months later:
+**The projection.** On 3 Dec of 2022 to 2025 the census would have shown 77 to 88 % of what each of those years held twelve months later:
 
-| Year | Works seen on 28 Nov | Works twelve months later | Share |
+| Year | Works seen on 3 Dec | Works twelve months later | Share |
 |---|---:|---:|---:|
-| 2022 | 486 | 653 | 74 % |
-| 2023 | 738 | 849 | 87 % |
-| 2024 | 1,055 | 1,239 | 85 % |
-| 2025 | 1,325 | 1,642 | 81 % |
+| 2022 | 503 | 655 | 77 % |
+| 2023 | 752 | 850 | 88 % |
+| 2024 | 1,077 | 1,239 | 87 % |
+| 2025 | 1,346 | 1,643 | 82 % |
 
-I divide the count of the running year by the mean share (81.8 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 28 Nov of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
+I divide the count of the running year by the mean share (83.5 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 3 Dec of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
 
-| | Projection for 2025, made on 28 Nov 2025 | Works twelve months later | Error | Outline for 2026 |
+| | Projection for 2025, made on 3 Dec 2025 | Works twelve months later | Error | Outline for 2026 |
 |---|---:|---:|---:|---|
-| All pathways | 1,613 | 1,642 | −1.8 % | – |
-| DAC | 461 | 481 | −4.1 % | yes |
-| Biochar | 475 | 475 | −0.1 % | yes |
-| Ocean CDR | 180 | 171 | +5.3 % | no |
-| BECCS | 135 | 150 | −9.9 % | no |
+| All pathways | 1,601 | 1,643 | −2.5 % | – |
+| DAC | 458 | 481 | −4.8 % | yes |
+| Biochar | 468 | 476 | −1.8 % | yes |
+| Ocean CDR | 180 | 171 | +5.0 % | no |
+| BECCS | 133 | 150 | −11.2 % | no |
 | Enhanced weathering | 156 | 151 | +3.2 % | yes |
-| Mineralization | 106 | 100 | +5.9 % | no |
-| Biomass burial | 19 | 22 | −11.5 % | no |
-| CDR in general | 176 | 189 | −6.6 % | no |
+| Mineralization | 105 | 100 | +4.7 % | yes |
+| Biomass burial | 19 | 22 | −13.5 % | no |
+| CDR in general | 178 | 189 | −5.6 % | no |
 
-Over all pathways the same test for the years before: 2023 projected 992, held 849 (+16.8 %, from 1 earlier year); 2024 projected 1,308, held 1,239 (+5.5 %, from 2 earlier years).
+Over all pathways the same test for the years before: 2023 projected 979, held 850 (+15.2 %, from 1 earlier year); 2024 projected 1,303, held 1,239 (+5.2 %, from 2 earlier years).
 
 Years that are over still grow: 2024 held 1,239 works twelve months after its cut-off day and holds 1,311 today (enhanced weathering: 82 and 89). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
@@ -179,6 +179,8 @@ Years that are over still grow: 2024 held 1,239 works twelve months after its cu
 The bar and line charts of the pathway pages are interactive: values under the pointer, series switched on and off, a table view, the data as CSV. Each chart also exists as a picture, which is what loads without JavaScript and what the download gives. Picture and interactive chart are drawn from the same numbers by the same code, so they cannot show different things.
 
 The first chart of a pathway's overview page sets papers, researchers and companies side by side, each as an index that is 100 in 2020 (or in the first later year in which all three reach five). Papers and researchers are the counts of this census per year. The line of companies counts the companies of the directory that are listed today and whose core business is carbon removal, from the year their domain was registered: the directory holds no founding year, and the domain year is a stand-in for it. Companies that closed before today are missing from that line, so its early years are a little low.
+
+Two charts are counted from the paper file of the release. The dot cloud of the paper database draws every counted work once, under its main pathway, at its year and its citations as OpenAlex counts them; a work without a citation stands in the band below 1. The cohort table of the census page sorts researchers by the year of their first counted work since 2010 and says what share has a counted work one to five years later and in any later year. The census begins in 2010, so the cohorts begin in 2012; a second work in the year of the first does not count as publishing again; cells that rest on the last calendar year are outlined, because that year still gains works.
 
 ## How the quality is checked {#how-the-quality-is-checked}
 

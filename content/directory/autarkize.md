@@ -7,7 +7,7 @@ url: "/directory/autarkize/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "autarkize: biochar equipment and inputs, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.autarkize.com"
 company_linkedin: "https://www.linkedin.com/company/autarkize/"
 company_country: "Germany"
@@ -58,6 +58,7 @@ Autarkize is a German climate-tech startup based in Pfronten/Allgäu that develo
 
 ### News that name the company
 
+- **2026-11-30:** Wir freuen uns, euch unser neues Projekt vorzustellen: Gemeinsam mit unserem Partner ... ([LinkedIn page](https://www.linkedin.com/company/autarkize/))
 - **2026-11-12:** Herzlichen Glückwunsch an autarkize zum SZ Gipfelstürmer-Award 2026! Wir gratulieren unserem ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7526648030737993738/))
 
 </div>

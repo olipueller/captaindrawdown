@@ -7,14 +7,15 @@ url: "/directory/alkamy-carbon/"
 pathway: "Enhanced Weathering"
 liveliness: "No recent evidence"
 seo_title: "Alkamy Carbon: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://alkamycarbon.com"
+company_linkedin: "https://www.linkedin.com/company/alkamy-carbon/"
 company_country: "India"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://alkamycarbon.com" target="_blank" rel="noopener">alkamycarbon.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://alkamycarbon.com" target="_blank" rel="noopener">alkamycarbon.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/alkamy-carbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
@@ -22,6 +23,7 @@ company_country: "India"
   <tr><th>Secondary pathways</th><td>Ocean CDR</td></tr>
   <tr><th>Method</th><td>Wastewater alkalinity enhancement</td></tr>
   <tr><th>Country</th><td>India</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Wastewater alkalinity enhancement.</strong> Doses alkaline minerals in wastewater treatment plants.</p></details>

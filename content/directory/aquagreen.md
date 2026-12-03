@@ -7,14 +7,14 @@ url: "/directory/aquagreen/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "AquaGreen: biochar equipment and inputs, Denmark | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://aquagreen.dk/"
 company_linkedin: "https://www.linkedin.com/company/aquagreenaps/"
 company_country: "Denmark"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-25</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-25 (&quot;One plant. Three test settings. Data the whole sector can use. Yesterday at the European …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/aquagreenaps/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 2 open roles on the cdrjobs board on 2026-12-03 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://aquagreen.dk/" target="_blank" rel="noopener">aquagreen.dk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aquagreenaps/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -23,6 +23,7 @@ company_country: "Denmark"
   <tr><th>Method</th><td>Pyrolysis equipment</td></tr>
   <tr><th>Country</th><td>Denmark</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
+  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Pyrolysis equipment.</strong> Builds pyrolysis or carbonization plants and kilns for biochar producers.</p></details>

@@ -7,7 +7,7 @@ url: "/directory/equinor/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Equinor: direct air capture as a side business, Norway | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.equinor.com/"
 company_linkedin: "https://www.linkedin.com/company/equinor/"
 company_country: "Norway"
@@ -17,7 +17,7 @@ aliases: ["/directory/equinorrolls-royce/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the direct air capture demonstrator from the Rolls-Royce acquisition counts as carbon removal here. Equinor's oil, gas and power business, and its transport and storage of fossil CO2 captured from industry, are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-01-07</span> <span class="why">Rests on dated evidence of 2026-01-07.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-02</span> <span class="why">Rests on a public mention on 2026-12-02 (&quot;Captura Series B Led by Equinor Funds Seawater CO2 Removal - ESG News&quot;) and 1 more dated sign.</span> <a href="https://esgnews.com/captura-series-b-equinor-seawater-carbon-removal/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.equinor.com/" target="_blank" rel="noopener">equinor.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/equinor/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -63,7 +63,13 @@ Equinor is an energy company headquartered in Stavanger, Norway, that produces o
 
 ### News that name the company
 
-- **2026-09-01:** More gas for Troll A and Kollsnes Thirty years after the Troll A platform first ([LinkedIn page](https://www.linkedin.com/company/equinor/))
+- **2026-12-03:** Equinor Backs Seawater CO2 Capture Startup Captura in $20M Round, GazeWire ([source](https://gazewire.com/energy-climate/equinor-ventures-leads-20m-series-b-for-seawater-carbon-capture-startup-captura))
+- **2026-12-02:** Equinor Unit Leads $20 Million Series B Funding Round for US Startup Captura / ... ([source](https://www.marketscreener.com/news/equinor-unit-leads-20-million-series-b-funding-round-for-us-startup-captura-ce7851dfdc81f221))
+- **2026-12-02:** Captura Series B Led by Equinor Funds Seawater CO2 Removal - ESG News ([source](https://esgnews.com/captura-series-b-equinor-seawater-carbon-removal/))
+- **2026-12-02:** Equinor Ventures: Captura Series B ([source](https://energyreader.io/brief/20598))
+- **2026-12-01:** Equinor Backs Startup That Captures Carbon Dioxide From Seawater ([source](https://www.energyconnects.com/news/gas-lng/2026/december/equinor-backs-startup-that-captures-carbon-dioxide-from-seawater/))
+
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-12-01:</strong> Equinor Backs Startup That Captures CO2 From Seawater | Rigzone (<a href="https://www.rigzone.com/news/equinor_backs_startup_that_captures_co2_from_seawater-01-dec-2026-185211-article" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-01:</strong> More gas for Troll A and Kollsnes Thirty years after the Troll A platform first (<a href="https://www.linkedin.com/company/equinor/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

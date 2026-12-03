@@ -7,14 +7,14 @@ url: "/directory/low-carbon-materials/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Low Carbon Materials: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.lowcarbonmaterials.com/"
 company_linkedin: "https://www.linkedin.com/company/lowcarbonmaterials/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-29</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-29 (&quot;🏡 ACLA® has been used to enable net zero asphalt to surface the roads of a housing …&quot;).</span> <a href="https://www.linkedin.com/company/lowcarbonmaterials/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-30</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-30 (&quot;🌱 The UK&#x27;s first carbon-negative ready-mixed concrete containing ACLA®. 🐟 It was poured …&quot;).</span> <a href="https://www.linkedin.com/company/lowcarbonmaterials/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.lowcarbonmaterials.com/" target="_blank" rel="noopener">lowcarbonmaterials.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lowcarbonmaterials/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -59,6 +59,7 @@ Low Carbon Materials (LCM) makes carbon-negative additives for asphalt and concr
 
 ### News that name the company
 
+- **2026-11-30:** The UK's first carbon-negative ready-mixed concrete containing ACLA®. It ... ([LinkedIn page](https://www.linkedin.com/company/lowcarbonmaterials/))
 - **2026-10-29:** ACLA® has been used to enable net zero asphalt to surface the roads of a hou ([LinkedIn page](https://www.linkedin.com/company/lowcarbonmaterials/))
 - **2026-09-22:** 2 more projects out the door. We sold out in 2025. Every tonne we produce ([LinkedIn page](https://www.linkedin.com/company/lowcarbonmaterials/))
 

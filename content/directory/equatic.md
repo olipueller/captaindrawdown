@@ -5,16 +5,16 @@ type: "directory"
 description: "Uses seawater electrolysis to permanently store atmospheric CO2 as dissolved bicarbonate and solid calcium/magnesium carbonates, while co-producing green hydrogen."
 url: "/directory/equatic/"
 pathway: "Ocean CDR"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Equatic: ocean CDR company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.equatic.tech/"
 company_linkedin: "https://www.linkedin.com/company/equatic-tech/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-11-08</span> <span class="why">Rests on a post dated 2025-11-08 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.equatic.tech/" target="_blank" rel="noopener">equatic.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/equatic-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -48,6 +48,7 @@ Equatic is a carbon removal company combining carbon dioxide removal and green h
 
 ### The entry
 
+- **2026-12-03:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Direct ocean removal ([source](https://www.equatic.tech/))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.equatic.tech/articles/equatic-secures-11-6mm-series-a-funding-to-advance-permanent-carbon-removal-and-green-hydrogen-production))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))

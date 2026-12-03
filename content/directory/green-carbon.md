@@ -7,7 +7,7 @@ url: "/directory/green-carbon/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Green Carbon: biochar as a side business, Japan | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-11-30"
 company_url: "https://green-carbon.co.jp/"
 company_linkedin: "https://www.linkedin.com/company/green-carbon-inc/"
 company_country: "Japan"
@@ -16,7 +16,7 @@ company_country: "Japan"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar projects count as durable carbon removal here. Rice paddy and cattle methane reduction, forest conservation, mangrove, afforestation and carbon farming credits are emission reductions or nature-based storage and are not counted as durable removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-03</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-03 (&quot;【🌾 Green Carbon Signs MOU with New Forests in Vietnam🇻🇳】 We are pleased to announce that …&quot;).</span> <a href="https://www.linkedin.com/company/green-carbon-inc/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-30</span> <span class="why">Rests on a post on a LinkedIn page, first seen on 2026-11-30 (&quot;📣 Big news from Terrasols! We are delighted to share that we have signed an MoU with …&quot;).</span> <a href="https://www.linkedin.com/company/terrasols/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://green-carbon.co.jp/" target="_blank" rel="noopener">green-carbon.co.jp <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/green-carbon-inc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -25,7 +25,7 @@ company_country: "Japan"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Japan</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
   <tr><th>Listed on registries</th><td>Isometric</td></tr>
 </table>

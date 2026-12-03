@@ -7,23 +7,25 @@ url: "/directory/alliedoffsets/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "AlliedOffsets: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.alliedoffsets.com"
+company_linkedin: "https://www.linkedin.com/company/alliedoffsets/"
 company_country: "United Kingdom"
 ---
 
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The carbon removals data and analysis serve durable carbon removal. Most of the platform covers the wider voluntary and compliance carbon market, including avoidance and nature-based credits, which are not durable removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.alliedoffsets.com" target="_blank" rel="noopener">alliedoffsets.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-12-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.alliedoffsets.com" target="_blank" rel="noopener">alliedoffsets.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/alliedoffsets/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Software and data</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Software and data.</strong> Software, data or analytics for the removal market that is not MRV.</p></details>

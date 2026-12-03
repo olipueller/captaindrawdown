@@ -7,7 +7,7 @@ url: "/directory/solor-bioenergy/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Solör Bioenergy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://solorbioenergi.com/"
 company_linkedin: "https://www.linkedin.com/company/sol%C3%B6r-bioenergi-ab/"
 company_country: "Sweden"
@@ -25,8 +25,7 @@ aliases: ["/directory/solör-bioenergy/"]
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
-  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/bussme-biochar/">Bussme Energy</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>

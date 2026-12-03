@@ -13,16 +13,16 @@ In 2020 it was 0 researchers. The lighter part of each bar is who had not publis
 
 #### Variants {#variants}
 
-What the 86 works with an abstract are about, by variant of the method.
+What the 87 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
-| Wood burial | 16 | 19 % |
+| Wood burial | 16 | 18 % |
 | Ocean sinking | 9 | 10 % |
 | Bio-oil | 3 | 3 % |
 | Several variants | 3 | 3 % |
-| Other | 35 | 41 % |
-| Not specified | 20 | 23 % |
+| Other | 35 | 40 % |
+| Not specified | 21 | 24 % |
 
 #### Funders named most often {#funders-named}
 

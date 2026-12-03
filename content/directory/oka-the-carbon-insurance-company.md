@@ -7,8 +7,9 @@ url: "/directory/oka-the-carbon-insurance-company/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Oka, The Carbon Insurance Company: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://carboninsurance.co"
+company_linkedin: "https://www.linkedin.com/company/oka-the-carbon-insurance-company/"
 company_country: "United States"
 ---
 
@@ -16,13 +17,14 @@ company_country: "United States"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its cover for carbon removal credits such as biochar supports durable removal. Its insurance for avoidance credits such as cookstove projects and for clean-energy loans does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-17</span> <span class="why">Rests on a post dated 2026-11-17 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://carboninsurance.co" target="_blank" rel="noopener">carboninsurance.co <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carboninsurance.co" target="_blank" rel="noopener">carboninsurance.co <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/oka-the-carbon-insurance-company/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Rating and insurance</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Rating and insurance.</strong> Rates removal projects or insures their delivery.</p></details>

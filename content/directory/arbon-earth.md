@@ -7,15 +7,15 @@ url: "/directory/arbon-earth/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "Arbon Earth: ocean CDR company, Sweden | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://arbon.earth/"
-company_linkedin: "https://www.linkedin.com/company/arbon-earth-ab/"
+company_linkedin: "https://www.linkedin.com/company/arbon-earth/"
 company_country: "Sweden"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-16</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-10-16 (&quot;Arbon Earth has secured a pioneering permit in Indonesia to expand its seaweed-based …&quot;).</span> <a href="https://www.linkedin.com/company/arbon-earth-ab/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://arbon.earth/" target="_blank" rel="noopener">arbon.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/arbon-earth-ab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a post dated 2026-11-27 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://arbon.earth/" target="_blank" rel="noopener">arbon.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/arbon-earth/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Ocean CDR</td></tr>

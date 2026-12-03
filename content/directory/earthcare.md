@@ -7,7 +7,7 @@ url: "/directory/earthcare/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Earthcare: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.earthcarellc.com"
 company_linkedin: "https://www.linkedin.com/company/earthcarellc/"
 company_country: "United States"
@@ -15,7 +15,7 @@ aliases: ["/directory/earthcare-solutions/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2027-12-31 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2027-12-31 (registry read 2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.earthcarellc.com" target="_blank" rel="noopener">earthcarellc.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/earthcarellc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

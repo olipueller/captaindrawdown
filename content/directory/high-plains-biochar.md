@@ -7,15 +7,15 @@ url: "/directory/high-plains-biochar/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "High Plains Biochar: biochar equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.hpbiochar.com/"
-company_linkedin: "https://www.linkedin.com/company/high-plains-biochar-llc/"
+company_linkedin: "https://www.linkedin.com/company/high-plains-biochar/"
 company_country: "United States"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-07-11</span> <span class="why">Rests on a post of its own of 2026-07-11 (&quot;High Plains Biochar | Biochar Stoves&quot;).</span> <a href="https://www.hpbiochar.com/stoves" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.hpbiochar.com/" target="_blank" rel="noopener">hpbiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/high-plains-biochar-llc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.hpbiochar.com/" target="_blank" rel="noopener">hpbiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/high-plains-biochar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

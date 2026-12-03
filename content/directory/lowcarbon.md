@@ -7,9 +7,9 @@ url: "/directory/lowcarbon/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "LowCarbon: direct air capture company, South Korea | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.lowcarbon.co.kr/en/"
-company_linkedin: "https://www.linkedin.com/company/%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8/"
+company_linkedin: "https://www.linkedin.com/company/로우카본/"
 company_country: "South Korea"
 ---
 
@@ -17,7 +17,7 @@ company_country: "South Korea"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the Zero C direct air capture, where its CO2 ends up in durable form such as carbonate in concrete, can count as carbon removal. Capture of fossil CO2 at industrial sites and in natural gas hydrogen production, and carbonates sold for paper, paint, food or other uses, are not durable removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.lowcarbon.co.kr/en/" target="_blank" rel="noopener">lowcarbon.co.kr/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/%EB%A1%9C%EC%9A%B0%EC%B9%B4%EB%B3%B8/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.lowcarbon.co.kr/en/" target="_blank" rel="noopener">lowcarbon.co.kr/en <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/로우카본/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

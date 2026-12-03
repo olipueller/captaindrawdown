@@ -7,21 +7,23 @@ url: "/directory/wild-asia/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Wild Asia: biochar as a side business, Malaysia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.wildasia.org"
+company_linkedin: "https://www.linkedin.com/company/wild-asia/"
 company_country: "Malaysia"
 aliases: ["/directory/wild-asia-sdn-bhd/"]
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.wildasia.org" target="_blank" rel="noopener">wildasia.org <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.wildasia.org" target="_blank" rel="noopener">wildasia.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/wild-asia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Smallholder kiln projects</td></tr>
   <tr><th>Country</th><td>Malaysia</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>

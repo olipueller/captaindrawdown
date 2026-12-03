@@ -15,7 +15,7 @@ company_country: "Colombia"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar it produces and applies to soil counts as durable carbon removal. Its microbial bioinputs and advisory work do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-08-28 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2029-08-28 (registry read 2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.siriusregenerative.co/" target="_blank" rel="noopener">siriusregenerative.co <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

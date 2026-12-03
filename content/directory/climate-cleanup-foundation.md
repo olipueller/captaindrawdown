@@ -7,7 +7,7 @@ url: "/directory/climate-cleanup-foundation/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Climate Cleanup Foundation: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://climatecleanup.org"
 company_linkedin: "https://www.linkedin.com/company/climatecleanup/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its method for carbon stored in biobased buildings and its Sargassum sinking pilot relate to durable removal. Its work on farm soil, agroforestry, mangroves and seagrass is not counted as durable removal here.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-04</span> <span class="why">Rests on a post dated 2026-11-04 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-30</span> <span class="why">Rests on a post dated 2026-11-30 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://climatecleanup.org" target="_blank" rel="noopener">climatecleanup.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/climatecleanup/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

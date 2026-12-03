@@ -7,7 +7,7 @@ url: "/directory/carbon-business-council/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Business Council: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.carbonbusinesscouncil.org/"
 company_linkedin: "https://www.linkedin.com/company/carbonbusinesscouncil/"
 company_country: "United States"
@@ -22,7 +22,7 @@ company_country: "United States"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Research and field building.</strong> Non-profits, alliances and research organisations that build the field.</p></details>

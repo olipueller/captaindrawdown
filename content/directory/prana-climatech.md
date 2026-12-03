@@ -7,12 +7,14 @@ url: "/directory/prana-climatech/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Prana Climatech: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
+company_linkedin: "https://www.linkedin.com/company/prana-climatech-private-limited/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-11-28.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-12-03.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/prana-climatech-private-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>
@@ -20,7 +22,8 @@ company_country: "India"
   <tr><th>Secondary pathways</th><td>Biochar</td></tr>
   <tr><th>Method</th><td>Cropland rock application</td></tr>
   <tr><th>Country</th><td>India</td></tr>
-  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>

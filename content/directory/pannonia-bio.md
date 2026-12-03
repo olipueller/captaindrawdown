@@ -7,7 +7,7 @@ url: "/directory/pannonia-bio/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Pannonia Bio: BECCS as a side business, Hungary | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.pannoniabio.com/"
 company_linkedin: "https://www.linkedin.com/company/pannonia-bio-zrt/"
 company_country: "Hungary"
@@ -25,7 +25,6 @@ company_country: "Hungary"
   <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>Hungary</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Related entries</th><td><a href="/directory/danube-carbon-storage/">Danube Carbon Storage</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Fermentation CO2 with storage.</strong> Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</p></details>

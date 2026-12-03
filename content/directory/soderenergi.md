@@ -7,16 +7,16 @@ url: "/directory/soderenergi/"
 pathway: "BECCS"
 liveliness: "Suspect"
 seo_title: "Söderenergi: BECCS as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.soderenergi.se/"
-company_linkedin: "https://www.linkedin.com/company/s%C3%B6derenergi-ab/"
+company_linkedin: "https://www.linkedin.com/company/söderenergi-ab/"
 company_country: "Sweden"
 aliases: ["/directory/söderenergi/"]
 ---
 
 
 <p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="when">newest dated evidence 2026-03-02</span> <span class="why">Its removal project is paused. In February 2026 Söderenergi&#x27;s Board paused its BECCS project at the Igelsta CHP plant, which had targeted 500,000 t/yr of biogenic CO2 removals by 2030, and kept the option to revisit it if conditions improve.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.soderenergi.se/" target="_blank" rel="noopener">soderenergi.se <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/s%C3%B6derenergi-ab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.soderenergi.se/" target="_blank" rel="noopener">soderenergi.se <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/söderenergi-ab/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>

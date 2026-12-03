@@ -7,15 +7,15 @@ url: "/directory/bakz4ever/"
 pathway: "DAC"
 liveliness: "Likely dead"
 seo_title: "Bakz4ever: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://bakz4ever.in/"
-company_linkedin: "https://www.linkedin.com/company/blue-rats-energy/"
+company_linkedin: "https://www.linkedin.com/company/bakz4ever/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://bakz4ever.in/" target="_blank" rel="noopener">bakz4ever.in <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/blue-rats-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://bakz4ever.in/" target="_blank" rel="noopener">bakz4ever.in <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/bakz4ever/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

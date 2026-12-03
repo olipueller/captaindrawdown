@@ -7,7 +7,8 @@ url: "/directory/harvestone-low-carbon-partners/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Harvestone Low Carbon Partners: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
+company_linkedin: "https://www.linkedin.com/company/harvestonelcp/"
 company_country: "United States"
 ---
 
@@ -15,12 +16,14 @@ company_country: "United States"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the captured and stored fermentation CO2 counts as durable removal. The ethanol it sells is fuel that is burned, and that carbon is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/harvestonelcp/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Fermentation CO2 with storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/blue-flint-ethanol/">Blue Flint Ethanol</a>, <a href="/directory/iroquois-bio/">Iroquois Bio</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>

@@ -7,14 +7,15 @@ url: "/directory/tallgrass-energy/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Tallgrass Energy: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://tallgrass.com"
+company_linkedin: "https://www.linkedin.com/company/tallgrassenergy/"
 company_country: "United States"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://tallgrass.com" target="_blank" rel="noopener">tallgrass.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://tallgrass.com" target="_blank" rel="noopener">tallgrass.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/tallgrassenergy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>
@@ -22,6 +23,7 @@ company_country: "United States"
   <tr><th>Secondary pathways</th><td>BECCS</td></tr>
   <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>

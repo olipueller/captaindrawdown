@@ -13,7 +13,7 @@ company_country: "Germany"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.nordgau-carbon.de/" target="_blank" rel="noopener">nordgau-carbon.de <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

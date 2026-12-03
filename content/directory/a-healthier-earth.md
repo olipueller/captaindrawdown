@@ -7,7 +7,7 @@ url: "/directory/a-healthier-earth/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "A Healthier Earth: biochar division, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://ahealthierearth.com"
 company_linkedin: "https://www.linkedin.com/company/ahealthierearth/"
 company_country: "United Kingdom"
@@ -22,7 +22,7 @@ company_country: "United Kingdom"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
-  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a division of a larger company</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>

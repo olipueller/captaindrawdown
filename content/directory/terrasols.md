@@ -5,16 +5,16 @@ type: "directory"
 description: "Crushes volcanic basalt and applies it to smallholder farmers' fields in India to accelerate mineral weathering and permanently remove atmospheric CO₂."
 url: "/directory/terrasols/"
 pathway: "Enhanced Weathering"
-liveliness: "No recent evidence"
+liveliness: "Active"
 seo_title: "Terrasols: enhanced weathering company, India | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://terrasols.earth/"
 company_linkedin: "https://www.linkedin.com/company/terrasols/"
 company_country: "India"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-30</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-11-30 (&quot;📣 Big news from Terrasols! We are delighted to share that we have signed an MoU with …&quot;).</span> <a href="https://www.linkedin.com/company/terrasols/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://terrasols.earth/" target="_blank" rel="noopener">terrasols.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terrasols/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -47,6 +47,7 @@ Terrasols (Terrasols Solutions) is an India-based enhanced rock weathering start
 
 ### The entry
 
+- **2026-12-03:** Status: No recent evidence → Active. Rests on a post on its own LinkedIn page, first seen on 2026-11-30 (" Big news from Terrasols! We are delighted to share that we have signed an MoU with ...")
 - **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Method set to Cropland rock application ([source](https://terrasols.earth/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
@@ -59,6 +60,7 @@ Terrasols (Terrasols Solutions) is an India-based enhanced rock weathering start
 
 ### News that name the company
 
+- **2026-11-30:** Big news from Terrasols! We are delighted to share that we have signed an MoU with ... ([LinkedIn page](https://www.linkedin.com/company/terrasols/))
 - **2026-08-01:** Data transparency is growing in ERW, and that's worth celebr (found in the feed of Terrasols Solutions Private Limited) ([LinkedIn page](https://www.linkedin.com/company/greenlife-sustainability/))
 - **2026-07-25:** Data transparency is growing in ERW, and that's worth celebrating! Today we're announcin ([LinkedIn page](https://www.linkedin.com/company/greenlife-sustainability/))
 

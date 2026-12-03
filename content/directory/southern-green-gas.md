@@ -7,7 +7,7 @@ url: "/directory/southern-green-gas/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Southern Green Gas: direct air capture company, Australia | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.southerngreengas.com.au/"
 company_linkedin: "https://www.linkedin.com/company/southern-green-gas/"
 company_country: "Australia"
@@ -16,7 +16,7 @@ company_country: "Australia"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 captured from air and stored permanently in geological formations counts as durable carbon removal. CO2 supplied to greenhouses or turned into synthetic fuels such as e-kerosene is released again and does not count.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-23</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-23 (&quot;Capturing CO2 directly from the atmosphere is a vital step for decarbonising sectors …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/company/southern-green-gas/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08-23</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-08-23 (&quot;Capturing CO2 directly from the atmosphere is a vital step for decarbonising sectors …&quot;).</span> <a href="https://www.linkedin.com/company/southern-green-gas/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.southerngreengas.com.au/" target="_blank" rel="noopener">southerngreengas.com.au <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/southern-green-gas/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

@@ -5,9 +5,9 @@ type: "directory"
 description: "Indiana corn ethanol producer developing capture and underground storage of its fermentation CO2 through a joint venture with Vault 44.01."
 url: "/directory/cardinal-ethanol/"
 pathway: "BECCS"
-liveliness: "Suspect"
+liveliness: "No recent evidence"
 seo_title: "Cardinal Ethanol: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.cardinalethanol.com/"
 company_linkedin: "https://www.linkedin.com/company/cardinal-ethanol-llc/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the fermentation CO2 that is captured and injected underground counts as durable carbon removal. The ethanol itself is sold as fuel and burned, so ethanol production is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.cardinalethanol.com/" target="_blank" rel="noopener">cardinalethanol.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/cardinal-ethanol-llc/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -46,6 +46,7 @@ Cardinal Ethanol produces corn ethanol at its plant in Union City, Indiana, with
 
 ### The entry
 
+- **2026-12-03:** Status: Suspect → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.cardinalethanol.com/))
 - **2026-11-28:** Status: Active → Suspect. Has a public mention on 2026-07-04, but its website shows a parked or abandoned domain (2026-11-28) ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://www.prnewswire.com/news-releases/vault-44-01-to-construct-first-ccs-project-in-indiana-with-epa-class-vi-permit-approval-302737596.html))

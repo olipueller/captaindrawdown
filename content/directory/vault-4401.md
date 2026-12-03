@@ -5,9 +5,9 @@ type: "directory"
 description: "Develops and operates near-site CO2 capture, transport and geologic storage projects with ethanol producers and other industrial emitters in North America."
 url: "/directory/vault-4401/"
 pathway: "CDR in general"
-liveliness: "No recent evidence"
+liveliness: "Active"
 seo_title: "Vault 44.01: carbon removal services across pathways, Canada | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.vault4401.com/"
 company_linkedin: "https://www.linkedin.com/company/vault-44-01/"
 company_country: "Canada"
@@ -16,7 +16,7 @@ company_country: "Canada"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Storing biogenic CO2 from ethanol fermentation counts as durable carbon removal. Storing CO2 from fossil industrial sources is emissions reduction, not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 3 open roles on the cdrjobs board on 2026-12-03 and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.vault4401.com/" target="_blank" rel="noopener">vault4401.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/vault-44-01/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -25,6 +25,7 @@ company_country: "Canada"
   <tr><th>Method</th><td>CO2 transport and storage</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>CDI portfolio</th><td>yes <small>(a portfolio company of Carbon Drawdown Initiative, which publishes this website)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
@@ -47,6 +48,7 @@ Vault 44.01 develops carbon capture and storage projects with industrial emitter
 
 ### The entry
 
+- **2026-12-03:** Status: No recent evidence → Active. Rests on 3 open roles on the cdrjobs board on 2026-12-03 and 1 more dated sign
 - **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-29:** Entry of its own again: it had been folded into 44.01, which is another company ([source](https://www.vault4401.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))

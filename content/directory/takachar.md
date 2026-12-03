@@ -7,7 +7,7 @@ url: "/directory/takachar/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Takachar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://takachar.com/"
 company_linkedin: "https://www.linkedin.com/company/takachar/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar applied to soil in fertilizer blends counts as durable removal. The biofuels and chemicals its process can also make are not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-10-31 (registry read 2026-11-16) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-10-31 (registry read 2026-12-03) and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://takachar.com/" target="_blank" rel="noopener">takachar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/takachar/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -68,6 +68,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
+- **2026-12-01:** India’s Fertiliser Control Order now formally recognises biochar The Ministry of ... ([LinkedIn page](https://www.linkedin.com/company/takachar/))
 - **2026-09-11:** We are excited to share that Takachar's Takavator technology has officially earned ... ([LinkedIn page](https://www.linkedin.com/company/takachar/))
 - **2026-07-23:** Excited to introduce the Rainbow Partner Program, the largest ecosystem of dMRV providers ([LinkedIn page](https://www.linkedin.com/company/takachar/))
 

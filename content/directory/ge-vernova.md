@@ -7,7 +7,7 @@ url: "/directory/ge-vernova/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "GE Vernova: direct air capture equipment and inputs, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.gevernova.com/gas-power/future-of-energy/direct-air-capture"
 company_country: "United States"
 ---

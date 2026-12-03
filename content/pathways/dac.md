@@ -12,15 +12,15 @@ hideMeta: true
 
 <ul class="cd-keys">
 <li><b>481 works</b> appeared in 2025, 5.8 times the 83 of 2020. <a href="#works-per-year">works per year ↓</a></li>
-<li><b>1,352 of the 1,912 researchers</b> who published in 2025 had not published on direct air capture before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>24 of today's 84 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
-<li><b>85 suppliers</b> and 27 enabling companies are listed in 24 countries; 59 of the 112 show dated evidence of the last twelve months. The most common method is solid sorbent (42). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>1,374 of the 1,940 researchers</b> who published in 2025 had not published on direct air capture before. <a href="#researchers-per-year">researchers per year ↓</a></li>
+<li><b>24 of today's 82 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
+<li><b>82 suppliers</b> and 24 enabling companies are listed in 23 countries; 60 of the 106 show dated evidence of the last twelve months. The most common method is solid sorbent (42). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">2,455 works · 6,329 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">2,468 works · 7,059 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 47 % of 1,317 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 47 % of 1,329 works.
 
 {{< chart "pathways/dac-kind-of-work" >}}
 
@@ -68,10 +68,10 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1021/acs.chemrev.6b00173" rel="noopener">Direct Capture of CO2 from Ambient Air</a></span><span class="v"><b>2,632</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/eloy-s-sanz-perez-a5015931/">Eloy S. Sanz-Pérez</a> … <a href="/cdr-researcher-census/researchers/christopher-w-jones-a5052807/">Christopher W. Jones</a> (4 authors) · 2016 · Chemical Reviews</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1016/j.joule.2018.05.006" rel="noopener">A Process for Capturing CO2 from the Atmosphere</a></span><span class="v"><b>2,133</b> citations</span><span class="m">David W. Keith … Kenton Heidel (4 authors) · 2018 · Joule</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1016/j.joule.2018.05.006" rel="noopener">A Process for Capturing CO2 from the Atmosphere</a></span><span class="v"><b>2,141</b> citations</span><span class="m">David W. Keith … Kenton Heidel (4 authors) · 2018 · Joule</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/ja300034j" rel="noopener">Capture of Carbon Dioxide from Air and Flue Gas in the Alkylamine-Appended Metal–Organic Framework mmen-Mg 2 (dobpdc)</a></span><span class="v"><b>1,414</b> citations</span><span class="m">Thomas M. McDonald … Jeffrey R. Long (6 authors) · 2012 · Journal of the American Chemical Society</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1016/j.jclepro.2019.03.086" rel="noopener">Techno-economic assessment of CO2 direct air capture plants</a></span><span class="v"><b>1,380</b> citations</span><span class="m">Mahdi Fasihi, Olga Efimova, <a href="/cdr-researcher-census/researchers/christian-breyer-a5078913/">Christian Breyer</a> · 2019 · Journal of Cleaner Production</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>852</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a> … <a href="/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/">Jennifer Wilcox</a> (6 authors) · 2021 · Progress in Energy</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/2516-1083/abf1ce" rel="noopener">A review of direct air capture (DAC): scaling up commercial technologies and innovating for the future</a></span><span class="v"><b>859</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/noah-mcqueen-a5036880/">Noah McQueen</a> … <a href="/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/">Jennifer Wilcox</a> (6 authors) · 2021 · Progress in Energy</span></li>
 </ol>
 
 </div>
@@ -88,12 +88,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on direct air capture"><a class="cd-door" href="/data/researchers/dac/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 6,329 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=dac"><span class="t">Search the 2,455 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on direct air capture"><a class="cd-door" href="/data/researchers/dac/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 7,059 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=dac"><span class="t">Search the 2,468 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">85 suppliers · 27 enabling</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">82 suppliers · 24 enabling</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -132,18 +132,18 @@ Active: dated evidence about the company from the last twelve months. No recent 
 <div class="cd-blk"><h3 id="companies">Companies with the newest evidence</h3>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/280-earth/">280 Earth</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
-<li><span class="t"><a href="/directory/aircapture/">Aircapture</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
-<li><span class="t"><a href="/directory/airmyne/">AirMyne</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Liquid solvent · United States</span></li>
-<li><span class="t"><a href="/directory/arbon/">Arbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Solid sorbent · United States</span></li>
-<li><span class="t"><a href="/directory/capture6/">Capture6</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Liquid solvent · United States</span></li>
+<li><span class="t"><a href="/directory/280-earth/">280 Earth</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Solid sorbent · United States</span></li>
+<li><span class="t"><a href="/directory/aircapture/">Aircapture</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Solid sorbent · United States</span></li>
+<li><span class="t"><a href="/directory/airmyne/">AirMyne</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Liquid solvent · United States</span></li>
+<li><span class="t"><a href="/directory/arbon/">Arbon</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Solid sorbent · United States</span></li>
+<li><span class="t"><a href="/directory/capture6/">Capture6</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Liquid solvent · United States</span></li>
 </ul>
 
 </div>
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>3</b> of the 112 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>6</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>3</b> of the 106 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>6</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
@@ -155,7 +155,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of direct air capture"><a class="cd-door" href="/directory/dac/?role=all"><span class="t">All 112 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of direct air capture"><a class="cd-door" href="/directory/dac/?role=all"><span class="t">All 106 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 

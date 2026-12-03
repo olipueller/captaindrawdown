@@ -7,7 +7,7 @@ url: "/directory/paebbl/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Paebbl: mineralization company, Netherlands | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://paebbl.com/"
 company_linkedin: "https://www.linkedin.com/company/paebbl/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The CO2 bound in the mineral powder is stored durably, but it counts as carbon removal only for the share that comes from the atmosphere or biogenic sources. Paebbl describes its feedstock only as captured CO2 and does not name its origin.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 8 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 5 open roles on the cdrjobs board on 2026-12-03 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://paebbl.com/" target="_blank" rel="noopener">paebbl.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/paebbl/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -25,7 +25,7 @@ company_country: "Netherlands"
   <tr><th>Method</th><td>CO2 in concrete and building materials</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>8 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>5 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>CO2 in concrete and building materials.</strong> Binds CO2 as carbonate in concrete, aggregates or other building products.</p></details>

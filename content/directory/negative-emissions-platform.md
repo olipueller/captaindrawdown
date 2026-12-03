@@ -7,7 +7,7 @@ url: "/directory/negative-emissions-platform/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Negative Emissions Platform: carbon removal services across pathways, Belgium | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.negative-emissions.org"
 company_linkedin: "https://www.linkedin.com/company/negative-emissions-platform/"
 company_country: "Belgium"
@@ -50,7 +50,6 @@ The Negative Emissions Platform is a Brussels-based non-profit membership associ
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Research and field building ([source](https://www.negative-emissions.org))
 - **2026-04-18:** Classified as Enabling Tech, enabling company ([source](https://www.negative-emissions.org/))
-- **2026-04-18:** Added to the directory ([source](https://www.negative-emissions.org/updates/the-italian-carbon-removal-network-is-live))
 
 </div>
 <div>

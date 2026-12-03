@@ -14,7 +14,7 @@ company_country: "Canada"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website shows a parked or abandoned domain (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.h2naturally.com/" target="_blank" rel="noopener">h2naturally.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/hydrogen-naturally/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

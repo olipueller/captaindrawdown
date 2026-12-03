@@ -7,14 +7,14 @@ url: "/directory/carbon-gap/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Gap: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://carbongap.org/"
 company_linkedin: "https://www.linkedin.com/company/carbongap/"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-19</span> <span class="why">Rests on a public mention on 2026-11-19 (&quot;What’s stopping companies buying more carbon removal? At COP31, buyers told us it’s not …&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7529173037703671809/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-01</span> <span class="why">Rests on a post dated 2026-12-01 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbongap.org/" target="_blank" rel="noopener">carbongap.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbongap/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

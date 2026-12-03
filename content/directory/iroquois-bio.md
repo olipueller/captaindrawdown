@@ -7,14 +7,15 @@ url: "/directory/iroquois-bio/"
 pathway: "BECCS"
 liveliness: "Suspect"
 seo_title: "Iroquois Bio: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://ibecethanol.com/"
+company_linkedin: "https://www.linkedin.com/company/iroquois-bio-energy-company/"
 company_country: "United States"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://ibecethanol.com/" target="_blank" rel="noopener">ibecethanol.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website returns not found (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://ibecethanol.com/" target="_blank" rel="noopener">ibecethanol.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/iroquois-bio-energy-company/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>

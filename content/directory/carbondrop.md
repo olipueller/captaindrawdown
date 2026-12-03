@@ -7,15 +7,15 @@ url: "/directory/carbondrop/"
 pathway: "Enhanced Weathering"
 liveliness: "Likely dead"
 seo_title: "Carbondrop: enhanced weathering company, Austria | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://carbondrop.net/"
-company_linkedin: "https://www.linkedin.com/company/carbondop1/"
+company_linkedin: "https://www.linkedin.com/company/carbon-drop/"
 company_country: "Austria"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://carbondrop.net/" target="_blank" rel="noopener">carbondrop.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbondop1/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://carbondrop.net/" target="_blank" rel="noopener">carbondrop.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-drop/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Enhanced Weathering</td></tr>

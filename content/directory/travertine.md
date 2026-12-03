@@ -7,7 +7,7 @@ url: "/directory/travertine/"
 pathway: "Mineralization"
 liveliness: "No recent evidence"
 seo_title: "Travertine: mineralization as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://travertinetech.com/"
 company_linkedin: "https://www.linkedin.com/company/travertine/"
 company_country: "United States"
@@ -26,7 +26,7 @@ aliases: ["/directory/travertine-technologies/"]
   <tr><th>Secondary pathways</th><td>DAC</td></tr>
   <tr><th>Method</th><td>Carbonation of waste and tailings</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>3 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Carbonation of waste and tailings.</strong> Reacts CO2 with industrial residues, slags, ashes or mine tailings in a plant or heap.</p></details>

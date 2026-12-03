@@ -7,7 +7,7 @@ url: "/directory/robinson-lumber/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Robinson Lumber: biochar as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.roblumco.com/"
 company_linkedin: "https://www.linkedin.com/company/roblumco/"
 company_country: "United States"
@@ -25,7 +25,7 @@ company_country: "United States"
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>2 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/robinson-carbon/">Robinson Carbon</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>

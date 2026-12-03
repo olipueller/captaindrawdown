@@ -7,7 +7,7 @@ url: "/directory/mast-reforestation/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Mast Reforestation: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.mastreforest.com/"
 company_linkedin: "https://www.linkedin.com/company/mast-reforest/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biomass burial projects (MT1 and the planned OR1) count as durable carbon removal here. Reforestation, the Silvaseed and Cal Forest nurseries, and forest carbon credits such as those from the Henry Creek project in Oregon do not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-11-16) and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-03-31 (registry read 2026-12-03) and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.mastreforest.com/" target="_blank" rel="noopener">mastreforest.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/mast-reforest/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

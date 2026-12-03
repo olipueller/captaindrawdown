@@ -5,18 +5,18 @@ type: "directory"
 description: "Pyrolysis of agricultural waste and invasive species into biochar in Hawaii, paired with a blockchain-based MRV and credit marketplace."
 url: "/directory/malama-labs/"
 pathway: "Biochar"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Mālama Labs: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.malamalabs.com/"
-company_linkedin: "https://www.linkedin.com/company/malama-labs-incorporated/"
+company_linkedin: "https://www.linkedin.com/company/malamalabs/"
 company_country: "United States"
 aliases: ["/directory/malama-labs-inc/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10</span> <span class="why">Rests on a post dated 2026-10 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.malamalabs.com/" target="_blank" rel="noopener">malamalabs.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/malama-labs-incorporated/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.malamalabs.com/" target="_blank" rel="noopener">malamalabs.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/malamalabs/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -45,6 +45,7 @@ Mālama Labs is a Hawaii-based carbon removal startup founded in 2024 that produ
 
 ### The entry
 
+- **2026-12-03:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-28:** Name changed from "malama labs inc" to "Mālama Labs"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.malamalabs.com/))
 - **2026-11-28:** Method set to Biochar production ([source](https://www.malamalabs.com/))

@@ -7,7 +7,7 @@ url: "/directory/nellie/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Nellie: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.nellie.tech/"
 company_linkedin: "https://www.linkedin.com/company/nellie-tech/"
 company_country: "United Kingdom"
@@ -16,7 +16,7 @@ company_country: "United Kingdom"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Biochar from algae grown on CO2 taken from ambient air counts as durable removal. Algae fed with fossil CO2 from steel, concrete or oil and gas plants store fossil carbon, which is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05 (&quot;Nellie Mwyndy Cross - Puro.earth&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/nellie-mwyndy-cross/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-05</span> <span class="why">Rests on a public mention on 2026-11-05 (&quot;Nellie Mwyndy Cross - Puro.earth&quot;) and 1 more dated sign.</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/nellie-mwyndy-cross/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.nellie.tech/" target="_blank" rel="noopener">nellie.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/nellie-tech/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

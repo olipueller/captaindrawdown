@@ -5,7 +5,42 @@ url: "/data/changelog/"
 hideMeta: true
 ---
 
-<details class="cd-more cd-rel" id="v2026-12-2" open><summary><b>2026-12.2</b><span class="when">2026-11-28</span><span class="ds">All tables</span></summary>
+<details class="cd-more cd-rel" id="v2026-12-3" open><summary><b>2026-12.3</b><span class="when">2026-12-03</span><span class="ds">All tables</span></summary>
+
+- Release 2026-12.3: 869 published companies (1,747 monitored in the database), 27,403 researchers, 14 shops; 8 pathway top lists.
+- Company descriptions, scope notes and closing notes use one spelling for the site's own words (mineralization, carbonization, fertilization), as the method list does; 32 texts changed, names and quoted titles did not.
+- Top lists: the most-cited lists now need at least two counted works, as the most-active lists do since 2026-12.1. One paper is no ranking of a person: on Biomass burial 87 of the 100 most cited had a single work. Both lists of a pathway now hold the same circle of researchers, the list of a small pathway is shorter (Biomass burial worldwide: 100 before, about a quarter of that now), and a researcher who was listed for one work alone has no profile page any more. Manifest field `min_cited_works`.
+- Researchers are counted since 2010, the year the works are counted from; until release 2026-12.2 the count started in 2021. A researcher is everyone with at least one counted work since 2010. The number is therefore larger and not comparable with the one before: counted differently, not grown. Headline, countries, pathways and sectors use this one count (manifest fields `count_from`, `active`, `active_from`); the top lists still rank by the works since 2021, and each list says how many of the pathway's researchers have such a work (`authors_with_papers` beside the new `researchers`). For researchers whose counted works all lie before 2021, country, sector and institution are those of the OpenAlex author record.
+- Monthly run of December, done on 3 December instead of the 15th: papers and researchers to 3 December (51 works newly counted, 2 no longer), every listed company's website, job board and registry entries looked at again, staff figures refreshed for 596 companies. The next release follows on 15 January 2027.
+- New state for companies, "not listed at the moment": a company whose removal is announced only, whose carbon is not stored for good, or that trades avoidance and nature-based credits stays in the database and is looked at every month, but it is not in the directory and not in the files. 88 companies are in this state; 50 of them were listed in release 2026-12.2. Their old address says that the company is not listed at the moment. A registry entry, an issuance or a dated report of a running plant brings a company back for a check.
+- 16 companies are new in the directory, each confirmed on its own website, which is recorded as the source. What the monthly search finds is a candidate from now on and is listed only after that check; 45 candidates of this month's search wait for it.
+- Company status: the look at a company's own website no longer counts the hosting provider's error page as a living site, nor the day of the look as a date on the page. Five companies stood as Active in release 2026-12.2 on that ground alone; they carry the status their dated evidence gives.
+- CERES is listed as CERES-CERT (Switzerland), the body that verifies biochar carbon sinks; the old address forwards. Landforce carries the address of its own site.
+- Size class: a staff count that lies two size classes above the range a company states itself does not replace that range. No size class changed in this release.
+
+</details>
+<details class="cd-more cd-rel"><summary><b>2026-12.3</b><span class="when">2026-12-03</span><span class="ds">Companies</span></summary>
+
+- 869 published companies (-34 against 2026-12.2).
+- 1 entries have a new address; the old addresses redirect.
+- 16 newly published: Agrotech Bioenergy, Aqualibre Africa, Artio, CO2 Lock, Carbon350 and 11 more.
+- 50 no longer published: ACT Group, ADNOC, Aerial, Alto, Arianne Phosphate and 45 more.
+- Liveliness status changed for 16 companies (6 up: Aemetis, Gevo, Orbital Materials and 3 more; 10 down: Atmoz Restore, Beetle Regen Solutions, Carbon Time and 7 more).
+- Country corrected for 1 company: CERES-CERT.
+- Size class corrected for 74 companies: 2dot0, ANDRITZ, APD and 71 more.
+
+</details>
+<details class="cd-more cd-rel"><summary><b>2026-12.3</b><span class="when">2026-12-03</span><span class="ds">Researchers</span></summary>
+
+- 27,403 researchers listed (+4,537 against 2026-12.2); 7,247 papers (+49).
+
+</details>
+<details class="cd-more cd-rel"><summary><b>2026-12.3</b><span class="when">2026-12-03</span><span class="ds">Shops</span></summary>
+
+- 14 shops (+0 against 2026-12.2). No listing, price or rating changes.
+
+</details>
+<details class="cd-more cd-rel" id="v2026-12-2"><summary><b>2026-12.2</b><span class="when">2026-11-28</span><span class="ds">All tables</span></summary>
 
 - Release 2026-12.2: 903 published companies (1,643 monitored in the database), 22,866 researchers, 14 shops; 8 pathway top lists.
 - A corrections release: the data day stays 28 November 2026. A second review of every company entry and every listed work found errors of the first; this release carries the corrections. Counts are smaller where entries were merged, closed or taken out, not because the field shrank.

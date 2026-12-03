@@ -7,9 +7,9 @@ url: "/directory/reverse-coal/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Reverse Coal: biochar division, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.reversecoal.co.uk/"
-company_linkedin: "https://www.linkedin.com/company/lapwing-energy/"
+company_linkedin: "https://www.linkedin.com/company/reverse-coal/"
 company_country: "United Kingdom"
 ---
 
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> The biochar returned to the ground counts as durable carbon removal. The peat rewetting, the willow growth and the renewable energy and food production do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-22</span> <span class="why">Rests on a public mention on 2026-10-22 (&quot;Reverse Coal - Puro.earth&quot;).</span> <a href="https://puro.earth/cdr-credit-suppliers/facilities/reverse-coal/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.reversecoal.co.uk/" target="_blank" rel="noopener">reversecoal.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lapwing-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.reversecoal.co.uk/" target="_blank" rel="noopener">reversecoal.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/reverse-coal/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

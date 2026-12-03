@@ -7,15 +7,15 @@ url: "/directory/air-view-engineering/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Air View Engineering: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.airviewengineering.co.uk/"
-company_linkedin: "https://www.linkedin.com/company/air-view-engineering-ltd/"
+company_linkedin: "https://www.linkedin.com/company/airviewengineering/"
 company_country: "United Kingdom"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-08</span> <span class="why">Rests on a post dated 2026-08 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.airviewengineering.co.uk/" target="_blank" rel="noopener">airviewengineering.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/air-view-engineering-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.airviewengineering.co.uk/" target="_blank" rel="noopener">airviewengineering.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airviewengineering/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

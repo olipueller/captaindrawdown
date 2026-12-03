@@ -5,9 +5,9 @@ type: "directory"
 description: "Mineralizes CO2 from air or industrial sources with steel slag, aluminum dross and tailings into carbonates for construction while recovering metals."
 url: "/directory/revora-materials/"
 pathway: "Mineralization"
-liveliness: "Active"
+liveliness: "No recent evidence"
 seo_title: "Revora Materials: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://carbontostone.com/"
 company_linkedin: "https://www.linkedin.com/company/revoramaterials/"
 company_country: "United States"
@@ -17,7 +17,7 @@ aliases: ["/directory/carbon-to-stone/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 captured from the air and mineralized counts as durable carbon removal. Mineralizing fossil CO2 from industrial point sources does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2025-12-01</span> <span class="why">Rests on a dated post on its website of 2025-12-01.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://carbontostone.com/" target="_blank" rel="noopener">carbontostone.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/revoramaterials/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -51,11 +51,11 @@ Carbon To Stone, now renamed Revora Materials, is a Cornell University spinout i
 
 ### The entry
 
+- **2026-12-03:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company
 - **2026-11-29:** Merged with a duplicate entry: Revora Materials
 - **2026-11-29:** Name changed from Carbon To Stone to Revora Materials: The company's own post says: Carbon To Stone is now Revora Materials
 - **2026-11-28:** LinkedIn link removed: it led to the page of Revora Materials; the size class read from it is removed with it
 - **2026-11-28:** Method set to Carbonation of waste and tailings ([source](https://carbontostone.com/))
-- **2026-11-28:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Mineralization, supplier ([source](https://carbontostone.com/our-tech/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
 

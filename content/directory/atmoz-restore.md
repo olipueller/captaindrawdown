@@ -5,9 +5,9 @@ type: "directory"
 description: "Swedish company that resells credits from biochar, boreal forestry and avoidance projects run by others and retires them for corporate customers."
 url: "/directory/atmoz-restore/"
 pathway: "CDR in general"
-liveliness: "Active"
+liveliness: "Likely dead"
 seo_title: "Atmoz Restore: carbon removal services across pathways, Sweden | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.atmozrestore.earth/"
 company_country: "Sweden"
 aliases: ["/directory/atmoz-restore-ab/"]
@@ -16,7 +16,7 @@ aliases: ["/directory/atmoz-restore-ab/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the sale of durable removal credits such as biochar counts as enabling carbon removal here. Forestry and avoidance credits, such as cookstove projects, do not count as durable removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post dated 2026-11-28 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.atmozrestore.earth/" target="_blank" rel="noopener">atmozrestore.earth <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -46,6 +46,7 @@ Atmoz Restore AB is the carbon credit arm of the Swedish Atmoz group, whose pare
 
 ### The entry
 
+- **2026-12-03:** Status: Active → Likely dead. No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03)
 - **2026-11-28:** Name changed from "Atmoz Restore AB" to "Atmoz Restore"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.atmozrestore.earth/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general

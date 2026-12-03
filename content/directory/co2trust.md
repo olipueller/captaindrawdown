@@ -7,16 +7,16 @@ url: "/directory/co2trust/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "CO2Trust: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://co2trust.earth"
-company_linkedin: "https://www.linkedin.com/company/co2trust/"
+company_linkedin: "https://www.linkedin.com/company/co2true/"
 company_country: "United States"
 aliases: ["/directory/co2t-llc-dba-co2trust/"]
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://co2trust.earth" target="_blank" rel="noopener">co2trust.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/co2trust/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://co2trust.earth" target="_blank" rel="noopener">co2trust.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/co2true/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>

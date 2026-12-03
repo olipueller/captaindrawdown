@@ -7,7 +7,7 @@ url: "/directory/meva-energy/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Meva Energy: biochar as a side business, Sweden | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://mevaenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/meva-energy/"
 company_country: "Sweden"
@@ -16,7 +16,7 @@ company_country: "Sweden"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar counts as carbon removal here, and only where it is stored durably, for example in soils. The biosyngas, power and heat are burned as energy and are not removal, and biochar used as fuel or a reductant would not count either.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-09-19</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-09-19 (&quot;🌱Meva Energy&#x27;s biochar verified for carbon credits! Meva Energy’s #biochar has been …&quot;).</span> <a href="https://www.linkedin.com/company/meva-energy/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a post on its own LinkedIn page, first seen on 2026-12-03 (&quot;🌱New Study Highlights the Climate Benefits of Meva Energy’s Technology! A new Life Cycle …&quot;).</span> <a href="https://www.linkedin.com/company/meva-energy/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://mevaenergy.com/" target="_blank" rel="noopener">mevaenergy.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/meva-energy/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -61,6 +61,7 @@ Meva Energy, based in Hisings Backa near Gothenburg, Sweden, builds and runs on-
 
 ### News that name the company
 
+- **2026-12-03:** New Study Highlights the Climate Benefits of Meva Energy’s Technology! A new Life ... ([LinkedIn page](https://www.linkedin.com/company/meva-energy/))
 - **2026-09-19:** Meva Energy's biochar verified for carbon credits! Meva Energy’s #biochar has been ver ([LinkedIn page](https://www.linkedin.com/company/meva-energy/))
 - **2026-07-30:** How IKEA’s furniture waste is becoming biochar At this year’s Biochar Summit, you’ ([LinkedIn page](https://www.linkedin.com/company/meva-energy/))
 

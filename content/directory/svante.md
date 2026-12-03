@@ -7,7 +7,7 @@ url: "/directory/svante/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Svante: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.svanteinc.com/"
 company_linkedin: "https://www.linkedin.com/company/svantesolutions/"
 company_country: "Canada"
@@ -17,7 +17,7 @@ aliases: ["/directory/svantecarbon-alpha/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only capture of biogenic CO2 or CO2 from the air with underground storage counts as removal here, such as the North Star BECCS project and the pulp mill project. Capture of fossil CO2 at cement and other industrial plants, and CO2 used to make products, is not removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 9 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 9 open roles on the cdrjobs board on 2026-12-03 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.svanteinc.com/" target="_blank" rel="noopener">svanteinc.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/svantesolutions/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -27,7 +27,7 @@ aliases: ["/directory/svantecarbon-alpha/"]
   <tr><th>Method</th><td>Project developer</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
   <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>9 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>9 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/north-star-ccs/">North Star CCS</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>

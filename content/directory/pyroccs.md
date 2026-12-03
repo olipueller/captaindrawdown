@@ -7,7 +7,7 @@ url: "/directory/pyroccs/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "PyroCCS: biochar company, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://pyroccs.com"
 company_linkedin: "https://www.linkedin.com/company/pyroccs/"
 company_country: "Germany"
@@ -22,7 +22,7 @@ company_country: "Germany"
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar production</td></tr>
   <tr><th>Country</th><td>Germany</td></tr>
-  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/pyronam/">Pyronam</a>, <a href="/directory/bioc/">BioC</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Carbon removal is</th><td>the core business</td></tr>
 </table>

@@ -7,7 +7,7 @@ url: "/directory/gevo-north-dakota/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Gevo North Dakota: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://gevocarbon.com/"
 company_country: "United States"
 aliases: ["/directory/net-zero-richardton-llc/"]

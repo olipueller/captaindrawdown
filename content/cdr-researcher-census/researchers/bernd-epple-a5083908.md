@@ -1,10 +1,10 @@
 ---
 title: "Bernd Epple"
-description: "Bernd Epple, Technical University of Darmstadt, Germany. CDR Researcher Census top lists (2026-12.2): BECCS (worldwide rank 84 by activity, 1463 by citations). 342 publications, h-index 44, 6,944 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:10+00:00
+description: "Bernd Epple, Technische Universität Darmstadt, Germany. CDR Researcher Census top lists (2026-12.3): BECCS (worldwide rank 84 by activity, 467 by citations). 342 publications, h-index 44, 6,944 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/bernd-epple-a5083908/"
 layout: "researcher"
-lead: "Technical University of Darmstadt, Germany"
+lead: "Technische Universität Darmstadt, Germany"
 pathway: "BECCS"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -18,7 +18,7 @@ robots: "index, follow"
   "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/bernd-epple-a5083908/",
   "affiliation": {
     "@type": "Organization",
-    "name": "Technical University of Darmstadt"
+    "name": "Technische Universit\u00e4t Darmstadt"
   },
   "sameAs": [
     "https://orcid.org/0000-0003-0739-9598",
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>6,944</b> citations</span></li><li><span><b>44</b> h-index</span></li><li><span><b>342</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-0739-9598">ORCID</a> · <a href="https://openalex.org/A5083908843">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">84</a></td><td class="num off" title="beyond the end of the list">1,463</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/beccs/">BECCS</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/beccs/#most-active-worldwide-top-100">84</a></td><td class="num off" title="beyond the end of the list">467</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,15 +40,15 @@ robots: "index, follow"
 3 CDR-relevant works since 2021, by pathway: BECCS 3.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2022</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2026" data-c="2" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ecmx.2026.101639">Chemical looping combustion for CO2 capture in waste-to-energy: A techno-economic analysis</a><small>Energy Conversion and Management X · with Alexander May, Falah Alobaid, Jochen Ströhle, Philipp Mohn and 2 more</small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
-<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26083/tuda-7937">Post-combustion CO₂ capture in waste incineration plants</a><small>TUbilio (Technical University of Darmstadt) · with Martin Greco-Coppi, Christian Tschiedel, Jochen Ströhle, Nils Roloff</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
-<tr data-y="2022" data-c="0" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.26083/tuprints-00026539">Negative CO₂ Emissions in the Lime Production Using an Indirectly Heated Carbonate Looping Process</a><small>Technischen Universität Darmstadt</small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
+<tr data-y="2026" data-c="2" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ecmx.2026.101639">Chemical looping combustion for CO2 capture in waste-to-energy: A techno-economic analysis</a><small>Energy Conversion and Management X · with <a href="/cdr-researcher-census/researchers/jochen-strohle-a5054773/">Jochen Ströhle</a>, Alexander May, Falah Alobaid, Philipp Mohn and 2 more</small></td><td class="pw">BECCS</td><td class="num">2</td></tr>
+<tr data-y="2026" data-c="1" data-pw="BECCS"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.26083/tuda-7937">Post-combustion CO₂ capture in waste incineration plants</a><small>TUbilio (Technical University of Darmstadt) · with Martin Greco-Coppi, Christian Tschiedel, <a href="/cdr-researcher-census/researchers/jochen-strohle-a5054773/">Jochen Ströhle</a>, Nils Roloff</small></td><td class="pw">BECCS</td><td class="num">1</td></tr>
+<tr data-y="2022" data-c="0" data-pw="BECCS"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.26083/tuprints-00026539">Negative CO₂ Emissions in the Lime Production Using an Indirectly Heated Carbonate Looping Process</a><small>Technischen Universität Darmstadt · with Martin Greco-Coppi, Carina Hofmann, <a href="/cdr-researcher-census/researchers/jochen-strohle-a5054773/">Jochen Ströhle</a></small></td><td class="pw">BECCS</td><td class="num">0</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

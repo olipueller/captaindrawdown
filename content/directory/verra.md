@@ -7,7 +7,7 @@ url: "/directory/verra/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Verra: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://verra.org"
 company_linkedin: "https://www.linkedin.com/company/verrastandards/"
 company_country: "United States"
@@ -16,7 +16,7 @@ company_country: "United States"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only Verra's work as standard and registry for durable removal projects, such as carbon capture and storage of biogenic or atmospheric CO2, counts as enabling durable carbon removal. Most of its credits come from emission avoidance and nature-based projects such as REDD+, forestry and soil carbon, which are not counted as removal here.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-26</span> <span class="why">Rests on a public mention on 2026-11-26 (&quot;eAgronom Celebrates Its Second Soil Carbon Credit Issuance Under Verra&quot;) and 1 more dated sign.</span> <a href="https://carbonherald.com/eagronom-celebrates-its-second-soil-carbon-credit-issuance-under-verra/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=eagronom-celebrates-its-second-soil-carbon-credit-issuance-under-verra" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-02</span> <span class="why">Rests on a post dated 2026-12-02 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://verra.org" target="_blank" rel="noopener">verra.org <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/verrastandards/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -24,7 +24,7 @@ company_country: "United States"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Registry and standard</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
-  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Registry and standard.</strong> Issues credits or writes the rules they are issued under.</p></details>

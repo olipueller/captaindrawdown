@@ -12,15 +12,15 @@ hideMeta: true
 
 <ul class="cd-keys">
 <li><b>151 works</b> appeared in 2025, 8.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
-<li><b>460 of the 643 researchers</b> who published in 2025 had not published on enhanced rock weathering before. <a href="#researchers-per-year">researchers per year ↓</a></li>
+<li><b>469 of the 653 researchers</b> who published in 2025 had not published on enhanced rock weathering before. <a href="#researchers-per-year">researchers per year ↓</a></li>
 <li><b>9 of today's 37 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
-<li><b>35 suppliers</b> and 8 enabling companies are listed in 18 countries; 23 of the 43 show dated evidence of the last twelve months. The most common method is cropland rock application (30). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>36 suppliers</b> and 8 enabling companies are listed in 18 countries; 25 of the 44 show dated evidence of the last twelve months. The most common method is cropland rock application (31). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">682 works · 1,983 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">685 works · 2,142 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 31 % of 420 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 31 % of 424 works.
 
 {{< chart "pathways/enhanced-weathering-kind-of-work" >}}
 
@@ -88,12 +88,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on enhanced rock weathering"><a class="cd-door" href="/data/researchers/enhanced-weathering/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 1,983 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=enhanced-weathering"><span class="t">Search the 682 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on enhanced rock weathering"><a class="cd-door" href="/data/researchers/enhanced-weathering/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,142 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=enhanced-weathering"><span class="t">Search the 685 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">35 suppliers · 8 enabling</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">36 suppliers · 8 enabling</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -132,18 +132,18 @@ Active: dated evidence about the company from the last twelve months. No recent 
 <div class="cd-blk"><h3 id="companies">Companies with the newest evidence</h3>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/alt-carbon/">Alt Carbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Cropland rock application · India</span></li>
-<li><span class="t"><a href="/directory/crew-carbon/">CREW Carbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Wastewater alkalinity enhancement · United States</span></li>
-<li><span class="t"><a href="/directory/inplanet/">InPlanet</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Cropland rock application · Brazil</span></li>
-<li><span class="t"><a href="/directory/metalplant/">Metalplant</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Cropland rock application · United States</span></li>
-<li><span class="t"><a href="/directory/planeteers/">Planeteers</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Wastewater alkalinity enhancement · Germany</span></li>
+<li><span class="t"><a href="/directory/alt-carbon/">Alt Carbon</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Cropland rock application · India</span></li>
+<li><span class="t"><a href="/directory/crew-carbon/">CREW Carbon</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Wastewater alkalinity enhancement · United States</span></li>
+<li><span class="t"><a href="/directory/inplanet/">InPlanet</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Cropland rock application · Brazil</span></li>
+<li><span class="t"><a href="/directory/lithos/">Lithos</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Cropland rock application · United States</span></li>
+<li><span class="t"><a href="/directory/mati/">Mati</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Cropland rock application · United States</span></li>
 </ul>
 
 </div>
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>11</b> of the 43 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>1</b> company of this pathway is on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>11</b> of the 44 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>1</b> company of this pathway is on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
@@ -155,7 +155,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of enhanced rock weathering"><a class="cd-door" href="/directory/enhanced-weathering/?role=all"><span class="t">All 43 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of enhanced rock weathering"><a class="cd-door" href="/directory/enhanced-weathering/?role=all"><span class="t">All 44 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 

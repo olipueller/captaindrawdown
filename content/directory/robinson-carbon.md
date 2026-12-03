@@ -7,7 +7,7 @@ url: "/directory/robinson-carbon/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Robinson Carbon: biochar division, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-11-30"
 company_linkedin: "https://www.linkedin.com/company/robinsoncarbon/"
 company_country: "United States"
 ---

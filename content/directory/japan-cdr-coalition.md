@@ -7,14 +7,15 @@ url: "/directory/japan-cdr-coalition/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Japan CDR Coalition: carbon removal services across pathways, Japan | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://icf.mri.co.jp/j-cdr/"
+company_linkedin: "https://www.linkedin.com/company/japan-cdr-coalition/"
 company_country: "Japan"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a post dated 2026-11-16 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://icf.mri.co.jp/j-cdr/" target="_blank" rel="noopener">icf.mri.co.jp/j-cdr <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-01</span> <span class="why">Rests on a post dated 2026-12-01 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://icf.mri.co.jp/j-cdr/" target="_blank" rel="noopener">icf.mri.co.jp/j-cdr <span aria-hidden="true">↗</span></a> <small>(website of the parent company)</small> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/japan-cdr-coalition/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>CDR in general</td></tr>

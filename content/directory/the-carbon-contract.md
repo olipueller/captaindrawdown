@@ -7,7 +7,7 @@ url: "/directory/the-carbon-contract/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "The Carbon Contract: biochar services, Sweden | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://thecarboncontract.com/"
 company_country: "Sweden"
 ---

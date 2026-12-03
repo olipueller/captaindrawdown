@@ -7,7 +7,7 @@ url: "/directory/skytree/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Skytree: direct air capture equipment and inputs, Netherlands | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://skytree.tech/"
 company_linkedin: "https://www.linkedin.com/company/skytree/"
 company_country: "Netherlands"
@@ -16,7 +16,7 @@ company_country: "Netherlands"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Skytree's DAC machines count toward carbon removal when they supply projects that store the captured CO2 geologically, such as the planned Texas DAC park; units that supply CO2 to greenhouses, drink carbonation, water treatment or Power-to-X fuels do not count as removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-11-28 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 4 open roles on the cdrjobs board on 2026-12-03 and 3 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://skytree.tech/" target="_blank" rel="noopener">skytree.tech <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/skytree/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -25,7 +25,7 @@ company_country: "Netherlands"
   <tr><th>Method</th><td>Capture units</td></tr>
   <tr><th>Country</th><td>Netherlands</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Capture units.</strong> Builds complete capture units and sells them to others, who run them and decide where the CO2 goes; sells no removal itself.</p></details>

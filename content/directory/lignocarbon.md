@@ -7,14 +7,14 @@ url: "/directory/lignocarbon/"
 pathway: "Biochar"
 liveliness: "Suspect"
 seo_title: "LignoCarbon: biochar division, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://lignocarbon.ch/"
 company_linkedin: "https://www.linkedin.com/company/lignocarbon-schweiz-ag/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned domain (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--suspect"><span class="cd-sdot" aria-hidden="true"></span><b>Suspect</b> <span class="why">No dated sign of the removal activity in the last 12 months, and its website shows a parked or abandoned domain (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://lignocarbon.ch/" target="_blank" rel="noopener">lignocarbon.ch <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/lignocarbon-schweiz-ag/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

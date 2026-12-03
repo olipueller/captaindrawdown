@@ -5,9 +5,9 @@ type: "directory"
 description: "Makes ethanol and renewable fuels and captures fermentation CO2 at its Richardton, North Dakota plant for storage in an onsite Class VI well."
 url: "/directory/gevo/"
 pathway: "BECCS"
-liveliness: "No recent evidence"
+liveliness: "Active"
 seo_title: "Gevo: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://gevo.com"
 company_linkedin: "https://www.linkedin.com/company/gevo/"
 company_country: "United States"
@@ -17,7 +17,7 @@ aliases: ["/directory/gevo-inc/"]
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biogenic fermentation CO2 captured at Gevo North Dakota and injected into the Broom Creek formation counts as durable removal. The ethanol, renewable natural gas, aviation fuel and chemicals it makes are burned or release their carbon again, and its regenerative agriculture and soil carbon work does not count as removal.</p></div>
 
-<p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-29</span> <span class="why">Rests on a public mention on 2026-11-29 (&quot;Why Gevo Fell Even As It Turned A Profit - Simply Wall St News&quot;).</span> <a href="https://simplywall.st/stocks/us/energy/nasdaq-gevo/gevo/news/why-gevo-fell-even-as-it-turned-a-profit" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://gevo.com" target="_blank" rel="noopener">gevo.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/gevo/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -49,8 +49,12 @@ Gevo, Inc. is a renewable fuels and chemicals company headquartered in Englewood
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
+- **2026-12-03:** Status: No recent evidence → Active. Rests on a public mention on 2026-11-29 ("Why Gevo Fell Even As It Turned A Profit - Simply Wall St News")
 - **2026-11-28:** Name changed from "Gevo, Inc." to "Gevo"
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://gevo.com))
 - **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://gevo.com))
@@ -60,5 +64,15 @@ Gevo, Inc. is a renewable fuels and chemicals company headquartered in Englewood
 - **2026-04-19:** Merged with a duplicate entry: Gevo
 - **2026-04-19:** Classified as BECCS, supplier ([source](https://gevo.com/product/carbon-dioxide-removal/))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-11-30:** Why Gevo Fell Even As It Turned A Profit - Simply Wall St News ([source](https://simplywall.st/stocks/us/energy/nasdaq-gevo/gevo/news/why-gevo-fell-even-as-it-turned-a-profit))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -7,15 +7,15 @@ url: "/directory/olneo/"
 pathway: "Biochar"
 liveliness: "Likely dead"
 seo_title: "OLNEO: biochar company, France | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.olneo.green/"
-company_linkedin: "https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/"
+company_linkedin: "https://www.linkedin.com/company/olneo-•-biochar-carbone/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website returns not found (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.olneo.green/" target="_blank" rel="noopener">olneo.green <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/olneo-%E2%80%A2-biochar-carbone/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website returns not found (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.olneo.green/" target="_blank" rel="noopener">olneo.green <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/olneo-•-biochar-carbone/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

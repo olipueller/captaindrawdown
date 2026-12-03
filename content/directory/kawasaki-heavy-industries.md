@@ -7,7 +7,7 @@ url: "/directory/kawasaki-heavy-industries/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Kawasaki Heavy Industries: direct air capture as a side business, Japan | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://global.kawasaki.com/en/energy/equipment/co2sr/index.html"
 company_country: "Japan"
 ---

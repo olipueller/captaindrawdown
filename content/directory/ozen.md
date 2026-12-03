@@ -7,8 +7,9 @@ url: "/directory/ozen/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Ozen: biochar as a side business, Poland | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://ozen.pl/en/homepage/"
+company_linkedin: "https://www.linkedin.com/company/halil-ibrahim-ozen/"
 company_country: "Poland"
 ---
 
@@ -16,7 +17,7 @@ company_country: "Poland"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the share of OZEN's pyrolysis output certified under EBC C-Sink as biochar for durable use counts as carbon removal. Its charcoal and briquettes sold as fuel, and its electricity, do not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://ozen.pl/en/homepage/" target="_blank" rel="noopener">ozen.pl/en/homepage <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://ozen.pl/en/homepage/" target="_blank" rel="noopener">ozen.pl/en/homepage <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/halil-ibrahim-ozen/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

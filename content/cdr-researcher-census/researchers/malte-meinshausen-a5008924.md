@@ -1,7 +1,7 @@
 ---
 title: "Malte Meinshausen"
-description: "Malte Meinshausen, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 421 by activity, 23 by citations). 326 publications, h-index 70, 54,387 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:10+00:00
+description: "Malte Meinshausen, The University of Melbourne, Australia. CDR Researcher Census top lists (2026-12.3): CDR in general (worldwide rank 428 by activity, 23 by citations). 326 publications, h-index 70, 54,387 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/malte-meinshausen-a5008924/"
 layout: "researcher"
 lead: "The University of Melbourne, Australia"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>54,387</b> citations</span></li><li><span><b>70</b> h-index</span></li><li><span><b>326</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-4048-3521">ORCID</a> · <a href="https://openalex.org/A5008924658">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">421</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">23</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num off" title="beyond the end of the list">428</td><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-cited-worldwide-top-100">23</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,14 +40,14 @@ robots: "index, follow"
 2 CDR-relevant works since 2021, by pathway: CDR in general 2.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2024" data-c="285" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08020-9">Overconfidence in climate overshoot</a><small>Nature · with <a href="/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/">Carl‐Friedrich Schleussner</a>, <a href="/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/">Benjamin M. Sanderson</a>, <a href="/cdr-researcher-census/researchers/biqing-zhu-a5049041/">Biqing Zhu</a>, <a href="/cdr-researcher-census/researchers/chahan-m-kropf-a5041755/">Chahan M. Kropf</a> and 25 more</small></td><td class="pw">CDR in general</td><td class="num">285</td></tr>
-<tr data-y="2024" data-c="145" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08326-8">Geological Net Zero and the need for disaggregated accounting for carbon sinks</a><small>Nature · with <a href="/cdr-researcher-census/researchers/myles-allen-a5090929/">Myles Allen</a>, <a href="/cdr-researcher-census/researchers/bill-hare-a5009552/">Bill Hare</a>, <a href="/cdr-researcher-census/researchers/chris-jones-a5025928/">Chris Jones</a>, Andrew J. Weaver and 20 more</small></td><td class="pw">CDR in general</td><td class="num">145</td></tr>
+<tr data-y="2024" data-c="288" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08020-9">Overconfidence in climate overshoot</a><small>Nature · with <a href="/cdr-researcher-census/researchers/carlfriedrich-schleussner-a5033036/">Carl‐Friedrich Schleussner</a>, <a href="/cdr-researcher-census/researchers/benjamin-m-sanderson-a5018906/">Benjamin M. Sanderson</a>, Biqing Zhu, Chahan M. Kropf and 25 more</small></td><td class="pw">CDR in general</td><td class="num">288</td></tr>
+<tr data-y="2024" data-c="148" data-pw="CDR in general"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1038/s41586-024-08326-8">Geological Net Zero and the need for disaggregated accounting for carbon sinks</a><small>Nature · with <a href="/cdr-researcher-census/researchers/myles-allen-a5090929/">Myles Allen</a>, <a href="/cdr-researcher-census/researchers/bill-hare-a5009552/">Bill Hare</a>, <a href="/cdr-researcher-census/researchers/chris-jones-a5025928/">Chris Jones</a>, Andrew J. Weaver and 20 more</small></td><td class="pw">CDR in general</td><td class="num">148</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

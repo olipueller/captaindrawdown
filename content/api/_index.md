@@ -4,13 +4,13 @@ description: "Read-only JSON API for Captain Drawdown's CDR Databases: companies
 url: "/api/"
 ---
 
-Read-only JSON, served as static files: no key, no sign-up. Every data file carries `version`, `as_of`, `license` and `cite_as` (the index and the statistics name the licences of all four tables). Current release **2026-12.2** (2026-11-28), 922 files.
+Read-only JSON, served as static files: no key, no sign-up. Every data file carries `version`, `as_of`, `license` and `cite_as` (the index and the statistics name the licences of all four tables). Current release **2026-12.3** (2026-12-03), 888 files.
 
 | Endpoint | What you get |
 |---|---|
 | [`/api/v1/index.json`](/api/v1/index.json) | endpoints, version, licences, citation |
 | [`/api/v1/stats.json`](/api/v1/stats.json) | headline numbers |
-| [`/api/v1/companies.json`](/api/v1/companies.json) | all 903 published companies |
+| [`/api/v1/companies.json`](/api/v1/companies.json) | all 869 published companies |
 | `/api/v1/companies/{slug}.json` | one company, e.g. [`climeworks`](/api/v1/companies/climeworks.json) |
 | [`/api/v1/countries.json`](/api/v1/countries.json) · [`/api/v1/pathways.json`](/api/v1/pathways.json) | companies per country and per pathway |
 | [`/api/v1/researchers/by-country.json`](/api/v1/researchers/by-country.json) · [`by-pathway.json`](/api/v1/researchers/by-pathway.json) | listed researchers per country and per pathway |

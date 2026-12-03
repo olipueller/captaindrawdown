@@ -25,7 +25,7 @@ aliases: ["/directory/energiewerk-ilg-gmbh/"]
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Biochar as a co-product</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
-  <tr><th>Open roles</th><td>8 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>7 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar as a co-product.</strong> Char is the co-product of a gasifier or biorefinery that mainly makes energy, syngas or chemicals.</p></details>

@@ -7,7 +7,7 @@ url: "/directory/the-swiss-carbon-removal-platform/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "The Swiss Carbon Removal Platform: carbon removal services across pathways, Switzerland | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.carbon-removal.ch"
 company_linkedin: "https://www.linkedin.com/company/swiss-carbon-removal-platform/"
 company_country: "Switzerland"
@@ -22,6 +22,7 @@ company_country: "Switzerland"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Research and field building</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Related entries</th><td><a href="/directory/stiftung-risiko-dialog/">Stiftung Risiko-Dialog</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>

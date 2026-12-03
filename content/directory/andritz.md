@@ -7,20 +7,22 @@ url: "/directory/andritz/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "ANDRITZ: BECCS equipment and inputs, Austria | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.andritz.com"
+company_linkedin: "https://www.linkedin.com/company/andritz/"
 company_country: "Austria"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.andritz.com" target="_blank" rel="noopener">andritz.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.andritz.com" target="_blank" rel="noopener">andritz.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/andritz/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Method</th><td>Capture technology</td></tr>
   <tr><th>Country</th><td>Austria</td></tr>
+  <tr><th>Size of the whole company</th><td>Large (250+) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on the BECCS pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Capture technology.</strong> Supplies capture equipment for biogenic CO2 sources and runs no storage project of its own.</p></details>

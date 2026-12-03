@@ -1,7 +1,7 @@
 ---
 title: "D.W.F. Brilman"
-description: "D.W.F. Brilman, University of Twente, Netherlands. CDR Researcher Census top lists (2026-12.2): DAC (worldwide rank 70 by activity, 153 by citations; Europe rank 16 by activity, 51 by citations). 181 publications, h-index 53, 9,518 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:10+00:00
+description: "D.W.F. Brilman, University of Twente, Netherlands. CDR Researcher Census top lists (2026-12.3): DAC (worldwide rank 71 by activity, 122 by citations; Europe rank 17 by activity, 37 by citations). 181 publications, h-index 53, 9,518 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/dwf-brilman-a5004982/"
 layout: "researcher"
 lead: "University of Twente, Netherlands"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>12</b> counted works since 2021</a></li><li><span><b>9,518</b> citations</span></li><li><span><b>53</b> h-index</span></li><li><span><b>181</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-2786-1137">ORCID</a> · <a href="https://openalex.org/A5004982810">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">70</a></td><td class="num off" title="beyond the end of the list">153</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">16</a></td><td class="num off" title="beyond the end of the list">51</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">71</a></td><td class="num off" title="beyond the end of the list">122</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">17</a></td><td class="num"><a href="/data/researchers/dac/#most-cited-europe-top-50">37</a></td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 12 CDR-relevant works since 2021, by pathway: DAC 12.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2024" data-c="39" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d3re00460k">Experimental study of CO2 capture from air via steam-assisted temperature-vacuum swing adsorption with a compact kg-scale pilot unit</a><small>Reaction Chemistry &amp; Engineering · with H. M. Schellevis</small></td><td class="pw">DAC</td><td class="num">39</td></tr>
 <tr data-y="2024" data-c="37" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d4ya00200h">Optimizing direct air capture under varying weather conditions</a><small>Energy Advances · with H. M. Schellevis, Joran de la Combé</small></td><td class="pw">DAC</td><td class="num">37</td></tr>
-<tr data-y="2024" data-c="14" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1002/eem2.12748">Scalable Jet‐Based Fabrication of PEI‐Hydrogel Particles for CO<sub>2</sub> Capture</a><small>Energy &amp; environment materials · with Jieke Jiang, Cornelis H. Venner, Eline van Daatselaar, Hylke Wijnja and 3 more</small></td><td class="pw">DAC</td><td class="num">14</td></tr>
+<tr data-y="2024" data-c="15" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1002/eem2.12748">Scalable Jet‐Based Fabrication of PEI‐Hydrogel Particles for CO<sub>2</sub> Capture</a><small>Energy &amp; environment materials · with Jieke Jiang, Cornelis H. Venner, Eline van Daatselaar, Hylke Wijnja and 3 more</small></td><td class="pw">DAC</td><td class="num">15</td></tr>
 <tr data-y="2024" data-c="2" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5034968">Evaluation of Purolite® A110 and Lewatit® VP OC 1065 in a 1kg CO₂/day Fixed Bed DAC Unit</a><small>SSRN (repository) · with Abhinav Srinivas</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
 <tr data-y="2024" data-c="2" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5034985">Performance Assessment for the Twente-DAC Pilot using Sorbent Circulation</a><small>SSRN (repository) · with Abhinav Srinivas</small></td><td class="pw">DAC</td><td class="num">2</td></tr>
 <tr data-y="2024" data-c="1" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.2139/ssrn.5024328">Development of a Non-Linear Direct Search Optimization Algorithm for Direct Air Capture Process and Control Optimization</a><small>SSRN (repository) · with Victor Sagel, Meik B. Franke, Michel Schellevis</small></td><td class="pw">DAC</td><td class="num">1</td></tr>

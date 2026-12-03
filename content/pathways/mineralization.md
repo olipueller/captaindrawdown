@@ -12,15 +12,15 @@ hideMeta: true
 
 <ul class="cd-keys">
 <li><b>100 works</b> appeared in 2025, 5.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
-<li><b>360 of the 430 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>12 of today's 28 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
-<li><b>34 suppliers</b> are listed in 14 countries; 24 of the 34 show dated evidence of the last twelve months. The most common method is carbonation of waste and tailings (14). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>371 of the 441 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="#researchers-per-year">researchers per year ↓</a></li>
+<li><b>11 of today's 25 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
+<li><b>31 suppliers</b> are listed in 14 countries; 22 of the 31 show dated evidence of the last twelve months. The most common method is CO2 in concrete and building materials (13). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">639 works · 1,927 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">642 works · 2,242 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 54 % of 322 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 54 % of 325 works.
 
 {{< chart "pathways/mineralization-kind-of-work" >}}
 
@@ -69,7 +69,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <ol class="cd-rank">
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1146/annurev-earth-092010-152509" rel="noopener">Rates and Mechanisms of Mineral Carbonation in Peridotite: Natural Processes and Recipes for Enhanced, in situ CO2 Capture and Storage</a></span><span class="v"><b>630</b> citations</span><span class="m">P. B. Kelemen … Jerzy Blusztajn (6 authors) · 2011 · Annual Review of Earth and Planetary Sciences</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/s41467-019-09475-5" rel="noopener">The negative emission potential of alkaline materials</a></span><span class="v"><b>483</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a> · 2019 · Nature Communications</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/es3012854" rel="noopener">Accelerated Carbonation of Brucite in Mine Tailings for Carbon Sequestration</a></span><span class="v"><b>369</b> citations</span><span class="m">Anna L. Harrison, <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/">Gregory M. Dipple</a> · 2012 · Environmental Science &amp; Technology</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/es3012854" rel="noopener">Accelerated Carbonation of Brucite in Mine Tailings for Carbon Sequestration</a></span><span class="v"><b>369</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/anna-l-harrison-a5081618/">Anna L. Harrison</a>, <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/">Gregory M. Dipple</a> · 2012 · Environmental Science &amp; Technology</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1007/s11367-010-0191-4" rel="noopener">Inclusion of carbonation during the life cycle of built and recycled concrete: influence on their carbon footprint</a></span><span class="v"><b>355</b> citations</span><span class="m">Frank Collins · 2010 · The International Journal of Life Cycle Assessment</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.2138/rmg.2013.77.9" rel="noopener">Carbon Mineralization: From Natural Analogues to Engineered Systems</a></span><span class="v"><b>353</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a> … <a href="/cdr-researcher-census/researchers/gordon-southam-a5051582/">Gordon Southam</a> (7 authors) · 2013 · Reviews in Mineralogy and Geochemistry</span></li>
 </ol>
@@ -88,12 +88,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on carbon mineralization"><a class="cd-door" href="/data/researchers/mineralization/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 1,927 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=mineralization"><span class="t">Search the 639 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on carbon mineralization"><a class="cd-door" href="/data/researchers/mineralization/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,242 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=mineralization"><span class="t">Search the 642 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">34 suppliers</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">31 suppliers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -132,18 +132,18 @@ Active: dated evidence about the company from the last twelve months. No recent 
 <div class="cd-blk"><h3 id="companies">Companies with the newest evidence</h3>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/adaptavate/">Adaptavate</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">CO2 in concrete and building materials · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/andes/">Andes</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biological mineralization · United States</span></li>
-<li><span class="t"><a href="/directory/anvil/">Anvil</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Mineral carbonation process · United States</span></li>
-<li><span class="t"><a href="/directory/bloomineral/">Bloomineral</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Carbonation of waste and tailings · France</span></li>
-<li><span class="t"><a href="/directory/carbicrete/">CarbiCrete</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">CO2 in concrete and building materials · Canada</span></li>
+<li><span class="t"><a href="/directory/adaptavate/">Adaptavate</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">CO2 in concrete and building materials · United Kingdom</span></li>
+<li><span class="t"><a href="/directory/andes/">Andes</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biological mineralization · United States</span></li>
+<li><span class="t"><a href="/directory/anvil/">Anvil</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Mineral carbonation process · United States</span></li>
+<li><span class="t"><a href="/directory/bloomineral/">Bloomineral</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Carbonation of waste and tailings · France</span></li>
+<li><span class="t"><a href="/directory/carbicrete/">CarbiCrete</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">CO2 in concrete and building materials · Canada</span></li>
 </ul>
 
 </div>
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>4</b> of the 34 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>5</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>4</b> of the 31 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>5</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
@@ -153,7 +153,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of carbon mineralization"><a class="cd-door" href="/directory/mineralization/"><span class="t">All 34 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of carbon mineralization"><a class="cd-door" href="/directory/mineralization/"><span class="t">All 31 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 

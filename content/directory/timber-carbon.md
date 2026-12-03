@@ -7,14 +7,14 @@ url: "/directory/timber-carbon/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Timber Carbon: biomass burial services, Switzerland | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://timbercarbon.ch/"
 company_linkedin: "https://www.linkedin.com/company/timbercarbon/"
 company_country: "Switzerland"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-20</span> <span class="why">Rests on a post dated 2026-10-20 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-02</span> <span class="why">Rests on a public mention on 2026-12-02 (&quot;Timber Carbon has issued 3,829 carbon removal credits under Rainbow&quot;) and 1 more dated sign.</span> <a href="https://www.linkedin.com/feed/update/urn:li:share:7533825298480451584/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://timbercarbon.ch/" target="_blank" rel="noopener">timbercarbon.ch <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/timbercarbon/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -22,7 +22,7 @@ company_country: "Switzerland"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Services and field building</td></tr>
   <tr><th>Country</th><td>Switzerland</td></tr>
-  <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biomass burial pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
@@ -54,6 +54,8 @@ Timber Carbon is a Swiss company that turns the carbon stored in the load-bearin
 
 ### News that name the company
 
+- **2026-12-02:** Today, our carbon business launches as an independent company. What started as ... (found in the feed of Timber Finance) ([LinkedIn page](https://www.linkedin.com/company/timberfinancesolutions/))
+- **2026-12-02:** Timber Carbon has issued 3,829 carbon removal credits under Rainbow ([source](https://www.linkedin.com/feed/update/urn:li:share:7533825298480451584/))
 - **2026-11-17:** A building made of concrete and steel still contains wood. A credible baseline has ... ([LinkedIn page](https://www.linkedin.com/company/timbercarbon/))
 
 </div>

@@ -2,7 +2,7 @@
 title: "CDR industry history"
 description: "When the carbon removal companies were founded, how the research grew, and how the industry is built by country and pathway; redrawn every month."
 url: "/directory/history/"
-data_as_of: "2026-11-29"
+data_as_of: "2026-12-03"
 ---
 
 ## When were today's CDR companies founded?
@@ -17,7 +17,7 @@ _Note on the striped bars: the most recent ~3 years are visibly understated. Sta
 
 The chart sets each pathway's count of today to 100% and shows what share of those companies already existed in each year. Read along one line to see when a pathway's companies arrived; where two lines part, one pathway was founded earlier than the other.
 
-BECCS was there first: 48% of its 82 companies had registered their domain by 2015, and half of them by 2017. Ocean CDR came last: 18% of its 34 companies existed by 2020, and half by 2022. The other 6 pathways reach their half between 2020 and 2022. For BECCS the proxy runs early: many of its companies are energy and industrial firms whose domain is older than their removal project.
+BECCS was there first: 47% of its 76 companies had registered their domain by 2015, and half of them by 2017. Ocean CDR came last: 18% of its 33 companies existed by 2020, and half by 2022. The other 6 pathways reach their half between 2021 and 2022. For BECCS the proxy runs early: many of its companies are energy and industrial firms whose domain is older than their removal project.
 
 {{< chart "history-founding-years-by-pathway" >}}
 
@@ -83,7 +83,7 @@ The charts above track companies; this section tracks people, the researchers be
 
 ![Researchers publishing per year by pathway since 2010](/charts/pathways/all-researchers-per-year.png)
 
-**All pathways combined.** 234 researchers published a counted work in 2010, 1,564 in 2020 and 6,715 in 2025. Of the 20,479 who published one between 2010 and 2025, 13,764 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 22,866 researchers, everyone with a counted work since 2021. 6,735 of them published their first counted work after 2025, in a year the charts leave out because it is not complete. 4,348 researchers in the charts published only before 2021 and are not listed.
+**All pathways combined.** 234 researchers published a counted work in 2010, 1,564 in 2020 and 6,822 in 2025. Of the 20,631 who published one between 2010 and 2025, 13,809 did not publish in 2025. The researchers at work in the last complete year, pathway by pathway, are on the [census page](/cdr-researcher-census/). The census lists 27,403 researchers, everyone with a counted work since 2010. 6,772 of them published their first counted work after 2025, in a year the charts leave out because it is not complete.
 
 ![Researcher trajectories, all pathways](/charts/census-trajectory-all.png)
 
@@ -91,4 +91,4 @@ The charts above track companies; this section tracks people, the researchers be
 
 ---
 
-> **Sources.** The company charts on this page are computed from my [CDR Company Directory](/directory/), the 903 published companies across 8 pathways, as of 2026-11-28; the charts of the research come from the [CDR Researcher Census](/cdr-researcher-census/). The page is redrawn every month. I maintain the directory from public signals (company websites, WHOIS, news, registries, the CDR Researcher Census); numbers are estimates and the classification is automated. Public company information and other staff signals for the EU SME size classes (per-company headcounts are not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.
+> **Sources.** The company charts on this page are computed from my [CDR Company Directory](/directory/), the 869 published companies across 8 pathways, as of 2026-12-03; the charts of the research come from the [CDR Researcher Census](/cdr-researcher-census/). The page is redrawn every month. I maintain the directory from public signals (company websites, WHOIS, news, registries, the CDR Researcher Census); numbers are estimates and the classification is automated. Public company information and other staff signals for the EU SME size classes (per-company headcounts are not published); WHOIS for domain-registration years as the founding proxy; OpenAlex and ORCID behind the CDR Researcher Census; and the [CDR Company Directory](/directory/) for every company under every chart. The status of a company rests on dated evidence ([the rule](/data/companies/#status)). The same data, versioned and citable: [captaindrawdown.com/data](/data/). Corrections: [info@carbon-drawdown.de](mailto:info@carbon-drawdown.de); they appear in the next data release.

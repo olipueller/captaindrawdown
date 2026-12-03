@@ -7,8 +7,9 @@ url: "/directory/calix/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Calix: direct air capture equipment and inputs, Australia | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://calix.global"
+company_linkedin: "https://www.linkedin.com/company/calix-limited/"
 company_country: "Australia"
 ---
 
@@ -16,14 +17,14 @@ company_country: "Australia"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the licence of its kiln technology for limestone-based direct air capture supports durable carbon removal. Capturing process CO2 at cement and lime plants, green iron, minerals processing and magnesia products are emission reduction or other industrial work, not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://calix.global" target="_blank" rel="noopener">calix.global <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://calix.global" target="_blank" rel="noopener">calix.global <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/calix-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Enabling: equipment and inputs</td></tr>
   <tr><th>Method</th><td>Sorbents and components</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
-  <tr><th>Related entries</th><td><a href="/directory/leilac/">Leilac</a><br><small>Part of the same group or project. Each entry is listed and counted on its own.</small></td></tr>
+  <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
   <tr><th>Works for</th><td>companies on the DAC pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: equipment and inputs.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Sorbents and components.</strong> Supplies sorbent materials, contactors or other parts to DAC builders and runs no capture plant of its own.</p></details>

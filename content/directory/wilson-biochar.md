@@ -7,14 +7,15 @@ url: "/directory/wilson-biochar/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Wilson Biochar: biochar services, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://wilsonbiochar.com"
+company_linkedin: "https://www.linkedin.com/company/wilson-biochar-associates/"
 company_country: "United States"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-06</span> <span class="why">Rests on a post dated 2026-06 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://wilsonbiochar.com" target="_blank" rel="noopener">wilsonbiochar.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://wilsonbiochar.com" target="_blank" rel="noopener">wilsonbiochar.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/wilson-biochar-associates/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

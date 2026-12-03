@@ -5,16 +5,16 @@ type: "directory"
 description: "Develops ocean alkalinity enhancement methods for carbon removal, mainly olivine rock weathering and electrochemical alkalinity linked to coastal water plants."
 url: "/directory/carbon-time/"
 pathway: "Ocean CDR"
-liveliness: "Active"
+liveliness: "Likely dead"
 seo_title: "Carbon Time: ocean CDR company, France | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.carbon-time.com/"
 company_linkedin: "https://www.linkedin.com/company/carbon-time/"
 company_country: "France"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on a post dated 2026-11-28 on its website.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbon-time.com/" target="_blank" rel="noopener">carbon-time.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbon-time/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -45,6 +45,7 @@ Carbon Time is a Paris-based company, founded in 2021 and led by Ivan Communod, 
 
 ### The entry
 
+- **2026-12-03:** Status: Active → Likely dead. No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03)
 - **2026-11-28:** Method set to Ocean alkalinity enhancement ([source](https://www.carbon-time.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-18:** Classified as Ocean CDR, supplier ([source](https://www.carbon-time.com/))

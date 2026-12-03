@@ -7,7 +7,7 @@ url: "/directory/byron-biochar/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Byron Biochar: biochar services, Australia | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://byronbiochar.com.au/"
 company_linkedin: "https://www.linkedin.com/company/byron-biochar/"
 company_country: "Australia"
@@ -22,6 +22,7 @@ company_country: "Australia"
   <tr><th>Role</th><td>Enabling: services</td></tr>
   <tr><th>Method</th><td>Biochar products</td></tr>
   <tr><th>Country</th><td>Australia</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Works for</th><td>companies on the biochar pathway</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Biochar products.</strong> Blends, packages or trades biochar made by others (soil blends, feed, filters) and sells no removal itself.</p></details>

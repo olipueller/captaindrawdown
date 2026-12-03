@@ -7,7 +7,7 @@ url: "/directory/8-rivers/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "8 Rivers: direct air capture as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://8rivers.com/"
 company_linkedin: "https://www.linkedin.com/company/8-rivers-capital/"
 company_country: "United States"
@@ -26,7 +26,7 @@ aliases: ["/directory/8-riverscalcite/"]
   <tr><th>Method</th><td>Mineral looping</td></tr>
   <tr><th>Country</th><td>United States</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Carbon removal is</th><td>a side business</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Mineral looping.</strong> Lime or another mineral binds CO2 from open air and is regenerated in a kiln, again and again.</p></details>

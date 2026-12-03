@@ -7,7 +7,7 @@ url: "/directory/milkywire/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Milkywire: carbon removal services across pathways, Sweden | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.milkywire.com"
 company_linkedin: "https://www.linkedin.com/company/milkywire/"
 company_country: "Sweden"
@@ -16,7 +16,7 @@ company_country: "Sweden"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Its carbon removal purchasing and advisory count as enabling durable removal. Its funding of decarbonization, nature restoration and regenerative textiles does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-28</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-11-28 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on 1 open role on the cdrjobs board on 2026-12-03 and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.milkywire.com" target="_blank" rel="noopener">milkywire.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/milkywire/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
@@ -25,7 +25,7 @@ company_country: "Sweden"
   <tr><th>Method</th><td>Finance and investment</td></tr>
   <tr><th>Country</th><td>Sweden</td></tr>
   <tr><th>Size of the whole company</th><td>Small (10 to 49) <small>(EU size class)</small></td></tr>
-  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>1 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Finance and investment.</strong> Funds removal projects or companies, or structures the purchase agreements.</p></details>

@@ -7,7 +7,7 @@ url: "/directory/scg-cement/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "SCG Cement: biochar as a side business, Thailand | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/"
 company_linkedin: "https://www.linkedin.com/company/scg-international/"
 company_country: "Thailand"
@@ -16,7 +16,7 @@ company_country: "Thailand"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from crop residues and locked into concrete and road-base products counts as durable carbon removal here. Cement production and the low-carbon cement line reduce emissions but do not remove carbon.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-05-02 (registry read 2026-11-16) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2030-05-02 (registry read 2026-12-03) and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://scginternational.com/products/scg-construction-technology/scg-low-carbon-cement/" target="_blank" rel="noopener">scginternational.com/products/scg-construction-technology/scg-low-carbon-cement <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/scg-international/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

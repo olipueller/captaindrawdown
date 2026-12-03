@@ -7,14 +7,14 @@ url: "/directory/eversink/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Eversink: biochar company, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://eversink.com/"
 company_country: "United States"
 aliases: ["/directory/eversink-limited/"]
 ---
 
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-16</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-08-07 (registry read 2026-11-16).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-12-03</span> <span class="why">Rests on a Puro.earth project with a crediting period running until 2028-08-07 (registry read 2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://eversink.com/" target="_blank" rel="noopener">eversink.com <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

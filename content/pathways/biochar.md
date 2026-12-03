@@ -11,16 +11,16 @@ hideMeta: true
 {{< chart "pathways/biochar-over-time" >}}
 
 <ul class="cd-keys">
-<li><b>475 works</b> appeared in 2025, 3.7 times the 129 of 2020. <a href="#works-per-year">works per year ↓</a></li>
-<li><b>1,885 of the 2,360 researchers</b> who published in 2025 had not published on biochar carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
-<li><b>83 of today's 251 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
-<li><b>357 suppliers</b> and 64 enabling companies are listed in 58 countries; 165 of the 421 show dated evidence of the last twelve months. The most common method is biochar production (293). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>476 works</b> appeared in 2025, 3.7 times the 129 of 2020. <a href="#works-per-year">works per year ↓</a></li>
+<li><b>1,924 of the 2,405 researchers</b> who published in 2025 had not published on biochar carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
+<li><b>81 of today's 245 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
+<li><b>356 suppliers</b> and 60 enabling companies are listed in 59 countries; 162 of the 416 show dated evidence of the last twelve months. The most common method is biochar production (295). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">3,087 works · 8,398 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">3,105 works · 10,860 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 30 % of 1,384 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 29 % of 1,402 works.
 
 {{< chart "pathways/biochar-kind-of-work" >}}
 
@@ -88,12 +88,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on biochar carbon removal"><a class="cd-door" href="/data/researchers/biochar/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 8,398 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=biochar"><span class="t">Search the 3,087 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on biochar carbon removal"><a class="cd-door" href="/data/researchers/biochar/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 10,860 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=biochar"><span class="t">Search the 3,105 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">357 suppliers · 64 enabling</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">356 suppliers · 60 enabling</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -132,18 +132,18 @@ Active: dated evidence about the company from the last twelve months. No recent 
 <div class="cd-blk"><h3 id="companies">Companies with the newest evidence</h3>
 
 <ul class="cd-rank plain">
-<li><span class="t"><a href="/directory/applied-carbon/">Applied Carbon</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United States</span></li>
-<li><span class="t"><a href="/directory/black-bull-biochar/">Black Bull Biochar</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/carba/">Carba</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United States</span></li>
-<li><span class="t"><a href="/directory/carbogenics/">Carbogenics</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · United Kingdom</span></li>
-<li><span class="t"><a href="/directory/carbon-lock-tech/">Carbon Lock Tech</a></span><span class="v">evidence of 28 Nov 2026</span><span class="m">Biochar production · Canada</span></li>
+<li><span class="t"><a href="/directory/alcom-carbon-markets/">Alcom Carbon Markets</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biochar production · Singapore</span></li>
+<li><span class="t"><a href="/directory/american-biocarbon/">American BioCarbon</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biochar production · United States</span></li>
+<li><span class="t"><a href="/directory/applied-carbon/">Applied Carbon</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biochar production · United States</span></li>
+<li><span class="t"><a href="/directory/arukah/">Arukah</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biochar production · Singapore</span></li>
+<li><span class="t"><a href="/directory/bc-biocarbon/">BC Biocarbon</a></span><span class="v">evidence of 3 Dec 2026</span><span class="m">Biochar production · Canada</span></li>
 </ul>
 
 </div>
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>84</b> of the 421 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>6</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>84</b> of the 416 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>6</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
@@ -155,7 +155,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of biochar carbon removal"><a class="cd-door" href="/directory/biochar/?role=all"><span class="t">All 421 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of biochar carbon removal"><a class="cd-door" href="/directory/biochar/?role=all"><span class="t">All 416 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 

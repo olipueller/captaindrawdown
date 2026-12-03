@@ -1,7 +1,7 @@
 ---
 title: "Nabajit Lahiri"
-description: "Nabajit Lahiri, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.2): Mineralization (worldwide rank 37 by activity, 179 by citations). 115 publications, h-index 20, 1,829 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:11+00:00
+description: "Nabajit Lahiri, Pacific Northwest National Laboratory, United States. CDR Researcher Census top lists (2026-12.3): Mineralization (worldwide rank 37 by activity, 96 by citations). 115 publications, h-index 20, 1,829 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/nabajit-lahiri-a5064240/"
 layout: "researcher"
 lead: "Pacific Northwest National Laboratory, United States"
@@ -30,8 +30,8 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>1,829</b> citations</span></li><li><span><b>20</b> h-index</span></li><li><span><b>115</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-1137-2240">ORCID</a> · <a href="https://openalex.org/A5064240514">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/mineralization/#most-active-worldwide-top-100">37</a></td><td class="num off" title="beyond the end of the list">179</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
-<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/mineralization/#most-active-worldwide-top-100">37</a></td><td class="num"><a href="/data/researchers/mineralization/#most-cited-worldwide-top-100">96</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
@@ -40,13 +40,13 @@ robots: "index, follow"
 3 CDR-relevant works since 2021, by pathway: Mineralization 3.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
-<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>ACS Sustainable Resource Management · with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a>, Brad T. Gooch, C. Heath Stanfield and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
+<tr data-y="2025" data-c="23" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acssusresmgt.4c00541">Technoeconomic Potential for Carbon Mineralization with Enhanced Recovery of Critical Minerals in the Pacific Northwest</a><small>ACS Sustainable Resource Management · with <a href="/cdr-researcher-census/researchers/ellen-g-polites-a5003535/">Ellen G. Polites</a>, <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, <a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a>, Brad T. Gooch and 8 more</small></td><td class="pw">Mineralization</td><td class="num">23</td></tr>
 <tr data-y="2025" data-c="20" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1038/s43247-025-02273-6">Complex carbonate phases drive geologic CO2 mineralization</a><small>Communications Earth &amp; Environment · with <a href="/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/">Quin R. S. Miller</a>, Charles T. Depp, Eugene S. Ilton, Jarrod V. Crum and 3 more</small></td><td class="pw">Mineralization</td><td class="num">20</td></tr>
 <tr data-y="2025" data-c="11" data-pw="Mineralization"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/acs.estlett.5c00603">CO<sub>2</sub>-Based Leaching of Sulfidic Peridotite Drives Critical Mineral Mobilization and Carbonate Precipitation</a><small>Environmental Science &amp; Technology Letters · with <a href="/cdr-researcher-census/researchers/emily-t-nienhuis-a5076183/">Emily T. Nienhuis</a>, Madeline Murchland, Alexandra B. Nagurney, C. Heath Stanfield and 6 more</small></td><td class="pw">Mineralization</td><td class="num">11</td></tr>
 </tbody></table>

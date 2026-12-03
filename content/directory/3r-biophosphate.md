@@ -7,15 +7,15 @@ url: "/directory/3r-biophosphate/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "3R-BioPhosphate: biochar as a side business, Hungary | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://biophosphate.net/"
-company_linkedin: "https://www.linkedin.com/company/terra-humana-clean-technology-development-engineering-and-manufacturing-ltd./"
+company_linkedin: "https://www.linkedin.com/company/biophosphate/"
 company_country: "Hungary"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://biophosphate.net/" target="_blank" rel="noopener">biophosphate.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/terra-humana-clean-technology-development-engineering-and-manufacturing-ltd./" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://biophosphate.net/" target="_blank" rel="noopener">biophosphate.net <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/biophosphate/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

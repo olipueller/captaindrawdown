@@ -7,15 +7,16 @@ url: "/directory/woodtek/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Woodtek: biochar equipment and inputs, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "http://www.woodtekengineering.co.uk"
+company_linkedin: "https://www.linkedin.com/company/woodtek-engineering-ltd/"
 company_country: "United Kingdom"
 aliases: ["/directory/woodtek-biochar/"]
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="http://www.woodtekengineering.co.uk" target="_blank" rel="noopener">woodtekengineering.co.uk <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="http://www.woodtekengineering.co.uk" target="_blank" rel="noopener">woodtekengineering.co.uk <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/woodtek-engineering-ltd/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

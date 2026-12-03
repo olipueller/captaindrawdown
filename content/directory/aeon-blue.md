@@ -7,8 +7,9 @@ url: "/directory/aeon-blue/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Aeon Blue: direct air capture company, Canada | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.aeonbluetechnologies.com/"
+company_linkedin: "https://www.linkedin.com/company/aeon-blue-software-&-development/"
 company_country: "Canada"
 ---
 
@@ -16,13 +17,14 @@ company_country: "Canada"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 that Aeon Blue captures from air and stores geologically, as planned for its Cape Breton project listed on Puro.earth, counts as removal; the CO2 turned into e-fuels does not.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.aeonbluetechnologies.com/" target="_blank" rel="noopener">aeonbluetechnologies.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.aeonbluetechnologies.com/" target="_blank" rel="noopener">aeonbluetechnologies.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/aeon-blue-software-&-development/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>
   <tr><th>Role</th><td>Supplier</td></tr>
   <tr><th>Method</th><td>Electrochemical</td></tr>
   <tr><th>Country</th><td>Canada</td></tr>
+  <tr><th>Size of the whole company</th><td>Micro (under 10) <small>(EU size class)</small></td></tr>
   <tr><th>Carbon removal is</th><td>part of the business (see the note above)</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Electrochemical.</strong> Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</p></details>

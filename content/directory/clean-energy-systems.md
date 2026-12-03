@@ -7,8 +7,9 @@ url: "/directory/clean-energy-systems/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "Clean Energy Systems: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.cleanenergysystems.com/"
+company_linkedin: "https://www.linkedin.com/company/clean-energy-systems-australia/"
 company_country: "United States"
 ---
 
@@ -16,7 +17,7 @@ company_country: "United States"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the bioenergy projects that store biogenic CO2, such as Mendota BECCS, count as durable carbon removal. Capturing and storing CO2 from natural gas, as in the ZEUS project, reduces fossil emissions but is not removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.cleanenergysystems.com/" target="_blank" rel="noopener">cleanenergysystems.com <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.cleanenergysystems.com/" target="_blank" rel="noopener">cleanenergysystems.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/clean-energy-systems-australia/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>BECCS</td></tr>

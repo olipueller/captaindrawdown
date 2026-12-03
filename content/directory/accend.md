@@ -7,15 +7,15 @@ url: "/directory/accend/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Accend: biochar services, Norway | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.accend.earth/"
-company_linkedin: "https://www.linkedin.com/company/accend-conusulting/"
+company_linkedin: "https://www.linkedin.com/company/accendcarbonremoval/"
 company_country: "Norway"
 ---
 
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.accend.earth/" target="_blank" rel="noopener">accend.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/accend-conusulting/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.accend.earth/" target="_blank" rel="noopener">accend.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/accendcarbonremoval/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>
@@ -61,7 +61,7 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 
 ### News that name the company
 
-- **2026-08-30:** Proud to have supported Brodie Biomass along this journey, from early feasibility assessm ([LinkedIn page](https://www.linkedin.com/company/accend-conusulting/))
+- **2026-08-30:** Proud to have supported Brodie Biomass along this journey, from early feasibility assessm (found in the feed of Accend AS) ([LinkedIn page](https://www.linkedin.com/company/accend-conusulting/))
 
 </div>
 </div>

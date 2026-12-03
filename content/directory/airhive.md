@@ -7,9 +7,9 @@ url: "/directory/airhive/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Airhive: direct air capture company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.airhive.earth/"
-company_linkedin: "https://www.linkedin.com/company/carbonnet-limited/"
+company_linkedin: "https://www.linkedin.com/company/airhive/"
 company_country: "United Kingdom"
 ---
 
@@ -17,7 +17,7 @@ company_country: "United Kingdom"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only CO2 that is stored permanently and sold as removal credits counts as carbon removal. CO2 supplied for drink carbonation or as aviation fuel feedstock is released again and does not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-10-21</span> <span class="why">Rests on a post dated 2026-10-21 on its website and 1 more dated sign.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://www.airhive.earth/" target="_blank" rel="noopener">airhive.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/carbonnet-limited/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://www.airhive.earth/" target="_blank" rel="noopener">airhive.earth <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/airhive/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>DAC</td></tr>

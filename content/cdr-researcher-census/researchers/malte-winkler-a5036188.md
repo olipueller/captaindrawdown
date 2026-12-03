@@ -1,10 +1,10 @@
 ---
 title: "Malte Winkler"
-description: "Malte Winkler. CDR Researcher Census top lists (2026-12.2): CDR in general (worldwide rank 90 by activity, 156 by citations). 29 publications, h-index 7, 291 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:11+00:00
+description: "Malte Winkler, Perspectives Climate Research gGmbH. CDR Researcher Census top lists (2026-12.3): CDR in general (worldwide rank 91 by activity, 120 by citations). 29 publications, h-index 7, 291 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:47+00:00
 url: "/cdr-researcher-census/researchers/malte-winkler-a5036188/"
 layout: "researcher"
-lead: ""
+lead: "Perspectives Climate Research gGmbH"
 pathway: "CDR in general"
 hiddenInHomeList: true
 robots: "index, follow"
@@ -16,6 +16,10 @@ robots: "index, follow"
   "@type": "Person",
   "name": "Malte Winkler",
   "url": "https://captaindrawdown.com/cdr-researcher-census/researchers/malte-winkler-a5036188/",
+  "affiliation": {
+    "@type": "Organization",
+    "name": "Perspectives Climate Research gGmbH"
+  },
   "sameAs": [
     "https://orcid.org/0000-0003-2527-5572",
     "https://openalex.org/A5036188644"
@@ -26,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>5</b> counted works since 2021</a></li><li><span><b>291</b> citations</span></li><li><span><b>7</b> h-index</span></li><li><span><b>29</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-2527-5572">ORCID</a> · <a href="https://openalex.org/A5036188644">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">90</a></td><td class="num off" title="beyond the end of the list">156</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/cross-cutting-cdr/">CDR in general</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/cross-cutting-cdr/#most-active-worldwide-top-100">91</a></td><td class="num off" title="beyond the end of the list">120</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -36,7 +40,7 @@ robots: "index, follow"
 5 CDR-relevant works since 2021, by pathway: CDR in general 5.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
@@ -45,7 +49,7 @@ robots: "index, follow"
 <tr data-y="2026" data-c="0" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1080/14693062.2026.2655517">Mobilizing carbon dioxide removals (CDR): getting the policies right</a><small>Climate Policy · with <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a></small></td><td class="pw">CDR in general</td><td class="num">0</td></tr>
 <tr data-y="2025" data-c="8" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1080/14693062.2025.2521118">Exploring key dimensions of policy instruments for carbon dioxide removal</a><small>Climate Policy · with <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, <a href="/cdr-researcher-census/researchers/matthias-poralla-a5077202/">Matthias Poralla</a>, <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, Alicia Vollmer and 2 more</small></td><td class="pw">CDR in general</td><td class="num">8</td></tr>
 <tr data-y="2025" data-c="3" data-pw="CDR in general"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1748-9326/ae20ad">Can digital monitoring, reporting, and verification (dMRV) unlock industrial CO2 capture and removal in carbon markets?</a><small>Environmental Research Letters · with Paulien Veen, Soyoung Oh, <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a></small></td><td class="pw">CDR in general</td><td class="num">3</td></tr>
-<tr data-y="2023" data-c="76" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1371/journal.pclm.0000118">International carbon markets for carbon dioxide removal</a><small>PLOS Climate · with <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, <a href="/cdr-researcher-census/researchers/matthias-poralla-a5077202/">Matthias Poralla</a>, Sandra Dalfiume and 1 more</small></td><td class="pw">CDR in general</td><td class="num">76</td></tr>
+<tr data-y="2023" data-c="78" data-pw="CDR in general"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1371/journal.pclm.0000118">International carbon markets for carbon dioxide removal</a><small>PLOS Climate · with <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, <a href="/cdr-researcher-census/researchers/matthias-poralla-a5077202/">Matthias Poralla</a>, Sandra Dalfiume and 1 more</small></td><td class="pw">CDR in general</td><td class="num">78</td></tr>
 <tr data-y="2022" data-c="55" data-pw="CDR in general"><td class="y">2022</td><td class="t"><a href="https://doi.org/10.3389/fclim.2022.884163">The ABC of Governance Principles for Carbon Dioxide Removal Policy</a><small>Frontiers in Climate · with <a href="/cdr-researcher-census/researchers/matthias-honegger-a5079084/">Matthias Honegger</a>, <a href="/cdr-researcher-census/researchers/axel-michaelowa-a5033882/">Axel Michaelowa</a>, <a href="/cdr-researcher-census/researchers/matthias-poralla-a5077202/">Matthias Poralla</a>, Antonia Holland-Cunz and 3 more</small></td><td class="pw">CDR in general</td><td class="num">55</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>

@@ -7,7 +7,7 @@ url: "/directory/sylvera/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Sylvera: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://www.sylvera.com/"
 company_linkedin: "https://www.linkedin.com/company/sylveracarbon/"
 company_country: "United Kingdom"
@@ -25,7 +25,7 @@ company_country: "United Kingdom"
   <tr><th>Method</th><td>Rating and insurance</td></tr>
   <tr><th>Country</th><td>United Kingdom</td></tr>
   <tr><th>Size of the whole company</th><td>Medium (50 to 249) <small>(EU size class; it describes the larger company, not its carbon removal activity)</small></td></tr>
-  <tr><th>Open roles</th><td>6 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-11-28)</small></td></tr>
+  <tr><th>Open roles</th><td>4 on <a href="https://www.cdrjobs.earth/job-board" target="_blank" rel="noopener">cdrjobs</a> <small>(seen 2026-12-03)</small></td></tr>
   <tr><th>Works for</th><td>companies on several removal pathways</td></tr>
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Rating and insurance.</strong> Rates removal projects or insures their delivery.</p></details>

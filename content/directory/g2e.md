@@ -7,7 +7,8 @@ url: "/directory/g2e/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "G2E: biochar equipment and inputs, Mexico | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
+company_linkedin: "https://www.linkedin.com/company/g2e-services/"
 company_country: "Mexico"
 ---
 
@@ -15,6 +16,7 @@ company_country: "Mexico"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar from G2E's gasification plants can count as durable removal, when it is stored in soil or long-lived materials. The syngas burned for heat and power does not count.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cbtns"><a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/g2e-services/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

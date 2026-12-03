@@ -7,13 +7,13 @@ url: "/directory/carbon-hill/"
 pathway: "Biochar"
 liveliness: "Likely dead"
 seo_title: "Carbon Hill: biochar company, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-03"
 company_url: "https://www.carbonhill.co.uk"
 company_country: "United Kingdom"
 ---
 
 
-<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-11-28).</span> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--likely-dead"><span class="cd-sdot" aria-hidden="true"></span><b>Likely dead</b> <span class="why">No dated sign of activity in the last 12 months, and its website address no longer resolves (2026-12-03).</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.carbonhill.co.uk" target="_blank" rel="noopener">carbonhill.co.uk <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">

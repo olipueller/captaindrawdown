@@ -7,8 +7,9 @@ url: "/directory/ead/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "EAD: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-03"
 company_url: "https://ead.darmstadt.de/"
+company_linkedin: "https://www.linkedin.com/company/skf-bearings-bulgaria-ead/"
 company_country: "Germany"
 ---
 
@@ -16,7 +17,7 @@ company_country: "Germany"
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the biochar made from green cuttings at the Sensfelderweg plant counts as carbon removal here, where the char is put to durable use. Waste collection, recycling, composting, cleaning and EAD's other municipal services are not carbon removal.</p></div>
 
 <p class="cd-cstatus cd-cstatus--no-recent-evidence"><span class="cd-sdot" aria-hidden="true"></span><b>No recent evidence</b> <span class="why">No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed.</span> <a href="/data/companies/#status">How the status is set</a></p>
-<p class="cd-cbtns"><a class="cd-btn" href="https://ead.darmstadt.de/" target="_blank" rel="noopener">ead.darmstadt.de <span aria-hidden="true">↗</span></a></p>
+<p class="cd-cbtns"><a class="cd-btn" href="https://ead.darmstadt.de/" target="_blank" rel="noopener">ead.darmstadt.de <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/skf-bearings-bulgaria-ead/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
   <tr><th>Pathway</th><td>Biochar</td></tr>

@@ -1,7 +1,7 @@
 ---
 title: "Alexander Passer"
-description: "Alexander Passer, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12.2): Biomass Burial (worldwide rank 13 by activity, 136 by citations; Europe rank 6 by activity, 49 by citations). 318 publications, h-index 34, 6,140 citations (OpenAlex, all fields)."
-date: 2026-11-29T07:13:10+00:00
+description: "Alexander Passer, Graz University of Technology, Austria. CDR Researcher Census top lists (2026-12.3): Biomass Burial (worldwide rank 13 by activity, 21 by citations; Europe rank 6 by activity, 6 by citations). 318 publications, h-index 34, 6,140 citations (OpenAlex, all fields)."
+date: 2026-12-03T11:54:46+00:00
 url: "/cdr-researcher-census/researchers/alexander-passer-a5070763/"
 layout: "researcher"
 lead: "Graz University of Technology, Austria"
@@ -30,8 +30,8 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>6,140</b> citations</span></li><li><span><b>34</b> h-index</span></li><li><span><b>318</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0001-8773-8507">ORCID</a> · <a href="https://openalex.org/A5070763748">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.2</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">13</a></td><td class="num off" title="beyond the end of the list">136</td><td class="num"><a href="/data/researchers/biomass-burial/#most-active-europe-top-50">6</a></td><td class="num off" title="beyond the end of the list">49</td></tr></tbody></table>
-<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/biomass-burial/">Biomass Burial</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/biomass-burial/#most-active-worldwide-top-100">13</a></td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-worldwide-top-100">21</a></td><td class="num"><a href="/data/researchers/biomass-burial/#most-active-europe-top-50">6</a></td><td class="num"><a href="/data/researchers/biomass-burial/#most-cited-europe-top-50">6</a></td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
@@ -40,7 +40,7 @@ robots: "index, follow"
 3 CDR-relevant works since 2021, by pathway: Biomass Burial 2, CDR in general 1, Mineralization 1.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.2 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
@@ -48,7 +48,7 @@ robots: "index, follow"
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
 <tr data-y="2026" data-c="2" data-pw="CDR in general"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.3217/978-3-99161-096-0-001">Negative emissions in the LCA of buildings – Measures to achieve net zero whole life cycle carbon buildings. A contribution to IEA EBC Annex 89</a><small>TUGraz OPEN Library (Graz University of Technology) · with Adrien Dupire, Aurora Bertini, Carlos Enrique Caballero Güereca, Charlotte Roux and 6 more</small></td><td class="pw">CDR in general</td><td class="num">2</td></tr>
 <tr data-y="2026" data-c="2" data-pw="Biomass Burial; Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.jenvman.2026.129794">Biogenic carbon dioxide storage and mineral carbonation uptake in EU buildings</a><small>Journal of Environmental Management · with <a href="/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/">Dominik Maierhofer</a>, <a href="/cdr-researcher-census/researchers/alessio-mastrucci-a5090387/">Alessio Mastrucci</a>, <a href="/cdr-researcher-census/researchers/karen-allacker-a5076772/">Karen Allacker</a>, Delphine Ramon and 7 more</small></td><td class="pw">Biomass Burial; Mineralization</td><td class="num">2</td></tr>
-<tr data-y="2025" data-c="1" data-pw="Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1755-1315/1554/1/012117">Increasing the Evidence: The Role of Wooden Buildings and Forest Carbon Sinks on the Path to net-zero GHG emissions</a><small>IOP Conference Series Earth and Environmental Science · with <a href="/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/">Dominik Maierhofer</a>, <a href="/cdr-researcher-census/researchers/karen-allacker-a5076772/">Karen Allacker</a>, C E Caballero-Güereca, D Ramon and 5 more</small></td><td class="pw">Biomass Burial</td><td class="num">1</td></tr>
+<tr data-y="2025" data-c="1" data-pw="Biomass Burial"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1088/1755-1315/1554/1/012117">Increasing the Evidence: The Role of Wooden Buildings and Forest Carbon Sinks on the Path to net-zero GHG emissions</a><small>IOP Conference Series Earth and Environmental Science · with <a href="/cdr-researcher-census/researchers/dominik-maierhofer-a5060003/">Dominik Maierhofer</a>, <a href="/cdr-researcher-census/researchers/karen-allacker-a5076772/">Karen Allacker</a>, C E Caballero-Güereca, D Ramon and 4 more</small></td><td class="pw">Biomass Burial</td><td class="num">1</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

@@ -16,7 +16,7 @@ company_country: "Germany"
 
 <div class="cd-notice cd-notice--scope"><p><strong>What counts as removal here.</strong> Only the CO2 from biogenic sources such as biogas plants, or from direct air capture, that Co-reactive mineralizes into its supplementary cementitious material counts as removal; CO2 from fossil sources such as cement plants or fossil power generation that it binds the same way does not.</p></div>
 
-<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-20</span> <span class="why">Rests on a public mention on 2026-11-20 (&quot;Green Economy Paper NRW | Co-reactive&quot;) and 2 more dated signs.</span> <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7529553318327513088/" rel="noopener nofollow">the item</a> <a href="/data/companies/#status">How the status is set</a></p>
+<p class="cd-cstatus cd-cstatus--active"><span class="cd-sdot" aria-hidden="true"></span><b>Active</b> <span class="when">newest dated evidence 2026-11-27</span> <span class="why">Rests on a post dated 2026-11-27 on its website and 2 more dated signs.</span> <a href="/data/companies/#status">How the status is set</a></p>
 <p class="cd-cbtns"><a class="cd-btn" href="https://www.co-reactive.com/" target="_blank" rel="noopener">co-reactive.com <span aria-hidden="true">↗</span></a> <a class="cd-btn cd-btn--quiet" href="https://www.linkedin.com/company/co-reactive/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
 
 <table class="company-facts cd-cfacts">
