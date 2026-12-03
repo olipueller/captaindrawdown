@@ -10,7 +10,7 @@
 <ul class="cd-figs" aria-label="Key figures">
   <li><span><b>{{ len .rows }}</b> pathways</span></li>
   <li><a href="{{ .totals.url_papers }}"><b>{{ lang.FormatNumber 0 .totals.works }}</b> works since {{ .year_from }}</a></li>
-  <li><a href="{{ .totals.url_researchers }}"><b>{{ lang.FormatNumber 0 .totals.researchers }}</b> researchers since 2021</a></li>
+  <li><a href="{{ .totals.url_researchers }}"><b>{{ lang.FormatNumber 0 .totals.researchers }}</b> researchers since {{ .researchers_from | default 2021 }}</a></li>
   <li><a href="{{ .totals.url_companies }}"><b>{{ lang.FormatNumber 0 (add .totals.companies .totals.enabling) }}</b> companies</a></li>
   <li><a href="{{ .totals.url_shops }}"><b>{{ .totals.shops }}</b> shops</a></li>
 </ul>

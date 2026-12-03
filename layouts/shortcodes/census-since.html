@@ -1,0 +1,4 @@
+{{- /* The year the researcher count of the live release starts in (lib/census_scope.count_from): 2010 from the
+       release that says so in its headline, 2021 for the releases up to 2026-12.2. Hand-written pages (privacy
+       notice, about) name the year through this, so they change with the release and not before. */ -}}
+{{- with site.Data.release }}{{ .headline.researchers.count_from | default 2021 }}{{ else }}2021{{ end -}}

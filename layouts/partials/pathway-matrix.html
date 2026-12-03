@@ -17,7 +17,7 @@
 <table class="cd-mx" aria-label="Carbon removal by pathway: research, researchers, companies and shops">
   <thead>
     <tr class="grp"><td></td><th class="g" colspan="3" scope="colgroup">Research</th><th class="g" scope="colgroup">People</th><th class="g" colspan="3" scope="colgroup">Industry</th></tr>
-    <tr><th scope="col">Pathway</th><th scope="col">Works per year<small>{{ .year_from }} to {{ .year_to }}</small></th><th scope="col">Growth<small>{{ .base_year }} to {{ .year_to }}</small></th><th scope="col">Papers<small>since {{ .year_from }}</small></th><th scope="col">Researchers<small>with a work since 2021</small></th><th scope="col">Suppliers<small>remove carbon</small></th><th scope="col">Enabling<small>equipment, services</small></th><th scope="col">Shops<small>live checkout</small></th></tr>
+    <tr><th scope="col">Pathway</th><th scope="col">Works per year<small>{{ .year_from }} to {{ .year_to }}</small></th><th scope="col">Growth<small>{{ .base_year }} to {{ .year_to }}</small></th><th scope="col">Papers<small>since {{ .year_from }}</small></th><th scope="col">Researchers<small>with a work since {{ .researchers_from | default 2021 }}</small></th><th scope="col">Suppliers<small>remove carbon</small></th><th scope="col">Enabling<small>equipment, services</small></th><th scope="col">Shops<small>live checkout</small></th></tr>
   </thead>
   <tbody>
   {{- range .rows }}

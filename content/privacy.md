@@ -8,7 +8,7 @@ url: "/privacy/"
 
 ## The researcher census
 
-The [CDR Researcher Census](/cdr-researcher-census/) lists researchers who have published on carbon dioxide removal since 2021. For each listed person we process: name, ORCID iD, institution, country, publication titles and counts, citation counts and the pathway of their work.
+The [CDR Researcher Census](/cdr-researcher-census/) lists researchers who have published on carbon dioxide removal since {{< census-since >}}. For each listed person we process: name, ORCID iD, institution, country, publication titles and counts, citation counts and the pathway of their work.
 
 - **Sources.** [OpenAlex](https://openalex.org/) (scholarly metadata, released under CC0) and [ORCID](https://orcid.org/) public records (released under CC0). We do not collect data from the researchers themselves, and we hold no contact details.
 - **Purpose and legal basis.** Mapping who works on carbon removal, for research, journalism and policy. The legal basis is our legitimate interest in making the research landscape of a public-interest field visible (Art. 6(1)(f) GDPR), the same basis a search engine or a bibliographic index relies on. Informing each of the more than 20,000 listed researchers individually would be a disproportionate effort (Art. 14(5)(b) GDPR); this notice is the public information instead.

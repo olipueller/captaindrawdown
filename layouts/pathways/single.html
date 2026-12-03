@@ -19,7 +19,7 @@
     <div class="g"><a class="h" href="#research">Research</a>
       <ul class="cd-figs">
         <li><a href="{{ .url_papers }}"><b>{{ lang.FormatNumber 0 .works }}</b> works since {{ $m.year_from }}</a></li>
-        <li><a href="{{ .url_researchers }}"><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers since 2021</a></li>
+        <li><a href="{{ .url_researchers }}"><b>{{ lang.FormatNumber 0 .researchers }}</b> researchers since {{ .researchers_from | default 2021 }}</a></li>
       </ul>
     </div>
     <div class="g"><a class="h" href="#industry">Industry</a>

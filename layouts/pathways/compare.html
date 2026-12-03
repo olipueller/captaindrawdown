@@ -8,7 +8,7 @@
   <ul class="cd-figs" aria-label="Key figures">
     <li><a href="/pathways/"><b>{{ len .rows }}</b> pathways</a></li>
     <li><a href="{{ .totals.url_papers }}"><b>{{ lang.FormatNumber 0 .totals.works }}</b> works since {{ .year_from }}</a></li>
-    <li><a href="{{ .totals.url_researchers }}"><b>{{ lang.FormatNumber 0 .totals.researchers }}</b> researchers since 2021</a></li>
+    <li><a href="{{ .totals.url_researchers }}"><b>{{ lang.FormatNumber 0 .totals.researchers }}</b> researchers since {{ .researchers_from | default 2021 }}</a></li>
     <li><span><b>6</b> comparisons</span></li>
   </ul>
   {{- end }}

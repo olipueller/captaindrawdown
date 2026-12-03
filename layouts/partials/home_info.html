@@ -19,7 +19,7 @@
   <ul class="cd-figs cd-figs--home" aria-label="Key figures">
     {{- range (slice (dict "k" "companies" "n" .headline.companies.published "l" "companies" "u" "/directory/")
                      (dict "k" "researchers" "n" .headline.researchers.total "l" "researchers" "u" "/cdr-researcher-census/")
-                     (dict "k" "papers" "n" .headline.researchers.papers_total "l" "papers since 2021" "u" "/papers/")
+                     (cond (isset .headline.researchers "count_from") (dict "k" "papers" "n" .headline.papers.works_since_2010 "l" (printf "papers since %v" .headline.researchers.count_from) "u" "/papers/") (dict "k" "papers" "n" .headline.researchers.papers_total "l" "papers since 2021" "u" "/papers/"))
                      (dict "k" "shops" "n" .headline.shops.count "l" "shops" "u" "/shops/")) }}
     <li><a href="{{ .u }}"><b>{{ lang.FormatNumber 0 .n }}</b> {{ .l }}</a></li>
     {{- end }}
