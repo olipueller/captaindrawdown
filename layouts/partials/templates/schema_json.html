@@ -68,7 +68,7 @@
   ]
 }
 </script>
-{{- if and .IsPage (eq .Type "directory") }}
+{{- if and .IsPage (eq .Type "directory") (not .Params.observed) }}
 {{- /* Company profile (2026-11-19): a WebPage about an Organization, not a
        BlogPosting with an author. Fields come from generate-directory-pages.py. */ -}}
 <script type="application/ld+json">
