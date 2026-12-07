@@ -7,7 +7,7 @@ url: "/directory/co-reactive/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Co-reactive: mineralization company, Germany | Captain Drawdown"
-lastmod: "2026-11-29"
+lastmod: "2026-12-07"
 company_url: "https://www.co-reactive.com/"
 company_linkedin: "https://www.linkedin.com/company/co-reactive/"
 company_country: "Germany"
@@ -59,10 +59,13 @@ Co-reactive GmbH is a climate-tech startup founded in 2024 as an RWTH Aachen spi
 
 ### News that name the company
 
+- **2026-12-07:** Co-reactive wins the Public Impact Award at de:hub Pitch Night 2026! We are proud to have ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7535626939999420416/))
+- **2026-12-03:** Strategic Collaboration: Co-reactive × Sievert Co-reactive GmbH and Sievert SE are entering into a ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7534012887053266944/))
 - **2026-11-20:** Green Economy Paper NRW / Co-reactive ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7529553318327513088/))
 - **2026-11-16:** It’s a busy week for Co-reactive. On November 18–19, Andreas and Willi are heading to Slush 2026 in ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528009871770742784/))
 - **2026-11-10:** We’re excited to announce a new collaboration with ARDEX Group. ARDEX Group and Co-reactive have ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7525815074419187712/))
-- **2026-07-29:** Co-reactive featured on ZDF WISO ZDF WISO, one of Germany's leading business ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7487815968396640257/))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-29:</strong> Co-reactive featured on ZDF WISO ZDF WISO, one of Germany's leading business ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7487815968396640257/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

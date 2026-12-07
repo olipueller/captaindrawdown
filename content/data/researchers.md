@@ -1,6 +1,6 @@
 ---
 title: "Data: Researchers"
-description: "27,403 researchers who published on carbon dioxide removal since 2010: aggregates by country, pathway and sector plus top-100 lists per pathway. CC BY 4.0."
+description: "29,032 researchers who published on carbon dioxide removal since 2010: aggregates by country, pathway and sector plus top-100 lists per pathway. CC BY 4.0."
 url: "/data/researchers/"
 hideMeta: true
 ---
@@ -30,8 +30,8 @@ hideMeta: true
       }
     }
   ],
-  "version": "2026-12.3",
-  "dateModified": "2026-12-03",
+  "version": "2026-12.4",
+  "dateModified": "2026-12-07",
   "keywords": [
     "carbon dioxide removal",
     "researchers",
@@ -44,26 +44,26 @@ hideMeta: true
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.3/researchers_by_country.csv"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.4/researchers_by_country.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.3/researchers_by_pathway.csv"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.4/researchers_by_pathway.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/json",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.3/researchers_by_country.json"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.4/researchers_by_country.json"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/zip",
-      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip"
+      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.4/captaindrawdown-data-2026-12.4.zip"
     }
   ],
   "sameAs": [
-    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3"
+    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.4"
   ]
 }
 </script>
@@ -71,12 +71,12 @@ hideMeta: true
 <div class="cd-split">
 <div class="cd-main">
 
-**27,403 researchers listed** in release 2026-12.3 (data as of 2026-12-03; how I count [a researcher](/cdr-researcher-census/method/#researcher) and [a paper](/cdr-researcher-census/method/#work)): every author with at least one paper since 2010 that has carbon removal as its subject, on one of 8 pathways, from 9,683 papers, 5,734 institutions and 130 countries. 6,721 listed researchers are based in Europe. 23,059 of the 27,403 have a paper since 2021; the top lists rank those.
+**29,032 researchers listed** in release 2026-12.4 (data as of 2026-12-07; how I count [a researcher](/cdr-researcher-census/method/#researcher) and [a paper](/cdr-researcher-census/method/#work)): every author with at least one paper since 2010 that has carbon removal as its subject, on one of 8 pathways, from 10,381 papers, 5,864 institutions and 132 countries. 7,118 listed researchers are based in Europe. 24,384 of the 29,032 have a paper since 2021; the top lists rank those.
 
 Profiles, ranks and counts of a person are published only for the researchers in the top lists per pathway; everyone else is counted in the aggregates. The [paper search](/papers/) names the authors of each counted work as its bibliographic record does, and nothing else about them. The [census page](/cdr-researcher-census/) shows the researchers of each pathway, the [lookup](/cdr-researcher-census/lookup/) finds a listed researcher by name.
 
 </div>
-<aside class="cd-aside"><div class="cd-panel"><p class="cd-panel-h">Release</p><p>2026-12.3 · data as of 2026-12-03</p><span class="num">27,403</span><span class="lbl">researchers listed</span><p class="cd-panel-h">Download</p><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip">zip</a></li><li>researchers_by_country: <a href="/data/v1/2026-12.3/researchers_by_country.csv">CSV</a> · <a href="/data/v1/2026-12.3/researchers_by_country.json">JSON</a></li><li>researchers_by_pathway: <a href="/data/v1/2026-12.3/researchers_by_pathway.csv">CSV</a> · <a href="/data/v1/2026-12.3/researchers_by_pathway.json">JSON</a></li><li>researchers_by_country_pathway: <a href="/data/v1/2026-12.3/researchers_by_country_pathway.csv">CSV</a> · <a href="/data/v1/2026-12.3/researchers_by_country_pathway.json">JSON</a></li><li>researchers_by_sector: <a href="/data/v1/2026-12.3/researchers_by_sector.csv">CSV</a> · <a href="/data/v1/2026-12.3/researchers_by_sector.json">JSON</a></li><li>cdr_papers_by_year: <a href="/data/v1/2026-12.3/cdr_papers_by_year.csv">CSV</a> · <a href="/data/v1/2026-12.3/cdr_papers_by_year.json">JSON</a></li><li><a href="#download">All files</a></li></ul><p class="cd-panel-h">Licence</p><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><p class="cd-panel-h">Cite as</p><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.24794737</p><p>DOI <a href="https://doi.org/10.5281/zenodo.24794737">10.5281/zenodo.24794737</a><br><small>all versions: <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a></small></p><p><small><a href="#cite">BibTeX</a></small></p><p class="cd-panel-h">Use the data</p><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12.3/manifest.json">Manifest, checksums</a></li></ul><p class="cd-panel-h">Corrections</p><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
+<aside class="cd-aside"><div class="cd-panel"><p class="cd-panel-h">Release</p><p>2026-12.4 · data as of 2026-12-07</p><span class="num">29,032</span><span class="lbl">researchers listed</span><p class="cd-panel-h">Download</p><ul><li><a href="https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.4">GitHub folder</a> · <a href="https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.4/captaindrawdown-data-2026-12.4.zip">zip</a></li><li>researchers_by_country: <a href="/data/v1/2026-12.4/researchers_by_country.csv">CSV</a> · <a href="/data/v1/2026-12.4/researchers_by_country.json">JSON</a></li><li>researchers_by_pathway: <a href="/data/v1/2026-12.4/researchers_by_pathway.csv">CSV</a> · <a href="/data/v1/2026-12.4/researchers_by_pathway.json">JSON</a></li><li>researchers_by_country_pathway: <a href="/data/v1/2026-12.4/researchers_by_country_pathway.csv">CSV</a> · <a href="/data/v1/2026-12.4/researchers_by_country_pathway.json">JSON</a></li><li>researchers_by_sector: <a href="/data/v1/2026-12.4/researchers_by_sector.csv">CSV</a> · <a href="/data/v1/2026-12.4/researchers_by_sector.json">JSON</a></li><li>cdr_papers_by_year: <a href="/data/v1/2026-12.4/cdr_papers_by_year.csv">CSV</a> · <a href="/data/v1/2026-12.4/cdr_papers_by_year.json">JSON</a></li><li><a href="#download">All files</a></li></ul><p class="cd-panel-h">Licence</p><p><a href="https://creativecommons.org/licenses/by/4.0/"><span class="lic">CC BY 4.0</span></a></p><p class="cd-panel-h">Cite as</p><p class="cite">Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)</p><p>DOI, all versions <a href="https://doi.org/10.5281/zenodo.23957366">10.5281/zenodo.23957366</a><br><small>Zenodo holds version 2026-12.3 (<a href="https://doi.org/10.5281/zenodo.24794737">10.5281/zenodo.24794737</a>); Zenodo archives one version a month, the next with the update of 15 January 2027</small></p><p><small><a href="#cite">BibTeX</a></small></p><p class="cd-panel-h">Use the data</p><ul><li><a href="https://github.com/dirkpaessler/cdr-databases">GitHub repository</a></li><li><a href="/api/v1/researchers/by-pathway.json">JSON API</a></li><li><a href="/api/#mcp">MCP server</a></li><li><a href="https://huggingface.co/datasets/carbondrawdowninitiative/cdr-researcher-census">Hugging Face</a></li><li><a href="/data/v1/2026-12.4/manifest.json">Manifest, checksums</a></li></ul><p class="cd-panel-h">Corrections</p><p><a href="mailto:info@carbon-drawdown.de">info@carbon-drawdown.de</a>, in the next release; <a href="/data/changelog/">changelog</a></p></div></aside>
 </div>
 
 ## Top researchers per pathway
@@ -85,57 +85,57 @@ Two lists per pathway, each worldwide (up to 100) and for Europe (up to 50): **m
 
 | Pathway | Researchers with papers since 2010 | Most active | Most cited | Europe on the most-active list | Lists |
 |---|---|---|---|---|---|
-| [DAC](/data/researchers/dac/) | 7,059 | Christopher W. Jones | Christopher W. Jones | 23 of 99 | [page](/data/researchers/dac/) · [active CSV](/data/v1/2026-12.3/top100_dac.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_dac.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_dac.csv) |
-| [BECCS](/data/researchers/beccs/) | 3,256 | William Joe Sagues | Marco Mazzotti | 71 of 100 | [page](/data/researchers/beccs/) · [active CSV](/data/v1/2026-12.3/top100_beccs.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_beccs.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_beccs.csv) |
-| [Enhanced Weathering](/data/researchers/enhanced-weathering/) | 2,142 | Noah J. Planavsky | David J. Beerling | 54 of 100 | [page](/data/researchers/enhanced-weathering/) · [active CSV](/data/v1/2026-12.3/top100_enhanced-weathering.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_enhanced-weathering.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_enhanced-weathering.csv) |
-| [Ocean CDR](/data/researchers/ocean-cdr/) | 2,678 | Lennart T. Bach | Lennart T. Bach | 48 of 100 | [page](/data/researchers/ocean-cdr/) · [active CSV](/data/v1/2026-12.3/top100_ocean-cdr.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_ocean-cdr.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_ocean-cdr.csv) |
-| [Biochar](/data/researchers/biochar/) | 10,860 | Nikolas Hagemann | Johannes Lehmann | 34 of 97 | [page](/data/researchers/biochar/) · [active CSV](/data/v1/2026-12.3/top100_biochar.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_biochar.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_biochar.csv) |
-| [Mineralization](/data/researchers/mineralization/) | 2,242 | Ian Power | Ian Power | 21 of 98 | [page](/data/researchers/mineralization/) · [active CSV](/data/v1/2026-12.3/top100_mineralization.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_mineralization.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_mineralization.csv) |
-| [Biomass Burial](/data/researchers/biomass-burial/) | 360 | Ning Zeng | Daniel L. Sanchez | 10 of 25 | [page](/data/researchers/biomass-burial/) · [active CSV](/data/v1/2026-12.3/top100_biomass-burial.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_biomass-burial.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_biomass-burial.csv) |
-| [CDR in general](/data/researchers/cross-cutting-cdr/) | 2,660 | Benjamin K. Sovacool | Benjamin K. Sovacool | 65 of 99 | [page](/data/researchers/cross-cutting-cdr/) · [active CSV](/data/v1/2026-12.3/top100_cross-cutting-cdr.csv) · [Europe CSV](/data/v1/2026-12.3/top50_europe_cross-cutting-cdr.csv) · [cited CSV](/data/v1/2026-12.3/top100_cited_cross-cutting-cdr.csv) |
+| [DAC](/data/researchers/dac/) | 7,059 | Christopher W. Jones | Christopher W. Jones | 23 of 99 | [page](/data/researchers/dac/) · [active CSV](/data/v1/2026-12.4/top100_dac.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_dac.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_dac.csv) |
+| [BECCS](/data/researchers/beccs/) | 3,258 | William Joe Sagues | Marco Mazzotti | 71 of 100 | [page](/data/researchers/beccs/) · [active CSV](/data/v1/2026-12.4/top100_beccs.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_beccs.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_beccs.csv) |
+| [Enhanced Weathering](/data/researchers/enhanced-weathering/) | 2,158 | Noah J. Planavsky | David J. Beerling | 54 of 100 | [page](/data/researchers/enhanced-weathering/) · [active CSV](/data/v1/2026-12.4/top100_enhanced-weathering.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_enhanced-weathering.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_enhanced-weathering.csv) |
+| [Ocean CDR](/data/researchers/ocean-cdr/) | 2,683 | Lennart T. Bach | Lennart T. Bach | 48 of 100 | [page](/data/researchers/ocean-cdr/) · [active CSV](/data/v1/2026-12.4/top100_ocean-cdr.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_ocean-cdr.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_ocean-cdr.csv) |
+| [Biochar](/data/researchers/biochar/) | 10,861 | Nikolas Hagemann | Johannes Lehmann | 34 of 97 | [page](/data/researchers/biochar/) · [active CSV](/data/v1/2026-12.4/top100_biochar.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_biochar.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_biochar.csv) |
+| [Mineralization](/data/researchers/mineralization/) | 3,941 | Herbert T. Schaef | Éric H. Oelkers | 20 of 100 | [page](/data/researchers/mineralization/) · [active CSV](/data/v1/2026-12.4/top100_mineralization.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_mineralization.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_mineralization.csv) |
+| [Biomass Burial](/data/researchers/biomass-burial/) | 360 | Ning Zeng | Daniel L. Sanchez | 10 of 25 | [page](/data/researchers/biomass-burial/) · [active CSV](/data/v1/2026-12.4/top100_biomass-burial.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_biomass-burial.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_biomass-burial.csv) |
+| [CDR in general](/data/researchers/cross-cutting-cdr/) | 2,660 | Benjamin K. Sovacool | Benjamin K. Sovacool | 65 of 99 | [page](/data/researchers/cross-cutting-cdr/) · [active CSV](/data/v1/2026-12.4/top100_cross-cutting-cdr.csv) · [Europe CSV](/data/v1/2026-12.4/top50_europe_cross-cutting-cdr.csv) · [cited CSV](/data/v1/2026-12.4/top100_cited_cross-cutting-cdr.csv) |
 
 ## Download
 
-All files of release 2026-12.3 on GitHub: [folder `v1/2026-12.3/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip) · [manifest](/data/v1/2026-12.3/manifest.json). The links below are the same files served by this site.
+All files of release 2026-12.4 on GitHub: [folder `v1/2026-12.4/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.4) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.4/captaindrawdown-data-2026-12.4.zip) · [manifest](/data/v1/2026-12.4/manifest.json). The links below are the same files served by this site.
 
 | File | Rows | Size | Format |
 |---|---|---|---|
-| researchers_by_country | 131 | 3 KB | [CSV](/data/v1/2026-12.3/researchers_by_country.csv) · [JSON](/data/v1/2026-12.3/researchers_by_country.json) |
-| researchers_by_pathway | 8 | < 1 KB | [CSV](/data/v1/2026-12.3/researchers_by_pathway.csv) · [JSON](/data/v1/2026-12.3/researchers_by_pathway.json) |
-| researchers_by_country_pathway | 561 | 9 KB | [CSV](/data/v1/2026-12.3/researchers_by_country_pathway.csv) · [JSON](/data/v1/2026-12.3/researchers_by_country_pathway.json) |
-| researchers_by_sector | 8 | < 1 KB | [CSV](/data/v1/2026-12.3/researchers_by_sector.csv) · [JSON](/data/v1/2026-12.3/researchers_by_sector.json) |
-| top100_dac | 99 | 25 KB | [CSV](/data/v1/2026-12.3/top100_dac.csv) · [JSON](/data/v1/2026-12.3/top100_dac.json) |
-| top50_europe_dac | 49 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_dac.csv) · [JSON](/data/v1/2026-12.3/top50_europe_dac.json) |
-| top100_cited_dac | 100 | 25 KB | [CSV](/data/v1/2026-12.3/top100_cited_dac.csv) · [JSON](/data/v1/2026-12.3/top100_cited_dac.json) |
-| top50_europe_cited_dac | 50 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_dac.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_dac.json) |
-| top100_beccs | 100 | 25 KB | [CSV](/data/v1/2026-12.3/top100_beccs.csv) · [JSON](/data/v1/2026-12.3/top100_beccs.json) |
-| top50_europe_beccs | 49 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_beccs.csv) · [JSON](/data/v1/2026-12.3/top50_europe_beccs.json) |
-| top100_cited_beccs | 99 | 25 KB | [CSV](/data/v1/2026-12.3/top100_cited_beccs.csv) · [JSON](/data/v1/2026-12.3/top100_cited_beccs.json) |
-| top50_europe_cited_beccs | 49 | 13 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_beccs.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_beccs.json) |
-| top100_enhanced-weathering | 100 | 25 KB | [CSV](/data/v1/2026-12.3/top100_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.3/top100_enhanced-weathering.json) |
-| top50_europe_enhanced-weathering | 50 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.3/top50_europe_enhanced-weathering.json) |
-| top100_cited_enhanced-weathering | 99 | 25 KB | [CSV](/data/v1/2026-12.3/top100_cited_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.3/top100_cited_enhanced-weathering.json) |
-| top50_europe_cited_enhanced-weathering | 50 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_enhanced-weathering.json) |
-| top100_ocean-cdr | 100 | 26 KB | [CSV](/data/v1/2026-12.3/top100_ocean-cdr.csv) · [JSON](/data/v1/2026-12.3/top100_ocean-cdr.json) |
-| top50_europe_ocean-cdr | 49 | 13 KB | [CSV](/data/v1/2026-12.3/top50_europe_ocean-cdr.csv) · [JSON](/data/v1/2026-12.3/top50_europe_ocean-cdr.json) |
-| top100_cited_ocean-cdr | 100 | 26 KB | [CSV](/data/v1/2026-12.3/top100_cited_ocean-cdr.csv) · [JSON](/data/v1/2026-12.3/top100_cited_ocean-cdr.json) |
-| top50_europe_cited_ocean-cdr | 50 | 13 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_ocean-cdr.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_ocean-cdr.json) |
-| top100_biochar | 97 | 24 KB | [CSV](/data/v1/2026-12.3/top100_biochar.csv) · [JSON](/data/v1/2026-12.3/top100_biochar.json) |
-| top50_europe_biochar | 48 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_biochar.csv) · [JSON](/data/v1/2026-12.3/top50_europe_biochar.json) |
-| top100_cited_biochar | 100 | 25 KB | [CSV](/data/v1/2026-12.3/top100_cited_biochar.csv) · [JSON](/data/v1/2026-12.3/top100_cited_biochar.json) |
-| top50_europe_cited_biochar | 49 | 12 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_biochar.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_biochar.json) |
-| top100_mineralization | 98 | 24 KB | [CSV](/data/v1/2026-12.3/top100_mineralization.csv) · [JSON](/data/v1/2026-12.3/top100_mineralization.json) |
-| top50_europe_mineralization | 48 | 11 KB | [CSV](/data/v1/2026-12.3/top50_europe_mineralization.csv) · [JSON](/data/v1/2026-12.3/top50_europe_mineralization.json) |
-| top100_cited_mineralization | 100 | 24 KB | [CSV](/data/v1/2026-12.3/top100_cited_mineralization.csv) · [JSON](/data/v1/2026-12.3/top100_cited_mineralization.json) |
-| top50_europe_cited_mineralization | 47 | 11 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_mineralization.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_mineralization.json) |
-| top100_biomass-burial | 25 | 6 KB | [CSV](/data/v1/2026-12.3/top100_biomass-burial.csv) · [JSON](/data/v1/2026-12.3/top100_biomass-burial.json) |
-| top50_europe_biomass-burial | 10 | 2 KB | [CSV](/data/v1/2026-12.3/top50_europe_biomass-burial.csv) · [JSON](/data/v1/2026-12.3/top50_europe_biomass-burial.json) |
-| top100_cited_biomass-burial | 25 | 6 KB | [CSV](/data/v1/2026-12.3/top100_cited_biomass-burial.csv) · [JSON](/data/v1/2026-12.3/top100_cited_biomass-burial.json) |
-| top50_europe_cited_biomass-burial | 10 | 2 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_biomass-burial.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_biomass-burial.json) |
-| top100_cross-cutting-cdr | 99 | 25 KB | [CSV](/data/v1/2026-12.3/top100_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.3/top100_cross-cutting-cdr.json) |
-| top50_europe_cross-cutting-cdr | 49 | 13 KB | [CSV](/data/v1/2026-12.3/top50_europe_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cross-cutting-cdr.json) |
-| top100_cited_cross-cutting-cdr | 100 | 26 KB | [CSV](/data/v1/2026-12.3/top100_cited_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.3/top100_cited_cross-cutting-cdr.json) |
-| top50_europe_cited_cross-cutting-cdr | 50 | 13 KB | [CSV](/data/v1/2026-12.3/top50_europe_cited_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.3/top50_europe_cited_cross-cutting-cdr.json) |
+| researchers_by_country | 133 | 3 KB | [CSV](/data/v1/2026-12.4/researchers_by_country.csv) · [JSON](/data/v1/2026-12.4/researchers_by_country.json) |
+| researchers_by_pathway | 8 | < 1 KB | [CSV](/data/v1/2026-12.4/researchers_by_pathway.csv) · [JSON](/data/v1/2026-12.4/researchers_by_pathway.json) |
+| researchers_by_country_pathway | 575 | 9 KB | [CSV](/data/v1/2026-12.4/researchers_by_country_pathway.csv) · [JSON](/data/v1/2026-12.4/researchers_by_country_pathway.json) |
+| researchers_by_sector | 8 | < 1 KB | [CSV](/data/v1/2026-12.4/researchers_by_sector.csv) · [JSON](/data/v1/2026-12.4/researchers_by_sector.json) |
+| top100_dac | 99 | 25 KB | [CSV](/data/v1/2026-12.4/top100_dac.csv) · [JSON](/data/v1/2026-12.4/top100_dac.json) |
+| top50_europe_dac | 49 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_dac.csv) · [JSON](/data/v1/2026-12.4/top50_europe_dac.json) |
+| top100_cited_dac | 100 | 25 KB | [CSV](/data/v1/2026-12.4/top100_cited_dac.csv) · [JSON](/data/v1/2026-12.4/top100_cited_dac.json) |
+| top50_europe_cited_dac | 50 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_dac.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_dac.json) |
+| top100_beccs | 100 | 25 KB | [CSV](/data/v1/2026-12.4/top100_beccs.csv) · [JSON](/data/v1/2026-12.4/top100_beccs.json) |
+| top50_europe_beccs | 49 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_beccs.csv) · [JSON](/data/v1/2026-12.4/top50_europe_beccs.json) |
+| top100_cited_beccs | 99 | 25 KB | [CSV](/data/v1/2026-12.4/top100_cited_beccs.csv) · [JSON](/data/v1/2026-12.4/top100_cited_beccs.json) |
+| top50_europe_cited_beccs | 49 | 13 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_beccs.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_beccs.json) |
+| top100_enhanced-weathering | 100 | 25 KB | [CSV](/data/v1/2026-12.4/top100_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.4/top100_enhanced-weathering.json) |
+| top50_europe_enhanced-weathering | 50 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.4/top50_europe_enhanced-weathering.json) |
+| top100_cited_enhanced-weathering | 99 | 25 KB | [CSV](/data/v1/2026-12.4/top100_cited_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.4/top100_cited_enhanced-weathering.json) |
+| top50_europe_cited_enhanced-weathering | 50 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_enhanced-weathering.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_enhanced-weathering.json) |
+| top100_ocean-cdr | 100 | 26 KB | [CSV](/data/v1/2026-12.4/top100_ocean-cdr.csv) · [JSON](/data/v1/2026-12.4/top100_ocean-cdr.json) |
+| top50_europe_ocean-cdr | 49 | 13 KB | [CSV](/data/v1/2026-12.4/top50_europe_ocean-cdr.csv) · [JSON](/data/v1/2026-12.4/top50_europe_ocean-cdr.json) |
+| top100_cited_ocean-cdr | 100 | 26 KB | [CSV](/data/v1/2026-12.4/top100_cited_ocean-cdr.csv) · [JSON](/data/v1/2026-12.4/top100_cited_ocean-cdr.json) |
+| top50_europe_cited_ocean-cdr | 50 | 13 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_ocean-cdr.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_ocean-cdr.json) |
+| top100_biochar | 97 | 24 KB | [CSV](/data/v1/2026-12.4/top100_biochar.csv) · [JSON](/data/v1/2026-12.4/top100_biochar.json) |
+| top50_europe_biochar | 48 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_biochar.csv) · [JSON](/data/v1/2026-12.4/top50_europe_biochar.json) |
+| top100_cited_biochar | 100 | 25 KB | [CSV](/data/v1/2026-12.4/top100_cited_biochar.csv) · [JSON](/data/v1/2026-12.4/top100_cited_biochar.json) |
+| top50_europe_cited_biochar | 49 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_biochar.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_biochar.json) |
+| top100_mineralization | 100 | 25 KB | [CSV](/data/v1/2026-12.4/top100_mineralization.csv) · [JSON](/data/v1/2026-12.4/top100_mineralization.json) |
+| top50_europe_mineralization | 48 | 11 KB | [CSV](/data/v1/2026-12.4/top50_europe_mineralization.csv) · [JSON](/data/v1/2026-12.4/top50_europe_mineralization.json) |
+| top100_cited_mineralization | 94 | 23 KB | [CSV](/data/v1/2026-12.4/top100_cited_mineralization.csv) · [JSON](/data/v1/2026-12.4/top100_cited_mineralization.json) |
+| top50_europe_cited_mineralization | 50 | 12 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_mineralization.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_mineralization.json) |
+| top100_biomass-burial | 25 | 6 KB | [CSV](/data/v1/2026-12.4/top100_biomass-burial.csv) · [JSON](/data/v1/2026-12.4/top100_biomass-burial.json) |
+| top50_europe_biomass-burial | 10 | 2 KB | [CSV](/data/v1/2026-12.4/top50_europe_biomass-burial.csv) · [JSON](/data/v1/2026-12.4/top50_europe_biomass-burial.json) |
+| top100_cited_biomass-burial | 25 | 6 KB | [CSV](/data/v1/2026-12.4/top100_cited_biomass-burial.csv) · [JSON](/data/v1/2026-12.4/top100_cited_biomass-burial.json) |
+| top50_europe_cited_biomass-burial | 10 | 2 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_biomass-burial.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_biomass-burial.json) |
+| top100_cross-cutting-cdr | 99 | 25 KB | [CSV](/data/v1/2026-12.4/top100_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.4/top100_cross-cutting-cdr.json) |
+| top50_europe_cross-cutting-cdr | 49 | 13 KB | [CSV](/data/v1/2026-12.4/top50_europe_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cross-cutting-cdr.json) |
+| top100_cited_cross-cutting-cdr | 100 | 26 KB | [CSV](/data/v1/2026-12.4/top100_cited_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.4/top100_cited_cross-cutting-cdr.json) |
+| top50_europe_cited_cross-cutting-cdr | 50 | 13 KB | [CSV](/data/v1/2026-12.4/top50_europe_cited_cross-cutting-cdr.csv) · [JSON](/data/v1/2026-12.4/top50_europe_cited_cross-cutting-cdr.json) |
 
 ## Fields
 
@@ -157,13 +157,13 @@ Names, ORCID iDs, institutions and publication counts of researchers in the top 
 
 ## Versions
 
-This page describes release **2026-12.3** (data as of 2026-12-03). Every release is a folder in the public GitHub repository [dirkpaessler/cdr-databases](https://github.com/dirkpaessler/cdr-databases) ([`v1/2026-12.3/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3), the newest also under `v1/latest/`) and a [GitHub release](https://github.com/dirkpaessler/cdr-databases/releases/tag/release-2026-12.3) with everything as one zip; this site serves the same files under `/data/v1/2026-12.3/` and [`/data/v1/latest/`](/data/v1/latest/manifest.json). The [manifest](/data/v1/2026-12.3/manifest.json) lists every file with row counts and SHA-256 checksums. Releases appear monthly, around the 15th; corrections between releases are listed in the [changelog](/data/changelog/), and issues can be opened on GitHub.
+This page describes release **2026-12.4** (data as of 2026-12-07). Every release is a folder in the public GitHub repository [dirkpaessler/cdr-databases](https://github.com/dirkpaessler/cdr-databases) ([`v1/2026-12.4/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.4), the newest also under `v1/latest/`) and a [GitHub release](https://github.com/dirkpaessler/cdr-databases/releases/tag/release-2026-12.4) with everything as one zip; this site serves the same files under `/data/v1/2026-12.4/` and [`/data/v1/latest/`](/data/v1/latest/manifest.json). The [manifest](/data/v1/2026-12.4/manifest.json) lists every file with row counts and SHA-256 checksums. Releases appear monthly, around the 15th; corrections between releases are listed in the [changelog](/data/changelog/), and issues can be opened on GitHub.
 
 ## Licence and citation
 
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: [10.5281/zenodo.24794737](https://doi.org/10.5281/zenodo.24794737) (Zenodo, this release). Cite as:
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI of all versions: [10.5281/zenodo.23957366](https://doi.org/10.5281/zenodo.23957366) (Zenodo; the archive holds version 2026-12.3; Zenodo archives one version a month, the next with the update of 15 January 2027). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.24794737
+> Captain Drawdown and Dirk Paessler (2026). CDR Researcher Census, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/researchers/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957366 (all versions)
 
 ## Corrections and removal
 

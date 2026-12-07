@@ -7,7 +7,7 @@ url: "/directory/biochar-innovations/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Biochar Innovations: biochar services, United Kingdom | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://www.biocharinnovations.co.uk"
 company_linkedin: "https://www.linkedin.com/company/biochar-innovations-limited/"
 company_country: "United Kingdom"
@@ -43,6 +43,9 @@ Biochar Innovations is a company founded in 2022 with its registered office in H
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Name changed from "Biochar Innovations Limited" to "Biochar Innovations"
@@ -50,5 +53,15 @@ Biochar Innovations is a company founded in 2022 with its registered office in H
 - **2026-11-28:** Method set to Biochar products ([source](https://www.biocharinnovations.co.uk))
 - **2026-11-16:** Classified as Biochar, supplier ([source](https://www.biocharinnovations.co.uk/))
 - **2026-11-16:** Added to the directory ([source](https://www.linkedin.com/company/biochar-innovations-limited))
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-12-04:** An exciting milestone - we've signed our first IP license! I'm delighted to ... ([LinkedIn page](https://www.linkedin.com/company/biochar-innovations-limited/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

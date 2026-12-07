@@ -27,9 +27,16 @@ aliases: ["/directory/eversink-limited/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 EverSink (Eversink Limited) develops, finances and sells durable carbon removal projects from offices in Beijing, Hong Kong, Macau and Singapore. Its main project is the Nian'da Biochar Facility in Nanjing, China, which turns agricultural and forestry residues into biochar by controlled pyrolysis. The facility is registered with Puro.earth as China's first Puro-certified biochar project, with a crediting period from August 2023 to August 2028, and a second biochar project, the Baoshun Biochar Facility, is also registered there. The company also invests in removal technologies and sells credits to buyers.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/eversink.png" alt="Homepage of Eversink" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 

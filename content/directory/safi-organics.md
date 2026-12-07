@@ -7,7 +7,7 @@ url: "/directory/safi-organics/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Safi Organics: biochar company, Kenya | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-05"
 company_url: "https://safiorganics.co.ke/"
 company_linkedin: "https://www.linkedin.com/company/safi-organics-ltd/"
 company_country: "Kenya"
@@ -57,6 +57,7 @@ Safi Organics is a Kenyan MIT-spinout (founded 2015) that converts rice husks an
 
 ### News that name the company
 
+- **2026-12-05:** Project developers can now get validated up to four weeks sooner, with instant ... ([LinkedIn page](https://www.linkedin.com/company/safi-organics-ltd/))
 - **2026-10-04:** We’re pleased to share that Safi Organics Ltd has registered with Isometric . Our #Mw ([LinkedIn page](https://www.linkedin.com/company/safi-organics-ltd/))
 
 </div>

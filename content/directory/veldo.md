@@ -27,9 +27,16 @@ company_country: "Turkey"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 VELDO Makine Ar-Ge A.Ş., part of Aldo Grup and based at the Mersin-Tarsus Agropark in Türkiye, builds pyrolysis systems under the V-Pyro brand and runs the VELDO Mersin biochar production facility. The plant turns biomass waste such as olive pits and walnut and pistachio shells into biochar, which goes to local farmers. Anthesis supports the Mersin facility as carbon project developer, and the facility is being developed under the Puro.earth Biochar Methodology (2025, v1). The company also sells biochar-based products such as the Carbon Cube for tree planting.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/veldo.png" alt="Homepage of VELDO" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

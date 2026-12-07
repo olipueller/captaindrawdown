@@ -13,37 +13,37 @@ In 2020 it was 74 researchers. The lighter part of each bar is who had not publi
 
 #### Works per quarter {#works-per-quarter}
 
-Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 64 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 68 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
 {{< chart "pathways/enhanced-weathering-works-per-quarter" >}}
 
 #### Variants {#variants}
 
-What the 639 works with an abstract are about, by variant of the method.
+What the 642 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
 | Basalt | 154 | 24 % |
 | Olivine | 37 | 6 % |
-| Other silicate | 34 | 5 % |
+| Other silicate | 35 | 5 % |
 | Wollastonite | 33 | 5 % |
 | Carbonate rock | 13 | 2 % |
 | Cement and concrete | 10 | 2 % |
 | Steel slag | 8 | 1 % |
 | Glacial rock flour | 7 | 1 % |
 | Several variants | 106 | 17 % |
-| Other | 16 | 3 % |
-| Not specified | 221 | 35 % |
+| Other | 16 | 2 % |
+| Not specified | 223 | 35 % |
 
 #### Funders named most often {#funders-named}
 
-389 of 600 works since 2021 name a funder (65 %). Share of those works that name at least one funder from the region: EU and member states 24 %, United States 32 %, China 18 %, United Kingdom 20 %, Other 32 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+390 of 603 works since 2021 name a funder (65 %). Share of those works that name at least one funder from the region: EU and member states 24 %, United States 32 %, China 17 %, United Kingdom 20 %, Other 32 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
 | National Natural Science Foundation of China | 52 |
+| U.S. Department of Energy | 37 |
 | European Commission | 36 |
-| U.S. Department of Energy | 36 |
 | Leverhulme Trust | 31 |
 | Yale University | 31 |
 | Natural Environment Research Council | 30 |

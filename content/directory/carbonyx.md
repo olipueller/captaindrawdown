@@ -7,7 +7,7 @@ url: "/directory/carbonyx/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Carbonyx: biochar company, New Zealand | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://www.carbonyx.co.nz"
 company_linkedin: "https://www.linkedin.com/company/carbonyx-nz/"
 company_country: "New Zealand"
@@ -42,6 +42,9 @@ Carbonyx Limited is a New Zealand carbon removal startup building a biochar proj
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://www.carbonyx.co.nz))
@@ -49,5 +52,15 @@ Carbonyx Limited is a New Zealand carbon removal startup building a biochar proj
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only. Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-11-16:** Classified as Biochar, supplier ([source](https://www.sylvera.com/customer-cases/carbonyx))
 - **2026-11-16:** Added to the directory
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-12-04:** We’re proud to see #CarbonyxNZ achieve this #Sylvera Pre-Issuance AA Rating. Our ... ([LinkedIn page](https://www.linkedin.com/company/carbonyx-nz/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

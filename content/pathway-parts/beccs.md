@@ -13,23 +13,23 @@ In 2020 it was 410 researchers. The lighter part of each bar is who had not publ
 
 #### Works per quarter {#works-per-quarter}
 
-Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 64 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 68 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
 {{< chart "pathways/beccs-works-per-quarter" >}}
 
 #### Variants {#variants}
 
-What the 1,125 works with an abstract are about, by variant of the method.
+What the 1,126 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
 | Power and heat | 339 | 30 % |
-| Biofuels | 89 | 8 % |
+| Biofuels | 88 | 8 % |
 | Hydrogen | 64 | 6 % |
 | Waste to energy | 55 | 5 % |
 | Biogas and biomethane | 42 | 4 % |
-| Pulp and paper industry | 33 | 3 % |
-| Several variants | 114 | 10 % |
+| Pulp and paper industry | 34 | 3 % |
+| Several variants | 115 | 10 % |
 | Other | 32 | 3 % |
 | Not specified | 357 | 32 % |
 

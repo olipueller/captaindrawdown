@@ -20,7 +20,7 @@ hideMeta: true
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">685 works · 2,142 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">688 works · 2,158 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -88,7 +88,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on enhanced rock weathering"><a class="cd-door" href="/data/researchers/enhanced-weathering/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,142 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=enhanced-weathering"><span class="t">Search the 685 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on enhanced rock weathering"><a class="cd-door" href="/data/researchers/enhanced-weathering/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,158 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=enhanced-weathering"><span class="t">Search the 688 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 

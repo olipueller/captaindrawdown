@@ -20,7 +20,7 @@ hideMeta: true
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">1,256 works · 3,256 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">1,257 works · 3,258 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 41 % of 409 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "cost and life-cycle assessment" with 42 % of 409 works.
 
 {{< chart "pathways/beccs-kind-of-work" >}}
 
@@ -67,7 +67,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <div class="cd-blk"><h3 id="papers">Most cited works</h3>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,383</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/nclimate2392" rel="noopener">Betting on negative emissions</a></span><span class="v"><b>1,386</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … Yoshiki Yamagata (15 authors) · 2014 · Nature Climate Change</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1039/c7ee00465f" rel="noopener">Can BECCS deliver sustainable and resource efficient negative emissions?</a></span><span class="v"><b>469</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a>, <a href="/cdr-researcher-census/researchers/niall-mac-dowell-a5002701/">Niall Mac Dowell</a> · 2017 · Energy &amp; Environmental Science</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1016/j.gloenvcha.2021.102262" rel="noopener">The economics of bioenergy with carbon capture and storage (BECCS) deployment in a 1.5 °C or 2 °C world</a></span><span class="v"><b>429</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/mathilde-fajardy-a5027334/">Mathilde Fajardy</a> … <a href="/cdr-researcher-census/researchers/sergey-paltsev-a5010348/">Sergey Paltsev</a> (6 authors) · 2021 · Global Environmental Change</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1038/s41558-017-0064-y" rel="noopener">Biomass-based negative emissions difficult to reconcile with planetary boundaries</a></span><span class="v"><b>416</b> citations</span><span class="m">Vera Heck … <a href="/cdr-researcher-census/researchers/alexander-popp-a5088947/">Alexander Popp</a> (4 authors) · 2018 · Nature Climate Change</span></li>
@@ -88,7 +88,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on BECCS"><a class="cd-door" href="/data/researchers/beccs/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 3,256 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=beccs"><span class="t">Search the 1,256 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on BECCS"><a class="cd-door" href="/data/researchers/beccs/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 3,258 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=beccs"><span class="t">Search the 1,257 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 

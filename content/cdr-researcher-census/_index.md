@@ -5,28 +5,28 @@ url: "/cdr-researcher-census/"
 ---
 
 <ul class="cd-figs" aria-label="Key figures">
-<li><span><b>27,403</b> researchers since 2010</span></li>
-<li><span><b>5,734</b> institutions</span></li>
-<li><a href="#countries"><b>130</b> countries</a></li>
-<li><a href="#countries"><b>6,721</b> based in Europe</a></li>
-<li><a href="/cdr-researcher-census/researchers/"><b>1,125</b> on a top list, with a profile</a></li>
+<li><span><b>29,032</b> researchers since 2010</span></li>
+<li><span><b>5,864</b> institutions</span></li>
+<li><a href="#countries"><b>132</b> countries</a></li>
+<li><a href="#countries"><b>7,118</b> based in Europe</a></li>
+<li><a href="/cdr-researcher-census/researchers/"><b>1,153</b> on a top list, with a profile</a></li>
 </ul>
 
 <div class="cd-bird cd-bird--entry">
 <div class="cd-bird-a">
 <p class="cd-birdh" id="pathways">Researchers by pathway</p>
 <ul class="cd-pwbars">
-<li style="--c: var(--pathway-biochar); --w: 100%"><a href="/data/researchers/biochar/" title="Top researchers on Biochar"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Biochar</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>10,860</b> <small>10,185 mainly</small></span></a></li>
-<li style="--c: var(--pathway-dac); --w: 65%"><a href="/data/researchers/dac/" title="Top researchers on DAC"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>DAC</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>7,059</b> <small>6,783 mainly</small></span></a></li>
-<li style="--c: var(--pathway-beccs); --w: 30%"><a href="/data/researchers/beccs/" title="Top researchers on BECCS"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>BECCS</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>3,256</b> <small>2,652 mainly</small></span></a></li>
-<li style="--c: var(--pathway-ocean); --w: 25%"><a href="/data/researchers/ocean-cdr/" title="Top researchers on Ocean CDR"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Ocean CDR</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,678</b> <small>2,374 mainly</small></span></a></li>
-<li style="--c: var(--pathway-cross-cutting); --w: 24%"><a href="/data/researchers/cross-cutting-cdr/" title="Top researchers on CDR in general"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>CDR in general</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,660</b> <small>2,106 mainly</small></span></a></li>
-<li style="--c: var(--pathway-mineralization); --w: 21%"><a href="/data/researchers/mineralization/" title="Top researchers on Mineralization"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Mineralization</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,242</b> <small>1,224 mainly</small></span></a></li>
-<li style="--c: var(--pathway-erw); --w: 20%"><a href="/data/researchers/enhanced-weathering/" title="Top researchers on Enhanced Weathering"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Enhanced Weathering</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,142</b> <small>1,882 mainly</small></span></a></li>
+<li style="--c: var(--pathway-biochar); --w: 100%"><a href="/data/researchers/biochar/" title="Top researchers on Biochar"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Biochar</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>10,861</b> <small>10,182 mainly</small></span></a></li>
+<li style="--c: var(--pathway-dac); --w: 65%"><a href="/data/researchers/dac/" title="Top researchers on DAC"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>DAC</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>7,059</b> <small>6,747 mainly</small></span></a></li>
+<li style="--c: var(--pathway-mineralization); --w: 36%"><a href="/data/researchers/mineralization/" title="Top researchers on Mineralization"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Mineralization</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>3,941</b> <small>2,917 mainly</small></span></a></li>
+<li style="--c: var(--pathway-beccs); --w: 30%"><a href="/data/researchers/beccs/" title="Top researchers on BECCS"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>BECCS</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>3,258</b> <small>2,647 mainly</small></span></a></li>
+<li style="--c: var(--pathway-ocean); --w: 25%"><a href="/data/researchers/ocean-cdr/" title="Top researchers on Ocean CDR"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Ocean CDR</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,683</b> <small>2,377 mainly</small></span></a></li>
+<li style="--c: var(--pathway-cross-cutting); --w: 24%"><a href="/data/researchers/cross-cutting-cdr/" title="Top researchers on CDR in general"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>CDR in general</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,660</b> <small>2,102 mainly</small></span></a></li>
+<li style="--c: var(--pathway-erw); --w: 20%"><a href="/data/researchers/enhanced-weathering/" title="Top researchers on Enhanced Weathering"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Enhanced Weathering</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>2,158</b> <small>1,863 mainly</small></span></a></li>
 <li style="--c: var(--pathway-biomass-burial); --w: 3%"><a href="/data/researchers/biomass-burial/" title="Top researchers on Biomass Burial"><span class="nm"><span class="cd-dot" aria-hidden="true"></span>Biomass Burial</span><span class="bar" aria-hidden="true"><i></i></span><span class="n"><b>360</b> <small>197 mainly</small></span></a></li>
 </ul>
 <p class="cd-fine cd-birdnote">First number: everyone with a work on the pathway since 2010. “Mainly”: each researcher once, under the pathway with most of their works. <a href="/cdr-researcher-census/method/#researcher">How a researcher is counted</a></p>
-<nav class="cd-doors" aria-label="Where to go from here"><a class="cd-door" href="/cdr-researcher-census/researchers/"><span class="t">Top researchers <span class="n">32 lists</span> <span class="go" aria-hidden="true">→</span></span><span class="d">The most active and the most cited researchers of each pathway, worldwide and in Europe: 32 lists, 1,125 people, each with a profile.</span></a><a class="cd-door" href="/cdr-researcher-census/lookup/"><span class="t">Look up a researcher <span class="n">1,125</span> <span class="go" aria-hidden="true">→</span></span><span class="d">Type a name and find the profile: institution, ranks and every counted work.</span></a><a class="cd-door" href="/cdr-researcher-census/collaboration/"><span class="t">Collaboration atlas <span class="go" aria-hidden="true">→</span></span><span class="d">Who writes with whom: countries, pathways and research communities as a network.</span></a><a class="cd-door" href="/cdr-researcher-census/method/"><span class="t">How this is counted <span class="go" aria-hidden="true">→</span></span><span class="d">What counts as a work and as a researcher, how every paper is read, and what the census misses.</span></a></nav>
+<nav class="cd-doors" aria-label="Where to go from here"><a class="cd-door" href="/cdr-researcher-census/researchers/"><span class="t">Top researchers <span class="n">32 lists</span> <span class="go" aria-hidden="true">→</span></span><span class="d">The most active and the most cited researchers of each pathway, worldwide and in Europe: 32 lists, 1,153 people, each with a profile.</span></a><a class="cd-door" href="/cdr-researcher-census/lookup/"><span class="t">Look up a researcher <span class="n">1,153</span> <span class="go" aria-hidden="true">→</span></span><span class="d">Type a name and find the profile: institution, ranks and every counted work.</span></a><a class="cd-door" href="/cdr-researcher-census/collaboration/"><span class="t">Collaboration atlas <span class="go" aria-hidden="true">→</span></span><span class="d">Who writes with whom: countries, pathways and research communities as a network.</span></a><a class="cd-door" href="/cdr-researcher-census/method/"><span class="t">How this is counted <span class="go" aria-hidden="true">→</span></span><span class="d">What counts as a work and as a researcher, how every paper is read, and what the census misses.</span></a></nav>
 </div>
 <div class="cd-bird-b">
 
@@ -56,44 +56,44 @@ Listed researchers by the country and the kind of their institution.
 
 | Country | Researchers | Share |
 |---|---:|---:|
-| China | 6,590 | 24.1 % |
-| United States | 4,358 | 15.9 % |
-| India | 1,326 | 4.8 % |
-| United Kingdom | 1,253 | 4.6 % |
-| Germany | 1,182 | 4.3 % |
-| Australia | 734 | 2.7 % |
-| South Korea | 669 | 2.4 % |
-| Canada | 654 | 2.4 % |
-| Japan | 617 | 2.2 % |
-| Italy | 524 | 1.9 % |
-| Brazil | 518 | 1.9 % |
-| Spain | 473 | 1.7 % |
-| France | 362 | 1.3 % |
-| Sweden | 302 | 1.1 % |
-| Netherlands | 301 | 1.1 % |
+| China | 6,950 | 23.9 % |
+| United States | 4,701 | 16.2 % |
+| India | 1,394 | 4.8 % |
+| United Kingdom | 1,327 | 4.6 % |
+| Germany | 1,204 | 4.2 % |
+| Australia | 772 | 2.7 % |
+| South Korea | 703 | 2.4 % |
+| Canada | 676 | 2.3 % |
+| Japan | 644 | 2.2 % |
+| Brazil | 579 | 2.0 % |
+| Italy | 552 | 1.9 % |
+| Spain | 488 | 1.7 % |
+| France | 420 | 1.4 % |
+| Netherlands | 315 | 1.1 % |
+| Switzerland | 307 | 1.1 % |
 
 </div>
 <div>
 
 | Sector | Researchers |
 |---|---:|
-| Academic | 18,270 |
-| Unknown | 2,587 |
-| Research Institute | 2,495 |
-| Government | 2,331 |
-| Corporate | 688 |
-| NGO | 667 |
-| Other | 191 |
-| Healthcare | 174 |
+| Academic | 19,368 |
+| Research Institute | 2,681 |
+| Unknown | 2,665 |
+| Government | 2,465 |
+| Corporate | 787 |
+| NGO | 688 |
+| Other | 202 |
+| Healthcare | 176 |
 
 </div>
 </div>
 
-All 130 countries: [researchers_by_country](/data/v1/2026-12.3/researchers_by_country.csv).
+All 132 countries: [researchers_by_country](/data/v1/2026-12.4/researchers_by_country.csv).
 
 ## How the census is built {#method}
 
-The census lists every researcher with at least one paper or preprint since 2010 that has carbon removal as its subject, on one of 8 pathways. The top lists rank the researchers with a paper since 2021, 23,059 of the 27,403. Every paper is read before it counts, title and abstract, or the title alone where no abstract exists (how I count [a paper](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher), full [method](/cdr-researcher-census/method/)). It is built from [OpenAlex](https://openalex.org/) and [ORCID](https://orcid.org/) (both CC0).
+The census lists every researcher with at least one paper or preprint since 2010 that has carbon removal as its subject, on one of 8 pathways. The top lists rank the researchers with a paper since 2021, 24,384 of the 29,032. Every paper is read before it counts, title and abstract, or the title alone where no abstract exists (how I count [a paper](/cdr-researcher-census/method/#work) and [a researcher](/cdr-researcher-census/method/#researcher), full [method](/cdr-researcher-census/method/)). It is built from [OpenAlex](https://openalex.org/) and [ORCID](https://orcid.org/) (both CC0).
 
 <details class="cd-more">
 <summary>The method in five steps</summary>
@@ -116,7 +116,7 @@ The census lists every researcher with at least one paper or preprint since 2010
 - 2026 runs to 3 Dec, and it and 2025 are incomplete because of indexing lag ([how much is missing](/cdr-researcher-census/method/#how-the-projection-works)).
 - Soil carbon through management and nature-based removal (afforestation, peatland, blue carbon) are classified but not published; the pathways are BECCS, Biochar, Biomass Burial, CDR in general, DAC, Enhanced Weathering, Mineralization, Ocean CDR.
 
-For scale: [Lück et al. (2025)](https://doi.org/10.1038/s41467-025-56166-9) map about 53,000 CDR papers across 13 methods, including nature-based ones, with a topic model and without author profiling; this census covers 7,247 papers on 8 technological pathways with per-paper classification, author profiles and monthly updates.
+For scale: [Lück et al. (2025)](https://doi.org/10.1038/s41467-025-56166-9) map about 53,000 CDR papers across 13 methods, including nature-based ones, with a topic model and without author profiling; this census covers 7,703 papers on 8 technological pathways with per-paper classification, author profiles and monthly updates.
 
 </details>
 
@@ -127,12 +127,12 @@ Papers and preprints with carbon removal as their subject, by publication year. 
 
 | Year | Papers |
 |---|---:|
-| 2021 | 546 |
-| 2022 | 695 |
-| 2023 | 897 |
-| 2024 | 1,311 |
-| 2025 | 1,643 |
-| 2026, to 3 Dec | 2,155 |
+| 2021 | 584 |
+| 2022 | 728 |
+| 2023 | 940 |
+| 2024 | 1,382 |
+| 2025 | 1,764 |
+| 2026, to 3 Dec | 2,305 |
 
 </details>
 
@@ -149,7 +149,7 @@ The version history of the census (v1 in March 2026 to v3.4 in July 2026, the mo
 
 </details>
 
-<p class="cd-fine">Names, ORCID iDs, institutions and publication counts come from OpenAlex and ORCID. Profiles, ranks and counts of a person are published only for the researchers in the top lists (1,125 people); everyone else is counted in aggregates. The <a href="/papers/">paper search</a> names the authors of each counted work as its bibliographic record does, and nothing else about them. If you are listed and want your entry corrected or removed, write to <a href="mailto:info@carbon-drawdown.de?subject=Census%20removal%20request">info@carbon-drawdown.de</a>; it is done within five working days. Details in the <a href="/privacy/">privacy notice</a>.</p>
+<p class="cd-fine">Names, ORCID iDs, institutions and publication counts come from OpenAlex and ORCID. Profiles, ranks and counts of a person are published only for the researchers in the top lists (1,153 people); everyone else is counted in aggregates. The <a href="/papers/">paper search</a> names the authors of each counted work as its bibliographic record does, and nothing else about them. If you are listed and want your entry corrected or removed, write to <a href="mailto:info@carbon-drawdown.de?subject=Census%20removal%20request">info@carbon-drawdown.de</a>; it is done within five working days. Details in the <a href="/privacy/">privacy notice</a>.</p>
 
 <script>
 document.addEventListener('click', function (e) {

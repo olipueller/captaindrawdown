@@ -7,7 +7,7 @@ url: "/directory/carpecarbon/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "CarpeCarbon: direct air capture company, Italy | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-04"
 company_url: "https://www.carpecarbon.com/"
 company_linkedin: "https://www.linkedin.com/company/carpecarbon/"
 company_country: "Italy"
@@ -57,13 +57,13 @@ CarpeCarbon is a Turin-based Italian climate-tech startup founded in 2022, posit
 
 ### News that name the company
 
+- **2026-12-04:** CarpeCarbon , a portfolio company of #Tech4Planet , the Technology Transfer Hub of CDP ... ([LinkedIn page](https://www.linkedin.com/company/carpecarbon/))
 - **2026-11-05:** Some of this month's most interesting DAC news came from a tire plant. CarpeCarbon and ... (found in the feed of Skyrenu) ([LinkedIn page](https://www.linkedin.com/company/skyrenu-technologies/))
 - **2026-11-04:** CarpeCarbon DAC plant at Michelin Cuneo tyre factory, 300 t/yr · dac ([source](https://en.ilsole24ore.com/art/co-capture-capecarbon-and-michelin-agreement-first-industrial-plant-AJUwqsrB))
 - **2026-11-02:** CarpeCarbon partners with Michelin Italiana to launch its first industrial-scale DAC ([LinkedIn page](https://www.linkedin.com/company/carpecarbon/))
 - **2026-10-30:** CarpeCarbon project, 300 t/yr · dac ([source](https://carpecarbon.com/news-events/carpecarbon-and-michelin-direct-air-capture))
-- **2026-10-29:** Michelin Italiana To Host CarpeCarbon’s First Industrial-Scale DAC Tech ([source](https://carbonherald.com/michelin-italiana-to-host-carpecarbons-first-industrial-scale-dac-tech/))
 
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-24:</strong> The EU just turned Direct Air Capture from a bet into a business case. The European (<a href="https://www.linkedin.com/company/carpecarbon/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-10-29:</strong> Michelin Italiana To Host CarpeCarbon’s First Industrial-Scale DAC Tech (<a href="https://carbonherald.com/michelin-italiana-to-host-carpecarbons-first-industrial-scale-dac-tech/" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-24:</strong> The EU just turned Direct Air Capture from a bet into a business case. The European (<a href="https://www.linkedin.com/company/carpecarbon/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

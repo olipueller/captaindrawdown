@@ -31,9 +31,16 @@ aliases: ["/directory/silk-grass-farms-ltd/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Silk Grass Farms is a B Corp agribusiness founded in 2019 in Stann Creek, southern Belize, that grows coconuts, citrus and other tropical crops and processes them in its own solar-powered factory into juices, coconut water, coconut oil and honey for retail and wholesale. It has a biochar project in the Verra registry and describes carbon drawdown initiatives on its farms. Its profits also support the 24,500-acre Silk Grass Wildlife Preserve, a protected rainforest.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/silk-grass-farms.png" alt="Homepage of Silk Grass Farms" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 

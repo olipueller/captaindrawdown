@@ -7,7 +7,7 @@ url: "/directory/cowboy-clean-fuels/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Cowboy Clean Fuels: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-07"
 company_url: "https://cowboycleanfuels.com/"
 company_linkedin: "https://www.linkedin.com/company/cowboy-clean-fuels/"
 company_country: "United States"
@@ -60,13 +60,13 @@ Cowboy Clean Fuels is a Denver-headquartered climate-tech company spun out of th
 
 ### News that name the company
 
+- **2026-12-07:** Cowboy Clean Fuels recently announced our first Carbon Credit Sale through ... ([LinkedIn page](https://www.linkedin.com/company/cowboy-clean-fuels/))
 - **2026-10-09:** Cowboy Clean Fuels Sells First CDR Credits / iGrowNews ([source](https://igrownews.com/cowboy-clean-fuels-latest-news/))
 - **2026-10-05:** Milkywire has completed a new round of Salesforce-backed pre-purchases of durabl ([LinkedIn page](https://www.linkedin.com/company/cowboy-clean-fuels/))
 - **2026-10-03:** Wyoming's Cowboy Clean Fuels Launches Carbon Removal Credits ([source](https://biochartoday.com/news/cowboy-clean-fuels-and-salesforce-complete-durable-carbon-removal-and-renewable-natural-gas-transaction/))
 - **2026-09-30:** Salesforce Backed Deal Brings Cowboy Clean Fuels Into Carbon Removal Market - ESG News ([source](https://esgnews.com/salesforce-backed-deal-brings-cowboy-clean-fuels-into-carbon-removal-market/))
-- **2026-09-28:** Cowboy Clean Fuels Sells First Durable Carbon Removal Credits in Salesforce-Backed Purchase ... ([source](https://www.prnewswire.com/news-releases/cowboy-clean-fuels-sells-first-durable-carbon-removal-credits-in-salesforce-backed-purchase-through-milkywire-302891004.html))
 
-<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-09-28:</strong> Cowboy Clean Fuels Completes First CDR Credit Sale via Milkywire, Backed by Salesforce | ... (<a href="https://www.kucoin.com/news/flash/cowboy-clean-fuels-completes-first-cdr-credit-sale-via-milkywire-backed-by-salesforce" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to brin (found in the feed of C-Capsule) (<a href="https://www.linkedin.com/company/c-capsule/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (found in the feed of Evident) (<a href="https://www.linkedin.com/company/international-rec-services/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-04-22:</strong> Cowboy Clean Fuels announces its carbon credits are verified and ready for purchase | Local News | ... (<a href="https://www.gillettenewsrecord.com/news/local/article_f60a873d-3134-4f24-874d-103605a9f340.html" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (5)</summary><ul><li><strong>2026-09-28:</strong> Cowboy Clean Fuels Sells First Durable Carbon Removal Credits in Salesforce-Backed Purchase ... (<a href="https://www.prnewswire.com/news-releases/cowboy-clean-fuels-sells-first-durable-carbon-removal-credits-in-salesforce-backed-purchase-through-milkywire-302891004.html" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-28:</strong> Cowboy Clean Fuels Completes First CDR Credit Sale via Milkywire, Backed by Salesforce | ... (<a href="https://www.kucoin.com/news/flash/cowboy-clean-fuels-completes-first-cdr-credit-sale-via-milkywire-backed-by-salesforce" rel="noopener nofollow">source</a>)</li><li><strong>2026-07-25:</strong> Today, Absolute Climate, Cowboy Clean Fuels , and Evident announced a partnership to brin (found in the feed of C-Capsule) (<a href="https://www.linkedin.com/company/c-capsule/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> We’re excited to support Cowboy Clean Fuels and Absolute Climate raising the bar for ... (found in the feed of Evident) (<a href="https://www.linkedin.com/company/international-rec-services/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-04-22:</strong> Cowboy Clean Fuels announces its carbon credits are verified and ready for purchase | Local News | ... (<a href="https://www.gillettenewsrecord.com/news/local/article_f60a873d-3134-4f24-874d-103605a9f340.html" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

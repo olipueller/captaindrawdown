@@ -27,9 +27,16 @@ company_country: "Malaysia"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Agrotech Bioenergy Sdn Bhd is a Kuala Lumpur company that designs, builds and commissions biogas and biomethane plants for palm oil mills. In November 2025 it began operating a biochar project in Sabah with UK pyrolysis firm Onnu's CarboFlow technology. The project converts plantation residues such as palm trunks and bamboo into biochar, renewable energy and verified carbon credits. The partners plan to expand across Southeast Asian plantations over five years, with a target of 180,000 tonnes of biochar and 360,000 tonnes of CO2e sequestered per year.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/agrotech-bioenergy.png" alt="Homepage of Agrotech Bioenergy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

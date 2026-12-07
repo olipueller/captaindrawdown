@@ -27,9 +27,16 @@ company_country: "Morocco"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Atlantic Biochar SARL AU is an early-stage biochar carbon removal developer based in Casablanca, Morocco. A Swiss Capital Advisory SA is developing it as a dedicated biochar platform. Its first unit, at Agropolis Meknès, is due to start up in Q1 2027. The company targets 15,000–20,000 tCO2e of removals a year and plans to expand across Morocco and West Africa.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/atlantic-biochar.png" alt="Homepage of Atlantic Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

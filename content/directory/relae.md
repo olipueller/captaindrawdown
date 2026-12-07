@@ -7,7 +7,7 @@ url: "/directory/relae/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Relae: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://relae.co"
 company_linkedin: "https://www.linkedin.com/company/relae/"
 company_country: "United States"
@@ -63,6 +63,7 @@ Relae, called Carbon Direct until September 2026, is a US advisory firm founded 
 
 ### News that name the company
 
+- **2026-12-04:** Which durable carbon removal projects will deliver the tonnes they promise? Buyers need ... ([LinkedIn page](https://www.linkedin.com/company/relae/))
 - **2026-11-27:** The New Nasdaq Issuance Calendar Advances Transparency in the Carbon Removal Market / Relae ... ([source](https://relae.co/blog/the-new-nasdaq-issuance-calendar-advances-transparency-in-the-carbon-removal-market))
 - **2026-09-23:** Relae, Microsoft Publish New High-Quality CDR Criteria, Addressing Delivery Risk For The First ... ([source](https://carbonherald.com/relae-microsoft-publish-new-high-quality-cdr-criteria-addressing-delivery-risk-for-the-first-time/))
 - **2026-09-22:** Carbon Direct Rebrands As Relae To Reflect Broader Climate And Energy Focus ([source](https://carbonherald.com/carbon-direct-rebrands-as-relae-to-reflect-broader-climate-and-energy-focus/))

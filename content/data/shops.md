@@ -30,8 +30,8 @@ hideMeta: true
       }
     }
   ],
-  "version": "2026-12.3",
-  "dateModified": "2026-12-03",
+  "version": "2026-12.4",
+  "dateModified": "2026-12-07",
   "keywords": [
     "carbon dioxide removal",
     "shops",
@@ -43,21 +43,21 @@ hideMeta: true
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.3/shops.csv"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.4/shops.csv"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/json",
-      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.3/shops.json"
+      "contentUrl": "https://captaindrawdown.com/data/v1/2026-12.4/shops.json"
     },
     {
       "@type": "DataDownload",
       "encodingFormat": "application/zip",
-      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip"
+      "contentUrl": "https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.4/captaindrawdown-data-2026-12.4.zip"
     }
   ],
   "sameAs": [
-    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3"
+    "https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.4"
   ]
 }
 </script>
@@ -66,11 +66,11 @@ The shops themselves, to compare and to filter: [the list of the 14 shops](/shop
 
 ## Download {#download}
 
-All files of release 2026-12.3 on GitHub: [folder `v1/2026-12.3/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.3) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.3/captaindrawdown-data-2026-12.3.zip) · [manifest](/data/v1/2026-12.3/manifest.json). The links below are the same files served by this site.
+All files of release 2026-12.4 on GitHub: [folder `v1/2026-12.4/`](https://github.com/dirkpaessler/cdr-databases/tree/main/v1/2026-12.4) · [one zip](https://github.com/dirkpaessler/cdr-databases/releases/download/release-2026-12.4/captaindrawdown-data-2026-12.4.zip) · [manifest](/data/v1/2026-12.4/manifest.json). The links below are the same files served by this site.
 
 | File | Rows | Size | Format |
 |---|---|---|---|
-| shops | 14 | 4 KB | [CSV](/data/v1/2026-12.3/shops.csv) · [JSON](/data/v1/2026-12.3/shops.json) |
+| shops | 14 | 4 KB | [CSV](/data/v1/2026-12.4/shops.csv) · [JSON](/data/v1/2026-12.4/shops.json) |
 
 ## Fields
 
@@ -92,9 +92,9 @@ A shop is listed when it has a live checkout and sells removal that a third part
 
 ## Licence and citation {#licence}
 
-Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI: [10.5281/zenodo.24795875](https://doi.org/10.5281/zenodo.24795875) (Zenodo, this release). Cite as:
+Licence: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DOI of all versions: [10.5281/zenodo.23957404](https://doi.org/10.5281/zenodo.23957404) (Zenodo; the archive holds version 2026-12.3; Zenodo archives one version a month, the next with the update of 15 January 2027). Cite as:
 
-> Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.3. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.24795875
+> Captain Drawdown and Dirk Paessler (2026). CDR Shops, version 2026-12.4. Carbon Drawdown Initiative. https://captaindrawdown.com/data/shops/ (CC licence, see page). https://doi.org/10.5281/zenodo.23957404 (all versions)
 
 All four tables, the release and the changelog: [Data](/data/).
 

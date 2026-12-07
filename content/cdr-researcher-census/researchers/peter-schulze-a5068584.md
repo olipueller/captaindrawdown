@@ -1,7 +1,7 @@
 ---
 title: "Peter Schulze"
-description: "Peter Schulze, Max Planck Institute for Dynamics of Complex Technical Systems, Germany. CDR Researcher Census top lists (2026-12.3): DAC (Europe rank 33 by activity, 77 by citations). 207 publications, h-index 19, 1,358 citations (OpenAlex, all fields)."
-date: 2026-12-03T11:54:47+00:00
+description: "Peter Schulze, Max Planck Institute for Dynamics of Complex Technical Systems, Germany. CDR Researcher Census top lists (2026-12.4): DAC (Europe rank 33 by activity, 77 by citations). 207 publications, h-index 19, 1,358 citations (OpenAlex, all fields)."
+date: 2026-12-07T21:27:22+00:00
 url: "/cdr-researcher-census/researchers/peter-schulze-a5068584/"
 layout: "researcher"
 lead: "Max Planck Institute for Dynamics of Complex Technical Systems, Germany"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>6</b> counted works since 2021</a></li><li><span><b>1,358</b> citations</span></li><li><span><b>19</b> h-index</span></li><li><span><b>207</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-1089-746X">ORCID</a> · <a href="https://openalex.org/A5068584046">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">33</a></td><td class="num off" title="beyond the end of the list">77</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.4</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/dac/#most-active-europe-top-50">33</a></td><td class="num off" title="beyond the end of the list">77</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 6 CDR-relevant works since 2021, by pathway: DAC 6.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.4 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

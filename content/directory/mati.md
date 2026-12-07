@@ -7,7 +7,7 @@ url: "/directory/mati/"
 pathway: "Enhanced Weathering"
 liveliness: "Active"
 seo_title: "Mati: enhanced weathering company, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.mati.earth/"
 company_linkedin: "https://www.linkedin.com/company/maticarbon/"
 company_country: "United States"
@@ -28,9 +28,16 @@ company_country: "United States"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 MATI (Mati Carbon) is a Houston-based enhanced rock weathering company that spreads crushed basalt on the fields of smallholder farmers in seven countries across Asia and Africa, including India, Zambia and Tanzania. It issues verified ERW credits on the Puro.earth and Isometric registries and has delivered 717 tonnes of CO2 Removal Certificates under the Puro Standard methodology from its project in Chhattisgarh, India. MATI won the XPRIZE Carbon Removal Grand Prize in 2025 and runs field research partnerships with IITA and the Alliance of Bioversity International and CIAT.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/mati.png" alt="Homepage of Mati" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -65,6 +72,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
+- **2026-12-07:** MATI Basalt Boosts Yields 25% for 36,000 Farmers - World Today Journal ([source](https://world-today-journal.com/mati-basalt-boosts-yields-25-for-36000-farmers/))
 - **2026-11-16:** MATI, from the field - Hiralal Baghel describes the changes in his soil, his harvest and his input ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7528076545517793285/))
 
 </div>

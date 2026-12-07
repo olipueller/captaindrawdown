@@ -7,10 +7,11 @@ url: "/directory/takachar/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Takachar: biochar company, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://takachar.com/"
 company_linkedin: "https://www.linkedin.com/company/takachar/"
 company_country: "United States"
+aliases: ["/directory/safi-enterprises/"]
 ---
 
 
@@ -57,6 +58,8 @@ Projects that carbon-credit registries list under this company's name:
 
 ### The entry
 
+- **2026-12-07:** Merged with a duplicate entry: Safi Enterprises
+- **2026-12-03:** candidate checked at the company's own website, verdict duplicate (takes effect with the next release): Safi Enterprises operates as Takachar, which is an entry
 - **2026-11-29:** Method set to Biochar production ([source](https://takachar.com/))
 - **2026-11-29:** Pathway set to Biochar ([source](https://takachar.com/))
 - **2026-11-29:** Role set to supplier ([source](https://takachar.com/))

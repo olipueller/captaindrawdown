@@ -13,25 +13,25 @@ In 2020 it was 205 researchers. The lighter part of each bar is who had not publ
 
 #### Works per quarter {#works-per-quarter}
 
-Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 64 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 68 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
 {{< chart "pathways/cross-cutting-cdr-works-per-quarter" >}}
 
 #### Funders named most often {#funders-named}
 
-437 of 889 works since 2021 name a funder (49 %). Share of those works that name at least one funder from the region: EU and member states 52 %, United States 23 %, China 12 %, United Kingdom 17 %, Other 25 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+437 of 888 works since 2021 name a funder (49 %). Share of those works that name at least one funder from the region: EU and member states 52 %, United States 23 %, China 12 %, United Kingdom 17 %, Other 26 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|
-| European Commission | 121 |
+| European Commission | 122 |
 | H2020 European Research Council | 53 |
 | Horizon 2020 Framework Programme | 52 |
 | National Natural Science Foundation of China | 46 |
-| HORIZON EUROPE Framework Programme | 40 |
-| Bundesministerium für Forschung, Technologie und Raumfahrt | 37 |
+| HORIZON EUROPE Framework Programme | 41 |
+| Bundesministerium für Forschung, Technologie und Raumfahrt | 38 |
 | Natural Environment Research Council | 36 |
+| Deutsche Forschungsgemeinschaft | 24 |
 | European Research Council | 24 |
-| Deutsche Forschungsgemeinschaft | 23 |
 | National Research Foundation of Korea | 22 |
 
 #### How this is counted {#how-counted}

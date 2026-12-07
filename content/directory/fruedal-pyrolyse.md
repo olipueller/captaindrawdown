@@ -27,9 +27,16 @@ company_country: "Denmark"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Fruedal Pyrolyse ApS is a Danish company that develops and runs pyrolysis projects. The plants make biochar and supply green heat to district heating. It is owned by two farmers, is linked to the developer Fruedal Energy, and runs one plant near Lem in northwest Jutland, with plans for more. It is also seeking approval for a site in Viborg to store and process wood chips and biochar.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/fruedal-pyrolyse.png" alt="Homepage of Fruedal Pyrolyse" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

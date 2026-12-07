@@ -7,7 +7,7 @@ url: "/directory/carbfix/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Carbfix: carbon removal services across pathways, Iceland | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 company_url: "https://www.carbfix.com/"
 company_linkedin: "https://www.linkedin.com/company/carbfix/"
 company_country: "Iceland"
@@ -53,22 +53,20 @@ Carbfix, based in Reykjavík and part of Reykjavík Energy, stores CO2 undergrou
 - **2026-11-29:** Method set to CO2 transport and storage ([source](https://www.carbfix.com/))
 - **2026-11-29:** Pathway set to CDR in general ([source](https://www.carbfix.com/))
 - **2026-11-29:** Role set to enabling ([source](https://www.carbfix.com/))
-- **2026-04-19:** Now listed as division of a larger company ([source](https://www.carbfix.com/))
-- **2026-04-18:** Classified as Mineralization, supplier ([source](https://www.carbfix.com/))
-- **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+- **2026-04-19:** Classified as Mineralization, division of a larger company ([source](https://www.carbfix.com/))
 
 </div>
 <div>
 
 ### News that name the company
 
+- **2026-12-06:** We know that CO2 can be permanently mineralised in basalt. But what happens to the rock ... ([LinkedIn page](https://www.linkedin.com/company/carbfix/))
+- **2026-12-03:** Forsenda sölu Carbfix að tæknin nýtist áfram hér, Vitinn ([source](https://vitinn.news/grein/505dd51f-cd8b-4a4d-a137-6d80472a91a4))
 - **2026-12-01:** Breyta fjármögnun í hlutafé til að ýta undir söluna á Carbfix, NewsAgent Data ([source](https://newsagentdata.com/news/a/1216853087-breyta-fj-rm-gnun-hlutaf-til-a-ta-undir-s-luna-carbfix))
 - **2026-12-01:** Vinda ofan af eignarhaldi í Carbfix ([source](https://www.mbl.is/vidskipti/frettir/2026/12/01/vinda_ofan_af_eignarhaldi_i_carbfix/))
 - **2026-12-01:** Reykjavik Energy prepares to sell down its Carbfix stake - Daily Northern ([source](https://www.dailynorthern.com/41112/reykjavik-energy-prepares-to-sell-down-its-carbfix-stake/))
-- **2026-11-17:** Layoffs at Carbfix - Iceland Monitor ([source](https://icelandmonitor.mbl.is/news/news/2026/11/17/layoffs_at_carbfix/))
-- **2026-11-17:** Carbfix skuldar Orkuveitunni 6,6 milljarða króna ([source](https://www.mbl.is/vidskipti/frettir/2026/11/17/carbfix_skuldar_orkuveitunni_6_6_milljarda_krona/))
 
-<details class="cd-older-news"><summary>Older news (9)</summary><ul><li><strong>2026-11-17:</strong> Carbfix owes Reykjavik Energy 6.6 billion krona - Daily Northern (<a href="https://www.dailynorthern.com/39218/carbfix-owes-reykjavik-energy-6-6-billion-krona/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-17:</strong> Frestur Carbfix til að tryggja 17 milljarða styrk rennur út í desember, Vitinn (<a href="https://vitinn.news/grein/9956144a-7678-40e1-a6ab-67b9ffd927b4" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-29:</strong> Carbfix explores potential for permanent CO2 storage to support Icelandic industry. An ... (<a href="https://www.linkedin.com/company/carbfix/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-10-16:</strong> Carbfix chce zatrzymać emisje z Grundartangi – ICELAND NEWS (<a href="https://icelandnews.is/informacje/carbfix-chce-zatrzymac-emisje-z-grundartangi" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Ratcliffe keppir við CarbFix | Frettin.is (<a href="https://frettin.is/2026/09/21/ratcliffe-keppir-vid-carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-20:</strong> Ratcliffe keppir við CarbFix - Útvarp Saga (<a href="https://utvarpsaga.is/ratcliffe-keppir-vid-carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Carbfix technology delivers 99.6% CO2 capture efficiency in continuous operation at Orka ... (<a href="https://www.linkedin.com/company/carbfix/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-09-16:</strong> Carbfix Achieves 99.6% CO2 Capture Efficiency At ON Power‘s Hellisheiði Plant (<a href="https://carbonherald.com/carbfix-achieves-99-6-co2-capture-efficiency-at-on-powers-hellisheidi-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-10:</strong> Carbfix achieves 99.6% capture of CO2 and H2S from geothermal power plant in Iceland (<a href="https://www.thinkgeoenergy.com/carbfix-achieves-99-6-capture-of-co2-and-h2s-from-geothermal-power-plant-in-iceland/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (11)</summary><ul><li><strong>2026-11-17:</strong> Layoffs at Carbfix - Iceland Monitor (<a href="https://icelandmonitor.mbl.is/news/news/2026/11/17/layoffs_at_carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-17:</strong> Carbfix skuldar Orkuveitunni 6,6 milljarða króna (<a href="https://www.mbl.is/vidskipti/frettir/2026/11/17/carbfix_skuldar_orkuveitunni_6_6_milljarda_krona/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-17:</strong> Carbfix owes Reykjavik Energy 6.6 billion krona - Daily Northern (<a href="https://www.dailynorthern.com/39218/carbfix-owes-reykjavik-energy-6-6-billion-krona/" rel="noopener nofollow">source</a>)</li><li><strong>2026-11-17:</strong> Frestur Carbfix til að tryggja 17 milljarða styrk rennur út í desember, Vitinn (<a href="https://vitinn.news/grein/9956144a-7678-40e1-a6ab-67b9ffd927b4" rel="noopener nofollow">source</a>)</li><li><strong>2026-10-29:</strong> Carbfix explores potential for permanent CO2 storage to support Icelandic industry. An ... (<a href="https://www.linkedin.com/company/carbfix/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-10-16:</strong> Carbfix chce zatrzymać emisje z Grundartangi – ICELAND NEWS (<a href="https://icelandnews.is/informacje/carbfix-chce-zatrzymac-emisje-z-grundartangi" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-21:</strong> Ratcliffe keppir við CarbFix | Frettin.is (<a href="https://frettin.is/2026/09/21/ratcliffe-keppir-vid-carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-20:</strong> Ratcliffe keppir við CarbFix - Útvarp Saga (<a href="https://utvarpsaga.is/ratcliffe-keppir-vid-carbfix/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-16:</strong> Carbfix technology delivers 99.6% CO2 capture efficiency in continuous operation at Orka ... (<a href="https://www.linkedin.com/company/carbfix/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-09-16:</strong> Carbfix Achieves 99.6% CO2 Capture Efficiency At ON Power‘s Hellisheiði Plant (<a href="https://carbonherald.com/carbfix-achieves-99-6-co2-capture-efficiency-at-on-powers-hellisheidi-plant/" rel="noopener nofollow">source</a>)</li><li><strong>2026-09-10:</strong> Carbfix achieves 99.6% capture of CO2 and H2S from geothermal power plant in Iceland (<a href="https://www.thinkgeoenergy.com/carbfix-achieves-99-6-capture-of-co2-and-h2s-from-geothermal-power-plant-in-iceland/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

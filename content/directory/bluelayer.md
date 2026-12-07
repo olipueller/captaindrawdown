@@ -7,7 +7,7 @@ url: "/directory/bluelayer/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "BlueLayer: carbon removal services across pathways, Germany | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 company_url: "https://bluelayer.io/"
 company_linkedin: "https://www.linkedin.com/company/getbluelayer/"
 company_country: "Germany"
@@ -62,13 +62,13 @@ BlueLayer is a German software company that builds a platform for carbon project
 
 ### News that name the company
 
+- **2026-12-06:** myclimate and BlueLayer are partnering to scale decentralised, high-tech biochar carbon ... (found in the feed of myclimate) ([LinkedIn page](https://www.linkedin.com/company/myclimate/))
 - **2026-12-03:** Puro.earth is bringing its standard and registry to Indonesia's biochar carbon removal ... ([LinkedIn page](https://www.linkedin.com/company/getbluelayer/))
 - **2026-11-26:** ABII, Ministry of Environment, Offset8 Capital, Puro.earth, and BlueLayer Advance Carbon Governance ... ([source](https://biochartoday.com/news/abii-ministry-of-environment-offset8-capital-puro-earth-and-bluelayer-advance-carbon-governance-and-pilot-projects-in-indonesia/))
 - **2026-10-10:** The International Biochar Initiative 's recent “Guide to Digital MRV for Biochar” covers ([LinkedIn page](https://www.linkedin.com/company/getbluelayer/))
 - **2026-09-15:** Tupana RGN and BlueLayer are partnering to scale high-integrity industrial biochar carbon ... (found in the feed of Tupana) ([LinkedIn page](https://www.linkedin.com/company/tupana-earth/))
-- **2026-09-02:** BlueLayer joins the Negative Emissions Platform ([source](https://www.negative-emissions.org/updates/bluelayer-joins-the-negative-emissions-platform))
 
-<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-06:</strong> BlueLayer is now a Rainbow Standard -endorsed dMRV provider. We’ve been selected for the (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-23:</strong> Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya Pro (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-23:</strong> The Katingan Mentaya Project has verified approximately 20 million carbon credits (17.3 m (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (4)</summary><ul><li><strong>2026-09-02:</strong> BlueLayer joins the Negative Emissions Platform (<a href="https://www.negative-emissions.org/updates/bluelayer-joins-the-negative-emissions-platform" rel="noopener nofollow">source</a>)</li><li><strong>2026-08-06:</strong> BlueLayer is now a Rainbow Standard -endorsed dMRV provider. We’ve been selected for the (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-23:</strong> Congratulations to Permian Global on a milestone issuance from their Katingan Mentaya Pro (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-23:</strong> The Katingan Mentaya Project has verified approximately 20 million carbon credits (17.3 m (<a href="https://www.linkedin.com/company/getbluelayer/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

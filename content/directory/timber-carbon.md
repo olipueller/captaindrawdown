@@ -7,7 +7,7 @@ url: "/directory/timber-carbon/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Timber Carbon: biomass burial services, Switzerland | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://timbercarbon.ch/"
 company_linkedin: "https://www.linkedin.com/company/timbercarbon/"
 company_country: "Switzerland"
@@ -27,9 +27,16 @@ company_country: "Switzerland"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Timber Carbon is a Swiss company that turns the carbon stored in the load-bearing timber structure of buildings into carbon removal credits for building owners and developers. Its digital measurement, reporting and verification process draws on building models, material lists and delivery notes. It calculates net removal against a concrete-and-steel baseline and deducts construction emissions. Credits are issued in a European registry only after an independent verification body has checked the finished building, and its portfolio covers 93 building projects in Germany, Austria and Switzerland with about 80,000 tonnes of CO₂ stored.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/timber-carbon.png" alt="Homepage of Timber Carbon" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -54,6 +61,7 @@ Timber Carbon is a Swiss company that turns the carbon stored in the load-bearin
 
 ### News that name the company
 
+- **2026-12-07:** Can our buildings become long-term carbon stores? Storing carbon in timber buildings opens up ... ([source](https://www.linkedin.com/feed/update/urn:li:share:7531687868143112194/))
 - **2026-12-02:** Today, our carbon business launches as an independent company. What started as ... (found in the feed of Timber Finance) ([LinkedIn page](https://www.linkedin.com/company/timberfinancesolutions/))
 - **2026-12-02:** Timber Carbon has issued 3,829 carbon removal credits under Rainbow ([source](https://www.linkedin.com/feed/update/urn:li:share:7533825298480451584/))
 - **2026-11-17:** A building made of concrete and steel still contains wood. A credible baseline has ... ([LinkedIn page](https://www.linkedin.com/company/timbercarbon/))

@@ -25,9 +25,16 @@ company_country: "Singapore"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar in materials.</strong> Binds biochar, its own or bought, durably into concrete, asphalt, plastics or other long-lived materials and sells the removal.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Carbonpave is a Singapore-based company (Carbonpave Pte Ltd, with Carbonpave USA LLC and Carbonpave International entities) that makes Carbon Asphalt, a cold-applied bio-asphalt premix. Its Ambient Carbon Asphalt Technology combines a proprietary emulsion with biochar from organic biomass, and up to 30% of each road layer is sequestered carbon. In September 2025 it signed a preliminary strategic partnership with BluSky Carbon to deploy its biochar construction technology in North America.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbonpave.png" alt="Homepage of Carbonpave" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

@@ -7,7 +7,7 @@ url: "/directory/ocean-nourishment-corporation/"
 pathway: "Ocean CDR"
 liveliness: "No recent evidence"
 seo_title: "Ocean Nourishment Corporation: ocean CDR company, Australia | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-05"
 company_url: "https://www.oceannourishment.com/"
 company_linkedin: "https://www.linkedin.com/company/ocean-nourishment-corporation/"
 company_country: "Australia"
@@ -58,6 +58,7 @@ Ocean Nourishment Corporation (ONC) is an Australian company incorporated in 200
 
 ### News that name the company
 
+- **2026-12-05:** https://lnkd.in/gdu2-amH First guidelines on attempts to manipulate ... ([LinkedIn page](https://www.linkedin.com/company/ocean-nourishment-corporation/))
 - **2026-08-17:** Marine-Carbon Dioxide Removal (Sydney) Important marine research is h ([LinkedIn page](https://www.linkedin.com/company/ocean-nourishment-corporation/))
 
 </div>

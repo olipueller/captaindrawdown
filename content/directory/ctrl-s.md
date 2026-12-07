@@ -7,7 +7,7 @@ url: "/directory/ctrl-s/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Ctrl-S: direct air capture services, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_linkedin: "https://www.linkedin.com/company/c-t-r-l-s/"
 company_country: "United States"
 ---

@@ -7,7 +7,7 @@ url: "/directory/pinwheel/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Pinwheel: carbon removal services across pathways, United Kingdom | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 company_url: "https://www.pinwheel.earth/"
 company_linkedin: "https://www.linkedin.com/company/pinwheelworld/"
 company_country: "United Kingdom"
@@ -46,6 +46,9 @@ Pinwheel is a UK company that sources, vets and sells carbon and biodiversity cr
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Name changed from "Pinwheel (Messier Holdings Limited)" to "Pinwheel"
@@ -56,5 +59,15 @@ Pinwheel is a UK company that sources, vets and sells carbon and biodiversity cr
 - **2026-04-19:** Classified as Enabling Tech, enabling company ([source](https://www.pinwheel.earth/))
 - **2026-04-19:** Website address added
 - **2026-04-19:** Added to the directory
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-12-06:** Pinwheel has facilitated major first purchases, as part of the EU’s Carbon Removals and ... ([LinkedIn page](https://www.linkedin.com/company/pinwheelworld/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

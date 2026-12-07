@@ -7,7 +7,7 @@ url: "/directory/climitra/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Climitra: biochar company, India | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-05"
 company_url: "https://climitra.com/"
 company_linkedin: "https://www.linkedin.com/company/climitra/"
 company_country: "India"
@@ -58,13 +58,13 @@ Climitra Carbon Private Limited is a Delhi-based biochar startup incorporated in
 
 ### News that name the company
 
+- **2026-12-05:** India has added biochar to its Fertiliser Control Order, the national rule on what can be ... ([LinkedIn page](https://www.linkedin.com/company/climitra/))
 - **2026-11-03:** India’s draft National Steel Policy names biochar as one way to reduce coal use in ... ([LinkedIn page](https://www.linkedin.com/company/climitra/))
 - **2026-08-22:** remove continues its streak of CDR deals with a new pre-purchase agreement with ... ([LinkedIn page](https://www.linkedin.com/company/climitra/))
 - **2026-08-22:** Delighted to share that remove has signed a pre-purchase agreement for Climitra 's carbon ([LinkedIn page](https://www.linkedin.com/company/climitra/))
 - **2026-08-22:** Pre-purchase announcement: remove has signed a pre-purchase agreement with Climitra . At ... ([LinkedIn page](https://www.linkedin.com/company/climitra/))
-- **2026-08-22:** We are delighted to announce that Climitra has signed a five year MoU with CSIR-IIP ... ([LinkedIn page](https://www.linkedin.com/company/climitra/))
 
-<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-08-21:</strong> remove Continues Streak Of CDR Deals With New Climitra Agreement (<a href="https://carbonherald.com/remove-continues-streak-of-cdr-deals-with-new-climitra-agreement/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-22:</strong> We are delighted to announce that Climitra has signed a five year MoU with CSIR-IIP ... (<a href="https://www.linkedin.com/company/climitra/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-08-21:</strong> remove Continues Streak Of CDR Deals With New Climitra Agreement (<a href="https://carbonherald.com/remove-continues-streak-of-cdr-deals-with-new-climitra-agreement/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

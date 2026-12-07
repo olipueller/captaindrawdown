@@ -32,9 +32,16 @@ aliases: ["/directory/eco-up-oyj/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biomass in building materials.</strong> Stores biogenic carbon in long-lived wood or fibre building products.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 EcoUp Oyj is a Finnish circular-economy group for the construction industry, listed on Nasdaq First North Growth Market since 2021. Its Ekovilla subsidiary makes cellulose insulation from recycled wood fibre. Its technology business develops low-carbon concrete recipes from demolition waste and industrial side streams and supplies ground blast furnace slag, including under a 2026 agreement with Consolis Parma. Ekovilla had three Puro.earth projects under the Wooden Building Elements method for the biogenic carbon stored in its insulation, and their crediting periods ended in November 2022.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/eco-up.png" alt="Homepage of Eco Up" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 

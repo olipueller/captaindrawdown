@@ -7,7 +7,7 @@ url: "/directory/brodie-biomass/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Brodie Biomass: biochar as a side business, United Kingdom | Captain Drawdown"
-lastmod: "2026-11-28"
+lastmod: "2026-12-06"
 company_url: "https://www.brodiebiomass.co.uk/"
 company_linkedin: "https://www.linkedin.com/company/brodiebiomass/"
 company_country: "United Kingdom"
@@ -59,11 +59,13 @@ Brodie Biomass is a biochar production arm of Brodie Farms, a family-owned Surre
 
 ### News that name the company
 
+- **2026-12-06:** We are proud to announce that we have passed the 1,500-tonne mark in biochar ... ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
 - **2026-11-04:** #Woodtek has just completed a major upgrade to Bibi, our C1000 pyrolysis unit. First ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
 - **2026-10-05:** We are delighted to confirm that our European Biochar Certificate (EBC) certificatio ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
 - **2026-08-30:** Proud to have supported Brodie Biomass along this journey, from early feasibility assessm (found in the feed of Accend AS) ([LinkedIn page](https://www.linkedin.com/company/accend-conusulting/))
 - **2026-08-29:** Like many others, we are sure, it has been an incredibly busy few months and there i ([LinkedIn page](https://www.linkedin.com/company/brodiebiomass/))
-- **2026-06-29:** I'm not 100% sure. I suspect Brodie Biomass (who operate the same technology) produces more ... ([source](https://bsky.app/profile/danwrench.bsky.social/post/3mpg36pwxuc22))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-06-29:</strong> I'm not 100% sure. I suspect Brodie Biomass (who operate the same technology) produces more ... (<a href="https://bsky.app/profile/danwrench.bsky.social/post/3mpg36pwxuc22" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

@@ -25,9 +25,16 @@ company_country: "Sweden"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Hjelmsäters Egendom is a manor estate at Kinnekulle, Sweden, run by Edvard and Sofia Hamilton. Besides farming, forestry, hunting, events and housing, it produces biochar in an on-farm pyrolysis plant with a capacity of about 150 tonnes per year and sells it under the Biokol.se brand. In April 2026 MAX Burgers agreed to buy 1,200 tonnes of biochar carbon removal credits from Hjelmsäter over three years.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/hjelms-ater.png" alt="Homepage of Hjelmsäter" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

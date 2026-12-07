@@ -7,7 +7,7 @@ url: "/directory/carbon-limit/"
 pathway: "Mineralization"
 liveliness: "Active"
 seo_title: "Carbon Limit: mineralization company, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-05"
 company_url: "https://www.carbonlimit.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonlimit/"
 company_country: "United States"
@@ -59,11 +59,13 @@ Carbon Limit is a Boca Raton, Florida climate tech company founded in 2020/2021 
 
 ### News that name the company
 
+- **2026-12-05:** Carbon Limit and Climate Earth have collaborated to complete an Environmental Product ... ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
 - **2026-07-31:** CaptureCrete® moves from engineering to real-world action. We’ve officially commiss ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
 - **2026-07-31:** We’re proud to share that we are officially registered on the Verra Standards ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
 - **2026-07-24:** Following our successful pilot, Richmond American Homes has expanded its deployment of ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
 - **2026-07-24:** CaptureCrete® goes commercial! At the conclusion of last month, Carbon Limit, in part ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
-- **2026-07-24:** Carbon Limit team members, alongside of our partners at Maschmeyer Concrete Company of ([LinkedIn page](https://www.linkedin.com/company/carbonlimit/))
+
+<details class="cd-older-news"><summary>Older news (1)</summary><ul><li><strong>2026-07-24:</strong> Carbon Limit team members, alongside of our partners at Maschmeyer Concrete Company of (<a href="https://www.linkedin.com/company/carbonlimit/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

@@ -7,7 +7,7 @@ url: "/directory/suriname-bamboo-company/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Suriname Bamboo Company: biochar division, Suriname | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://www.surinamebamboocompany.com/"
 company_linkedin: "https://www.linkedin.com/company/subaco/"
 company_country: "Suriname"
@@ -28,9 +28,16 @@ company_country: "Suriname"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Suriname Bamboo Company (SUBACO INTERNATIONAL N.V.), based in Paramaribo, grows native Guadua bamboo on degraded land in Suriname and plans four outputs from it: engineered timber, biomass energy, biochar and carbon credits. Its bamboo pilot project is in Coebiti, Para district, where it launched an environmental and social impact assessment in August 2026. On 23 November 2026 it registered its first biochar production facility, at the pilot site, under the Puro.earth Biochar Methodology as a step towards certification.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/suriname-bamboo-company.png" alt="Homepage of Suriname Bamboo Company" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 
@@ -48,6 +55,7 @@ Suriname Bamboo Company (SUBACO INTERNATIONAL N.V.), based in Paramaribo, grows 
 
 ### News that name the company
 
+- **2026-12-04:** A milestone for SUBACO. A new opportunity for Suriname. We are proud to ... ([LinkedIn page](https://www.linkedin.com/company/subaco/))
 - **2026-11-30:** SUBACO Registers Biochar Facility With Puro.earth In Suriname First ([source](https://carbonherald.com/subaco-registers-biochar-facility-with-puro-earth-in-suriname-first/))
 
 </div>

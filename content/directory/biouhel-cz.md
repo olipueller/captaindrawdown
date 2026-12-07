@@ -7,11 +7,11 @@ url: "/directory/biouhel-cz/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "BIOUHEL.CZ: biochar company, Czech Republic | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.microchar.eu/"
 company_linkedin: "https://www.linkedin.com/company/microchar/"
 company_country: "Czech Republic"
-aliases: ["/directory/agricarbonmicrochar/"]
+aliases: ["/directory/biouhel-cz-s-r-o/", "/directory/agricarbonmicrochar/"]
 ---
 
 
@@ -44,6 +44,9 @@ BIOUHEL.CZ is the Czech company behind MicroCHAR, a biochar loaded with nutrient
 
 ### The entry
 
+- **2026-12-07:** Merged with a duplicate entry: BIOUHEL.CZ s.r.o
+- **2026-12-07:** checked at the company's own website, listed: Makes biochar at a biogas plant in Czechia since 2013; the pilot is certified under Puro.earth ([source](https://biouhel.cz))
+- **2026-12-03:** candidate checked at the company's own website, verdict list (takes effect with the next release): Makes biochar at a biogas plant in Czechia since 2013; the pilot is certified under Puro.earth ([source](https://biouhel.cz))
 - **2026-11-29:** Listed as supplier to fit the role supplier
 - **2026-11-29:** Method set to Biochar production ([source](https://www.microchar.eu/))
 - **2026-11-29:** Pathway set to Biochar ([source](https://www.microchar.eu/))

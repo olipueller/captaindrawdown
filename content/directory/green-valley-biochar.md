@@ -27,9 +27,16 @@ company_country: "United Arab Emirates"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Green Valley Biochar is a biochar producer based in Al Quoz, Dubai, that makes biochar from local organic waste such as used coffee grounds. It sells a nutrient-charged biochar soil amendment through UAE retailers. In July 2024 it signed an MoU with German concrete company Bton Group to supply biochar and run pyrolysis plants for biochar concrete production in the UAE, with expansion planned across the GCC.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/green-valley-biochar.png" alt="Homepage of Green Valley Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

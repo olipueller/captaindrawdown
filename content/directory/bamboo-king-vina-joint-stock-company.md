@@ -30,9 +30,16 @@ company_country: "Vietnam"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Bamboo King Vina is a bamboo and wood products manufacturer with a factory in Lang Chanh district, Thanh Hoa province, Vietnam, making flooring, wall and ceiling panels, pressed bamboo boards and wooden doors. It also turns bamboo and wood processing residues such as sawdust and bark into biochar. The company says it has received carbon credits from this biochar production, and a biochar project in its name is listed with Verra.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/bamboo-king-vina-joint-stock-company.png" alt="Homepage of Bamboo King Vina Joint Stock Company" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 

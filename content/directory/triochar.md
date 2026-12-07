@@ -27,9 +27,16 @@ company_country: "Germany"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Triochar is a biochar carbon removal company that works with smallholder farmers in the Global South. The farmers turn agricultural residues into biochar in simple artisanal kilns such as the Kon-Tiki design, and Triochar sells the resulting removal credits to corporate buyers, describing them as certified under Swiss standards and tracked with a digital MRV system. It funds new production units through investor loans of €68,500 each, repaid from the pooled credit revenue.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/triochar.png" alt="Homepage of Triochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

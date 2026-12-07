@@ -27,9 +27,16 @@ company_country: "Canada"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>CO2 in concrete and building materials.</strong> Binds CO2 as carbonate in concrete, aggregates or other building products.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Patio Drummond makes concrete pavers, blocks and other landscaping products at its plant in Drummondville (Saint-Nicéphore), Quebec. It uses CarbiCrete's process to produce cement-free blocks bound with steel slag and cured with CO2, which is stored permanently as carbonate in the product. Its products include CarbiFlo grid pavers and deck blocks, which have also been sold in the United States through Gagne & Son. Production of the CarbiCrete blocks was doubled in December 2023, and an Environmental Product Declaration for the CarbiCrete deck block made at the plant runs from July 2026 to 2031.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/patio-drummond.png" alt="Homepage of Patio Drummond" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

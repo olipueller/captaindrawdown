@@ -7,7 +7,7 @@ url: "/directory/arborx/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "ArborX: biochar company, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://arborx.io/"
 company_linkedin: "https://www.linkedin.com/company/arborx-inc/"
 company_country: "United States"
@@ -29,9 +29,16 @@ aliases: ["/directory/arborx-inc/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 ArborX, Inc. is a biochar company in Naples, Florida, that sets up drop-off sites where it sorts and processes wood and vegetative waste and turns it into biochar. The char is sold for uses such as soil amendment, water filtration, absorbent material and animal feed, and the removal is sold as carbon credits. ArborX has a project with the Climate Action Reserve. In January 2025 Collier County approved incentives for a planned headquarters and first plant in Immokalee.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/arborx.png" alt="Homepage of ArborX" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 
@@ -44,11 +51,24 @@ Projects that carbon-credit registries list under this company's name:
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Name changed from "ArborX, Inc." to "ArborX"
 - **2026-11-28:** Method set to Biochar production ([source](https://arborx.io/))
 - **2026-11-16:** Pathway changed from BECCS to Biochar, supplier ([source](https://arborx.io/))
 - **2026-11-16:** Added to the directory ([source](https://thereserve2.apx.com/mymodule/reg/prjView.asp?id1=2219))
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-12-04:** ArborX hit a major milestone today as we began initial commissioning activities at our ... ([LinkedIn page](https://www.linkedin.com/company/arborx-inc/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -25,9 +25,16 @@ company_country: "Japan"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Solid sorbent.</strong> Air passes a solid material (amines, MOFs, zeolites) that binds CO2 and releases it under heat, vacuum or moisture.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Kawasaki Heavy Industries is a large Japanese industrial conglomerate that makes motorcycles, ships, aerospace, rail and energy equipment. Its Kawasaki CO2 Capture (KCC) business develops solid-sorbent DAC. In late 2025 it ran one of Japan's largest DAC pilots at its Kobe Works, and it aims to commercialize around 2030 with Southeast Asia as a target market.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/kawasaki-heavy-industries.png" alt="Homepage of Kawasaki Heavy Industries" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

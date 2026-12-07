@@ -7,7 +7,7 @@ url: "/directory/atmosfair/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "atmosfair: biochar as a side business, Germany | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 company_url: "https://www.atmosfair.de/en/"
 company_linkedin: "https://www.linkedin.com/company/atmosfair-ggmbh-klimabewusst-reisen/"
 company_country: "Germany"
@@ -32,9 +32,16 @@ aliases: ["/directory/atmosfair-ggmbh/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 atmosfair gGmbH is a Berlin non-profit founded in 2005 that calculates flight and event emissions and offers carbon offsetting through climate-protection projects in the Global South, such as efficient Save80 wood stoves, biogas plants in Kenya, solar kiosks in Ghana and a crop-residue biomass power plant in Rajasthan, India. It also promotes synthetic aviation fuel and publishes the atmosfair Airline Index. Alongside this offset work it develops and finances biochar projects, including cookstove-derived biochar in India and industrial pyrolysis in Tanzania and Ghana certified under the Global Biochar C-Sink standard. It also partners with Octavia on a pilot in Kenya that captures CO2 from the air and stores it in basalt.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/atmosfair.png" alt="Homepage of atmosfair" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

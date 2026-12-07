@@ -7,7 +7,7 @@ url: "/directory/accend/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Accend: biochar services, Norway | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.accend.earth/"
 company_linkedin: "https://www.linkedin.com/company/accendcarbonremoval/"
 company_country: "Norway"
@@ -61,6 +61,7 @@ Accend advises companies with carbon-negative products on the CORC markets and o
 
 ### News that name the company
 
+- **2026-12-04:** 390k tonnes over 13 projects in 7 countries! Today, the European Commission announced the ... ([LinkedIn page](https://www.linkedin.com/company/accendcarbonremoval/))
 - **2026-08-30:** Proud to have supported Brodie Biomass along this journey, from early feasibility assessm (found in the feed of Accend AS) ([LinkedIn page](https://www.linkedin.com/company/accend-conusulting/))
 
 </div>

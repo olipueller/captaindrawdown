@@ -7,7 +7,7 @@ url: "/directory/german-biochar-association/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "German Biochar Association: biochar services, Germany | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://german-biochar.org/"
 company_linkedin: "https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/"
 company_country: "Germany"
@@ -58,13 +58,13 @@ German Biochar e.V. was founded in 2017, originally as the Fachverband Pflanzenk
 
 ### News that name the company
 
+- **2026-12-04:** Meet the team - Benno Fuchs / German Biochar e.V. (German Biochar Association) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7534577474869837826/))
 - **2026-11-10:** !!Carbon removal has a new route to EU funding!! For the first time ... ([LinkedIn page](https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/))
 - **2026-10-23:** Tagung_Stadtgrün-Schwammstadt-Pflanzenkohle / German Biochar e.V. (German Biochar Association) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518989733637763072/))
 - **2026-10-20:** proFagus / German Biochar e.V. (German Biochar Association) ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7518221688711458816/))
 - **2026-10-03:** The Minister of Environment going all in on biochar. Imagine if the ([LinkedIn page](https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/))
-- **2026-07-30:** Concrete and asphalt account for nearly half of embodied carbon in const ([LinkedIn page](https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-07-01:</strong> German Biochar e.V. (German Biochar Association): Mitgliedervorstellung: @[Arbeit in ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7476272902544289792/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> CDR - Experience Tour 2026 | German Biochar e.V. (German Biochar Association) (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7473730588957544448/" rel="noopener nofollow">source</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-07-30:</strong> Concrete and asphalt account for nearly half of embodied carbon in const (<a href="https://www.linkedin.com/company/fachverband-pflanzenkohle-e-v/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-01:</strong> German Biochar e.V. (German Biochar Association): Mitgliedervorstellung: @[Arbeit in ... (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7476272902544289792/" rel="noopener nofollow">source</a>)</li><li><strong>2026-06-24:</strong> CDR - Experience Tour 2026 | German Biochar e.V. (German Biochar Association) (<a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7473730588957544448/" rel="noopener nofollow">source</a>)</li></ul></details>
 
 </div>
 </div>

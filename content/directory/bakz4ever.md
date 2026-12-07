@@ -7,7 +7,7 @@ url: "/directory/bakz4ever/"
 pathway: "DAC"
 liveliness: "Likely dead"
 seo_title: "Bakz4ever: direct air capture company, India | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://bakz4ever.in/"
 company_linkedin: "https://www.linkedin.com/company/bakz4ever/"
 company_country: "India"
@@ -35,6 +35,9 @@ Bakz4ever (OPC) Pvt. Ltd. is a startup in Noida, India, founded by Parth Verma i
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** Method set to Cryogenic ([source](https://bakz4ever.in/))
@@ -43,5 +46,15 @@ Bakz4ever (OPC) Pvt. Ltd. is a startup in Noida, India, founded by Parth Verma i
 - **2026-04-19:** Deactivated: website did not answer
 - **2026-04-18:** Classified as DAC, supplier ([source](https://www.f6s.com/company/bakz4ever-opc-pvt.-ltd))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-12-04:** International Energy Agency (IEA) Raises 2050 Carbon Removal Target by 30% The IEA’s ... ([LinkedIn page](https://www.linkedin.com/company/bakz4ever/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

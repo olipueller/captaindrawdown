@@ -7,7 +7,7 @@ url: "/directory/rhinoflux/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Rhinoflux: BECCS equipment and inputs, Japan | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://rhinoflux.com"
 company_linkedin: "https://www.linkedin.com/company/rhinoflux/"
 company_country: "Japan"
@@ -61,6 +61,7 @@ Rhinoflux is a seed-stage company based in Kyoto, Japan, founded in 2024, that o
 
 ### News that name the company
 
+- **2026-12-07:** We're pleased to share that Rhinoflux Inc. has been awarded a grant under the Tokyo ... ([LinkedIn page](https://www.linkedin.com/company/rhinoflux/))
 - **2026-09-01:** Sludge was always the target. Today we’re running a PoC on it. Too wet to burn well ([LinkedIn page](https://www.linkedin.com/company/rhinoflux/))
 - **2026-08-10:** We are excited to announce that our pre-commercial demonstration site is officially confi ([LinkedIn page](https://www.linkedin.com/company/rhinoflux/))
 - **2026-07-26:** We just proved it runs. With Sumitomo Forestry, Japan’s largest forestry company, Rhino ([LinkedIn page](https://www.linkedin.com/company/rhinoflux/))

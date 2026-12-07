@@ -1,7 +1,7 @@
 ---
 title: "Ayanne de Oliveira Maciel"
-description: "Ayanne de Oliveira Maciel, Luleå University of Technology, Sweden. CDR Researcher Census top lists (2026-12.3): Mineralization (Europe rank 27 by activity, 47 by citations). 12 publications, h-index 5, 215 citations (OpenAlex, all fields)."
-date: 2026-12-03T11:54:47+00:00
+description: "Ayanne de Oliveira Maciel, Luleå University of Technology, Sweden. CDR Researcher Census top lists (2026-12.4): Mineralization (Europe rank 33 by activity, 107 by citations). 12 publications, h-index 5, 215 citations (OpenAlex, all fields)."
+date: 2026-12-07T21:27:22+00:00
 url: "/cdr-researcher-census/researchers/ayanne-de-oliveira-maciel-a5088560/"
 layout: "researcher"
 lead: "Luleå University of Technology, Sweden"
@@ -24,25 +24,26 @@ robots: "index, follow"
 }
 </script>
 
-<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>2</b> counted works since 2021</a></li><li><span><b>215</b> citations</span></li><li><span><b>5</b> h-index</span></li><li><span><b>12</b> publications</span></li></ul>
+<ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>3</b> counted works since 2021</a></li><li><span><b>215</b> citations</span></li><li><span><b>5</b> h-index</span></li><li><span><b>12</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://openalex.org/A5088560737">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/mineralization/#most-active-europe-top-50">27</a></td><td class="num"><a href="/data/researchers/mineralization/#most-cited-europe-top-50">47</a></td></tr></tbody></table>
-<p class="cd-tablenote">A linked rank stands on the list.</p>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.4</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/mineralization/">Mineralization</a> <small>main pathway</small></th><td class="num none">–</td><td class="num none">–</td><td class="num"><a href="/data/researchers/mineralization/#most-active-europe-top-50">33</a></td><td class="num off" title="beyond the end of the list">107</td></tr></tbody></table>
+<p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
 
 ## Papers counted in the census {#papers}
 
-2 CDR-relevant works since 2021, by pathway: Mineralization 2.
+3 CDR-relevant works since 2021, by pathway: Mineralization 3.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.4 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
 <div class="cd-pp-bar" hidden><label>Year <select data-f="year"><option value="">All years</option><option>2026</option><option>2024</option></select></label><label>Order <select data-f="order"><option value="year">Newest first</option><option value="cit">Most cited first</option></select></label><span class="cd-pp-n"></span></div>
 <table class="cd-pp-table"><thead><tr><th>Year</th><th>Paper</th><th>Pathway</th><th class="num">Citations</th></tr></thead><tbody>
+<tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="https://doi.org/10.1016/j.ccst.2026.100676">Carbon dioxide storage in mafic reservoir rocks in Sweden: Controls on dissolution and carbonation during early water-rock interaction</a><small>Carbon Capture Science &amp; Technology · with Christina Wanhainen, Emelie Crafoord, Glenn Bark, Io Antonopoulou and 2 more</small></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 <tr data-y="2026" data-c="0" data-pw="Mineralization"><td class="y">2026</td><td class="t"><a href="http://urn.kb.se/resolve?urn=urn:nbn:se:ltu:diva-117637">Enzyme-Assisted Accelerated Weathering of Industrial Residues for Carbon Capture and Storage</a></td><td class="pw">Mineralization</td><td class="num">0</td></tr>
 <tr data-y="2024" data-c="14" data-pw="Mineralization"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1039/d3ra06927c">Enzyme-accelerated CO<sub>2</sub> capture and storage (CCS) using paper and pulp residues as co-sequestrating agents</a><small>RSC Advances · with Paul Christakopoulos, Ulrika Rova, Io Antonopoulou</small></td><td class="pw">Mineralization</td><td class="num">14</td></tr>
 </tbody></table>

@@ -27,9 +27,16 @@ company_country: "United Kingdom"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Exothermite is a London-based company that builds a gasification-based biochar machine. The machine turns waste biomass such as rice husks, coconut petioles and wood chips into biochar, heat and carbon removal credits. It either builds systems at its UK facility or licenses the technology to partner projects in the UK, the EU, Asia and North America. In August 2026 it signed a pre-purchase agreement with the remove accelerator to deliver biochar carbon removal.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/exothermite.png" alt="Homepage of Exothermite" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

@@ -28,9 +28,16 @@ company_country: "Australia"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Liquid solvent.</strong> Air contacts a liquid (hydroxide or amino-acid solution) that binds CO2; heat regenerates the liquid.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 MK Collect is an Australian startup spun out of the University of Melbourne that is developing low-energy direct air capture technology based on nanocatalysts and green solvents. It works with the university's Department of Chemical Engineering and the engineering firm INNACO on a project to scale up the technology. That project received A$1.6M in government funding and aims to turn the captured CO2 into carbonate-based rock.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/mk-collect.png" alt="Homepage of MK Collect" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

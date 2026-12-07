@@ -7,7 +7,7 @@ url: "/directory/reclimate/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Reclimate: biochar company, Malaysia | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-05"
 company_url: "https://www.reclimate.earth/"
 company_linkedin: "https://www.linkedin.com/company/reclimateglobal/"
 company_country: "Malaysia"
@@ -56,6 +56,7 @@ Reclimate has several biochar projects in its portfolio, working with farmers an
 
 ### News that name the company
 
+- **2026-12-05:** A New Chapter for Indonesia’s Agricultural Carbon Market Indonesia is taking steps to ... ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))
 - **2026-10-26:** A milestone for Reclimate in Indonesia We’re pleased to announce that the Nusantara Arch ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))
 - **2026-09-20:** Reclimate and iPAGE Global Inc., through its Bangladesh-based agricultural intelligence a ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))
 - **2026-08-15:** What was once left behind now has a new purpose. We’re excited to introduce the Blora ([LinkedIn page](https://www.linkedin.com/company/reclimateglobal/))

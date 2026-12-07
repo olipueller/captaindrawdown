@@ -14,13 +14,13 @@ hideMeta: true
 <li><b>189 works</b> appeared in 2025, 2.9 times the 66 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>381 of the 578 researchers</b> who published in 2025 had not published on carbon removal in general before. <a href="#researchers-per-year">researchers per year ↓</a></li>
 <li><b>46 of today's 103 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
-<li><b>128 enabling companies</b> serve several pathways in 21 countries; 87 of the 128 show dated evidence of the last twelve months. The largest group is marketplace and broker (45). <a href="#companies-by-method">companies by method ↓</a></li>
+<li><b>132 enabling companies</b> serve several pathways in 21 countries; 87 of the 132 show dated evidence of the last twelve months. The largest group is marketplace and broker (45). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
 
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">1,157 works · 2,660 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">1,156 works · 2,660 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -70,7 +70,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1038/s41586-019-1681-6" rel="noopener">The technological and economic prospects for CO2 utilization and removal</a></span><span class="v"><b>2,751</b> citations</span><span class="m">Cameron Hepburn … Charlotte K. Williams (9 authors) · 2019 · Nature</span></li>
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9f" rel="noopener">Negative emissions—Part 2: Costs, potentials and side effects</a></span><span class="v"><b>1,887</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sabine-fuss-a5011197/">Sabine Fuss</a> … <a href="/cdr-researcher-census/researchers/jan-c-minx-a5060648/">Jan C. Minx</a> (18 authors) · 2018 · Environmental Research Letters</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1038/nclimate2870" rel="noopener">Biophysical and economic limits to negative CO2 emissions</a></span><span class="v"><b>1,782</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/pete-smith-a5028843/">Pete Smith</a> … Yongsung Cho (40 authors) · 2015 · Nature Climate Change</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1126/science.aah4567" rel="noopener">The trouble with negative emissions</a></span><span class="v"><b>1,472</b> citations</span><span class="m">Kevin Anderson, <a href="/cdr-researcher-census/researchers/glen-p-peters-a5040159/">Glen P. Peters</a> · 2016 · Science</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1126/science.aah4567" rel="noopener">The trouble with negative emissions</a></span><span class="v"><b>1,478</b> citations</span><span class="m">Kevin Anderson, <a href="/cdr-researcher-census/researchers/glen-p-peters-a5040159/">Glen P. Peters</a> · 2016 · Science</span></li>
 <li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1088/1748-9326/aabf9b" rel="noopener">Negative emissions—Part 1: Research landscape and synthesis</a></span><span class="v"><b>1,066</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/jan-c-minx-a5060648/">Jan C. Minx</a> … Maria del Mar Zamora Dominguez (19 authors) · 2018 · Environmental Research Letters</span></li>
 </ol>
 
@@ -88,12 +88,12 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on carbon removal in general"><a class="cd-door" href="/data/researchers/cross-cutting-cdr/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,660 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=cdr-in-general"><span class="t">Search the 1,157 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on carbon removal in general"><a class="cd-door" href="/data/researchers/cross-cutting-cdr/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,660 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=cdr-in-general"><span class="t">Search the 1,156 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 
 <details class="cd-half" id="industry" open>
-<summary><h2>Industry <span class="cd-n">128 enabling companies</span></h2></summary>
+<summary><h2>Industry <span class="cd-n">132 enabling companies</span></h2></summary>
 
 <div class="cd-blk"><h3 id="companies-by-method">Companies by role and method</h3>
 
@@ -143,7 +143,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 <div class="cd-blk"><h3 id="registries">Registries and closures</h3>
 
-<ul class="cd-factlist"><li><b>2</b> of the 128 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>6</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
+<ul class="cd-factlist"><li><b>2</b> of the 132 companies have an entry in a carbon registry (Puro.earth, Isometric and others); the company page names it.</li><li><b>6</b> companies of this pathway are on the list of <a href="/directory/closed/">closed companies</a>.</li></ul>
 
 </div>
 
@@ -155,7 +155,7 @@ Active: dated evidence about the company from the last twelve months. No recent 
 
 </div>
 
-<nav class="cd-doors" aria-label="Into the industry of carbon removal in general"><a class="cd-door" href="/directory/cdr-in-general/"><span class="t">All 128 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the industry of carbon removal in general"><a class="cd-door" href="/directory/cdr-in-general/"><span class="t">All 132 companies in the directory <span class="go" aria-hidden="true">→</span></span><span class="d">The company directory with this pathway chosen: every company with role, method, country and status, each with a page and its evidence.</span></a><a class="cd-door" href="/directory/history/"><span class="t">Industry history, all pathways <span class="go" aria-hidden="true">→</span></span><span class="d">The history page of the directory: founding years, sizes and status of the companies of all pathways, side by side.</span></a></nav>
 
 </details>
 

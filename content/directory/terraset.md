@@ -7,7 +7,7 @@ url: "/directory/terraset/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Terraset: carbon removal services across pathways, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_linkedin: "https://www.linkedin.com/company/terraset/"
 company_country: "United States"
 ---
@@ -50,6 +50,7 @@ Terraset is a US 501(c)(3) nonprofit founded in October 2022 by Alex Roetter and
 
 ### News that name the company
 
+- **2026-12-04:** Big news: We're partnering with PlantVillage+ to scale community-owned biochar across ... ([LinkedIn page](https://www.linkedin.com/company/terraset/))
 - **2026-12-01:** The Terraset and Commons Opportunity Fund - Terraset ([source](https://terraset.substack.com/p/the-terraset-and-commons-opportunity))
 - **2026-11-24:** PlantVillage+ and Terraset partnering to scale African biochar ([source](https://terraset.substack.com/p/plantvillage-and-terraset-partnering))
 

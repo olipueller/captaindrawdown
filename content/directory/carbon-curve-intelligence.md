@@ -7,7 +7,7 @@ url: "/directory/carbon-curve-intelligence/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Carbon Curve Intelligence: carbon removal services across pathways, Canada | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://intelligence.carboncurve.co"
 company_country: "Canada"
 ---
@@ -44,8 +44,6 @@ Carbon Curve Intelligence is an online database of carbon removal deals, project
 
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Software and data ([source](https://intelligence.carboncurve.co))
-- **2026-11-28:** Status rule changed: the status now rests on dated evidence only (No recent evidence → Active). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
-- **2026-11-16:** Classified as Enabling Tech
-- **2026-11-16:** Added to the directory ([source](https://carbonherald.com/carbon-curve-intelligence-a-new-free-tool-that-tracks-the-cdr-sector/))
+- **2026-11-28:** Status: No recent evidence → Active. Rests on a public mention on 2026-11-28 and 1 more dated sign ([the rule](/data/companies/#status))
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

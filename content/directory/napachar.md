@@ -28,9 +28,16 @@ company_country: "United States"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Napachar is a biochar company in Napa County, California, that offers biochar production as a service to vineyard, orchard and forest managers in Napa and Sonoma counties. It brings portable kilns to burn piles of pulled vines and forest fuel-reduction slash and converts the wood into biochar on site, where it can go straight into the soil. It also sells biochar and has a project registered with the Climate Action Reserve.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/napachar.png" alt="Homepage of Napachar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 

@@ -29,9 +29,16 @@ aliases: ["/directory/prithviposhan-pvtltd/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 PrithviPoshan Private Limited is a Bengaluru, Karnataka-based company that turns organic and agricultural waste into biochar through pyrolysis and supplies it to farmers as a soil amendment. It produces biochar as part of its regenerative agriculture work and generates carbon removal credits from it. Its PrithviPoshan Biochar Project is listed on the Verra registry under the VM0044 biochar methodology.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/prithviposhan.png" alt="Homepage of Prithviposhan" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 ## Registry Activity
 

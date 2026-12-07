@@ -29,9 +29,16 @@ aliases: ["/directory/net-zero-richardton-llc/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Fermentation CO2 with storage.</strong> Captures the nearly pure biogenic CO2 of ethanol or other fermentation and stores it.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Gevo North Dakota is Gevo, Inc.'s ethanol plant in Richardton, North Dakota. It captures the CO2 released when corn is fermented into ethanol and injects it on site through a Class VI well into the Broom Creek Formation, about 1.3 miles underground. The facility issues carbon removal credits under the Puro.earth geological storage methodology and holds a BeZero A rating. Its website reports more than 600,000 tonnes of CO2 stored. The plant also produces ethanol fuel and food and feed products in roughly equal parts with the CO2.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/gevo-north-dakota.png" alt="Homepage of Gevo North Dakota" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

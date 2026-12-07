@@ -7,7 +7,7 @@ url: "/directory/klimate/"
 pathway: "CDR in general"
 liveliness: "Active"
 seo_title: "Klimate: carbon removal services across pathways, Denmark | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.klimate.co/"
 company_linkedin: "https://www.linkedin.com/company/klimate-co/"
 company_country: "Denmark"
@@ -61,13 +61,13 @@ Klimate is a Copenhagen company, founded in 2020, that helps corporate buyers pl
 
 ### News that name the company
 
+- **2026-12-07:** Today, the EU CRCF Buyer’s Coalition announced the first wave of off-take agreements ... ([LinkedIn page](https://www.linkedin.com/company/klimate-co/))
 - **2026-11-02:** Deal reported between Evaneos and Klimate ([source](https://carbonherald.com/evaneos-to-support-a-portfolio-of-high-quality-cdr-via-klimate))
 - **2026-10-05:** Eneco Expands Its Partnership With Klimate To Explore Carbon Removals ([source](https://carbonherald.com/eneco-expands-its-partnership-with-klimate-to-explore-carbon-removals/))
 - **2026-09-17:** We are excited to announce that Evaneos is supporting carbon removal through Klimate. ... ([LinkedIn page](https://www.linkedin.com/company/klimate-co/))
 - **2026-09-14:** Evaneos To Support A Portfolio Of High-Quality CDR Via Klimate ([source](https://carbonherald.com/evaneos-to-support-a-portfolio-of-high-quality-cdr-via-klimate/))
-- **2026-08-05:** The EU Commission published its proposed revision of the Emissions Trading System (ETS) ... ([LinkedIn page](https://www.linkedin.com/company/klimate-co/))
 
-<details class="cd-older-news"><summary>Older news (2)</summary><ul><li><strong>2026-08-05:</strong> 4⃣ 4 things you should do to prep for SBTi’s Net Zero Standard 2.0. SBTi released its ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> A huge step for durable carbon removal (CDR) development On Friday, the EU Commission ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
+<details class="cd-older-news"><summary>Older news (3)</summary><ul><li><strong>2026-08-05:</strong> The EU Commission published its proposed revision of the Emissions Trading System (ETS) ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-08-05:</strong> 4⃣ 4 things you should do to prep for SBTi’s Net Zero Standard 2.0. SBTi released its ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li><li><strong>2026-07-22:</strong> A huge step for durable carbon removal (CDR) development On Friday, the EU Commission ... (<a href="https://www.linkedin.com/company/klimate-co/" rel="noopener nofollow">LinkedIn page</a>)</li></ul></details>
 
 </div>
 </div>

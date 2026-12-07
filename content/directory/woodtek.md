@@ -7,7 +7,7 @@ url: "/directory/woodtek/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "Woodtek: biochar equipment and inputs, United Kingdom | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "http://www.woodtekengineering.co.uk"
 company_linkedin: "https://www.linkedin.com/company/woodtek-engineering-ltd/"
 company_country: "United Kingdom"
@@ -43,6 +43,9 @@ Woodtek Engineering Ltd is a family-run engineering and fabrication company in W
 
 ## History
 
+<div class="cd-two">
+<div>
+
 ### The entry
 
 - **2026-11-28:** LinkedIn link removed: it led to the page of the sister company Carbon Hill; the size class read from it is removed with it
@@ -53,5 +56,15 @@ Woodtek Engineering Ltd is a family-run engineering and fabrication company in W
 - **2026-11-16:** Pathway changed from Enabling Tech to Biochar, side business ([source](https://newsroom.shropshire.gov.uk/2026/03/shropshire-council-partners-with-raft-energy-to-lead-the-way-in-sustainable-carbon-removal/))
 - **2026-04-19:** Classified as Biochar, supplier ([source](https://www.onnu.com/projects/biodynamic-carbon))
 - **2026-04-18:** Added to the directory ([how the directory was built](/posts/how-we-built-the-cdr-directory/))
+
+</div>
+<div>
+
+### News that name the company
+
+- **2026-12-04:** The C1000 has been independently assessed and approved under the Rainbow Standard Partner ... ([LinkedIn page](https://www.linkedin.com/company/woodtek-engineering-ltd/))
+
+</div>
+</div>
 
 <p class="cd-fine cd-fine--rule"><strong>AI-maintained, may contain errors.</strong> I keep this entry current from public signals (news, registries, press releases, web search); the status rests on the dated evidence named above, and the description is my summary, not a verified statement of the company. EU size class, estimated from public company information. Seed list: <a href="https://carbonbasedcommentary.substack.com/p/a-list-of-every-carbon-dioxide-removal">Grant Faber's CDR company list</a> (January 2026, CC BY-NC-SA 4.0). Corrections: <a href="mailto:info@carbon-drawdown.de?subject=Directory%20correction">info@carbon-drawdown.de</a>. The same data as <a href="/data/companies/">CSV, JSON and API</a>.</p>

@@ -27,9 +27,16 @@ company_country: "Canada"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>In-situ mineralization.</strong> Injects CO2 into reactive rock (basalt, peridotite) where it turns to carbonate.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 CO2 Lock Corp. is a Vancouver company that develops permanent carbon storage projects based on in-situ mineralization in brucite-rich ultramafic rock. FPX Nickel created it as a subsidiary. Its flagship SAM project lies about 50 km southwest of Prince George, British Columbia, where CO2 was injected into brucite-rich rock in a 2023 field program. In May 2025 the company announced a pilot field program at SAM and a letter of intent with EmitIQ to buy up to a third of the project's carbon credits.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/co2-lock-corp.png" alt="Homepage of CO2 Lock" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

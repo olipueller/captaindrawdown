@@ -30,9 +30,16 @@ aliases: ["/directory/ceres/"]
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 CERES-CERT AG in Frick, Switzerland, is an accredited validation and verification body for carbon removal, climate and environmental standards. It certifies biochar producers under the European Biochar Certificate (EBC) and the World Biochar Certificate (WBC) and validates and verifies C-sink projects under the Global Biochar, Global Artisan and Global Construction C-Sink standards. Its reviews cover feedstock, production, carbon accounting, biochar quality and long-term storage. CERES-CERT belongs to the EASY-CERT group and shares its website with its German sister company CERES GmbH in Hersbruck, an inspection body for organic food and textiles.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/ceres-cert.png" alt="Homepage of CERES-CERT" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

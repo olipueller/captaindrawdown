@@ -7,7 +7,7 @@ url: "/directory/nordic-carbon/"
 pathway: "Biochar"
 liveliness: "Active"
 seo_title: "Nordic Carbon: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-04"
 company_url: "https://www.nordiccarbon.dk/"
 company_linkedin: "https://www.linkedin.com/company/nordic-carbon/"
 company_country: "Denmark"
@@ -57,6 +57,7 @@ Nordic Carbon is a Danish biochar developer that sources biomass residues and de
 
 ### News that name the company
 
+- **2026-12-04:** Today, the EU Buyers' Coalition announced its first round of ... (found in the feed of Nordic Carbon Removal Association) ([LinkedIn page](https://www.linkedin.com/company/nordic-carbon-removal-association/))
 - **2026-11-25:** Nordic Carbon Launches Biochar Production In Ghana ([source](https://carbonherald.com/nordic-carbon-launches-biochar-production-in-ghana/))
 - **2026-09-28:** We're preparing to commission our project in Ghana. Once operational, the facility is ([LinkedIn page](https://www.linkedin.com/company/nordic-carbon/))
 - **2026-07-25:** Transparency is foundational to credible carbon removal, which is why the public c ([LinkedIn page](https://www.linkedin.com/company/nordic-carbon/))

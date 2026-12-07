@@ -64,7 +64,7 @@ Both tests have applied since 28 November 2026. The works they could touch were 
 
 ## Finding the works {#finding-the-works}
 
-Search phrases per pathway run against [OpenAlex](https://openalex.org/) every month and bring candidates: 90,078 so far, published since 2010. A search phrase only nominates a work. Nothing is classified by keywords, because the vocabulary overlaps with other fields: "weathering" is mostly geology, "carbon mineralization" mostly soil biology, "biochar" mostly water treatment and agronomy.
+Search phrases per pathway run against [OpenAlex](https://openalex.org/) every month and bring candidates: 91,679 so far, published since 2010. A search phrase only nominates a work. Nothing is classified by keywords, because the vocabulary overlaps with other fields: "weathering" is mostly geology, "carbon mineralization" mostly soil biology, "biochar" mostly water treatment and agronomy.
 
 ## Reading every work {#reading-every-work}
 
@@ -72,13 +72,13 @@ A language model reads the title and the abstract of every candidate and assigns
 
 | Level | Meaning | Share of the candidates |
 |---|---|---:|
-| Core | Removal is the subject: a method, or removal as a whole, is studied, developed, measured, modelled, assessed, reviewed or governed. | 21 % |
+| Core | Removal is the subject: a method, or removal as a whole, is studied, developed, measured, modelled, assessed, reviewed or governed. | 22 % |
 | Peripheral | Removal is a real part but not the subject: one option among several, or underlying science the work frames as informing a method. | 19 % |
 | None | Not about removal, even when the vocabulary matches. | 59 % |
 
-Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 9,683 counted works on the published pathways, 663 (6.8 %) were judged from the title alone.
+Only core works count, for the paper numbers, the researchers and the top lists. A small model (Claude Haiku) reads everything first. A strong model (Claude Opus) then reads again every work the first reading called core or peripheral, every verdict the first reading was not sure of, and a fixed 2 % sample of the confident rejections; its verdict stands. So every work that counts carries the strong model's verdict. 87 % of the candidates have an abstract; the rest are judged from the title. Of the 10,381 counted works on the published pathways, 719 (6.9 %) were judged from the title alone.
 
-Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 127 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
+Where an abstract points to a short-lived use of the carbon or to a temporary store and leaves open whether that is all the work is about, the strong model reads again with one more document: the open full text, or else the publisher's page. Where neither can be fetched, the first reading stands. So far 136 works got this second reading. For 3 works the verdict was agreed by hand, by Dirk Paessler and me, where the model read the work differently; the list with date and reason is part of the open code.
 
 ## Pathways {#pathways}
 
@@ -114,7 +114,7 @@ OpenAlex files many things as "article" or "report" that are no scientific work.
 | | Withdrawn and retracted records, repository entries with no text behind them |
 | | Datasets, code archives, supplements, news items, corrections, editorials |
 
-The rule reads what the record itself says: DOI, type, title, venue and the first words of the abstract. The rule is written down in the code, one line per kind. On the census as it stands, 1,605 records that the reading called core are left out this way, 1,210 of them meeting abstracts.
+The rule reads what the record itself says: DOI, type, title, venue and the first words of the abstract. The rule is written down in the code, one line per kind. On the census as it stands, 1,790 records that the reading called core are left out this way, 1,392 of them meeting abstracts.
 
 A preprint, its journal version and a repository copy are one work: records that OpenAlex has merged, that carry the same DOI, or that have the same title and share an author. A copy whose title lost its spaces or gained a version mark is the same title, and a deposit under a new title is the same work when it has the same authors and the same text. The published version stands for the work, with its authors, the highest citation count of the versions and the year of the earliest published version.
 
@@ -145,34 +145,34 @@ For every core work with an abstract, the strong model also notes the main kind 
 
 The census runs behind the calendar. OpenAlex adds a work weeks to months after it appears, and some records years later. Two rules follow, both measured on the day OpenAlex created each record.
 
-**Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 64 days after its end a quarter held 93 % of the works it holds a year or more later, after 337 days 95 %. Today 3 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
+**Striped bars.** The running year and the running quarter are always striped. A closed quarter stays striped until, at its age, a quarter used to hold 95 % of its works: 68 days after its end a quarter held 93 % of the works it holds a year or more later, after 341 days 95 %. Today 3 closed quarters are striped. The measure is the median over the quarters since 2022 that have had a year longer to fill.
 
-**The projection.** On 3 Dec of 2022 to 2025 the census would have shown 77 to 88 % of what each of those years held twelve months later:
+**The projection.** On 7 Dec of 2022 to 2025 the census would have shown 76 to 90 % of what each of those years held twelve months later:
 
-| Year | Works seen on 3 Dec | Works twelve months later | Share |
+| Year | Works seen on 7 Dec | Works twelve months later | Share |
 |---|---:|---:|---:|
-| 2022 | 503 | 655 | 77 % |
-| 2023 | 752 | 850 | 88 % |
-| 2024 | 1,077 | 1,239 | 87 % |
-| 2025 | 1,346 | 1,643 | 82 % |
+| 2022 | 526 | 688 | 76 % |
+| 2023 | 799 | 890 | 90 % |
+| 2024 | 1,161 | 1,310 | 89 % |
+| 2025 | 1,458 | 1,764 | 83 % |
 
-I divide the count of the running year by the mean share (83.5 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 3 Dec of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
+I divide the count of the running year by the mean share (84.4 %); the smallest and the largest share give the range. The projection appears as a dashed outline on the yearly chart of a pathway and nowhere else: tables, key numbers and headlines carry the counted number. A pathway gets the outline only when the same calculation, made on 7 Dec of 2025 with what was known then, came within 5 % of what 2025 held twelve months later, and when 2025 held at least 50 works.
 
-| | Projection for 2025, made on 3 Dec 2025 | Works twelve months later | Error | Outline for 2026 |
+| | Projection for 2025, made on 7 Dec 2025 | Works twelve months later | Error | Outline for 2026 |
 |---|---:|---:|---:|---|
-| All pathways | 1,601 | 1,643 | −2.5 % | – |
-| DAC | 458 | 481 | −4.8 % | yes |
-| Biochar | 468 | 476 | −1.8 % | yes |
-| Ocean CDR | 180 | 171 | +5.0 % | no |
-| BECCS | 133 | 150 | −11.2 % | no |
-| Enhanced weathering | 156 | 151 | +3.2 % | yes |
-| Mineralization | 105 | 100 | +4.7 % | yes |
-| Biomass burial | 19 | 22 | −13.5 % | no |
-| CDR in general | 178 | 189 | −5.6 % | no |
+| All pathways | 1,716 | 1,764 | −2.7 % | – |
+| DAC | 459 | 481 | −4.6 % | yes |
+| Biochar | 477 | 476 | +0.2 % | yes |
+| Ocean CDR | 178 | 171 | +3.9 % | yes |
+| BECCS | 133 | 150 | −11.3 % | no |
+| Enhanced weathering | 153 | 151 | +1.3 % | yes |
+| Mineralization | 213 | 221 | −3.6 % | yes |
+| Biomass burial | 20 | 22 | −9.0 % | no |
+| CDR in general | 179 | 189 | −5.3 % | no |
 
-Over all pathways the same test for the years before: 2023 projected 979, held 850 (+15.2 %, from 1 earlier year); 2024 projected 1,303, held 1,239 (+5.2 %, from 2 earlier years).
+Over all pathways the same test for the years before: 2023 projected 1,045, held 890 (+17.4 %, from 1 earlier year); 2024 projected 1,397, held 1,310 (+6.6 %, from 2 earlier years).
 
-Years that are over still grow: 2024 held 1,239 works twelve months after its cut-off day and holds 1,311 today (enhanced weathering: 82 and 89). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
+Years that are over still grow: 2024 held 1,310 works twelve months after its cut-off day and holds 1,382 today (enhanced weathering: 82 and 89). The projection therefore aims at what a year holds twelve months after the cut-off day, not at a final number.
 
 ## Charts and their pictures {#charts-and-their-pictures}
 
@@ -191,8 +191,8 @@ A fixed benchmark runs before every release: 761 sampled works with a verdict th
 | Removal or not: same verdict as the reference (759 works) | 94.9 % | 93 % |
 | Same level (core, peripheral, none) | 92.1 % | 88 % |
 | Same main pathway, where both readings see removal | 97.6 % | 90 % |
-| Of the works counted as core, core in the reference too | 96.3 % | no threshold |
-| Of the core works of the reference, counted as core | 94.8 % | no threshold |
+| Of the works counted as core, core in the reference too | 96.1 % | no threshold |
+| Of the core works of the reference, counted as core | 95.0 % | no threshold |
 | Works of the enhanced weathering bibliography not rejected (466 works) | 98.9 % | 95 % |
 | Benchmark works that carry a verdict | 99.7 % | 98 % |
 

@@ -7,10 +7,11 @@ url: "/directory/north-star-ccs/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "North Star CCS: BECCS division, Canada | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.carbonalpha.com/northstar"
 company_linkedin: "https://www.linkedin.com/company/carbon-alpha/"
 company_country: "Canada"
+aliases: ["/directory/north-star-carbon-removal/"]
 ---
 
 
@@ -47,6 +48,8 @@ North Star is a bioenergy with carbon capture and storage (BECCS) project in Mea
 
 ### The entry
 
+- **2026-12-07:** Merged with a duplicate entry: North Star Carbon Removal
+- **2026-12-03:** candidate checked at the company's own website, verdict duplicate (takes effect with the next release): The North Star project in Saskatchewan is already an entry
 - **2026-11-29:** Status: Active → No recent evidence. No dated sign of activity in the last 12 months. That says nothing against the company. The status describes the removal activity; the wider company is not assessed
 - **2026-11-28:** LinkedIn link removed: it led to the page of its partner Carbon Alpha; the size class read from it is removed with it
 - **2026-11-28:** Method set to Biomass power and heat with CCS ([source](https://www.carbonalpha.com/northstar))

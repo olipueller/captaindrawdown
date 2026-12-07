@@ -27,9 +27,16 @@ company_country: "India"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Smallholder kiln projects.</strong> Organises many small kilns with farmers or communities and aggregates their credits.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Greenerth ClimaTech and Impact Solutions Pvt. Ltd. (Greenerth Solutions) is a climate tech startup in Pune, India, founded in January 2025. It runs nature-based biochar carbon removal projects with farming communities. It reports more than 400 tCO2e removed and 50+ farmers onboarded, and is acting as C-Sink Manager for a Global Artisan C-Sink project.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/greenerth-climatech.png" alt="Homepage of Greenerth Climatech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

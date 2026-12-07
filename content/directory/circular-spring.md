@@ -27,9 +27,16 @@ company_country: "United States"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Circular Spring is a circular design and strategy consultancy in the Seattle area, co-founded by Korina Stark. With CORRIM and Wilson Biochar, it leads a $2 million USDA Forest Service grant, announced in December 2024, to build a decentralized biochar market in rural Washington. The program turns wildfire hazard fuels and orchard prunings into biochar on site, with carbon credits as a planned source of funding. The firm also runs hands-on biochar workshops for orchardists and small forest landowners.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/circular-spring.png" alt="Homepage of Circular Spring" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

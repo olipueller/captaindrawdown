@@ -27,9 +27,16 @@ company_country: "United States"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Dakota Biochar is based in Rapid City, South Dakota, and turns slash piles from Black Hills forest management into biochar by pyrolysis. In February 2026 it commissioned its first production facility, near Rockerville, and works with the U.S. Forest Service on the feedstock. The biochar is mixed with compost and sold to farms across South Dakota. The company also seeks carbon removal credits for the biochar, with Grain Ecosystem as a partner. In September 2026 Rapid City approved a memorandum of understanding to send city wood waste to the company.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/dakota-biochar.png" alt="Homepage of Dakota Biochar" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

@@ -4,13 +4,13 @@ description: "Read-only JSON API for Captain Drawdown's CDR Databases: companies
 url: "/api/"
 ---
 
-Read-only JSON, served as static files: no key, no sign-up. Every data file carries `version`, `as_of`, `license` and `cite_as` (the index and the statistics name the licences of all four tables). Current release **2026-12.3** (2026-12-03), 915 files.
+Read-only JSON, served as static files: no key, no sign-up. Every data file carries `version`, `as_of`, `license` and `cite_as` (the index and the statistics name the licences of all four tables). Current release **2026-12.4** (2026-12-07), 921 files.
 
 | Endpoint | What you get |
 |---|---|
 | [`/api/v1/index.json`](/api/v1/index.json) | endpoints, version, licences, citation |
 | [`/api/v1/stats.json`](/api/v1/stats.json) | headline numbers |
-| [`/api/v1/companies.json`](/api/v1/companies.json) | all 869 published companies |
+| [`/api/v1/companies.json`](/api/v1/companies.json) | all 875 published companies |
 | `/api/v1/companies/{slug}.json` | one company, e.g. [`climeworks`](/api/v1/companies/climeworks.json) |
 | [`/api/v1/countries.json`](/api/v1/countries.json) · [`/api/v1/pathways.json`](/api/v1/pathways.json) | companies per country and per pathway |
 | [`/api/v1/researchers/by-country.json`](/api/v1/researchers/by-country.json) · [`by-pathway.json`](/api/v1/researchers/by-pathway.json) | researchers per country and per pathway (everyone with a counted work since 2010) |
@@ -20,7 +20,7 @@ Read-only JSON, served as static files: no key, no sign-up. Every data file carr
 | [`/api/v1/papers/by-year.json`](/api/v1/papers/by-year.json) | counted works per publication year, all pathways and each one |
 | `/api/v1/papers/by-pathway/{pathway}.json` | the counted works of one pathway, most cited first, e.g. [`enhanced-weathering`](/api/v1/papers/by-pathway/enhanced-weathering.json) |
 | `/api/v1/papers/most-cited/{pathway}.json` · `/api/v1/papers/start-here/{pathway}.json` · [`/api/v1/papers/landmarks.json`](/api/v1/papers/landmarks.json) | the lists of the paper pages: the 25 most cited works of a pathway (e.g. [`dac`](/api/v1/papers/most-cited/dac.json)), ten works to begin with (e.g. [`biochar`](/api/v1/papers/start-here/biochar.json)), the most cited work of each year |
-| [`/api/v1/papers.json`](/api/v1/papers.json) | all 9,683 counted works in one file (about 5 MB): title, year, kind, venue, authors, pathways, citations, kind of study and of evidence, link; no abstracts |
+| [`/api/v1/papers.json`](/api/v1/papers.json) | all 10,381 counted works in one file (about 5 MB): title, year, kind, venue, authors, pathways, citations, kind of study and of evidence, link; no abstracts |
 | [`/api/v1/openapi.json`](/api/v1/openapi.json) | OpenAPI 3.0 description |
 
 ## Examples

@@ -1,7 +1,7 @@
 ---
 title: "Katja Fennel"
-description: "Katja Fennel, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.3): Ocean CDR (worldwide rank 14 by activity, 66 by citations). 321 publications, h-index 54, 11,897 citations (OpenAlex, all fields)."
-date: 2026-12-03T11:54:46+00:00
+description: "Katja Fennel, Dalhousie University, Canada. CDR Researcher Census top lists (2026-12.4): Ocean CDR (worldwide rank 14 by activity, 66 by citations). 321 publications, h-index 54, 11,897 citations (OpenAlex, all fields)."
+date: 2026-12-07T21:27:21+00:00
 url: "/cdr-researcher-census/researchers/katja-fennel-a5000863/"
 layout: "researcher"
 lead: "Dalhousie University, Canada"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>11</b> counted works since 2021</a></li><li><span><b>11,897</b> citations</span></li><li><span><b>54</b> h-index</span></li><li><span><b>321</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0003-3170-2331">ORCID</a> · <a href="https://openalex.org/A5000863608">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/ocean-cdr/">Ocean CDR</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">14</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">66</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.4</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/ocean-cdr/">Ocean CDR</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/ocean-cdr/#most-active-worldwide-top-100">14</a></td><td class="num"><a href="/data/researchers/ocean-cdr/#most-cited-worldwide-top-100">66</a></td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 11 CDR-relevant works since 2021, by pathway: Ocean CDR 11.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.4 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">

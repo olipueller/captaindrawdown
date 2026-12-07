@@ -27,9 +27,16 @@ company_country: "United Kingdom"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Carbon350 Solutions is a UK carbon removal advisory and project development company led by founder and CEO Catherine Daley. It operates a biochar site on a livestock farm near Petersfield in the South Downs National Park, where CapChar commissioned its first commercial pyrolysis unit with a thermal battery and digital MRV. At full capacity the site is expected to produce more than 100 tonnes of biochar and close to 250 tCO2e of removals a year, and the biochar is used in cattle bedding and then applied to land.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon350.png" alt="Homepage of Carbon350" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

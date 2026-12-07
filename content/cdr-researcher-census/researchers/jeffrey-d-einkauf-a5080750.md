@@ -1,7 +1,7 @@
 ---
 title: "Jeffrey D. Einkauf"
-description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.3): DAC (worldwide rank 84 by activity, 456 by citations). 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
-date: 2026-12-03T11:54:47+00:00
+description: "Jeffrey D. Einkauf, Oak Ridge National Laboratory, United States. CDR Researcher Census top lists (2026-12.4): DAC (worldwide rank 84 by activity, 456 by citations). 122 publications, h-index 13, 618 citations (OpenAlex, all fields)."
+date: 2026-12-07T21:27:22+00:00
 url: "/cdr-researcher-census/researchers/jeffrey-d-einkauf-a5080750/"
 layout: "researcher"
 lead: "Oak Ridge National Laboratory, United States"
@@ -30,7 +30,7 @@ robots: "index, follow"
 <ul class="cd-figs cd-figs--profile"><li><a href="#papers"><b>7</b> counted works since 2021</a></li><li><span><b>618</b> citations</span></li><li><span><b>13</b> h-index</span></li><li><span><b>122</b> publications</span></li></ul>
 <p class="cd-tablenote cd-figsnote">Citations, h-index and publications are OpenAlex author metrics across all fields; the census counts the works on carbon removal below. Profiles: <a href="https://orcid.org/0000-0002-6403-4301">ORCID</a> · <a href="https://openalex.org/A5080750327">OpenAlex</a>.</p>
 
-<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.3</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">84</a></td><td class="num off" title="beyond the end of the list">456</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
+<table class="cd-ranks"><thead><tr><th rowspan="2">Rank on the top lists, release 2026-12.4</th><th colspan="2" class="grp">World</th><th colspan="2" class="grp">Europe</th></tr><tr><th class="num">most active</th><th class="num">most cited</th><th class="num">most active</th><th class="num">most cited</th></tr></thead><tbody><tr><th scope="row"><a href="/data/researchers/dac/">DAC</a> <small>main pathway</small></th><td class="num"><a href="/data/researchers/dac/#most-active-worldwide-top-100">84</a></td><td class="num off" title="beyond the end of the list">456</td><td class="num none">–</td><td class="num none">–</td></tr></tbody></table>
 <p class="cd-tablenote">A linked rank stands on the list; a grey one lies beyond its end.</p>
 
 <p class="cd-note-line">Something wrong, or you want your entry removed? <a href="mailto:info@carbon-drawdown.de?subject=Census%20correction">info@carbon-drawdown.de</a>, done within five working days (<a href="/privacy/">privacy notice</a>).</p>
@@ -40,7 +40,7 @@ robots: "index, follow"
 7 CDR-relevant works since 2021, by pathway: DAC 7, Mineralization 1.
 
 <details class="cd-more"><summary>How this list is counted</summary>
-<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.3 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
+<p>A work tagged with two pathways counts in both lists. A preprint, its journal version and a repository copy are one work, listed once under the published version; the chapters of one book count as one work (<a href="/cdr-researcher-census/method/#what-a-work-is">how a work is counted</a>). The <a href="/data/researchers/">top lists</a> of release 2026-12.4 count this list as it stood on the day of the release. Under each title: the venue, the co-authors (linked when they have a profile page) and the strongest OpenAlex keywords; the pathway column is my own tag.</p>
 </details>
 
 <div class="cd-pp" data-first="10">
@@ -52,7 +52,7 @@ robots: "index, follow"
 <tr data-y="2025" data-c="4" data-pw="DAC"><td class="y">2025</td><td class="t"><a href="https://doi.org/10.1021/jacs.5c01946">Intermolecular Interactions in Direct Air Capture Materials: Insights from Charge Density Analysis</a><small>Journal of the American Chemical Society · with Sylwia Pawlędzio, <a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a>, Xiaoping Wang</small></td><td class="pw">DAC</td><td class="num">4</td></tr>
 <tr data-y="2024" data-c="19" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acsami.3c18225">Synergistic Assembly of Charged Oligomers and Amino Acids at the Air–Water Interface: An Avenue toward Surface-Directed CO<sub>2</sub> Capture</a><small>ACS Applied Materials &amp; Interfaces · with <a href="/cdr-researcher-census/researchers/uvinduni-i-premadasa-a5025606/">Uvinduni I. Premadasa</a>, <a href="/cdr-researcher-census/researchers/diana-stamberga-a5070443/">Diāna Stamberga</a>, <a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a>, <a href="/cdr-researcher-census/researchers/santanu-roy-a5010231/">Santanu Roy</a> and 8 more</small></td><td class="pw">DAC</td><td class="num">19</td></tr>
 <tr data-y="2024" data-c="11" data-pw="DAC"><td class="y">2024</td><td class="t"><a href="https://doi.org/10.1021/acs.cgd.4c00201">Direct Air Capture of CO<sub>2</sub> via Reactive Crystallization</a><small>Crystal Growth &amp; Design · with <a href="/cdr-researcher-census/researchers/diana-stamberga-a5070443/">Diāna Stamberga</a>, Meishen Liu, <a href="/cdr-researcher-census/researchers/radu-custelcean-a5064099/">Radu Custelcean</a></small></td><td class="pw">DAC</td><td class="num">11</td></tr>
-<tr data-y="2023" data-c="27" data-pw="DAC; Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1021/acsami.3c14823">Reaction Layer Formation on MgO in the Presence of Humidity</a><small>ACS Applied Materials &amp; Interfaces · with <a href="/cdr-researcher-census/researchers/andrew-g-stack-a5031389/">Andrew G. Stack</a>, <a href="/cdr-researcher-census/researchers/ke-yuan-a5030597/">Ke Yuan</a>, Jacquelyn N. Bracco, Anna K. Wanhala and 6 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">27</td></tr>
+<tr data-y="2023" data-c="27" data-pw="DAC; Mineralization"><td class="y">2023</td><td class="t"><a href="https://doi.org/10.1021/acsami.3c14823">Reaction Layer Formation on MgO in the Presence of Humidity</a><small>ACS Applied Materials &amp; Interfaces · with Jacquelyn N. Bracco, Andrew G. Stack, Anna K. Wanhala, Gabriela Camacho Meneses and 6 more</small></td><td class="pw">DAC; Mineralization</td><td class="num">27</td></tr>
 </tbody></table>
 <button type="button" class="cd-pp-all" hidden></button>
 </div>

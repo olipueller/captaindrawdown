@@ -25,9 +25,16 @@ company_country: "Sweden"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>Services and field building.</strong> Works for this pathway only and removes no carbon itself: measurement, advisory, credit sales for others, associations and research non-profits.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 The Carbon Contract is a Swedish marketplace that connects companies with certified, traceable carbon removal credits from Swedish biochar producers. The consultancy Ecotopic built the platform, with part of the funding from the Swedish research council Formas. The Carbon Contract does not produce biochar itself; it sells credits made by partner producers such as Solör Bioenergy.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/the-carbon-contract.png" alt="Homepage of The Carbon Contract" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

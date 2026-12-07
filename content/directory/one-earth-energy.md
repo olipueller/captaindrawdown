@@ -7,10 +7,11 @@ url: "/directory/one-earth-energy/"
 pathway: "BECCS"
 liveliness: "No recent evidence"
 seo_title: "One Earth Energy: BECCS as a side business, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.oneearthenergy.com/"
 company_linkedin: "https://www.linkedin.com/company/one-earth-enegry/"
 company_country: "United States"
+aliases: ["/directory/one-earth-sequestration/"]
 ---
 
 
@@ -45,6 +46,9 @@ One Earth Energy produces fuel ethanol and distillers' grain at a corn ethanol p
 
 ### The entry
 
+- **2026-12-07:** Merged with a duplicate entry: One Earth Sequestration
+- **2026-12-03:** candidate checked at the company's own website, verdict duplicate (takes effect with the next release): The permit-holding subsidiary of One Earth Energy, which is an entry
+- **2026-12-03:** Now listed as division of a larger company ([source](https://www.epa.gov/publicnotices/epa-seeks-comments-intent-issue-permits-one-earth-sequestration-three-class-vi))
 - **2026-11-28:** Method set to Fermentation CO2 with storage ([source](https://www.oneearthenergy.com/))
 - **2026-11-28:** Status rule changed: the status now rests on dated evidence only (Likely dead → No recent evidence). Earlier automatic status changes are no longer listed ([the rule](/data/companies/#status))
 - **2026-04-19:** Now listed as side business ([source](https://investors.rexamerican.com/news-releases/news-release-details/rex-american-resources-reports-record-high-full-fiscal-year-2025))

@@ -7,7 +7,7 @@ url: "/directory/myclimate/"
 pathway: "Biochar"
 liveliness: "No recent evidence"
 seo_title: "myclimate: biochar services, Switzerland | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 company_url: "https://www.myclimate.org/"
 company_linkedin: "https://www.linkedin.com/company/myclimate/"
 company_country: "Switzerland"
@@ -64,6 +64,7 @@ myclimate is a non-profit foundation based in Zürich, Switzerland, founded in 2
 
 ### News that name the company
 
+- **2026-12-06:** myclimate and BlueLayer are partnering to scale decentralised, high-tech biochar carbon ... ([LinkedIn page](https://www.linkedin.com/company/myclimate/))
 - **2026-08-15:** Trust is built on delivery. We’re excited to share a major milestone with myclimate ... (found in the feed of Cotierra) ([LinkedIn page](https://www.linkedin.com/company/cotierra-ag/))
 
 </div>

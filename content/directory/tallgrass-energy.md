@@ -28,9 +28,16 @@ company_country: "United States"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Enabling: services.</strong> Removes no carbon itself: supplies equipment and inputs, or services, to those who do.</p><p><strong>CO2 transport and storage.</strong> Moves or stores CO2 for removal projects: pipelines, shipping, injection wells.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Tallgrass Energy is a Blackstone-backed midstream energy company based in Leawood, Kansas. It mainly runs natural gas and crude oil pipelines and storage. Since September 2025 it has also run the Trailblazer CO2 pipeline, which moves CO2 from ethanol plants to permanent underground storage in Wyoming.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/tallgrass-energy.png" alt="Homepage of Tallgrass Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

@@ -13,18 +13,18 @@ In 2020 it was 619 researchers. The lighter part of each bar is who had not publ
 
 #### Works per quarter {#works-per-quarter}
 
-Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 64 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
+Quarters show the recent course more finely than years. The striped quarters still gain works. In earlier years a quarter held 93 % of its works 68 days after it ended, and I draw a quarter striped until that share reaches 95 %: today the running quarter and 3 before it ([how the stripes are set](/cdr-researcher-census/method/#how-the-projection-works)).
 
 {{< chart "pathways/biochar-works-per-quarter" >}}
 
 #### Variants {#variants}
 
-What the 2,993 works with an abstract are about, by variant of the method.
+What the 2,997 works with an abstract are about, by variant of the method.
 
 | Variant | Works | Share |
 |---|---:|---:|
-| Soil application | 1,801 | 60 % |
-| Production and stability of the char | 743 | 25 % |
+| Soil application | 1,804 | 60 % |
+| Production and stability of the char | 744 | 25 % |
 | Construction materials | 145 | 5 % |
 | Other materials | 16 | 1 % |
 | Several variants | 79 | 3 % |
@@ -33,7 +33,7 @@ What the 2,993 works with an abstract are about, by variant of the method.
 
 #### Funders named most often {#funders-named}
 
-1,234 of 2,034 works since 2021 name a funder (61 %). Share of those works that name at least one funder from the region: EU and member states 21 %, United States 11 %, China 45 %, United Kingdom 4 %, Other 32 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
+1,235 of 2,034 works since 2021 name a funder (61 %). Share of those works that name at least one funder from the region: EU and member states 21 %, United States 11 %, China 45 %, United Kingdom 4 %, Other 32 %. A work with funders from two regions counts for both, so the shares add up to more than 100. The source is the funding acknowledgement as [OpenAlex](https://openalex.org/) records it; it holds no amounts, and a work that names no funder is not necessarily unfunded.
 
 | Funder | Works |
 |---|---:|

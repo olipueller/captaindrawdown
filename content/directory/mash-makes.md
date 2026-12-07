@@ -7,7 +7,7 @@ url: "/directory/mash-makes/"
 pathway: "Biochar"
 liveliness: "Likely dead"
 seo_title: "MASH Makes: biochar company, Denmark | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.mashmakes.com/"
 company_linkedin: "https://www.linkedin.com/company/mashmakes/"
 company_country: "Denmark"
@@ -59,6 +59,7 @@ MASH Makes is an Indo-Danish company that runs a pyrolysis plant in Udupi distri
 
 ### News that name the company
 
+- **2026-12-07:** Peak Sustainability Ventures acquires Indian assets of Danish biochar firm MASH Makes ([source](https://www.vccircle.com/peaksustainability-ventures-acquires-indian-assets-of-danish-biochar-firm-mash-makes))
 - **2026-07-29:** Seven seasons. One biochar application. And the crops are STILL outperforming the contro ([LinkedIn page](https://www.linkedin.com/company/mash-energy/))
 
 </div>

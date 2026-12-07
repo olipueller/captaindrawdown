@@ -7,10 +7,11 @@ url: "/directory/stichting-co2llectief/"
 pathway: "CDR in general"
 liveliness: "No recent evidence"
 seo_title: "Stichting CO2llectief: carbon removal services across pathways, Netherlands | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://co2llectief.nl/"
 company_linkedin: "https://www.linkedin.com/company/stichting-co2llectief/"
 company_country: "Netherlands"
+aliases: ["/directory/co2llective/"]
 ---
 
 
@@ -46,6 +47,9 @@ Stichting CO2llectief is a Dutch non-profit foundation with ANBI status. The Dut
 
 ### The entry
 
+- **2026-12-07:** Merged with a duplicate entry: CO2llective
+- **2026-12-03:** candidate checked at the company's own website, verdict duplicate (takes effect with the next release): An alliance run through Stichting CO2llectief, which is an entry ([source](https://co2llective.org/))
+- **2026-12-03:** Pathway changed from Enabling Tech to CDR in general ([source](https://co2llective.org/))
 - **2026-11-28:** Entry confirmed on 2026-11-28: the company's own website carries its name ([source](https://co2llectief.nl/))
 - **2026-11-28:** Pathway renamed from Enabling Tech to CDR in general
 - **2026-11-28:** Method set to Marketplace and broker ([source](https://co2llectief.nl/))

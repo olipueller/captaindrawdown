@@ -11,8 +11,8 @@ hideMeta: true
 {{< chart "pathways/mineralization-over-time" >}}
 
 <ul class="cd-keys">
-<li><b>100 works</b> appeared in 2025, 5.9 times the 17 of 2020. <a href="#works-per-year">works per year ↓</a></li>
-<li><b>371 of the 441 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="#researchers-per-year">researchers per year ↓</a></li>
+<li><b>221 works</b> appeared in 2025, 5.0 times the 44 of 2020. <a href="#works-per-year">works per year ↓</a></li>
+<li><b>700 of the 911 researchers</b> who published in 2025 had not published on carbon mineralization before. <a href="#researchers-per-year">researchers per year ↓</a></li>
 <li><b>11 of today's 25 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>31 suppliers</b> are listed in 14 countries; 22 of the 31 show dated evidence of the last twelve months. The most common method is CO2 in concrete and building materials (13). <a href="#companies-by-method">companies by method ↓</a></li>
 </ul>
@@ -20,7 +20,7 @@ hideMeta: true
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">642 works · 2,242 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">1,335 works · 3,941 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 54 % of 325 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 49 % of 625 works.
 
 {{< chart "pathways/mineralization-kind-of-work" >}}
 
@@ -38,7 +38,7 @@ Each work with an abstract is sorted by its main kind, from field trial to revie
 
 <div class="cd-blk"><h3 id="evidence">Evidence on the removal</h3>
 
-The strongest evidence a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified. In 2024 to 2026, 5 % of the works report removal measured in the field or in a plant.
+The strongest evidence a work itself reports: measured in the field or a plant, measured in the laboratory, modelled, or not quantified. In 2024 to 2026, 4 % of the works report removal measured in the field or in a plant.
 
 {{< chart "pathways/mineralization-evidence" >}}
 
@@ -55,11 +55,11 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <div class="cd-blk"><h3 id="researchers">Most active researchers</h3>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a></span><span class="v"><b>8.1</b> activity</span><span class="m">Trent University, CA · 14 works since 2021</span></li>
-<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/sasha-wilson-a5073578/">Sasha Wilson</a></span><span class="v"><b>7.0</b> activity</span><span class="m">University of Alberta, CA · 12 works since 2021</span></li>
-<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a></span><span class="v"><b>6.1</b> activity</span><span class="m">Heriot-Watt University, GB · 11 works since 2021</span></li>
-<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/thomas-ray-jones-a5010157/">Thomas Ray Jones</a></span><span class="v"><b>5.0</b> activity</span><span class="m">University of Queensland, AU · 9 works since 2021</span></li>
-<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/liam-a-bullock-a5076444/">Liam A. Bullock</a></span><span class="v"><b>4.8</b> activity</span><span class="m">Instituto Geológico y Minero de España, ES · 8 works since 2021</span></li>
+<li><span class="n">1</span><span class="t"><a href="/cdr-researcher-census/researchers/herbert-t-schaef-a5038521/">Herbert T. Schaef</a></span><span class="v"><b>15.3</b> activity</span><span class="m">Pacific Northwest National Laboratory, US · 22 works since 2021</span></li>
+<li><span class="n">2</span><span class="t"><a href="/cdr-researcher-census/researchers/quin-r-s-miller-a5045026/">Quin R. S. Miller</a></span><span class="v"><b>14.6</b> activity</span><span class="m">Pacific Northwest National Laboratory, US · 21 works since 2021</span></li>
+<li><span class="n">3</span><span class="t"><a href="/cdr-researcher-census/researchers/eric-h-oelkers-a5026636/">Éric H. Oelkers</a></span><span class="v"><b>10.2</b> activity</span><span class="m">King Abdullah University of Science and Technology KAUST Catalysis Center, SA · 18 works since 2021</span></li>
+<li><span class="n">4</span><span class="t"><a href="/cdr-researcher-census/researchers/nabajit-lahiri-a5064240/">Nabajit Lahiri</a></span><span class="v"><b>8.5</b> activity</span><span class="m">Pacific Northwest National Laboratory, US · 11 works since 2021</span></li>
+<li><span class="n">5</span><span class="t"><a href="/cdr-researcher-census/researchers/c-heath-stanfield-a5094005/">C. Heath Stanfield</a></span><span class="v"><b>8.2</b> activity</span><span class="m">Pacific Northwest National Laboratory, US · 10 works since 2021</span></li>
 </ol>
 
 </div>
@@ -67,11 +67,11 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <div class="cd-blk"><h3 id="papers">Most cited works</h3>
 
 <ol class="cd-rank">
-<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1146/annurev-earth-092010-152509" rel="noopener">Rates and Mechanisms of Mineral Carbonation in Peridotite: Natural Processes and Recipes for Enhanced, in situ CO2 Capture and Storage</a></span><span class="v"><b>630</b> citations</span><span class="m">P. B. Kelemen … Jerzy Blusztajn (6 authors) · 2011 · Annual Review of Earth and Planetary Sciences</span></li>
-<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/s41467-019-09475-5" rel="noopener">The negative emission potential of alkaline materials</a></span><span class="v"><b>483</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a> · 2019 · Nature Communications</span></li>
-<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.1021/es3012854" rel="noopener">Accelerated Carbonation of Brucite in Mine Tailings for Carbon Sequestration</a></span><span class="v"><b>369</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/anna-l-harrison-a5081618/">Anna L. Harrison</a>, <a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a>, <a href="/cdr-researcher-census/researchers/gregory-m-dipple-a5043936/">Gregory M. Dipple</a> · 2012 · Environmental Science &amp; Technology</span></li>
-<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1007/s11367-010-0191-4" rel="noopener">Inclusion of carbonation during the life cycle of built and recycled concrete: influence on their carbon footprint</a></span><span class="v"><b>355</b> citations</span><span class="m">Frank Collins · 2010 · The International Journal of Life Cycle Assessment</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.2138/rmg.2013.77.9" rel="noopener">Carbon Mineralization: From Natural Analogues to Engineered Systems</a></span><span class="v"><b>353</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/ian-power-a5058336/">Ian Power</a> … <a href="/cdr-researcher-census/researchers/gordon-southam-a5051582/">Gordon Southam</a> (7 authors) · 2013 · Reviews in Mineralogy and Geochemistry</span></li>
+<li><span class="n">1</span><span class="t"><a href="https://doi.org/10.1126/science.aad8132" rel="noopener">Rapid carbon mineralization for permanent disposal of anthropogenic carbon dioxide emissions</a></span><span class="v"><b>1,228</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/juerg-matter-a5022955/">Juerg Matter</a> … Wallace S. Broecker (18 authors) · 2016 · Science</span></li>
+<li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/s43017-019-0011-8" rel="noopener">Carbon dioxide storage through mineral carbonation</a></span><span class="v"><b>1,152</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sandra-o-snbjornsdottir-a5033549/">Sandra Ó. Snæbjörnsdóttir</a> … <a href="/cdr-researcher-census/researchers/eric-h-oelkers-a5026636/">Éric H. Oelkers</a> (6 authors) · 2020 · Nature Reviews Earth &amp; Environment</span></li>
+<li><span class="n">3</span><span class="t"><a href="https://doi.org/10.3389/fclim.2019.00009" rel="noopener">An Overview of the Status and Challenges of CO2 Storage in Minerals and Geological Formations</a></span><span class="v"><b>699</b> citations</span><span class="m">P. B. Kelemen … <a href="/cdr-researcher-census/researchers/jennifer-wilcox-a5062642/">Jennifer Wilcox</a> (5 authors) · 2019 · Frontiers in Climate</span></li>
+<li><span class="n">4</span><span class="t"><a href="https://doi.org/10.1146/annurev-earth-092010-152509" rel="noopener">Rates and Mechanisms of Mineral Carbonation in Peridotite: Natural Processes and Recipes for Enhanced, in situ CO2 Capture and Storage</a></span><span class="v"><b>630</b> citations</span><span class="m">P. B. Kelemen … Jerzy Blusztajn (6 authors) · 2011 · Annual Review of Earth and Planetary Sciences</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1016/j.ijggc.2009.11.013" rel="noopener">Mineral sequestration of carbon dioxide in basalt: A pre-injection overview of the CarbFix project</a></span><span class="v"><b>565</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/sigurur-r-gislason-a5103525/">Sigurður R. Gíslason</a> … M. Stute (10 authors) · 2010 · International journal of greenhouse gas control</span></li>
 </ol>
 
 </div>
@@ -88,7 +88,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on carbon mineralization"><a class="cd-door" href="/data/researchers/mineralization/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,242 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=mineralization"><span class="t">Search the 642 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on carbon mineralization"><a class="cd-door" href="/data/researchers/mineralization/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 3,941 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=mineralization"><span class="t">Search the 1,335 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 

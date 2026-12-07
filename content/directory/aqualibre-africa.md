@@ -26,9 +26,16 @@ company_country: "South Africa"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Aqualibre Africa (Pty) Ltd is a South African carbon-credit developer. It runs a wattle-to-biochar pilot in George: community "wattle warriors" clear invasive black wattle, and the company pyrolyzes it into biochar for farmers and aims to sell Puro.earth-aligned removal credits. The group also structures insured, blockchain-tokenized credits for projects that mostly avoid emissions, such as battery recycling and leather-industry decarbonisation in India, nuclear energy in Namibia and sustainable aviation fuel. It is part of an Eastern Cape green economy programme supported by COGTA and the Community Works Programme.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/aqualibre-africa.png" alt="Homepage of Aqualibre Africa" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

@@ -7,7 +7,7 @@ url: "/directory/phathom/"
 pathway: "Ocean CDR"
 liveliness: "Active"
 seo_title: "pHathom: ocean CDR company, Canada | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://phathom.tech/"
 company_linkedin: "https://www.linkedin.com/company/phathomtech/"
 company_country: "Canada"
@@ -60,6 +60,7 @@ pHathom Technologies is a startup in Halifax, Nova Scotia, that captures CO2 fro
 
 ### News that name the company
 
+- **2026-12-07:** We’re excited to share this morning’s news that pHathom has been selected for a standing ... ([LinkedIn page](https://www.linkedin.com/company/phathomtech/))
 - **2026-11-01:** pHathom pilot facility at Huntsman Marine Science Centre, other-emerging ([source](https://www.cbc.ca/news/canada/nova-scotia/climate-heats-up-nova-scotia-startup-harnessing-ocean-climate-solution-9.7255195))
 - **2026-07-25:** Ocean Supercluster has announced funding for a project that marks a major step ([LinkedIn page](https://www.linkedin.com/company/phathomtech/))
 

@@ -7,7 +7,7 @@ url: "/directory/svante/"
 pathway: "BECCS"
 liveliness: "Active"
 seo_title: "Svante: BECCS company, Canada | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-06"
 company_url: "https://www.svanteinc.com/"
 company_linkedin: "https://www.linkedin.com/company/svantesolutions/"
 company_country: "Canada"
@@ -67,6 +67,7 @@ Svante, based in Vancouver, British Columbia, makes solid-sorbent filters based 
 
 ### News that name the company
 
+- **2026-12-06:** A New Chapter for Carbon Alpha: Joining Forces with Svante! We are thrilled to ... (found in the feed of North Star CCS) ([LinkedIn page](https://www.linkedin.com/company/carbon-alpha/))
 - **2026-10-07:** Canada is helping to grow the global carbon removal market. The country just an ([LinkedIn page](https://www.linkedin.com/company/svantesolutions/))
 - **2026-09-02:** Today, Emissions Reduction Alberta (ERA) announced that it is awarding $20 mill ([LinkedIn page](https://www.linkedin.com/company/svantesolutions/))
 - **2026-09-02:** Today, the Government of Alberta announced $20 million in funding, delivered th ([LinkedIn page](https://www.linkedin.com/company/svantesolutions/))

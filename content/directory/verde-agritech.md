@@ -27,9 +27,16 @@ company_country: "Brazil"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Cropland rock application.</strong> Spreads crushed silicate or carbonate rock on farmland, pasture or forest soil.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 Verde AgriTech is a TSX-listed fertilizer producer based in Belo Horizonte, Brazil, that mines a potassium-bearing silicate rock in Minas Gerais and sells it to farmers as a multinutrient fertilizer. In November 2025 it signed an exclusive agreement with UK-based UNDO Carbon to co-develop, measure and sell enhanced rock weathering removal credits from its product applied across Brazilian cropland. Its quarterly reports state the CO2 capture potential of products sold, about 5,191 tonnes in Q3 2026. Fertilizer sales remain its main business, and in November 2026 it announced cost cuts that reduce its workforce by about 60% from December 2026.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/verde-agritech.png" alt="Homepage of Verde AgriTech" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

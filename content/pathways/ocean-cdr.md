@@ -11,7 +11,7 @@ hideMeta: true
 {{< chart "pathways/ocean-cdr-over-time" >}}
 
 <ul class="cd-keys">
-<li><b>171 works</b> appeared in 2025, 14.2 times the 12 of 2020. <a href="#works-per-year">works per year ↓</a></li>
+<li><b>171 works</b> appeared in 2025, 13.2 times the 13 of 2020. <a href="#works-per-year">works per year ↓</a></li>
 <li><b>555 of the 771 researchers</b> who published in 2025 had not published on ocean carbon removal before. <a href="#researchers-per-year">researchers per year ↓</a></li>
 <li><b>5 of today's 31 companies</b> with a known start existed in 2020. <a href="#company-starts">company starts ↓</a></li>
 <li><b>25 suppliers</b> and 9 enabling companies are listed in 8 countries; 22 of the 34 show dated evidence of the last twelve months. The most common method is ocean alkalinity enhancement (13). <a href="#companies-by-method">companies by method ↓</a></li>
@@ -20,7 +20,7 @@ hideMeta: true
 <div class="cd-halves">
 
 <details class="cd-half" id="research" open>
-<summary><h2>Research <span class="cd-n">814 works · 2,678 researchers</span></h2></summary>
+<summary><h2>Research <span class="cd-n">816 works · 2,683 researchers</span></h2></summary>
 
 <div class="cd-blk"><h3 id="works-per-year">Works per year</h3>
 
@@ -30,7 +30,7 @@ hideMeta: true
 
 <div class="cd-blk"><h3 id="kind-of-work">Kind of work</h3>
 
-Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 33 % of 520 works.
+Each work with an abstract is sorted by its main kind, from field trial to review. In 2024 to 2026 the largest group is "laboratory and greenhouse" with 33 % of 521 works.
 
 {{< chart "pathways/ocean-cdr-kind-of-work" >}}
 
@@ -71,7 +71,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 <li><span class="n">2</span><span class="t"><a href="https://doi.org/10.1038/nature11229" rel="noopener">Deep carbon export from a Southern Ocean iron-fertilized diatom bloom</a></span><span class="v"><b>543</b> citations</span><span class="m">Victor Smetacek … Dieter Wolf‐Gladrow (30 authors) · 2012 · Nature</span></li>
 <li><span class="n">3</span><span class="t"><a href="https://doi.org/10.3389/fclim.2019.00007" rel="noopener">CO2 Removal With Enhanced Weathering and Ocean Alkalinity Enhancement: Potential Risks and Co-benefits for Marine Pelagic Ecosystems</a></span><span class="v"><b>528</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/lennart-t-bach-a5044360/">Lennart T. Bach</a> … <a href="/cdr-researcher-census/researchers/phil-renforth-a5011758/">Phil Renforth</a> (5 authors) · 2019 · Frontiers in Climate</span></li>
 <li><span class="n">4</span><span class="t"><a href="https://dspace.library.uu.nl/handle/1874/491229" rel="noopener">A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration: Governance: Legal, Policy, Justice, and Social Considerations</a></span><span class="v"><b>488</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/scott-c-doney-a5019762/">Scott C. Doney</a> … Heather Willauer (19 authors) · 2026 · Utrecht University Repository (repository)</span></li>
-<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/ncomms4304" rel="noopener">Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario</a></span><span class="v"><b>410</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/david-p-keller-a5068205/">David P. Keller</a>, Ellias Yuming Feng, <a href="/cdr-researcher-census/researchers/andreas-oschlies-a5063745/">Andreas Oschlies</a> · 2014 · Nature Communications</span></li>
+<li><span class="n">5</span><span class="t"><a href="https://doi.org/10.1038/ncomms4304" rel="noopener">Potential climate engineering effectiveness and side effects during a high carbon dioxide-emission scenario</a></span><span class="v"><b>411</b> citations</span><span class="m"><a href="/cdr-researcher-census/researchers/david-p-keller-a5068205/">David P. Keller</a>, Ellias Yuming Feng, <a href="/cdr-researcher-census/researchers/andreas-oschlies-a5063745/">Andreas Oschlies</a> · 2014 · Nature Communications</span></li>
 </ol>
 
 </div>
@@ -88,7 +88,7 @@ Who the works thank for funding, by region of the funder; the source holds no am
 
 </details>
 
-<nav class="cd-doors" aria-label="Into the research on ocean carbon removal"><a class="cd-door" href="/data/researchers/ocean-cdr/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,678 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=ocean-cdr"><span class="t">Search the 814 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
+<nav class="cd-doors" aria-label="Into the research on ocean carbon removal"><a class="cd-door" href="/data/researchers/ocean-cdr/"><span class="t">Top researchers <span class="go" aria-hidden="true">→</span></span><span class="d">The top lists of the researcher census with this pathway chosen: the most active and the most cited of its 2,683 researchers, worldwide and in Europe, each name with a profile.</span></a><a class="cd-door" href="/papers/?pathway=ocean-cdr"><span class="t">Search the 816 papers <span class="go" aria-hidden="true">→</span></span><span class="d">The paper search with this pathway chosen: every counted work by title, author, year, kind and evidence, as a list to filter and export.</span></a></nav>
 
 </details>
 

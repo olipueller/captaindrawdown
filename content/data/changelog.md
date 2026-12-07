@@ -5,7 +5,34 @@ url: "/data/changelog/"
 hideMeta: true
 ---
 
-<details class="cd-more cd-rel" id="v2026-12-3" open><summary><b>2026-12.3</b><span class="when">2026-12-03</span><span class="ds">All tables</span></summary>
+<details class="cd-more cd-rel" id="v2026-12-4" open><summary><b>2026-12.4</b><span class="when">2026-12-07</span><span class="ds">All tables</span></summary>
+
+- Release 2026-12.4: 875 published companies (1,734 monitored in the database), 29,032 researchers, 14 shops; 8 pathway top lists.
+- Mineralization: research on injecting CO2 into basalt, peridotite and other reactive rock (Carbfix, Wallula) now counts as carbon removal research whatever the source of the CO2. That rock is where direct air capture in Iceland stores its CO2. Before, such work counted only when it named removal itself. A researcher's note pointed me to the gap. Counted mineralization works since 2010: 1,335, up from 642.
+- I widened the search for mineralization: storage in basalt and peridotite, the British spelling mineralisation, and Carbfix by name. 1,592 works entered the census and were read under the same rule.
+- A business-school teaching note on Carbfix left the papers table. It is not research.
+- Companies: the finds of the December search are checked. Six join the directory, 17 wait under observation, eight were rejected and five were already listed under another name.
+- No new Zenodo version with this release: Zenodo gets one version a month, the next with the update of 15 January 2027. The archived citation stays with release 2026-12.3.
+
+</details>
+<details class="cd-more cd-rel"><summary><b>2026-12.4</b><span class="when">2026-12-07</span><span class="ds">Companies</span></summary>
+
+- 875 published companies (+6 against 2026-12.3).
+- 6 newly published: Asia Renew Science, Buildify.earth, CarbonFix, Deutscher Verband für negative Emissionen, Nordic Carbon Removal Association and 1 more.
+
+</details>
+<details class="cd-more cd-rel"><summary><b>2026-12.4</b><span class="when">2026-12-07</span><span class="ds">Researchers</span></summary>
+
+- 29,032 researchers listed (+1,629 against 2026-12.3); 7,703 papers (+456).
+- New list leaders: Mineralization most active: Ian Power → Herbert T. Schaef; Mineralization most cited: Ian Power → Éric H. Oelkers.
+
+</details>
+<details class="cd-more cd-rel"><summary><b>2026-12.4</b><span class="when">2026-12-07</span><span class="ds">Shops</span></summary>
+
+- 14 shops (+0 against 2026-12.3). No listing, price or rating changes.
+
+</details>
+<details class="cd-more cd-rel" id="v2026-12-3"><summary><b>2026-12.3</b><span class="when">2026-12-03</span><span class="ds">All tables</span></summary>
 
 - Release 2026-12.3: 869 published companies (1,747 monitored in the database), 27,403 researchers, 14 shops; 8 pathway top lists.
 - Company descriptions, scope notes and closing notes use one spelling for the site's own words (mineralization, carbonization, fertilization), as the method list does; 32 texts changed, names and quoted titles did not.

@@ -7,7 +7,7 @@ url: "/directory/mast-reforestation/"
 pathway: "Biomass Burial"
 liveliness: "Active"
 seo_title: "Mast Reforestation: biomass burial company, United States | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://www.mastreforest.com/"
 company_linkedin: "https://www.linkedin.com/company/mast-reforest/"
 company_country: "United States"
@@ -67,6 +67,7 @@ Projects that carbon-credit registries list under this company's name:
 
 ### News that name the company
 
+- **2026-12-07:** New analysis by RMI reveals that Biomass Direct Storage is projected to reach 1 ... ([LinkedIn page](https://www.linkedin.com/company/mast-reforest/))
 - **2026-08-02:** Congratulations to Mast Reforestation on selling out MT1 in under six weeks. Bain &amp (found in the feed of Tau Carbon) ([LinkedIn page](https://www.linkedin.com/company/tau-carbon/))
 - **2026-05-22:** EFM, Anew Climate And Mast Reforestation Issue Verified Credits From Henry Creek Project ([source](https://carbonherald.com/efm-anew-climate-and-mast-reforestation-issue-verified-credits-from-henry-creek-project/))
 

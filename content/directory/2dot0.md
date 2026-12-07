@@ -27,9 +27,16 @@ company_country: "India"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Biochar production.</strong> Makes biochar by pyrolysis of biomass and sells the char, the credits or both.</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 2dot0 Farms is a regenerative-agriculture enterprise based in Anantapur, Andhra Pradesh, India. It runs a biochar production unit in Poolachetlapalli village, Gorantla mandal, and publishes a biochar playbook for farmers. The company says its goal is to improve soil health while removing carbon from the atmosphere by producing biochar and applying it to farm soils.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/2dot0.png" alt="Homepage of 2dot0" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

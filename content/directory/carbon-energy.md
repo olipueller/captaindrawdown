@@ -7,7 +7,7 @@ url: "/directory/carbon-energy/"
 pathway: "DAC"
 liveliness: "No recent evidence"
 seo_title: "Carbon Energy: direct air capture company, South Korea | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-05"
 company_url: "http://www.carbonenergy.ai/"
 company_linkedin: "https://www.linkedin.com/company/carbonenergy/"
 company_country: "South Korea"
@@ -28,9 +28,16 @@ company_country: "South Korea"
 </table>
 <details class="cd-more cd-more--facts"><summary>What role and method mean</summary><p><strong>Supplier.</strong> Operates carbon removal and sells, or plans to sell, the certificates; includes companies that build their own plants and developers of their own removal projects.</p><p><strong>Electrochemical.</strong> Electricity drives the capture or the release of the CO2 (pH swing, electro-swing, electrodialysis).</p></details>
 
+<div class="cd-cabout">
+<div>
+
 ## About
 
 CarbonEnergy Inc. is a Daegu-based climate-tech startup founded in March 2022. It develops an electrochemical direct air capture process that captures CO2 as a carbonate and generates electricity at the same time. A US DOE report listed it as a "direct storage DAC" company. It raised a Series A of about KRW 3.7 billion and is now working on getting cement materials made from the captured carbonate to market.
+
+</div>
+<figure class="cd-cshot"><img src="/screenshots/carbon-energy.png" alt="Homepage of Carbon Energy" loading="lazy"><figcaption>The company's homepage</figcaption></figure>
+</div>
 
 
 

@@ -7,7 +7,7 @@ url: "/directory/carbon-engineering/"
 pathway: "DAC"
 liveliness: "Active"
 seo_title: "Carbon Engineering: direct air capture division, Canada | Captain Drawdown"
-lastmod: "2026-12-03"
+lastmod: "2026-12-07"
 company_url: "https://carbonengineering.com/"
 company_linkedin: "https://www.linkedin.com/company/carbonengineering/"
 company_country: "Canada"
@@ -61,6 +61,7 @@ Carbon Engineering is a Canadian DAC technology developer headquartered in Squam
 
 ### News that name the company
 
+- **2026-12-03:** Carbon Engineering Company Profile - aVenture Research ([source](https://aventure.vc/companies/carbon-engineering-squamish-ca))
 - **2026-08-20:** What do we mean when we say the system is “modular”? At Carbon Engineering (CE), modularity is ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7495960954652831745/))
 - **2026-07-17:** How does Direct Air Capture (DAC) technology work? At Carbon Engineering, we pull CO2 from the ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7483571425384112128/))
 - **2026-05-01:** As part of Carbon Engineering’s (CE) earth month activities, the team came together for an ... ([source](https://www.linkedin.com/feed/update/urn:li:ugcPost:7455697369603514369/))

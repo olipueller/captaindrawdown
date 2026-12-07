@@ -863,6 +863,17 @@
     "size_rank": 1
   },
   {
+    "name": "Asia Renew Science",
+    "slug": "asia-renew-science",
+    "category": "Biochar",
+    "role": "supplier",
+    "method": "Biochar production",
+    "country": "Singapore",
+    "status": "No recent evidence",
+    "size_class": "Small (10 to 49)",
+    "size_rank": 2
+  },
+  {
     "name": "AspiraDAC",
     "slug": "aspiradac",
     "category": "DAC",
@@ -1573,6 +1584,15 @@
     "method": "Biochar production",
     "country": "United Kingdom",
     "status": "Active"
+  },
+  {
+    "name": "Buildify.earth",
+    "slug": "buildify-earth",
+    "category": "CDR in general",
+    "role": "enabling",
+    "method": "Finance and investment",
+    "country": "Switzerland",
+    "status": "No recent evidence"
   },
   {
     "name": "Bussme Energy",
@@ -2585,6 +2605,15 @@
     "size_rank": 1
   },
   {
+    "name": "CarbonFix",
+    "slug": "carbonfix",
+    "category": "CDR in general",
+    "role": "enabling",
+    "method": "Finance and investment",
+    "country": "Netherlands",
+    "status": "No recent evidence"
+  },
+  {
     "name": "CarbonMeld",
     "slug": "carbonmeld",
     "category": "CDR in general",
@@ -3538,6 +3567,17 @@
     "method": "Biochar production",
     "country": "United States",
     "status": "Active",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
+  },
+  {
+    "name": "Deutscher Verband für negative Emissionen",
+    "slug": "deutscher-verband-fur-negative-emissionen",
+    "category": "CDR in general",
+    "role": "enabling",
+    "method": "Research and field building",
+    "country": "Germany",
+    "status": "No recent evidence",
     "size_class": "Micro (under 10)",
     "size_rank": 1
   },
@@ -5756,6 +5796,17 @@
     "status": "Active",
     "size_class": "Small (10 to 49)",
     "size_rank": 2
+  },
+  {
+    "name": "Nordic Carbon Removal Association",
+    "slug": "nordic-carbon-removal-association",
+    "category": "CDR in general",
+    "role": "enabling",
+    "method": "Research and field building",
+    "country": "Unknown",
+    "status": "No recent evidence",
+    "size_class": "Micro (under 10)",
+    "size_rank": 1
   },
   {
     "name": "Nordic DAC Group",
@@ -8505,6 +8556,15 @@
     "status": "Active",
     "size_class": "Medium (50 to 249)",
     "size_rank": 3
+  },
+  {
+    "name": "UPM Umwelt-Projekt-Management",
+    "slug": "upm-umwelt-projekt-management-gmbh",
+    "category": "Biochar",
+    "role": "enabling",
+    "method": "Services and field building",
+    "country": "Germany",
+    "status": "No recent evidence"
   },
   {
     "name": "US Biochar Coalition",
