@@ -6,7 +6,7 @@ tags: ["captain", "census", "research", "analysis"]
 content_type: "type5_handwritten"
 hand_written: "true"
 cover:
-  image: "/charts/posts/cdr-hype-peak-researchers/active-researchers-per-year.png"
+  image: "/charts/posts/cdr-hype-peak-researchers/active-researchers-per-year.png?v=2"
   alt: "Bar chart: active carbon removal researchers per year, 3,900 in 2023 and 7,276 in 2025"
   hidden: false
   hiddenInSingle: true
@@ -22,7 +22,7 @@ On money and attention I have nothing to add. My data starts where his fourth se
 
 ## Researchers per year never turned
 
-![Active carbon removal researchers per year, 2015 to 2026](/charts/posts/cdr-hype-peak-researchers/active-researchers-per-year.png)
+![Active carbon removal researchers per year, 2015 to 2026](/charts/posts/cdr-hype-peak-researchers/active-researchers-per-year.png?v=2)
 
 Look at the bars from 2023 on, the year news coverage and venture deals peaked. The number of active researchers grew by 46% from 2023 to 2024 and by another 28% to 2025: a falling rate, but 1,802 more researchers in 2024 and 1,574 more in 2025. 2026 stands at 9,918 with data to 7 December, but I would not lean on that bar: about half of the 2026 works entered the census through my monthly searches, against 7% for 2025, so part of that jump is my own collection catching up in real time.
 
@@ -34,7 +34,7 @@ Keith counts 1,069 papers for 2025. I count 1,764, each one read and assigned to
 
 The half they miss is not random. The phrases catch 433 of 481 direct air capture works (90%), but only 59 of 476 biochar works (12%) and 38 of 221 mineralization works (17%). A biochar field trial or a basalt injection study rarely calls itself "negative emissions"; it just measures carbon that stays stored. So a phrase count sees mostly the part of the field that talks like the field, and that part, direct air capture, grew slowest of the specific methods.
 
-![New researchers per pathway, 2023 and 2025](/charts/posts/cdr-hype-peak-researchers/new-researchers-per-pathway.png)
+![New researchers per pathway, 2023 and 2025](/charts/posts/cdr-hype-peak-researchers/new-researchers-per-pathway.png?v=2)
 
 New researchers, people whose first counted carbon removal work appeared that year, show the same pattern. Their number rose from 2,804 in 2023 to 5,185 in 2025. Enhanced weathering and BECCS (bioenergy with carbon capture and storage) more than doubled their newcomers (210 to 469 and 213 to 459), biochar went from 896 to 1,924. Direct air capture added the second-largest absolute number but grew by only half, 905 to 1,374. If any pathway shows Keith's cooling, it is direct air capture, the one his venture and news searches name outright.
 
